@@ -166,3 +166,110 @@ this program, and no standing has moved.
 **AI disclosure:** executed by an AI agent (Muse,
 via Muse) at the direction of Tristen Pierson,
 2026-11-28.
+
+## 6. Amendment (2026-11-28) — Channel 2's context terms admitted
+
+**This amendment admits Channel 2's context terms as
+an input to this design, on the terms stated here and
+on no others. It is the amendment act §1 provides
+for: §1 admits a re-registered Channel 2 that passes
+"by amendment to this record". Sections 1–5 stand
+exactly as filed; the exclusion stated in §1 is
+superseded prospectively by this section alone, and
+§1's text is not edited.**
+
+**Basis — both of §1's conditions are now met.**
+(a) The re-registered Channel 2 pass is in hand:
+the re-registration of record
+(`records/channel2-reregistration-2026-11-28.md`,
+design pin `490d0fe7…`; PR #826, merge `212a04bf`)
+ran its preflight under floors that were NOT lowered
+and **passed all three legs** — F1 coverage 1.000
+against ≥ 0.90; F2 site-profile agreement **0.1403**
+against TVD ≤ 0.15, computed over the normalised
+sites of its frozen table (the first registration's
+raw-string measurement was 0.1506); F3 object-profile
+agreement 0.0106 against ≤ 0.20. (b) This amendment
+is that act, filed to this record.
+
+**The admitted input (I-4).** Channel 2's context
+terms — the per-form context terms over the site and
+kind families of Channel 2's registered scoring
+design (re-registration §4, carrying the first
+registration's §4 unchanged) — are an input to this
+design, entering candidate scoring as that design
+provides: additive evidence for the scoring of §2,
+never a margin of their own, and never a gloss
+(C113-5 stands: find context does not determine
+meaning).
+
+**Terms of admission.**
+
+1. **Frozen normalisation only.** The terms are
+   computed **only** under the frozen
+   site-normalisation table as pinned: custody
+   `glossa-custody/spec113/channel2-normalisation-2026-11-28/site-normalisation-table.json`,
+   SHA-256
+   `bb5a3be4be4c868cb554fb1c68ad4c9164c8f216cab2dbb8b035cd5c0eace650`
+   (93 raw provenance strings → 27 normalised sites;
+   rules R1–R6 as filed in the re-registration §1).
+   No other normalisation, re-cut, or hand correction
+   of the site field is admitted under this
+   amendment; a changed table is a new registration,
+   not a variant of this one.
+2. **The scoring floor stands as registered.** A
+   candidate signal from these terms is structure
+   only if its pooled Δ exceeds its
+   label-permutation null's 99th percentile — labels
+   permuted within text-length strata, B = 999 —
+   **and** Δ ≥ 0.05 absolute, with per-family
+   contributions capped at the family's null 99th
+   percentile before weighting, exactly as registered
+   in Channel 2's scoring design. No leg of the
+   floor is lowered, waived, or substituted by this
+   admission.
+3. **The residual-fragmentation disclosure carries
+   into this amendment.** The frozen table's
+   mechanical head-of-string rule left residues,
+   disclosed on the re-registration's record and
+   carried here uncorrected: **Medik remains in two
+   cells** ("Medik (hamlet of Aqeba" and "Medik (from
+   the filling of a pit grave cleared by Firth at
+   Aqeba"); **Dakka remains in three cells** (Dakka
+   proper; "Dakka (Pselchis)"; "Dakka: isolated
+   table-shaped hill south of Gebel Abu Dirwa"); and
+   **one Faras text sits in a "Faras (MacIver"
+   fragment** (a comma inside a parenthesis). The
+   re-registered pass was measured with the residues
+   in place, and the terms admitted here are computed
+   over the table exactly as frozen, residues
+   included; no post-hoc merge is applied at
+   admission or at any later scoring.
+
+**What does not change.** Nothing else in this design
+changes. I-1 (Spec 102's frozen filtered vocabulary
+and family sets) stands exactly as registered,
+including its NOT ADMINISTERED consequence; I-2
+(Channel 1's passed preflight, landed in W1) stands;
+I-3 (Channel 3's passed preflight) stands, now
+satisfied on the record (PR #825, merge `aa11c719`).
+The corpus basis, the method of §2, the preflight of
+§3 (fixture leg passed as filed; the control leg
+remains an execution-time gate, as registered), the
+wrong-family control, and the frozen decide()
+scoring of §2.3 — penalized margin ≥ 10 nats, above
+the permutation null's 99th percentile, B = 999,
+seed 9801, ≥ 5 held-out tokens per scored form,
+2 nats per free choice — all stand exactly as
+registered.
+
+**State after this amendment.** The design still
+does **not** execute. With I-2 and I-3 satisfied and
+Channel 2's terms admitted under I-4, the sole
+remaining input gate to a first firing is I-1:
+Spec 102's freeze. No gloss candidate exists under
+this program, and no standing has moved.
+
+**AI disclosure:** executed by an AI agent (Muse,
+via Muse) at the direction of Tristen Pierson,
+2026-11-28.
