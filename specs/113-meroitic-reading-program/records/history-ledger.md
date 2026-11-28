@@ -26,3 +26,65 @@
   No channel executed; no candidate generated; no
   standing moved. Cascade record:
   records/registration-cascade-2026-11-28.md.
+- **2026-11-28 — First wave (W1–W4) executed.**
+  **W1 (Channel 1):** the comparanda assembly landed
+  in custody (ASJP tables for the NES Nubian, Nara,
+  Taman and Nyima sets, the Afroasiatic R2 set, the
+  Egyptian contact layer, both proto-Nubian
+  reconstructions, the frozen S-4 vocabulary, and the
+  Rilly & de Voogt 2012 Appendix comparator summary),
+  with per-language coverage measured and a correction
+  of record on Spec 102 §2's coverage phrasing. The
+  channel's conformance preflight, floors registered
+  in the W1 record before the run (design pin
+  595d0d44…), **PASSED both legs**: Leg A — 5 of 6
+  descent pairs measured, all at p = 0.0001 against
+  the 10,000-permutation joint null, 5 of 5 unrelated
+  pairs above the bar, OLD_NUBIAN→NOBIIN not measured
+  (27 shared concepts, disclosed); Leg B — the
+  machinery reproduces the frozen vocabulary's filed
+  Stage 4.2 behaviour exactly (S_R1 = 4, S_R2 = 1,
+  identical per-concept patterns; coverage 12, refused
+  under the forward floor of 40). No Meroitic form
+  scored; no affiliation verdict. **W2 (Channel 2):**
+  the Meroitic metadata join built from the pinned
+  Kovetsky build (368 distinct texts; source hash
+  recomputed to the pin) and the channel re-registered
+  with floors set against the Spec 109 Indus null; its
+  preflight **FAILED on the site-profile leg** (TVD
+  0.1506 against the 0.15 floor; coverage 1.000 and
+  object TVD 0.0106 passed), and the channel **closed
+  as filed under KC-1**, the diagnosis on the record
+  (published site strings fragment single cemeteries
+  into one-text cells; a registered site-normalisation
+  table is the named first element of any
+  re-registration). **W3:** the gloss-induction design
+  registered ready to fire — data contracts (Spec
+  102's freeze as I-1; Channel 1's pass as I-2;
+  Channel 3's pass required only for religious/royal
+  candidates; Channel 2's terms excluded by its
+  closure), Spec 098's decide() as the adjudication,
+  the wrong-family control, and a two-leg preflight
+  whose fixture leg **PASSED** (top-5 recall 0.875;
+  aggregate margin +132.16 against a null p99 of
+  −453.05), its three-construction history filed in
+  full. It does not execute: Spec 102 has not run.
+  **W4 (Channels 4–6):** the constraint assemblies
+  filed from sources read in the workstream — Channel
+  4's eight-row constraint set under its two binding
+  facts (no Meroitic-period genome-wide data published;
+  Kulubnarti is Christian-period and must never be
+  cited as Meroitic), Channel 5's anchor table A1–A7
+  with the dated REM control anchors (the Hamadab
+  stelae are REM 1003/1039, the war attribution
+  belonging to 1039) and graded environment rows (no
+  Meroitic flood corpus exists, established as a
+  negative), and Channel 6's context file (the
+  Belmonte programme's Sudan classifications obtained
+  in full from an author copy, correcting the
+  inventory's paywalled state for Paper 5; the
+  verified negative on any native Meroitic calendrical
+  corpus; Sparavigna and Tiede filed at preprint and
+  conference grades, in conflict with the programme of
+  record, unresolved). No standing, verdict, or tally
+  moved; Spec 102 and Spec 109 Stage 5 untouched.
