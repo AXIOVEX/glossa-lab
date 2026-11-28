@@ -107,3 +107,24 @@
   supply religious/royal candidates to W3 when W3
   fires; W3 does not fire (Spec 102 has not run).
   No candidate generated; no standing moved.
+- **2026-11-28 — Second wave, Channel 2
+  re-registration.** The geography/find-context
+  channel was re-registered under the revised design
+  its first closure named (records/channel2-
+  reregistration-2026-11-28.md, design pin
+  490d0fe7…): a frozen site-normalisation table as
+  the design's first element (93 raw provenance
+  strings → 27 normalised sites, table SHA-256
+  bb5a3be4…, every mapping ruled and sourced), floors
+  NOT lowered (F1 ≥ 0.90, F2 TVD ≤ 0.15, F3 TVD
+  ≤ 0.20; the scoring floor — null p99 within length
+  strata AND pooled Δ ≥ 0.05 — unchanged). The
+  preflight **PASSED all three legs**: F1 1.000,
+  F2 normalised site TVD 0.1403 (the raw-string
+  measurement was 0.1506), F3 0.0106. Residual
+  fragmentation of the mechanical head-of-string rule
+  (Medik, Dakka, one Faras cell) is disclosed on the
+  record, uncorrected after the run. The channel's
+  scoring design is licensed for future acts; its
+  admission to W3 is a separate amendment act, not
+  filed. No candidate scored; no standing moved.
