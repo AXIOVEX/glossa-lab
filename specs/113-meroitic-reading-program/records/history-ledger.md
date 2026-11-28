@@ -128,3 +128,22 @@
   scoring design is licensed for future acts; its
   admission to W3 is a separate amendment act, not
   filed. No candidate scored; no standing moved.
+- **2026-11-28 — Second wave, Channel 6 custody.**
+  The Belmonte et al. 2010 (JHA 41(1):65–93) custody
+  archiving recommended by the first wave was
+  executed as far as the route allows and its
+  blocker filed (records/channel6-belmonte-custody-
+  2026-11-28.md): bibliographic identity and DOI
+  recorded, both author copies (Academia.edu
+  54962521; ResearchGate 236330885) re-opened and
+  the full text re-verified, and the binary PDF
+  archiving recorded as NOT completed — no OA PDF
+  location exists (OpenAlex and Semantic Scholar
+  both closed, checked this wave), a direct fetch
+  returns only the platform shell page, and no PDF
+  binary was ever in program custody. Archiving
+  awaits a signed-in browser download, after which
+  the PDF and its hash are appended by amendment.
+  No hash is stated for a file that does not exist.
+  Channel 6 scores nothing; nothing was admitted
+  from it.
