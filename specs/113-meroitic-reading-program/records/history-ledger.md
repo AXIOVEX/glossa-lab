@@ -88,3 +88,22 @@
   conference grades, in conflict with the programme of
   record, unresolved). No standing, verdict, or tally
   moved; Spec 102 and Spec 109 Stage 5 untouched.
+- **2026-11-28 — Second wave, Channel 3 preflight.**
+  The culture-and-religion channel's conformance
+  preflight, designed and filed before the run
+  (records/channel3-preflight-2026-11-28.md, design
+  pin 16445a78…), **PASSED both legs**: recovery
+  15 of 15 control theonym forms (1.000 against the
+  0.80 floor) under leave-one-out ranking by
+  name-form skeleton similarity and cult-context
+  profile similarity over the pinned Kovetsky build,
+  against a label-permutation null (B = 999, seed
+  113302) with p99 0.4667 — including the
+  discrimination case (Apedemak recovered as itself,
+  not assigned an Egyptian source). A token-mapping
+  discrepancy for two Osiris forms is disclosed on
+  the record (both recovered on the name-form
+  component alone). The channel is licensed to
+  supply religious/royal candidates to W3 when W3
+  fires; W3 does not fire (Spec 102 has not run).
+  No candidate generated; no standing moved.
