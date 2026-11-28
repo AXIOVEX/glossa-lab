@@ -3,8 +3,8 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "2fb09e0800ba5d27e98419e2ca0e40ee3279b21f79c4a5fe09ebdfe96d2c8766",
-  "ledger_lines": 1168,
+  "ledger_sha256": "0e0f25419788fdd0da4d4a79f27e3ead5cabcec811d561d2dbbc5583e064eb55",
+  "ledger_lines": 1180,
   "ledger_date": "2026-11-28",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
@@ -6717,6 +6717,78 @@
    "population": "bundle",
    "status": "draft",
    "stage": null
+  },
+  {
+   "id": "113-meroitic-reading-program/C113-5",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "113-meroitic-reading-program/C113-9",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "113-meroitic-reading-program/C113-7",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "113-meroitic-reading-program/C113-3",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "113-meroitic-reading-program/C113-1",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "113-meroitic-reading-program/C113-2",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "113-meroitic-reading-program/C113-4",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "113-meroitic-reading-program/C113-6",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "113-meroitic-reading-program/C113-12",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "113-meroitic-reading-program/C113-11",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "113-meroitic-reading-program/C113-10",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "113-meroitic-reading-program/C113-8",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
   }
  ],
  "columns": [
@@ -27205,6 +27277,138 @@
    ]
   },
   {
+   "row": "113-meroitic-reading-program/C113-1",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "113-meroitic-reading-program/C113-1",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "113-meroitic-reading-program/C113-10",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "113-meroitic-reading-program/C113-10",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "113-meroitic-reading-program/C113-11",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "113-meroitic-reading-program/C113-11",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "113-meroitic-reading-program/C113-12",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "113-meroitic-reading-program/C113-12",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "113-meroitic-reading-program/C113-2",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "113-meroitic-reading-program/C113-2",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "113-meroitic-reading-program/C113-3",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "113-meroitic-reading-program/C113-3",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "113-meroitic-reading-program/C113-4",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "113-meroitic-reading-program/C113-4",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "113-meroitic-reading-program/C113-5",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "113-meroitic-reading-program/C113-5",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "113-meroitic-reading-program/C113-6",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "113-meroitic-reading-program/C113-6",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "113-meroitic-reading-program/C113-7",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "113-meroitic-reading-program/C113-7",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "113-meroitic-reading-program/C113-8",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "113-meroitic-reading-program/C113-8",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "113-meroitic-reading-program/C113-9",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "113-meroitic-reading-program/C113-9",
+    "spec.md"
+   ]
+  },
+  {
    "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "column": "055",
    "column_class": "studies",
@@ -27372,8 +27576,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1118,
-  "rows_with_cells": 1104,
+  "rows_total": 1130,
+  "rows_with_cells": 1116,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -27731,30 +27935,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1641,
+  "cells_total": 1653,
   "cells_by_relation": {
-   "supports": 1634,
+   "supports": 1646,
    "opposes": 7,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1634,
+   "documents": 1646,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1109,
-   "total": 1118,
+   "covered": 1121,
+   "total": 1130,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1095,
-     "total": 1095
+     "covered": 1107,
+     "total": 1107
     }
    }
   },
