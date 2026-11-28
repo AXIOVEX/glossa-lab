@@ -1,0 +1,193 @@
+# Spec 113 — Channel 3 (culture and religion): preflight design and execution (2026-11-28)
+
+**Second wave of Spec 113 (spec.md §7), Channel 3
+(culture and religion): the channel's conformance
+preflight, designed and filed here BEFORE the run,
+then executed under this record's design pin. Channel
+3 is a scoring channel bounded to religious and royal
+vocabulary (spec.md §4, claim C113-6). Its preflight,
+as registered in spec.md §4: on the control set's
+religious vocabulary (the theonym forms of the anchor
+inventory), the channel's scoring must recover the
+identifications of record (the Egyptian-derived
+theonyms' sources as filed) above its registered null
+before any new candidate in its bounded vocabulary is
+scoreable. No candidate is generated or scored by
+this record; a pass licenses the channel to supply
+religious/royal candidates to the W3 gloss-induction
+design when that design fires (it does not fire now:
+its input I-1, Spec 102's freeze, does not exist).**
+
+## 1. The control set
+
+The theonym identifications of record, taken from the
+certain vocabulary as pinned (Spec 097 freeze v3,
+`freeze-v3-vocabulary-2026-11-22.json`, gold lexicon):
+every entry with category "deity" and confidence
+"certain", grouped by its filed gloss. The probable
+deity entries (the sun-god forms, confidence
+"probable") are NOT control material: the control set
+of spec.md §2 is the certain vocabulary. The groups,
+as extracted by the harness from the freeze at run
+time and filed with the outcome in §5:
+
+- **Isis** — wos, wosi (Egyptian-derived; anchor
+  inventory freeze v1, slot B1; freeze v2 B1, Rilly &
+  de Voogt 2012 p. 10).
+- **Osiris** — sorey, asori, sori, asorey
+  (Egyptian-derived; B1 as above).
+- **Amun** — amni, mni, amn (Egyptian-derived;
+  anchor A3: Egyptian *Ỉmn* "Amun" in Meroitic
+  rendering).
+- **Amun of Napata** — amnpte, amnp, mnp
+  (Egyptian-derived, the localised Amun).
+- **Apedemak (lion god)** — apedemk, apdmk, pdmk
+  (the indigenous Kushite lion god; NOT
+  Egyptian-derived — the control set's discrimination
+  case: machinery that assigns every theonym an
+  Egyptian source has measured nothing).
+
+Fifteen forms, five identifications. Royal vocabulary
+has no comparable pinned identification set in the
+anchor inventory (the royal-name set A5 is used as a
+class, not a word list), so the preflight runs on the
+theonym set alone, exactly as spec.md §4 states it.
+
+## 2. The machinery under test
+
+The channel's candidate-supply machinery, as it will
+supply W3: for a target form in the bounded
+vocabulary, rank the candidate identifications by the
+sum of two evidence components, each in [0, 1],
+weighted equally (0.5 / 0.5, fixed here, before the
+run):
+
+- **Name-form component.** Consonant-skeleton
+  similarity between the target form and each
+  candidate identification's prototype forms: the
+  skeleton is the form's norm with vowels
+  (a, e, i, o, u) removed; similarity to a group is
+  the maximum over the group's other forms of
+  1 − Levenshtein(skeletons) / max length. This is
+  the varietas evidence of record: the field's own
+  identifications rest in part on spelling-variant
+  families (wos/wosi; sorey/asori/sori/asorey), and a
+  Class D borrowing claim must in any case name its
+  source form and path (anchor inventory, D3).
+- **Cult-context component.** Cosine similarity
+  between the target form's context profile and each
+  candidate group's mean context profile (over the
+  group's other forms), where a form's context
+  profile is computed from the pinned Kovetsky build
+  (commit `145af083…`, inscriptions source SHA-256
+  `1e91e3a0…`, recomputed at the run) over the 368
+  distinct texts of the W2 join, under exact-token
+  matching (the build's transliteration: norm
+  s → S, as in the W2 harness's woSi / Soreyi /
+  aSoreyi): the vector of (co-occurrence counts with
+  each of the other four control groups' tokens,
+  funerary-kind share of its texts, temple/royal-kind
+  share of its texts, text-initial token rate). A
+  form with no exact-token occurrence has the zero
+  profile; its context component is 0 against every
+  group (neutral, disclosed per form in §5).
+
+**Leave-one-out discipline.** Every control form is
+scored with itself removed from its own group's
+prototypes and mean profile. No form's identification
+is used as evidence for itself.
+
+## 3. Floors and null (registered before the run)
+
+The preflight passes iff BOTH legs hold:
+
+- **(P1) Recovery.** The machinery's top-1
+  identification is the filed identification for at
+  least 80% of the fifteen control forms.
+- **(P2) Above the null.** The observed recovery rate
+  exceeds the 99th percentile of the label-permutation
+  null: the identification labels are permuted across
+  the fifteen forms (group sizes preserved), the full
+  leave-one-out machinery is re-run against the
+  permuted labels, B = 999 permutations, seed 113302.
+
+Failure on either leg closes the channel as filed
+under KC-1 (C113-11): no floor adjusted, no control
+re-cut, no re-run under a revised measurement in this
+registration. A pass licenses only what §0 states:
+candidate supply to W3 for religious/royal forms when
+W3 fires. It establishes no gloss and moves no
+standing (C113-6's does-not-establish stands: a
+depicted referent is not a word's meaning).
+
+## 4. Harness and pin
+
+Harness of record: `records/channel3-preflight-harness.py`.
+It refuses to run the preflight without `--design-pin`
+carrying this record's SHA-256 as filed before the
+run (the W1/W2 pattern). Output in custody at
+`glossa-custody/spec113/channel3-preflight-output.json`.
+The Otten corpus is not read. Spec 102's scored
+vocabulary is not consumed (it does not exist).
+
+## 5. Preflight outcome
+
+**Design pin:** SHA-256 of this record as filed before
+the run: `16445a78b4bf61fedbc9166fe267a50ec8ab1842790c23ffe1e1038cc8f5e336`.
+Harness SHA-256 `545eb7a1fe7cb6aa1e052f99d6543c393c625f4a8cc5347a3e2dde7cddc23494`.
+Harness output in custody at
+`glossa-custody/spec113/channel3-preflight-output.json`.
+Sources recomputed at the run: Kovetsky inscriptions
+source SHA-256 `1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4`
+(matching the pin of record); freeze v3 SHA-256
+`ee7056a461907f213a92a7aeb268c0e11ffb0c88d736c9799df647101e68bdd1`;
+368 distinct texts.
+
+| Leg | Floor | Measured | Result |
+|---|---|---:|---|
+| P1 recovery | ≥ 0.80 of 15 forms | **1.000 (15 of 15)** | PASS |
+| P2 above the null | recovery > null p99 (B = 999, seed 113302) | null p99 **0.4667**, mean 0.1539, max 0.6667; observed 1.000 | PASS |
+
+**Verdict: the Channel 3 preflight PASSES both legs.**
+Every control form's top-1 identification is its
+filed identification: wos, wosi → Isis; sorey, asori,
+sori, asorey → Osiris; amni, mni, amn → Amun; amnpte,
+amnp, mnp → Amun of Napata; apedemk, apdmk, pdmk →
+Apedemak (lion god) — including the discrimination
+case: Apedemak, the indigenous theonym, is recovered
+as itself and not assigned an Egyptian source.
+
+**Exact-token occurrences (distinct texts), filed for
+the context component's weight:** wosi 158, wos 15,
+sori 3, asori 1, amni 10, mni 2, amn 1, mnp 2,
+amnpte 1, apedemk 1, pdmk 1; sorey 0, asorey 0,
+amnp 0, apdmk 0 (those four forms were scored with a
+neutral context component, as §2 provides).
+
+**Disclosed implementation discrepancy.** §2 states
+the build-token mapping as "norm s → S, as in the W2
+harness's woSi / Soreyi / aSoreyi". The harness's
+mechanical s → S mapping yields the tokens `Sorey`
+and `aSorey` for the norm forms sorey and asorey,
+where the build's tokens are `Soreyi` and `aSoreyi`
+(the final -i is part of the build's token, as the W2
+control-set construction used). Those two forms
+therefore received zero exact-token occurrences and
+were recovered on the name-form component alone. The
+run is filed as executed; the discrepancy is in the
+context component's coverage for two forms, both of
+which recovered correctly, and no re-run under a
+corrected mapping is substituted for the filed run.
+
+**State after this record.** Channel 3's preflight
+stands passed. The channel is licensed to supply
+religious/royal candidates to the W3 gloss-induction
+design when that design fires — which it does not
+now: W3's input I-1 (Spec 102's freeze) does not
+exist, and I-3 is satisfied by this pass when the
+time comes. No candidate was generated, no gloss was
+scored, and no standing moved.
+
+**AI disclosure:** executed by an AI agent (Muse,
+via Muse) at the direction of Tristen Pierson,
+2026-11-28.
