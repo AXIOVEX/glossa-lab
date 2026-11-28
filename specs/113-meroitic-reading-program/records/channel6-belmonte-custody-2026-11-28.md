@@ -78,3 +78,44 @@ contextual claim was admitted in this wave.
 **AI disclosure:** executed by an AI agent (Muse,
 via Muse) at the direction of Tristen Pierson,
 2026-11-28.
+
+## 4. Amendment (2026-11-28, third wave): the binary is now in custody
+
+The blocker in §3 is cleared. On 2026-11-28 the
+author-copy PDF was downloaded through the route of
+record for Academia in this program: the
+owner-signed-in Academia.edu session in the
+tower-compute automation Brave profile (the
+custom.desktop-browser MCP route). On the document
+page for document 54962521, the paper attachment
+link (attachments/71067375/download_file, served
+filename b90265da84bf2ef229f8c3c57113447fab7d.pdf)
+was clicked in that session; the browser download
+was verified and taken into custody as:
+
+- Custody path: `glossa-custody/spec113/channel6-celestial-2026-11-28/belmonte-et-al-2010-orientation-of-ancient-egyptian-temples-5.pdf`
+- Bytes: 2187482
+- SHA-256: `a8575d95a888a2f4bb0d0c318bd76f8c13930e3f7bfedd7dd5f5cf4502e59e96`
+- Source route: Academia.edu author copy, document
+  54962521, signed-in download (tower automation
+  profile)
+- Download date: 2026-11-28
+
+Completeness was verified from the downloaded
+bytes before acceptance: 30 pages (the 29 journal
+pages 65-93 plus one trailing blank page); page 1
+is the title page (JHA, xli (2010),
+0021-8286/10/4101-0000, full title, all five
+authors); the final content page carries notes
+61, 62 and 63 in full, so the paper's final notes
+(57-63) named in §2 are present and the text runs
+title page to final note exactly as re-verified in
+the second wave. The PDF itself stays in custody
+only and is not committed to this repo; the
+custody directory's PROVENANCE.md carries the same
+hash manifest. Channel 6's registered weight is
+unchanged: it scores nothing.
+
+**AI disclosure:** executed by an AI agent (Muse,
+via Muse) at the direction of Tristen Pierson,
+2026-11-28.
