@@ -147,3 +147,34 @@
   No hash is stated for a file that does not exist.
   Channel 6 scores nothing; nothing was admitted
   from it.
+- **2026-11-28 — Second wave, W3 amendment: Channel
+  2's context terms admitted.** The amendment act the
+  W3 record's own terms require is filed as §6 of
+  records/w3-gloss-induction-design-2026-11-28.md.
+  Both of §1's conditions are met: (a) the
+  re-registered Channel 2 pass is in hand (PR #826,
+  merge 212a04bf; floors unchanged; F1 1.000,
+  F2 0.1403 against ≤ 0.15, F3 0.0106 — all PASS),
+  and (b) the amendment itself. Channel 2's per-form
+  context terms over the site and kind families are
+  admitted as input I-4 on stated terms only: the
+  terms are computed ONLY under the frozen
+  site-normalisation table as pinned (93 raw strings
+  → 27 sites, custody SHA-256 bb5a3be4…); the scoring
+  floor stands as registered (label-permutation null
+  p99 within text-length strata AND pooled Δ ≥ 0.05,
+  per-family contributions capped at the family's
+  null p99); and the residual-fragmentation
+  disclosure carries into the amendment (Medik in
+  two cells, Dakka in three cells, one "Faras
+  (MacIver" fragment — the pass was measured with
+  the residues in place, and the admitted terms are
+  computed with them in place). Nothing else in the
+  W3 design changes: I-1 (Spec 102's frozen
+  vocabulary), I-2 (Channel 1's passed preflight),
+  I-3 (Channel 3's passed preflight, PR #825) and
+  the frozen decide() scoring stand exactly as
+  registered. W3 still does not execute; the sole
+  remaining input gate to a first firing is Spec
+  102's freeze. No candidate generated or scored;
+  no standing moved.
