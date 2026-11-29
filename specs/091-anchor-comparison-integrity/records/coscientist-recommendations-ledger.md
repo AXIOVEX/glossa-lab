@@ -1289,6 +1289,32 @@ rows: 244 rows — 186 done, 36 accepted, 0 open, 22 rejected
 (the count includes the Meroitic loop's rows L-M-1 to L-M-7
 and its two closures, landed in parallel; this round's own
 addition is the three accepted rows above).
+## Paper loop round 3 (2026-11-29, Meroitic session) — loop closed
+
+Round 3 reviewed deposited v7 (Zenodo record
+24650231) against the ledger at 9d06117a and
+returned **no new suggestions**: "After a full
+review, I have no new suggestions. This round meets
+the loop's stated no-new-suggestions stopping
+condition." Brief and verbatim response at the
+goal's `hidden_files/coscientist-loop-2026-11-29/`
+(`brief-meroitic-r3.txt`, 2,698 bytes, FNV-1a
+`b5d4a166`; `resp-meroitic-r3.txt`); the session's
+own output is `meroitic-paper-loop-round-3-2026-11-29.md`
+in its workspace. The Meroitic paper loop therefore
+closes under the owner's order of 2026-11-29. The
+session verified the dispositions of L-M-3 (held
+for the owner, unimplemented), L-M-4, L-M-5, L-M-6
+and L-M-7 (discharged) and of C-M-16 (held), and
+re-recommended none of them. Census note: the
+session counted 241 unique dispositioned rows
+(186 done / 33 accepted / 0 open / 22 rejected) at
+the pin, agreeing with the round 2 adjudication's
+landed total; the round 3 brief's 242 / 187 figure
+was a counting artifact in the brief's counter and
+is not the census of record, and the session
+proposed no amendment for it. No new ledger rows
+arise from round 3.
 
 ## Briefing rule (closing note)
 
