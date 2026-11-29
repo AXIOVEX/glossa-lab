@@ -372,3 +372,33 @@ constitution sec. VI. It compiles the session's response and
 the adjudications of record; it adjudicates nothing beyond the
 dispositions stated and changes no standing, class, verdict,
 or tally.
+
+## 10. Owner dispositions — 2026-11-28
+
+The owner decided all four Section C items in chat on
+2026-11-28: R-M-12 (the dated correction of the
+section 3.3 empirical statement is approved), R-M-13
+(the validation-reuse boundary is adopted), R-M-14 (the
+culture preflight's conformance qualification is to be
+filed), and R-M-15 (the 662 record's source pin is to be
+corrected). R-M-12's application is recorded at
+section 8 above and R-M-14's qualification at
+section 9; each remaining application's landing is
+reported by its own act. This section completes
+R-M-15's disposition.
+
+R-M-15 — disposition completed. The verification the
+item asked for was performed on 2026-11-28 against the
+program's own clone of MikeKovetsky/meroitic on
+tower-compute: the 662 record's filed pin
+`145af0836ce1e90ef...` resolves to no object in that
+repository, and the paper's pin `145af0836c071e...`
+resolves to the build commit dated 2026-11-17 whose
+tree carries REPORT.md and the five pipeline scripts
+the 662 record ran (src/pool.py, src/dedup.py,
+src/collapse.py, src/corpus.py, src/clean_v2.py). The
+dated correction is appended at section 5 of
+`records/662-distinct-texts-reproduction-2026-11-22.md`,
+landed in the same PR as this section. The paper is
+unchanged and the 662 measurement stands as filed.
+Ledger row R-M-15 stands done.

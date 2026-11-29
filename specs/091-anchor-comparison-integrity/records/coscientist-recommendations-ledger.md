@@ -495,8 +495,15 @@ NOT deposited, deposit a separate owner-gated act.
 R-M-12 to R-M-15 stand accepted, referred to the owner
 2026-11-29 (Round R Section C), not applied in the v5 package.
 (R-M-12 was then approved by the owner on 2026-11-28 and
-applied on 2026-11-29; its row below stands done. R-M-13 to
-R-M-15 remain accepted and referred.)
+applied on 2026-11-29; its row below stands done. R-M-15
+was likewise decided by the owner on 2026-11-28 and its
+row below stands done, discharged by the dated pin
+correction appended at §5 of the 662 reproduction
+record. R-M-14 was likewise decided by the owner on
+2026-11-28; its qualification is filed and its row
+below stands done. R-M-13 remains accepted and referred
+at this landing. The Round R counts below are restated
+from the recount at this landing.)
 
 | ID | Recommendation (one line) | Status | Evidence / reason |
 |---|---|---|---|
@@ -514,7 +521,7 @@ R-M-15 remain accepted and referred.)
 | R-M-12 | Correct the section 3.3 unsupervised-cells empirical statement (the statement of 0.0 in the unsupervised cells is contradicted by 7 of 24 valid unsupervised runs, each 1/84 = 1.19 percent; small nonzero unseen results occur in both seeded and unsupervised settings; the "fixed points not held" conclusion unaffected) | done | APPLY, approved by the owner 2026-11-28 and applied 2026-11-29: the section 3.3 statement is corrected in the v5 package with a correction note dated 29 November 2026 in the paper (TeX SHA-256 dd687ebd...; PDF SHA-256 4ff1289d...; 16 pp; recompiled and re-verified; NOT deposited); the same error in the 2026-11-20 outcome narrative is corrected by the dated record `specs/097-meroitic-reproduction-benchmark/records/leg-c-unsupervised-cells-correction-2026-11-29.md` (the outcome record itself unedited); adjudication Section C as referred, application at Section 8 of the Round R adjudication record |
 | R-M-13 | Resolve prospective validation reuse before claiming untouched reading evidence (adjudicate the exposure and feature-construction boundary of the proposed 335/33 partition, whose 33 texts already produced public candidate outcomes and baseline analyses, and of whole-corpus context profiles built over all 368 distinct texts) | accepted | REFERRED TO THE OWNER 2026-11-29 (Round R Section C); not applied in the v5 package; awaits the owner's adjudication; ground: validation-reuse exposure of the 335/33 partition and whole-corpus profiles |
 | R-M-14 | Adjudicate the culture preflight's feature-construction qualifications before describing it as fully label-withheld cultural validation (target-group use in feature construction; the temple/royal share counting all non-funerary, non-unknown kinds; the zero-context ablation still recovering 15/15; the numerical pass preserved as executed) | done | ADJUDICATED BY THE OWNER 2026-11-28 (Glossa-Lab chat: "File the R-M-14 qualification"); qualification filed 2026-11-29 at section 6 of the Channel 3 preflight record (Spec 113), cross-referenced in the W3 gloss-induction design record at input I-3, disposition completed at section 9 of the Round R adjudication record; the numerical pass stands as executed and is construed as a name-form recovery result; the cult-context component's added value not established; any future scoring use of Channel 3 requires a corrected feature construction registered in advance; ground: culture-preflight feature-construction conformance |
-| R-M-15 | Reconcile the 662 reproduction record's full source pin (the record's pin 145af0836ce1e90ef... does not resolve, against the paper's resolving pin 145af0836c071e...; check the actual execution identity and decide whether the record needs a dated pin correction; record-side, the paper unchanged) | accepted | REFERRED TO THE OWNER 2026-11-29 (Round R Section C); not applied in the v5 package; awaits the owner's adjudication; ground: the 662 record's source pin does not resolve, the paper's pin does, record-side |
+| R-M-15 | Reconcile the 662 reproduction record's full source pin (the record's pin 145af0836ce1e90ef... does not resolve, against the paper's resolving pin 145af0836c071e...; check the actual execution identity and decide whether the record needs a dated pin correction; record-side, the paper unchanged) | done | APPLY (record-side pin correction); owner approved in chat 2026-11-28; verification 2026-11-28 against the program's tower-compute clone of MikeKovetsky/meroitic: the record's filed pin 145af0836ce1e90ef... resolves to no object, the paper's pin 145af0836c071e... resolves to the build commit dated 2026-11-17 whose tree carries REPORT.md and the five pipeline scripts the record ran; discharged by the dated correction appended at §5 of `specs/097-meroitic-reproduction-benchmark/records/662-distinct-texts-reproduction-2026-11-22.md`, original text preserved; the paper unchanged and the 662 measurement unaffected; adjudication Section C and §10 |
 
 ## Counts
 
@@ -547,8 +554,8 @@ R-M-15 remain accepted and referred.)
 | Indus, Round Q | 4 | 4 | 0 | 0 | 0 | 0 |
 | Eteocypriot, Round Q | 4 | 4 | 0 | 0 | 0 | 0 |
 | Meroitic, Round Q | 2 | 1 | 1 | 0 | 0 | 0 |
-| Meroitic, Round R | 15 | 13 | 2 | 0 | 0 | 0 |
-| **Total** | **183** | **143** | **19** | **0** | **0** | **21** |
+| Meroitic, Round R | 15 | 14 | 1 | 0 | 0 | 0 |
+| **Total** | **183** | **144** | **18** | **0** | **0** | **21** |
 
 Round D cross-check against the sweep adjudication record
 (5 units: 1 APPLY / 3 APPLY WITH MODIFICATION / 1 OWNER
