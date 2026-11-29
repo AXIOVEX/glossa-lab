@@ -3,10 +3,10 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl through glossa-indus/matrix/matrix.json and the settling records of record",
  "generated_by": "tools/ledger/generate_map.py (backend/glossa_lab/map_generate.py)",
  "header": {
-  "claims_total": 1130,
+  "claims_total": 1140,
   "claims_by_status": {
    "contradicted": 4,
-   "draft": 1106,
+   "draft": 1116,
    "partially_falsified": 1,
    "partially_supported": 3,
    "strongly_supported": 2,
@@ -55,18 +55,18 @@
    "reason": "the anchors register records no review dates for the pending validations, so they appear as a count, not as dated items (decision Q4)"
   },
   "as_of": {
-   "ledger_sha256": "0e0f25419788fdd0da4d4a79f27e3ead5cabcec811d561d2dbbc5583e064eb55",
-   "ledger_lines": 1180,
+   "ledger_sha256": "6d4240450614638a39ca22ccd0ea8bd5d03bf4aaddbb313dd0f225fec2d8a04b",
+   "ledger_lines": 1190,
    "ledger_date": "2026-11-28",
    "ledger_schema": "ledger-schema v1",
    "matrix_defs": "matrix-defs v1",
    "map_defs": "map-defs v1",
    "settle_semantics": "glossa-settle-1",
-   "matrix_sha256": "0f91829ea71b12eb7b089490a01c5479ce3082bac40ec09df782bf4c465fb8ce",
+   "matrix_sha256": "6e4182b3a97e08b3a270ab00ed672df0ea9538376bb84fc1a33be32084a4c693",
    "anchors_register_sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-   "assignment_sets_sha256": "c40f109ce016796e8096f86fb817289b59b055e7eac1852f763b69b63a94146e",
-   "comparison_sha256": "7eb7e50a78fd4b87f239823fcfbbfc920d82b8c9d0166f7cdb6b866def9bbfb7",
-   "settling_canonical_sha256": "118d35999288841db4a39cbdd0db1ab9f0e3d9f8e1b65360abefcbef43d3f393"
+   "assignment_sets_sha256": "c36f9e0f880cc40ab2a6842362c5ba10fca55b025e0fd45737a8d87b8875b11c",
+   "comparison_sha256": "284cdb7db65dba81a3fd7799ac653f4cc27a95fc9e9fb85ad53c4be23fc645f5",
+   "settling_canonical_sha256": "c99075f38fe41a9980f2b3342dc097d57f9fb899e1533b5cf55e0c9821d9f6e3"
   }
  },
  "elements": [
@@ -9106,6 +9106,86 @@
    "kind": "claim",
    "id": "113-meroitic-reading-program/C113-8",
    "statement": "Channel 5 (chronology and environment) fixes which contact layers were possible when: its chronology table, preflighted against the dated control texts' filed anchors, bounds every contact and borrowing claim of the program, and a borrowing scored for a period the chronology excludes is a falsified run, not a finding. Does not establish: that the published chronology is exact at the resolution the table uses, or that a chronologically possible contact occurred.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "115-universals-and-hypothesis-space/C115-3",
+   "statement": "Under records/universals-harness.py (seed 115001), every panel member sits inside every bound at full size and at the 5,611-token prefix, and each of the five constructed violations is rejected on at least the bound it was built to break, as filed at records/universals-validation-2026-11-28.md and records/universals-validation-output.json. Does not establish: that the envelope is complete, that its weak directions (named in the validation record) falsify anything, or that any real candidate is inside or outside it.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "115-universals-and-hypothesis-space/C115-5",
+   "statement": "Universals constrain form, not meaning; inside the envelope is non-exclusion, never evidence of truth; a genuinely novel-but-human system could fall outside a bound while being real, and its exclusion stands until a novelty claim carries its burden; no falsification rests on a bound filed as vacuous in its direction. Does not establish: that any excluded candidate is in fact a genuine novelty, or that any included candidate is in fact human writing of the kind it claims to be.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "115-universals-and-hypothesis-space/C115-2",
+   "statement": "The twelve statistics of records/universals-statistics-and-envelopes-2026-11-28.md are as defined there, their bounds derive solely from the eleven-member panel of records/universals-panel-2026-11-28.md under widening rule W as fixed in the harness before any panel value was read, and every entropy quantity is the proper quantity under its proper name (H(Y|X) = H_XY - H_X; I(X;Y) = H_Y - H(Y|X)). Does not establish: that the panel is the whole of human writing, or that a bound is a law of nature rather than an empirical envelope over attested systems.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "115-universals-and-hypothesis-space/C115-4",
+   "statement": "From this landing, a candidate object in any of the three programs is scoreable under the layer only inside every applicable bound; a candidate outside any bound is falsified on that ground alone with the section 2.3 filing; the layer applies to candidate objects only and never to a raw undeciphered corpus; below the applicability floors it returns NOT TESTABLE, which is not a pass. Does not establish: that the layer binds work outside this program, or that any gate must require the layer's clearance where its own registration does not say so.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "115-universals-and-hypothesis-space/C115-9",
+   "statement": "Under records/indus-structure-adjudication-preflight.py over the verified custody pins: PF-0 recomputes the filed Indus A3 bit-identically (0.5970562957575319); PF-1 detects the planted structure-destroying transformation in 20/20 replicates against the >= 18/20 bar; PF-2 false-fires in 0/20 against the <= 1/20 bar; as filed at records/indus-structure-adjudication-preflight-execution-2026-11-28.md and records/indus-structure-adjudication-preflight-output.json. Does not establish: any adjudication outcome; the batteries have not run, and the candidate stands exactly where Spec 110 filed it.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "115-universals-and-hypothesis-space/C115-7",
+   "statement": "A whole-corpus fixed substitution is invisible to every internal statistic by construction; a secrecy regime that leaves no textual signature cannot be disproved by any absence; Class 2 (isolate) admits no positive verdict form and is a residual after powered failures of named families. Does not establish: that any of the three systems is in fact enciphered, secret, or an isolate; only that these possibilities cannot be closed from inside the surviving record.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "115-universals-and-hypothesis-space/C115-1",
+   "statement": "The objective of spec.md section 1, the constraint layer of section 2, the census of section 3, the adjudication design of section 4, the sequencing of section 5, the non-interference of section 6, and the kill criteria of section 7 are the Universals and Hypothesis-Space program of this spec, and no work under it runs under any other design. Does not establish: that the layer will exclude any real candidate, that the census's testability verdicts are the last word, or that the adjudication will reach any particular outcome.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "115-universals-and-hypothesis-space/C115-10",
+   "statement": "This registration writes nothing into any other spec's tree, moves no bar, floor, gate, or pin of Specs 098, 102, 107, 109, 110, 111, 112, or 113, consumes no part of Spec 102's scored vocabulary, re-runs no execution of Spec 110 or Spec 111, and confines its Indus content to Parts 2 and 3 as scoped by the owner's directive of 2026-11-28 21:19 ET. Does not establish: that later acts under section 5 inherit this landing's exact footprint; each files its own.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "115-universals-and-hypothesis-space/C115-8",
+   "statement": "The quantity under adjudication is A3 alone as computed by the frozen Spec 110 harness over its custody pins; the alternatives stand in the Round Q order (generator/observation-unit mismatch; genre and editorial sequence construction; length only under the matched-multiset caveat); the four batteries and their floors are as filed at records/indus-structure-adjudication-design-2026-11-28.md; the decision rule of spec.md section 4.5 is exhaustive and frozen; A4 is never described as bigram mutual information and A3/A4 are never presented as independent measurements. Does not establish: that the candidate is or is not explained; only the batteries, under this design, can file that.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "115-universals-and-hypothesis-space/C115-6",
+   "statement": "The 21 cells of records/hypothesis-census-2026-11-28.md carry the classes, discriminators, instrument powers, and testability verdicts there filed (8 TESTABLE NOW, 4 TESTABLE WITH NAMED NEW DATA, 9 NOT TESTABLE), with Spec 110's and Spec 111's results cited as inputs and the precedent survey's Class 3 finding carried into every Class 3 cell; the census moves no standing and is not a test. Does not establish: that any class is true of any language, or that a TESTABLE NOW cell will be tested on any schedule.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
@@ -29727,6 +29807,116 @@
    ]
   },
   {
+   "from": "spec.md",
+   "to": "115-universals-and-hypothesis-space/C115-1",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-1",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "115-universals-and-hypothesis-space/C115-10",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-10",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "115-universals-and-hypothesis-space/C115-2",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-2",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "115-universals-and-hypothesis-space/C115-3",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-3",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "115-universals-and-hypothesis-space/C115-4",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-4",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "115-universals-and-hypothesis-space/C115-5",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-5",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "115-universals-and-hypothesis-space/C115-6",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-6",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "115-universals-and-hypothesis-space/C115-7",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-7",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "115-universals-and-hypothesis-space/C115-8",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-8",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "115-universals-and-hypothesis-space/C115-9",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-9",
+    "spec.md"
+   ]
+  },
+  {
    "from": "055",
    "to": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "rel": "opposes",
@@ -35539,6 +35729,56 @@
    "constrains": 0
   },
   "113-meroitic-reading-program/C113-8": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "115-universals-and-hypothesis-space/C115-3": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "115-universals-and-hypothesis-space/C115-5": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "115-universals-and-hypothesis-space/C115-2": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "115-universals-and-hypothesis-space/C115-4": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "115-universals-and-hypothesis-space/C115-9": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "115-universals-and-hypothesis-space/C115-7": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "115-universals-and-hypothesis-space/C115-1": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "115-universals-and-hypothesis-space/C115-10": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "115-universals-and-hypothesis-space/C115-8": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "115-universals-and-hypothesis-space/C115-6": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
@@ -42322,6 +42562,66 @@
    },
    {
     "id": "113-meroitic-reading-program/C113-8",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "115-universals-and-hypothesis-space/C115-3",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "115-universals-and-hypothesis-space/C115-5",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "115-universals-and-hypothesis-space/C115-2",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "115-universals-and-hypothesis-space/C115-4",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "115-universals-and-hypothesis-space/C115-9",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "115-universals-and-hypothesis-space/C115-7",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "115-universals-and-hypothesis-space/C115-1",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "115-universals-and-hypothesis-space/C115-10",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "115-universals-and-hypothesis-space/C115-8",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "115-universals-and-hypothesis-space/C115-6",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
@@ -62945,6 +63245,116 @@
     ]
    },
    {
+    "row": "115-universals-and-hypothesis-space/C115-1",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "115-universals-and-hypothesis-space/C115-1",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "115-universals-and-hypothesis-space/C115-10",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "115-universals-and-hypothesis-space/C115-10",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "115-universals-and-hypothesis-space/C115-2",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "115-universals-and-hypothesis-space/C115-2",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "115-universals-and-hypothesis-space/C115-3",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "115-universals-and-hypothesis-space/C115-3",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "115-universals-and-hypothesis-space/C115-4",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "115-universals-and-hypothesis-space/C115-4",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "115-universals-and-hypothesis-space/C115-5",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "115-universals-and-hypothesis-space/C115-5",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "115-universals-and-hypothesis-space/C115-6",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "115-universals-and-hypothesis-space/C115-6",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "115-universals-and-hypothesis-space/C115-7",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "115-universals-and-hypothesis-space/C115-7",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "115-universals-and-hypothesis-space/C115-8",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "115-universals-and-hypothesis-space/C115-8",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "115-universals-and-hypothesis-space/C115-9",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "115-universals-and-hypothesis-space/C115-9",
+     "spec.md"
+    ]
+   },
+   {
     "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
     "column": "055",
     "column_class": "studies",
@@ -63112,8 +63522,8 @@
    }
   ],
   "coverage": {
-   "rows_total": 1130,
-   "rows_with_cells": 1116,
+   "rows_total": 1140,
+   "rows_with_cells": 1126,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -63471,30 +63881,30 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1653,
+   "cells_total": 1663,
    "cells_by_relation": {
-    "supports": 1646,
+    "supports": 1656,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1646,
+    "documents": 1656,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
    },
    "falsifier_coverage": {
-    "covered": 1121,
-    "total": 1130,
+    "covered": 1131,
+    "total": 1140,
     "by_population": {
      "extracted": {
       "covered": 14,
       "total": 23
      },
      "bundle": {
-      "covered": 1107,
-      "total": 1107
+      "covered": 1117,
+      "total": 1117
      }
     }
    },
@@ -68563,8 +68973,8 @@
    }
   },
   "matrix_coverage": {
-   "rows_total": 1130,
-   "rows_with_cells": 1116,
+   "rows_total": 1140,
+   "rows_with_cells": 1126,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -68922,15 +69332,15 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1653,
+   "cells_total": 1663,
    "cells_by_relation": {
-    "supports": 1646,
+    "supports": 1656,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1646,
+    "documents": 1656,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
@@ -68999,7 +69409,7 @@
   "claim_population": {
    "by_status": {
     "contradicted": 4,
-    "draft": 1106,
+    "draft": 1116,
     "partially_falsified": 1,
     "partially_supported": 3,
     "strongly_supported": 2,
@@ -69009,26 +69419,26 @@
    },
    "by_stage": {
     "checked": 3,
-    "created": 1075,
+    "created": 1085,
     "explained": 8
    },
    "no_stage_recorded": 44,
    "by_population": {
-    "bundle": 1107,
+    "bundle": 1117,
     "extracted": 23
    }
   },
   "falsifier_census": {
-   "covered": 1121,
-   "total": 1130,
+   "covered": 1131,
+   "total": 1140,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1107,
-     "total": 1107
+     "covered": 1117,
+     "total": 1117
     }
    },
    "gap_claims": [
@@ -69045,8 +69455,8 @@
   },
   "aee_state_census": {
    "with_state": 0,
-   "without_state": 1130,
-   "total": 1130
+   "without_state": 1140,
+   "total": 1140
   },
   "unresolved": {
    "sign_mentions": [
@@ -70532,7 +70942,7 @@
     "runs": [
      {
       "candidate": "incumbent",
-      "record": "settling-20261128T183524Z-9996b7",
+      "record": "settling-20261129T024931Z-eecfb5",
       "via_signs": [
        "mahadevan:70"
       ],
@@ -70546,7 +70956,7 @@
      },
      {
       "candidate": "full-register",
-      "record": "settling-20261128T183535Z-d0420e",
+      "record": "settling-20261129T024931Z-8cbeb8",
       "via_signs": [
        "mahadevan:72",
        "mahadevan:64",
@@ -178174,6 +178584,856 @@
     },
     "sign_records": []
    }
+  },
+  "115-universals-and-hypothesis-space/C115-3": {
+   "id": "115-universals-and-hypothesis-space/C115-3",
+   "statement": "Under records/universals-harness.py (seed 115001), every panel member sits inside every bound at full size and at the 5,611-token prefix, and each of the five constructed violations is rejected on at least the bound it was built to break, as filed at records/universals-validation-2026-11-28.md and records/universals-validation-output.json. Does not establish: that the envelope is complete, that its weak directions (named in the validation record) falsify anything, or that any real candidate is inside or outside it.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "A re-run of the filed harness over the filed panel and violation constructions that places any panel member outside any bound, or admits any constructed violation on every bound it was built to break."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C115-3",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "115-universals-and-hypothesis-space/C115-3",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "115-universals-and-hypothesis-space/C115-3",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C115-3",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    },
+    "sign_records": []
+   }
+  },
+  "115-universals-and-hypothesis-space/C115-5": {
+   "id": "115-universals-and-hypothesis-space/C115-5",
+   "statement": "Universals constrain form, not meaning; inside the envelope is non-exclusion, never evidence of truth; a genuinely novel-but-human system could fall outside a bound while being real, and its exclusion stands until a novelty claim carries its burden; no falsification rests on a bound filed as vacuous in its direction. Does not establish: that any excluded candidate is in fact a genuine novelty, or that any included candidate is in fact human writing of the kind it claims to be.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "A filing of this program that presents an inside-envelope candidate as confirmed, or a falsification resting on a named weak direction alone."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C115-5",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "115-universals-and-hypothesis-space/C115-5",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "115-universals-and-hypothesis-space/C115-5",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C115-5",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    },
+    "sign_records": []
+   }
+  },
+  "115-universals-and-hypothesis-space/C115-2": {
+   "id": "115-universals-and-hypothesis-space/C115-2",
+   "statement": "The twelve statistics of records/universals-statistics-and-envelopes-2026-11-28.md are as defined there, their bounds derive solely from the eleven-member panel of records/universals-panel-2026-11-28.md under widening rule W as fixed in the harness before any panel value was read, and every entropy quantity is the proper quantity under its proper name (H(Y|X) = H_XY - H_X; I(X;Y) = H_Y - H(Y|X)). Does not establish: that the panel is the whole of human writing, or that a bound is a law of nature rather than an empirical envelope over attested systems.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "A bound traceable to any undeciphered-corpus value; a widening applied other than rule W; a statistic in the harness that does not compute its filed definition (a support mixing of the kind the validation record discloses and discards, left uncorrected)."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C115-2",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "115-universals-and-hypothesis-space/C115-2",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "115-universals-and-hypothesis-space/C115-2",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C115-2",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    },
+    "sign_records": []
+   }
+  },
+  "115-universals-and-hypothesis-space/C115-4": {
+   "id": "115-universals-and-hypothesis-space/C115-4",
+   "statement": "From this landing, a candidate object in any of the three programs is scoreable under the layer only inside every applicable bound; a candidate outside any bound is falsified on that ground alone with the section 2.3 filing; the layer applies to candidate objects only and never to a raw undeciphered corpus; below the applicability floors it returns NOT TESTABLE, which is not a pass. Does not establish: that the layer binds work outside this program, or that any gate must require the layer's clearance where its own registration does not say so.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "A candidate scored in a program gate while outside a bound, without the falsification filing; a raw corpus pronounced on under the layer; a NOT TESTABLE return recorded as a clearance."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C115-4",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "115-universals-and-hypothesis-space/C115-4",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "115-universals-and-hypothesis-space/C115-4",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C115-4",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    },
+    "sign_records": []
+   }
+  },
+  "115-universals-and-hypothesis-space/C115-9": {
+   "id": "115-universals-and-hypothesis-space/C115-9",
+   "statement": "Under records/indus-structure-adjudication-preflight.py over the verified custody pins: PF-0 recomputes the filed Indus A3 bit-identically (0.5970562957575319); PF-1 detects the planted structure-destroying transformation in 20/20 replicates against the >= 18/20 bar; PF-2 false-fires in 0/20 against the <= 1/20 bar; as filed at records/indus-structure-adjudication-preflight-execution-2026-11-28.md and records/indus-structure-adjudication-preflight-output.json. Does not establish: any adjudication outcome; the batteries have not run, and the candidate stands exactly where Spec 110 filed it.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "A re-run of the filed harness that fails any leg at its registered bar, or a recomputed Indus A3 differing from the filed value."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C115-9",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "115-universals-and-hypothesis-space/C115-9",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "115-universals-and-hypothesis-space/C115-9",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C115-9",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    },
+    "sign_records": []
+   }
+  },
+  "115-universals-and-hypothesis-space/C115-7": {
+   "id": "115-universals-and-hypothesis-space/C115-7",
+   "statement": "A whole-corpus fixed substitution is invisible to every internal statistic by construction; a secrecy regime that leaves no textual signature cannot be disproved by any absence; Class 2 (isolate) admits no positive verdict form and is a residual after powered failures of named families. Does not establish: that any of the three systems is in fact enciphered, secret, or an isolate; only that these possibilities cannot be closed from inside the surviving record.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "An instrument of this program that files a positive internal-statistic detection of a whole-corpus fixed substitution, a disproof of a signature-less secrecy regime from absence alone, or a positive isolate identification; each would contradict the construction it claims to measure and is void on its face."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C115-7",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "115-universals-and-hypothesis-space/C115-7",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "115-universals-and-hypothesis-space/C115-7",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C115-7",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    },
+    "sign_records": []
+   }
+  },
+  "115-universals-and-hypothesis-space/C115-1": {
+   "id": "115-universals-and-hypothesis-space/C115-1",
+   "statement": "The objective of spec.md section 1, the constraint layer of section 2, the census of section 3, the adjudication design of section 4, the sequencing of section 5, the non-interference of section 6, and the kill criteria of section 7 are the Universals and Hypothesis-Space program of this spec, and no work under it runs under any other design. Does not establish: that the layer will exclude any real candidate, that the census's testability verdicts are the last word, or that the adjudication will reach any particular outcome.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "Work executed under a design other than its registration; a bound, floor, or decision rule applied other than as filed; an output filed that is not the mechanical consequence of a registered act over its filed pins."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C115-1",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "115-universals-and-hypothesis-space/C115-1",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "115-universals-and-hypothesis-space/C115-1",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C115-1",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    },
+    "sign_records": []
+   }
+  },
+  "115-universals-and-hypothesis-space/C115-10": {
+   "id": "115-universals-and-hypothesis-space/C115-10",
+   "statement": "This registration writes nothing into any other spec's tree, moves no bar, floor, gate, or pin of Specs 098, 102, 107, 109, 110, 111, 112, or 113, consumes no part of Spec 102's scored vocabulary, re-runs no execution of Spec 110 or Spec 111, and confines its Indus content to Parts 2 and 3 as scoped by the owner's directive of 2026-11-28 21:19 ET. Does not establish: that later acts under section 5 inherit this landing's exact footprint; each files its own.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "A diff over any named spec's tree attributable to this registration, other than the ledger and generated-layer files the cascade of record produces; an Indus act under this spec outside Parts 2 and 3."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C115-10",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "115-universals-and-hypothesis-space/C115-10",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "115-universals-and-hypothesis-space/C115-10",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C115-10",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    },
+    "sign_records": []
+   }
+  },
+  "115-universals-and-hypothesis-space/C115-8": {
+   "id": "115-universals-and-hypothesis-space/C115-8",
+   "statement": "The quantity under adjudication is A3 alone as computed by the frozen Spec 110 harness over its custody pins; the alternatives stand in the Round Q order (generator/observation-unit mismatch; genre and editorial sequence construction; length only under the matched-multiset caveat); the four batteries and their floors are as filed at records/indus-structure-adjudication-design-2026-11-28.md; the decision rule of spec.md section 4.5 is exhaustive and frozen; A4 is never described as bigram mutual information and A3/A4 are never presented as independent measurements. Does not establish: that the candidate is or is not explained; only the batteries, under this design, can file that.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "A battery run under altered floors, an altered quantity, or an altered rule; a filing that names A4 as mutual information or counts A3 and A4 as two findings; an outcome stated outside the rule's rows."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C115-8",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "115-universals-and-hypothesis-space/C115-8",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "115-universals-and-hypothesis-space/C115-8",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C115-8",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    },
+    "sign_records": []
+   }
+  },
+  "115-universals-and-hypothesis-space/C115-6": {
+   "id": "115-universals-and-hypothesis-space/C115-6",
+   "statement": "The 21 cells of records/hypothesis-census-2026-11-28.md carry the classes, discriminators, instrument powers, and testability verdicts there filed (8 TESTABLE NOW, 4 TESTABLE WITH NAMED NEW DATA, 9 NOT TESTABLE), with Spec 110's and Spec 111's results cited as inputs and the precedent survey's Class 3 finding carried into every Class 3 cell; the census moves no standing and is not a test. Does not establish: that any class is true of any language, or that a TESTABLE NOW cell will be tested on any schedule.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "A cell whose power statement cannot be traced to the records it cites; a verdict that re-runs or silently revises a filed result; a citation of the census as an outcome rather than a map."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C115-6",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "115-universals-and-hypothesis-space/C115-6",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "115-universals-and-hypothesis-space/C115-6",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C115-6",
+     "document_id": null,
+     "path": "specs/115-universals-and-hypothesis-space/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d034b4505a5f1626d330dc7beffd0ccde7285ab9780385e61160e3cc21674ec5",
+     "spec": "115-universals-and-hypothesis-space"
+    },
+    "sign_records": []
+   }
   }
  },
  "settling": {
@@ -178181,7 +179441,7 @@
   "semantics": "glossa-settle-1",
   "assignment_sets": {
    "record": "glossa-indus/ledger/assignment-sets.json",
-   "sha256": "c40f109ce016796e8096f86fb817289b59b055e7eac1852f763b69b63a94146e",
+   "sha256": "c36f9e0f880cc40ab2a6842362c5ba10fca55b025e0fd45737a8d87b8875b11c",
    "register": {
     "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
     "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
@@ -178225,15 +179485,15 @@
   },
   "runs": [
    {
-    "record": "settling-20261128T183524Z-9996b7",
+    "record": "settling-20261129T024931Z-eecfb5",
     "scenario": "incumbent-over-subset",
     "candidate": "incumbent",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "0e0f25419788fdd0da4d4a79f27e3ead5cabcec811d561d2dbbc5583e064eb55",
-      "lines": 1180
+      "sha256": "6d4240450614638a39ca22ccd0ea8bd5d03bf4aaddbb313dd0f225fec2d8a04b",
+      "lines": 1190
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -178284,15 +179544,15 @@
     }
    },
    {
-    "record": "settling-20261128T183535Z-d0420e",
+    "record": "settling-20261129T024931Z-8cbeb8",
     "scenario": "full-register-over-subset",
     "candidate": "full-register",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "0e0f25419788fdd0da4d4a79f27e3ead5cabcec811d561d2dbbc5583e064eb55",
-      "lines": 1180
+      "sha256": "6d4240450614638a39ca22ccd0ea8bd5d03bf4aaddbb313dd0f225fec2d8a04b",
+      "lines": 1190
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -178347,7 +179607,7 @@
   ],
   "comparison": {
    "record": "specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json",
-   "sha256": "7eb7e50a78fd4b87f239823fcfbbfc920d82b8c9d0166f7cdb6b866def9bbfb7",
+   "sha256": "284cdb7db65dba81a3fd7799ac653f4cc27a95fc9e9fb85ad53c4be23fc645f5",
    "result": {
     "claims_compared": [
      {
@@ -178595,7 +179855,7 @@
   },
   "canonicals": {
    "record": "glossa-indus/ledger/settling-canonical.json",
-   "sha256": "118d35999288841db4a39cbdd0db1ab9f0e3d9f8e1b65360abefcbef43d3f393",
+   "sha256": "c99075f38fe41a9980f2b3342dc097d57f9fb899e1533b5cf55e0c9821d9f6e3",
    "scenarios": [
     {
      "id": "null-over-subset",
@@ -178930,8 +180190,8 @@
   },
   "reach": {
    "claims_with_sign_refs": 1,
-   "claims_total": 1130,
-   "claims_untouched_by_any_run": 1129,
+   "claims_total": 1140,
+   "claims_untouched_by_any_run": 1139,
    "s_r3": {
     "status": "UNMEASURED",
     "class_table": null,
