@@ -178,3 +178,30 @@
   remaining input gate to a first firing is Spec
   102's freeze. No candidate generated or scored;
   no standing moved.
+- **2026-11-28 — Validation-reuse boundary adopted
+  (R-M-13).** Round R of the Meroitic paper review
+  referred the validation-reuse question to the
+  owner; the owner adopted the boundary in the
+  Glossa-Lab chat on 2026-11-28. Material that has
+  produced public candidate outcomes or baseline
+  analyses, or that feature construction has
+  touched — on this program's inputs, the W3
+  design's registered 33-text held-out batch and
+  the Channel 3 preflight's context profiles built
+  over all 368 distinct texts — may serve as
+  development and reuse checks only and cannot be
+  presented as genuinely untouched validation.
+  Section 1's validation standard (genuinely
+  held-out texts, texts no part of the reading's
+  construction touched) is construed under this
+  boundary: a claim of a validated true reading
+  requires validation material genuinely untouched
+  by any part of the reading's construction,
+  designated as a reserve before construction
+  begins. The boundary is recorded as §8 of the W3
+  design record. W3's firing remains gated on Spec
+  102's freeze alone, and its scoring on the
+  33-text batch will be executed and reported as a
+  development/reuse check. No historical outcome
+  is voided; no reading has yet been generated or
+  scored; no gate, floor, or standing moved.

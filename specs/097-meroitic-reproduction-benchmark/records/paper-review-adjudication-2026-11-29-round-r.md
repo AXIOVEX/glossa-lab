@@ -252,6 +252,23 @@ the owner adjudicates otherwise.
   on genuinely untouched material; an exposed batch may supply
   a reuse or development check but cannot silently become fresh
   untouched evidence. No historical outcome is voided.
+  **Disposition (2026-11-28): ADOPTED by the owner** in the
+  Glossa-Lab chat ("Adopt the R-M-13 boundary"). The boundary
+  as adopted: the 33-text batch, and any material that has
+  produced public candidate outcomes or baseline analyses or
+  that feature construction has touched (including the
+  culture preflight's profiles over all 368 distinct texts),
+  may serve as development and reuse checks only and cannot
+  be presented as genuinely untouched validation; a claim of
+  a validated true reading requires validation material
+  genuinely untouched by any part of the reading's
+  construction, designated as a reserve before construction
+  begins. Recorded as Section 8 of the W3 gloss-induction
+  design record (Spec 113) and in Spec 113's history ledger;
+  the recommendations-ledger row R-M-13 moves to done. No
+  historical outcome is voided, and nothing in the v5
+  package changes on this item: the package made no
+  untouched-validation promise for that batch.
 - **R-M-14 — Culture preflight feature-construction
   qualifications (conformance-affecting; the numerical pass is
   preserved as executed).** The preflight states that no form's
