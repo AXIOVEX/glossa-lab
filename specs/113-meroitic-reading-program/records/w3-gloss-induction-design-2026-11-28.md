@@ -378,3 +378,200 @@ other inputs.
 
 **AI disclosure:** appended by an AI agent (Muse, via
 Muse) at the direction of Tristen Pierson, 2026-11-29.
+
+## 10. Amendment (2026-11-29) — The I-4 integration rule
+
+**This amendment files the integration rule §9
+requires: the prospective, pinned specification of
+how Channel 2's context terms, admitted as input
+I-4 by §6, enter this design's scoring. Sections
+1–9 stand exactly as filed; §9's finding — that no
+registered rule connected the I-4 terms to the
+design's decision machinery — is discharged by this
+section and by no other change. The design still
+does not execute: I-1 (Spec 102's freeze) remains
+the sole firing gate, and it is unchanged.**
+
+### 10.1 The two margins
+
+Every scored candidate gloss set is computed and
+reported with two margins, never one blended
+figure:
+
+- **M — the gloss margin.** The penalized margin of
+  §2.3, computed exactly as registered: the glossed
+  reading's predictive likelihood against the
+  structural-only rival, adjudicated by Spec 098's
+  frozen decide() (penalized margin ≥ 10 nats;
+  above the permutation null's 99th percentile,
+  B = 999, seed 9801; ≥ 5 held-out tokens per
+  scored form; 2 nats charged per free choice).
+  **The I-4 terms contribute nothing to M.**
+- **A — the context adjunct.** The bounded
+  contribution of the I-4 terms, defined in §10.2,
+  gated and capped in §10.3, reported alongside M
+  in every scoring record. A is a property of the
+  scored forms' context behaviour; it is not gloss
+  evidence (C113-5 stands: find context does not
+  determine meaning).
+
+### 10.2 The adjunct's model (pinned)
+
+The adjunct is a true predictive log-likelihood
+ratio for the context channel, specified here in
+full — not a rescaling of Channel 2's Δ statistic
+(§9's warning stands: equal log units do not make
+an information summary a predictive
+log-likelihood ratio, so the ratio is constructed,
+not asserted).
+
+- **Cells.** A token's context is its text's
+  (normalised site, kind) pair. Sites are
+  normalised only under the frozen table pinned in
+  §6 (custody SHA-256 `bb5a3be4…`, residues
+  included, no post-hoc merge). The cell set is
+  the set of cells attested in the development
+  partition under that table; no cell is created
+  at scoring time.
+- **Candidate context model.** For each scored
+  form f, a distribution P̂_f over the cell set,
+  estimated **only** from f's occurrences in the
+  development partition, with add-one smoothing:
+  P̂_f(c) = (n_f(c) + 1) / (n_f + |cells|).
+- **Rival.** The context-blind model P̂_0: the
+  development partition's marginal distribution
+  over the same cell set, with the same smoothing.
+- **Family terms.** For each family φ (site,
+  kind), the form's family term is the predictive
+  log-likelihood ratio of f's held-out tokens'
+  φ-values under f's development φ-profile against
+  the marginal φ-distribution, each profile
+  estimated as above on its family's values. The
+  form's raw adjunct is the sum of its two family
+  terms, after the caps of §10.3.
+- **Gloss-independence, stated on the face of the
+  rule.** The adjunct depends on the form and its
+  contexts only; it is identical for every
+  candidate gloss of the same form. It measures
+  whether the form's held-out contexts are better
+  predicted by the form's own development context
+  profile than by the corpus marginal — evidence
+  that the form is context-bound, and no evidence
+  at all about what the form means.
+- **Training boundary.** All estimation under
+  this rule — P̂_f, P̂_0, the family profiles, the
+  §10.3 floor test, and every null — uses the
+  development partition only. Held-out material
+  enters solely as scored tokens at scoring time.
+  Under §8 (the R-M-13 boundary), scoring on the
+  33-text batch is a development/reuse check and
+  is reported as one. The sealed validation
+  reserve designated 2026-11-29 (REM 1327–1342,
+  1343–1367, 0023F, 1368–1379) is used for nothing
+  under this rule: no estimation, no scoring, no
+  exercise.
+
+### 10.3 Gating, caps, and charges (the bound)
+
+- **The registered floor gates admission.** A
+  form's adjunct is admitted only if the form's
+  Channel 2 signal passes the scoring floor
+  exactly as registered (§6, term 2; Channel 2's
+  scoring design §4): its pooled Δ exceeds its
+  label-permutation null's 99th percentile —
+  labels permuted within text-length strata,
+  B = 999 — **and** Δ ≥ 0.05 absolute, measured on
+  the development partition. A form failing the
+  floor contributes zero. If the pooled signal
+  across the scored forms fails the floor, A = 0
+  for the whole run and that is reported.
+- **The registered cap binds each family.** Each
+  family term is capped above at that family's
+  null 99th percentile before the terms are
+  summed — the cap computed under the same
+  label-permutation null (within text-length
+  strata, B = 999) as the term itself — exactly as
+  registered in Channel 2's scoring design. No
+  uncapped term enters any figure.
+- **The adjunct carries its own charge.** Each
+  form with a nonzero admitted adjunct is charged
+  one free choice (2 nats, at decide()'s
+  registered rate) inside the adjunct:
+  A = Σ_f (a_f − 2) over contributing forms, where
+  a_f is the form's capped raw adjunct. A form
+  whose capped adjunct does not exceed its charge
+  cannot raise A.
+- **No constant is tunable from outcomes.** The
+  smoothing (add-one), the cell set, the caps,
+  the floor, and the charge are pinned by this
+  section. None may be chosen, adjusted, or
+  re-derived from candidate outcomes; any change
+  is a new amendment, filed before the run it
+  would affect (§9: neither route permits lowering
+  the decision bar or choosing a weight from
+  candidate outcomes).
+
+### 10.4 The verdict rule (no dilution)
+
+- **Standing moves only on M**, under the frozen
+  decide(), exactly as if I-4 did not exist. The
+  adjunct can neither create nor destroy a pass.
+- **Mandatory dual reporting (the sensitivity
+  rule).** Every scored candidate is reported as
+  the triple (M, A, M + A) with its decide()
+  outcome on M. A candidate that would pass on
+  M + A but does not pass on M is
+  **context-dependent**: it does not pass, does
+  not advance, and is filed as context-dependent
+  with both figures on its face. A candidate
+  passing on M is reported with A disclosed,
+  whatever A's sign.
+- **Ranking is the adjunct's only other use.**
+  Candidates may be ordered by M + A for
+  presentation and for the order of specialist
+  follow-up. No membership threshold, cut, or
+  shortlist may be applied to M + A; every
+  selection is applied to M alone.
+
+### 10.5 The integration exercise (firing-time)
+
+Before any scoreable output with I-4 integrated —
+alongside §3's control leg, on development
+material only — the complete pipeline with the
+adjunct present is exercised on the full
+null/control path, and its behaviour is filed:
+
+1. **Null path.** The adjunct computed under
+   permuted context labels (B = 999, within
+   text-length strata): the null distribution of
+   A is filed, with the count of context-dependent
+   pseudo-passes it produces.
+2. **Control path.** The wrong-family control of
+   §2.4 run with the adjunct present; its outcome
+   disposes under §2.4 exactly as registered.
+3. **Calibration closure.** If the median null A
+   exceeds 0 — the adjunct systematically positive
+   under permutation — the adjunct is
+   miscalibrated: I-4 integration is withdrawn
+   for that run (A ≡ 0, reported as withdrawn),
+   the run proceeds or closes on M alone as the
+   rest of this design provides, and the
+   miscalibration is filed. The exercise never
+   re-opens a floor, a cap, or a charge.
+
+### 10.6 What does not change
+
+Nothing else in this design changes. I-1, I-2,
+and I-3 stand as recorded (I-3 carrying the
+§7 qualification); the corpus basis, §2's method,
+§3's preflight, the wrong-family control, the
+frozen decide() of §2.3, and §8's boundary all
+stand exactly as registered. With this rule
+filed, the design is ready to fire **with I-4
+integrated** when I-1 lands; it still does not
+execute. No gloss candidate exists under this
+program, and no standing has moved.
+
+**AI disclosure:** appended by an AI agent (Muse,
+via Muse) at the direction of Tristen Pierson,
+2026-11-29.
