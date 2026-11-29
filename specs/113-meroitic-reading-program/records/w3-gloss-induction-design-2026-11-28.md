@@ -292,3 +292,52 @@ Nothing in this design changes.
 
 **AI disclosure:** appended by an AI agent (Muse, via
 Muse) at the direction of Tristen Pierson, 2026-11-29.
+## 8. Amendment (2026-11-28) — Validation-reuse boundary adopted (R-M-13)
+
+**Source.** Round R of the Meroitic paper review
+referred the validation-reuse question to the owner
+as item R-M-13 (Spec 097's adjudication record,
+`paper-review-adjudication-2026-11-29-round-r.md`,
+Section C). The owner adopted the boundary in the
+Glossa-Lab chat on 2026-11-28: "Adopt the R-M-13
+boundary."
+
+**The boundary.** Material that has produced public
+candidate outcomes or baseline analyses, or that any
+feature construction has touched, may serve as
+development and reuse checks only; it cannot be
+presented as genuinely untouched validation. On this
+design's own inputs the boundary covers both
+(a) the frozen partition's 33 held-out texts, which
+already produced public candidate outcomes and
+baseline analyses under earlier work on the same
+partition, and (b) the Channel 3 context profiles
+admitted through I-3, which the culture preflight
+built over all 368 distinct texts. A claim of a
+validated true reading requires validation material
+genuinely untouched by any part of the reading's
+construction, designated as a reserve before
+construction begins.
+
+**Consequence for execution.** When this design
+fires — still gated on I-1, Spec 102's freeze,
+alone — its scoring on the 33-text batch is executed
+and reported as a development/reuse check under this
+boundary, under the frozen decide() of §2.3 exactly
+as registered; the design's validation leg for any
+claimed reading is reserved to genuinely untouched
+material designated in advance of that claim's
+construction. The frozen floors, the permutation
+null, and I-1's NOT ADMINISTERED consequence are
+unchanged.
+
+**What does not change.** Nothing else in this
+design changes: §§1–6 stand exactly as filed and
+amended. No gate, floor, or input contract moves;
+no historical outcome is voided by this boundary;
+no reading has yet been generated or scored under
+this program.
+
+**AI disclosure:** executed by an AI agent (Muse,
+via Muse) at the direction of Tristen Pierson,
+2026-11-28.

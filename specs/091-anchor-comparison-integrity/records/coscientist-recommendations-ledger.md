@@ -501,8 +501,9 @@ row below stands done, discharged by the dated pin
 correction appended at §5 of the 662 reproduction
 record. R-M-14 was likewise decided by the owner on
 2026-11-28; its qualification is filed and its row
-below stands done. R-M-13 remains accepted and referred
-at this landing. The Round R counts below are restated
+below stands done. R-M-13 was likewise adopted by the
+owner on 2026-11-28; its row below stands done. The
+Round R counts below are restated
 from the recount at this landing.)
 
 | ID | Recommendation (one line) | Status | Evidence / reason |
@@ -519,7 +520,7 @@ from the recount at this landing.)
 | R-M-10 | Propagate the adopted dissemination-copy refusal supplement (the 2026-11-27 supplement expressly covers the paper's Zenodo versions, Academia and ResearchGate copies, supplements and controlled public summaries, with the linked notice and repository notification procedure for copies that cannot be removed, under the existing timetable) | done | APPLY; applied in the v5 revision package (16 pp; PDF SHA-256 49488766...; TeX SHA-256 63c975ad...), compiled and verified 2026-11-29; NOT deposited, deposit a separate owner-gated act; adjudication Section B |
 | R-M-11 | Repair identifiable bibliography and record-location gaps (Kuckertz 2021 given its identifiable entry; Griffith split into Meroitic Inscriptions I-II, London, and Karanog, Philadelphia; Rilly 2010 added as the awaited source, not presented as consulted; final program-records entry extended in plain descriptions so the new records are directly locatable) | done | APPLY; applied in the v5 revision package (16 pp; PDF SHA-256 49488766...; TeX SHA-256 63c975ad...), compiled and verified 2026-11-29; NOT deposited, deposit a separate owner-gated act; adjudication Section B |
 | R-M-12 | Correct the section 3.3 unsupervised-cells empirical statement (the statement of 0.0 in the unsupervised cells is contradicted by 7 of 24 valid unsupervised runs, each 1/84 = 1.19 percent; small nonzero unseen results occur in both seeded and unsupervised settings; the "fixed points not held" conclusion unaffected) | done | APPLY, approved by the owner 2026-11-28 and applied 2026-11-29: the section 3.3 statement is corrected in the v5 package with a correction note dated 29 November 2026 in the paper (TeX SHA-256 dd687ebd...; PDF SHA-256 4ff1289d...; 16 pp; recompiled and re-verified; NOT deposited); the same error in the 2026-11-20 outcome narrative is corrected by the dated record `specs/097-meroitic-reproduction-benchmark/records/leg-c-unsupervised-cells-correction-2026-11-29.md` (the outcome record itself unedited); adjudication Section C as referred, application at Section 8 of the Round R adjudication record |
-| R-M-13 | Resolve prospective validation reuse before claiming untouched reading evidence (adjudicate the exposure and feature-construction boundary of the proposed 335/33 partition, whose 33 texts already produced public candidate outcomes and baseline analyses, and of whole-corpus context profiles built over all 368 distinct texts) | accepted | REFERRED TO THE OWNER 2026-11-29 (Round R Section C); not applied in the v5 package; awaits the owner's adjudication; ground: validation-reuse exposure of the 335/33 partition and whole-corpus profiles |
+| R-M-13 | Resolve prospective validation reuse before claiming untouched reading evidence (adjudicate the exposure and feature-construction boundary of the proposed 335/33 partition, whose 33 texts already produced public candidate outcomes and baseline analyses, and of whole-corpus context profiles built over all 368 distinct texts) | done | ADOPTED BY THE OWNER 2026-11-28 (Glossa-Lab chat: "Adopt the R-M-13 boundary"); the boundary is recorded as Section 8 of the Spec 113 W3 gloss-induction design record and in Spec 113's history ledger, and as the disposition in adjudication Section C: the 33-text batch and any material that has produced public candidate outcomes or baseline analyses, or that feature construction has touched (including the culture preflight's profiles over all 368 distinct texts), serve as development and reuse checks only, and a claim of a validated true reading requires a genuinely untouched reserve designated before construction begins; no historical outcome voided; not applied in the v5 package, which made no untouched-validation promise for that batch |
 | R-M-14 | Adjudicate the culture preflight's feature-construction qualifications before describing it as fully label-withheld cultural validation (target-group use in feature construction; the temple/royal share counting all non-funerary, non-unknown kinds; the zero-context ablation still recovering 15/15; the numerical pass preserved as executed) | done | ADJUDICATED BY THE OWNER 2026-11-28 (Glossa-Lab chat: "File the R-M-14 qualification"); qualification filed 2026-11-29 at section 6 of the Channel 3 preflight record (Spec 113), cross-referenced in the W3 gloss-induction design record at input I-3, disposition completed at section 9 of the Round R adjudication record; the numerical pass stands as executed and is construed as a name-form recovery result; the cult-context component's added value not established; any future scoring use of Channel 3 requires a corrected feature construction registered in advance; ground: culture-preflight feature-construction conformance |
 | R-M-15 | Reconcile the 662 reproduction record's full source pin (the record's pin 145af0836ce1e90ef... does not resolve, against the paper's resolving pin 145af0836c071e...; check the actual execution identity and decide whether the record needs a dated pin correction; record-side, the paper unchanged) | done | APPLY (record-side pin correction); owner approved in chat 2026-11-28; verification 2026-11-28 against the program's tower-compute clone of MikeKovetsky/meroitic: the record's filed pin 145af0836ce1e90ef... resolves to no object, the paper's pin 145af0836c071e... resolves to the build commit dated 2026-11-17 whose tree carries REPORT.md and the five pipeline scripts the record ran; discharged by the dated correction appended at §5 of `specs/097-meroitic-reproduction-benchmark/records/662-distinct-texts-reproduction-2026-11-22.md`, original text preserved; the paper unchanged and the 662 measurement unaffected; adjudication Section C and §10 |
 
@@ -554,8 +555,8 @@ from the recount at this landing.)
 | Indus, Round Q | 4 | 4 | 0 | 0 | 0 | 0 |
 | Eteocypriot, Round Q | 4 | 4 | 0 | 0 | 0 | 0 |
 | Meroitic, Round Q | 2 | 1 | 1 | 0 | 0 | 0 |
-| Meroitic, Round R | 15 | 14 | 1 | 0 | 0 | 0 |
-| **Total** | **183** | **144** | **18** | **0** | **0** | **21** |
+| Meroitic, Round R | 15 | 15 | 0 | 0 | 0 | 0 |
+| **Total** | **183** | **145** | **17** | **0** | **0** | **21** |
 
 Round D cross-check against the sweep adjudication record
 (5 units: 1 APPLY / 3 APPLY WITH MODIFICATION / 1 OWNER
@@ -1007,6 +1008,10 @@ native-setter state reset) are disclosed in the adjudication
 record. Totals after Round R, recounted from the data rows:
 183 rows - 141 done, 21 accepted, 0 open, 21 rejected
 (Indus 54, Eteocypriot 50, Meroitic 79).
+Update (2026-11-28): R-M-13 was adopted by the owner and
+moved to done; totals recounted from the data rows now
+stand at 183 rows - 142 done, 20 accepted, 0 open,
+21 rejected.
 
 R-M-12 application (2026-11-29): the owner approved the
 R-M-12 correction on 2026-11-28; it was applied the next day
@@ -1017,6 +1022,24 @@ NOT deposited). Row R-M-12 moves accepted to done. Totals
 after the R-M-12 application, recounted from the data rows:
 183 rows - 142 done, 20 accepted, 0 open, 21 rejected
 (Indus 54, Eteocypriot 50, Meroitic 79).
+
+Reconciliation (2026-11-28): with both the R-M-12
+application and the R-M-13 adoption recorded above, the
+totals recounted from the data rows stand at 183 rows -
+143 done, 19 accepted, 0 open, 21 rejected; the Counts
+table is restated to match.
+
+Second reconciliation (2026-11-28): with the R-M-14
+qualification also filed (PR #841) and R-M-13 adopted,
+the totals recounted from the data rows stand at
+183 rows - 144 done, 18 accepted, 0 open, 21 rejected;
+the Counts table is restated to match.
+
+Third reconciliation (2026-11-28): with the R-M-15 pin
+correction also filed (PR #838), all four referred items
+stand done; the totals recounted from the data rows stand
+at 183 rows - 145 done, 17 accepted, 0 open, 21 rejected;
+the Counts table is restated to match.
 
 ## Briefing rule (closing note)
 
