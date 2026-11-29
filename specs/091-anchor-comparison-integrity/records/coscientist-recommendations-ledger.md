@@ -1193,6 +1193,36 @@ Totals after Loop Round 1 (Eteocypriot), recounted from
 the data rows: 233 rows — 179 done, 32 accepted, 0 open,
 22 rejected.
 
+
+### Loop Round 1 — Indus paper (2026-11-29)
+
+Run under the owner's order of 2026-11-29 (iterate the
+Co-scientist loop per paper until a complete round returns
+no new suggestions), Indus session only. Brief and verbatim
+response at the goal's
+`hidden_files/coscientist-loop-2026-11-29/` (`brief-indus-r1.txt`,
+4,495 chars, FNV-1a `9f9c250e`; `resp-indus-r1.txt`). The
+session read all 50 pages of the deposited v12 (Zenodo
+record 24441587, SHA-256
+`f9f5d8038ef9272dfbb68f563cdb8365f51fdbb4b915286109574b088a797934`)
+against the ledger at head `d7e92477` and returned three new
+units; its integration assessment (no new mandatory addition
+from the post-deposit record; Q-I-1 and S-I-3 to S-I-10 with
+the owner's rulings already settle it) and its settled-item
+screen add no rows. All three units were red-teamed against
+the record before adjudication; none moves a verdict,
+standing, bar, floor, or gate. Adjudication:
+`records/coscientist-loop-adjudication-2026-11-29-round-1-indus.md`.
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| L-I-1 | Bound the paper's reproducibility statements: the blanket "counts cannot be re-run until the Holdat corpus is released" (abstract, §5) overstates §6's bounded form, because the public derived sequence file reproduces the listed counts | accepted | SUSTAINED at adjudication (every count in the session's table reproduced first-hand from `outputs/phase100_full_corpus.json`, SHA-256 `c2b14e94971f438cfd25f24123db975de6c02980e0e425cffb91fbc4de4d578c`: 1,670 records, 7,002 tokens, 390 types, 5,332 bigram tokens, 2,647 distinct bigrams, M342 584/70, M176 356/68, pair 122); session-flagged OWNER-HELD (reproducibility/availability claim text, suggested wording for owner approval); NOT implemented; adjudication §1 |
+| L-I-2 | Remove the impossible threshold-overlap caveat in §3.31: with cut-offs 0.60/0.50/0.65 and positional fractions summing to 1, no sign can satisfy two thresholds (smallest pair sum 1.10) | accepted | SUSTAINED at adjudication (arithmetic verified from the printed thresholds); no number, classification, or result changes; session-flagged OWNER-HELD (methods-description assertion; proposed replacement not implemented); adjudication §2 |
+| L-I-3 | Remove a correspondent's medical circumstances from Appendix D.11 (the cancer-examination and hospitalization details), preserving the engagement chronology and status | done | APPLY; sustained at adjudication (both details verified in the deposited v12 source, lines 1886–1898); exposition/privacy only; implemented in preprint v13 (Zenodo record 24650129, DOI 10.5281/zenodo.24650129): both clauses removed, surrounding text otherwise byte-identical, full diff confined to the removals and version mechanics; adjudication §3 |
+
+Totals after Loop Round 1 (Indus), recounted from the data
+rows: 236 rows — 180 done, 34 accepted, 0 open, 22 rejected.
+
 ## Briefing rule (closing note)
 
 Every future Co-scientist brief for any of the three
