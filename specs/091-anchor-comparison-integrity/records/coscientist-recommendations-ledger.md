@@ -1216,8 +1216,8 @@ standing, bar, floor, or gate. Adjudication:
 
 | ID | Recommendation (one line) | Status | Evidence / reason |
 |---|---|---|---|
-| L-I-1 | Bound the paper's reproducibility statements: the blanket "counts cannot be re-run until the Holdat corpus is released" (abstract, §5) overstates §6's bounded form, because the public derived sequence file reproduces the listed counts | accepted | SUSTAINED at adjudication (every count in the session's table reproduced first-hand from `outputs/phase100_full_corpus.json`, SHA-256 `c2b14e94971f438cfd25f24123db975de6c02980e0e425cffb91fbc4de4d578c`: 1,670 records, 7,002 tokens, 390 types, 5,332 bigram tokens, 2,647 distinct bigrams, M342 584/70, M176 356/68, pair 122); session-flagged OWNER-HELD (reproducibility/availability claim text, suggested wording for owner approval); NOT implemented; adjudication §1 |
-| L-I-2 | Remove the impossible threshold-overlap caveat in §3.31: with cut-offs 0.60/0.50/0.65 and positional fractions summing to 1, no sign can satisfy two thresholds (smallest pair sum 1.10) | accepted | SUSTAINED at adjudication (arithmetic verified from the printed thresholds); no number, classification, or result changes; session-flagged OWNER-HELD (methods-description assertion; proposed replacement not implemented); adjudication §2 |
+| L-I-1 | Bound the paper's reproducibility statements: the blanket "counts cannot be re-run until the Holdat corpus is released" (abstract, §5) overstates §6's bounded form, because the public derived sequence file reproduces the listed counts | done | SUSTAINED at adjudication (every count in the session's table reproduced first-hand from `outputs/phase100_full_corpus.json`, SHA-256 `c2b14e94971f438cfd25f24123db975de6c02980e0e425cffb91fbc4de4d578c`: 1,670 records, 7,002 tokens, 390 types, 5,332 bigram tokens, 2,647 distinct bigrams, M342 584/70, M176 356/68, pair 122); session-flagged OWNER-HELD (reproducibility/availability claim text, suggested wording for owner approval); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the bounded wording") and APPLIED 2026-11-29 to the paper source (`glossa-corpus/indus/pierson_2026_indus_decipherment_v13_deposit.tex`: abstract, §5 conclusion opening, §6 data availability) in the session's suggested wording verbatim; source-only application, no new version deposited (the approved wording ships in the batched deposit of the held Indus items once the set is decided); adjudication §1 |
+| L-I-2 | Remove the impossible threshold-overlap caveat in §3.31: with cut-offs 0.60/0.50/0.65 and positional fractions summing to 1, no sign can satisfy two thresholds (smallest pair sum 1.10) | done | SUSTAINED at adjudication (arithmetic verified from the printed thresholds); no number, classification, or result changes; session-flagged OWNER-HELD (methods-description assertion); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the replacement sentence") and APPLIED 2026-11-29 to the paper source (`glossa-corpus/indus/pierson_2026_indus_decipherment_v13_deposit.tex`, §3.31) in the session's proposed replacement verbatim; source-only application, no new version deposited (ships in the batched deposit of the held Indus items once the set is decided); adjudication §2 |
 | L-I-3 | Remove a correspondent's medical circumstances from Appendix D.11 (the cancer-examination and hospitalization details), preserving the engagement chronology and status | done | APPLY; sustained at adjudication (both details verified in the deposited v12 source, lines 1886–1898); exposition/privacy only; implemented in preprint v13 (Zenodo record 24650129, DOI 10.5281/zenodo.24650129): both clauses removed, surrounding text otherwise byte-identical, full diff confined to the removals and version mechanics; adjudication §3 |
 
 Totals after Loop Round 1 (Indus), recounted from the data
@@ -1280,7 +1280,7 @@ version is deposited from this round. Adjudication:
 
 | ID | Recommendation (one line) | Status | Evidence / reason |
 |---|---|---|---|
-| L-I-4 | Describe the §2.3 held-out training sites without ranking them: they are not "the three largest sites" (Chanhu-daro 78 ranks sixth by the paper's own §2.1 counts) and "the large sites" should read "the training sites" | accepted | SUSTAINED at adjudication (§2.1 counts verified in the deposited source; site recount from `outputs/phase100_full_corpus.json` reproduces every count and the 1,176 / 494 split exactly); split, sizes, and results unchanged; session-flagged OWNER-HELD (methods-description claim text); NOT implemented; adjudication §1 |
+| L-I-4 | Describe the §2.3 held-out training sites without ranking them: they are not "the three largest sites" (Chanhu-daro 78 ranks sixth by the paper's own §2.1 counts) and "the large sites" should read "the training sites" | done | SUSTAINED at adjudication (§2.1 counts verified in the deposited source; site recount from `outputs/phase100_full_corpus.json` reproduces every count and the 1,176 / 494 split exactly); split, sizes, and results unchanged; session-flagged OWNER-HELD (methods-description claim text); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the correction") and APPLIED 2026-11-29 to the paper source (`glossa-corpus/indus/pierson_2026_indus_decipherment_v13_deposit.tex`, §2.3) in the session's proposed wording verbatim; source-only application, no new version deposited (ships in the batched deposit of the held Indus items once the set is decided); adjudication §1 |
 | L-I-5 | Name v11 in §5's audit-chronology sentence instead of "this version's predecessor": in v13 the predecessor is v12 (deposited 22 November 2026), but the audit followed the v11 deposit (18–19 November) and preceded v12 | accepted | SUSTAINED at adjudication (sentence verified in the deposited source; chronology from the Zenodo records and Appendix D's dated account); the defect was introduced by the v13 version advance carrying the sentence unchanged; session-flagged OWNER-HELD (historical/chronological assertion text); NOT implemented; adjudication §2 |
 | L-I-6 | Correct §6's identification sentence: it promises a freeze-commit pointer "which that note records", but the deposited v13 version note records branch and SHA-256 hashes only, with no commit identifier | accepted | SUSTAINED at adjudication (the deposited note verified first-hand: no commit identifier occurs in it); hash-based identification and byte identity unaffected; session-flagged OWNER-HELD (document-identification assertion text; no deposit replacement authorized); NOT implemented; adjudication §3 |
 
@@ -1442,6 +1442,21 @@ owner, and L-I-3 remains implemented in v13. Closure record:
 Totals after Loop Round 8 (Indus), recounted from the data
 rows: 249 rows — 186 done, 41 accepted, 0 open, 22 rejected
 (unchanged from Round 7; the round added no rows).
+
+Applications of held items (2026-11-29): L-I-1 was ruled by
+the owner (Glossa-Lab chat, 2026-11-29: "Apply the bounded
+wording"), L-I-2 was ruled by the owner the same day
+("Apply the replacement sentence"), and L-I-4 was ruled by
+the owner the same day ("Apply the correction"); all three
+were applied the same day to the Indus paper source
+(L-I-1: abstract, §5 conclusion opening, §6 data
+availability; L-I-2: §3.31; L-I-4: §2.3) in the session's
+suggested wording verbatim; source-only, no new version
+deposited — the approved wording ships in the batched
+deposit of the held Indus items once the set is decided.
+Totals after these applications, recounted from the data
+rows: 249 rows — 189 done, 38 accepted, 0 open, 22
+rejected.
 
 ## Briefing rule (closing note)
 
