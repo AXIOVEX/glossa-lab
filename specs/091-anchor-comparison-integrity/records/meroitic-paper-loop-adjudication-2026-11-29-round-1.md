@@ -99,15 +99,24 @@ owner's hold stands.
 Recounted from the data rows: at this round's
 working head (f8835dce, already carrying the
 Eteocypriot loop's L-E-1/L-E-2 rows) the ledger held
-232 rows — 178 done, 32 accepted, 0 open, 22
+233 rows — 179 done, 32 accepted, 0 open, 22
 rejected. This landing's three new rows (L-M-4 and
 L-M-5 done; L-M-3 accepted, held) and the S-M-7/S-M-11
 closures (accepted to done) add 3 rows and move the
 split by +4 done / -1 accepted on the Meroitic side.
 The Indus loop's round 1 landing (L-I-1 to L-I-3)
 merged concurrently; the ledger as landed with both
-stands at 238 dispositioned rows: 183 done, 33
+stands at 239 dispositioned rows: 184 done, 33
 accepted, 0 open, 22 rejected.
+
+Correction, 2026-11-29 (loop round 2, row L-M-6):
+the two totals in this section were each understated
+by one row and one done in the original landing —
+the combined S-RT-M13/M14 row, counted once as a
+single dispositioned row, evaded the counter used.
+The figures above are corrected in place; no data
+row's status was changed. Adjudication:
+`records/meroitic-paper-loop-adjudication-2026-11-29-round-2.md`.
 
 **AI disclosure:** this record was compiled by an AI
 agent (Muse, via Muse) at the direction of Tristen

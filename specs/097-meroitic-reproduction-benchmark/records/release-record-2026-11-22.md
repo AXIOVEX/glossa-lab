@@ -479,7 +479,7 @@ and correction and qualification of 29 November 2026.
   clause, the DOI line, the version line, the
   previous-version pointer and the end line; 17
   pages, zero undefined references, banned-pattern
-  sweep clean, the p. 12 adopted canonical wording
+  sweep clean, the p. 15 adopted canonical wording
   untouched.
 - **Zenodo (first venue):** new version on the
   record; draft 24650231 assigned DOI
@@ -516,3 +516,11 @@ and correction and qualification of 29 November 2026.
 - **Loop wait:** a fresh 1 hour wait runs from this
   publication (2026-11-29T11:20:11Z) for the next
   round's publication of this paper.
+
+- **Correction, 2026-11-29 (loop round 2, row
+  L-M-7):** the first bullet of this addendum as
+  landed located the adopted canonical wording at
+  p. 12 of v7; in the deposited v7 that wording
+  stands under "Scope and standing position" on
+  p. 15 (p. 12 opens §5). The locator is corrected
+  above; no paper bytes change.

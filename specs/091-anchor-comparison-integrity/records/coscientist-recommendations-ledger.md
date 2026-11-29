@@ -1246,6 +1246,22 @@ this round continues as L-M-3 to L-M-5.
 | L-M-4 | Extend reference [13]'s structure-induction clause to name the joint successor design's own records (registration, preflight, closure, and correction and qualification of 29 November 2026) | done | APPLY; sustained (the v6 clause named only the earlier two designs while v6 reports a third); applied in preprint v7 (Zenodo record 24650231, DOI 10.5281/zenodo.24650231) with the session's exact replacement clause; the v7 text diff against v6 is confined to this clause, the DOI line, the version line, the previous-version pointer and the end line; adjudication §2 |
 | L-M-5 | Reconcile the pinned census and record the v6 discharges: correct the round brief's 232/179 census to the pin's actual 231 rows (178 done / 31 accepted / 0 open / 22 rejected), and close rows S-M-7 and S-M-11 as done on their v6 implementation evidence | done | APPLY; sustained (ledger blob at the pin 227c8a3d0c777482243f3f7b9d6a0e5f4ae4e32b verified; the brief's extra done row was a counting artifact of the "H(Y|X)" pipe); S-M-7 and S-M-11 carry the dated v6 implementation suffix and stand done in this landing, their historical referral text retained; C-M-16 (M-P5/H5) expressly not closed, the owner's hold stands; adjudication §3 |
 
+## Paper loop round 2 (2026-11-29, Meroitic session)
+
+Round 2 reviewed deposited v7 (Zenodo record
+24650231) against the ledger at 74d05b1d and returned
+no new manuscript suggestion and two record-only
+corrections, both to round 1's own landing records.
+Adjudication:
+`records/meroitic-paper-loop-adjudication-2026-11-29-round-2.md`.
+L-M-3 remains held for the owner, unimplemented, and
+is not reissued.
+
+| ID | Item | Status | Adjudication |
+|---|---|---|---|
+| L-M-6 | Correct the post-landing census in the round 1 adjudication's totals (and the round 2 brief): at f8835dce 233 rows (179 done / 32 accepted / 0 open / 22 rejected); at 74d05b1d 239 rows (184 done / 33 accepted / 0 open / 22 rejected) — the combined S-RT-M13/M14 row, counted once, evaded the counter used for the original totals | done | APPLY; sustained on recount by unique row ID at the pin (ledger blob 2844c2ba8f3dc06eac2068d6429f26160ef98b5a) plus the combined row counted once; figures corrected in place in the round 1 adjudication with a dated correction note; no data-row status changed; L-M-5 and its old-pin census untouched; adjudication §1 |
+| L-M-7 | Correct the v7 release addendum's summary-page locator: the adopted canonical wording stands on p. 15 of v7 ("Scope and standing position"), not p. 12 | done | APPLY; sustained by direct read of the deposited v7 PDF (heading located on p. 15; p. 12 opens §5); locator corrected in the addendum with a dated correction note; historical p. 12 locators for earlier versions untouched; no paper change or new deposit; adjudication §2 |
+
 ## Briefing rule (closing note)
 
 Every future Co-scientist brief for any of the three
