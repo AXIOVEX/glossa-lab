@@ -445,3 +445,52 @@ program's existing gates, as the Spec 110 filing did.
   absence is a scope limit of every outcome in §5 that
   relies on B3/B4 completeness — rows 1–4 are read with
   §3's sub-leg filings attached.
+
+---
+
+## Round S dated addendum — the phase100 pin chain completed; PF-0's actual manifest (2026-11-29)
+
+Appended 2026-11-29 under the Round S adjudication
+(`specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-29-round-s.md`,
+findings S-RT-U13 in part, units S-I-1 and S-I-2). The
+original record stands unedited.
+
+1. **The full pin chain for the site metadata join (§2).**
+   The §2 table files the metadata's pin truncated
+   (`c2b14e94…`). The attack that the execution is only
+   eight-character-bound is substantially answered on the
+   code: the battery harness
+   (`indus-structure-adjudication-batteries.py`) computes
+   the full SHA-256 of `outputs/phase100_full_corpus.json`
+   and compares it against the pin stored in the gate file
+   — a full-hash comparison, not a prefix comparison. The
+   chain, completed here: the metadata file's full SHA-256
+   is
+   `c2b14e94971f438cfd25f24123db975de6c02980e0e425cffb91fbc4de4d578c`,
+   matching the printed prefix; the gate file that stores
+   the expected pin, custody `spec110-rev/gate-output-rev2.json`,
+   is itself pinned in §2 at SHA-256
+   `53c2af448245003e70f644abbaa949144c5feaa396f4845cc24dfc354d76540c`;
+   and the verification stage is the harness's run-time
+   `extra_pins` check, whose filed output
+   (`indus-structure-adjudication-batteries-output.json`)
+   records `"pins": {"verified": true, "mismatches": []}`.
+   No mismatch is demonstrated anywhere in the chain.
+2. **PF-0's actual manifest (S-I-1's additional miss).**
+   Any statement that PF-0 "verified the §2 pins" overstates
+   PF-0. PF-0's filed manifest is four pins (the machinery
+   identity check of §4: the A3 recomputation against
+   0.5970562957575319 within 1e-12, and the SHA-256 pins
+   the preflight harness carries); the fuller pin set,
+   including phase100, is verified at battery run time by
+   the stage named in (1), not by PF-0. The preflight's
+   evidentiary scope is accordingly: statistic sensitivity
+   and machinery identity (PF-0/PF-1/PF-2), input
+   verification as itemised here, and attribution among
+   alternatives **unvalidated** — the preflight conforms
+   the A3 statistic's sensitivity to T-SHUF, not the
+   adjudication machinery the batteries rely on for
+   attribution (S-RT-U11).
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.

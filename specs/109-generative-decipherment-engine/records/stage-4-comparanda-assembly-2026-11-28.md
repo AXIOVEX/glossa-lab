@@ -208,3 +208,47 @@ bytes are in the repo. The front's other leg, the
 corrected Stage 4 preflight, landed separately
 (PR #830, merge `4dc35ef1`) and is untouched by
 this filing.
+
+---
+
+## Round S dated correction — harvest scope (2026-11-29)
+
+Appended 2026-11-29 under the Round S adjudication
+(`specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-29-round-s.md`,
+finding S-RT-R13, unit S-E-2). The original record stands
+unedited.
+
+1. **The Fascicle-I limit is restored to the framing.**
+   The harvested inscription corpus is IG XV 1,1,
+   **Fasciculus I** (Amathus, Kourion and Marion), as §3
+   and the bibliography state. The title/framing and §6
+   descriptions of a "complete" IG sequence / the current
+   edition's syllabic corpus are broader than the material
+   assembled and are corrected by this note wherever they
+   are quoted.
+2. **What the 593 texts are.** The 593 objects are
+   harvested EpiDoc entries in a **Cypriot-syllabary**
+   edition. They are not Cypro-Minoan texts, not an
+   established count of unique artifacts, and not 593
+   newly usable Eteocypriot inscriptions.
+3. **HoChyMin is not in custody, stated plainly.** The
+   standard Cypro-Minoan corpus (HoChyMin; Ferrara's
+   corpus likewise) is **not in custody**. A HoChyMin-keyed
+   citation index is not that corpus.
+4. **What the enlarged base licenses.** Preparation of a
+   future design only: extracting and normalising a
+   bounded Cypriot-syllabary comparative dataset, with
+   language, object/edition identity and transcription
+   uncertainty specified, under its own registered
+   input/partition and selection rules. It does not supply
+   drawn Cypro-Minoan sign-shape data, a Cypro-Minoan text
+   corpus, a cross-script correspondence table, or
+   phonetic values for Cypro-Minoan. The existing §6
+   Unicode caveat stands as filed (99 encoded characters
+   are not the drawn signary; the integrated signary
+   stands at 88 signs and 278 variants) — the attack on
+   that point failed (S-RT-R14) and no correction is made
+   to it.
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.

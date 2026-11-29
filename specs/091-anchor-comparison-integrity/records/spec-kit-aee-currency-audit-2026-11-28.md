@@ -178,3 +178,31 @@ PR under the program's discipline (genuine per-job CI
 green, branch deleted in the merge motion, git-blob
 read-back verified). PROGRAM-STATE carries the audit
 summary.
+
+---
+
+## Round S dated note — the scope of "zero mismatches" (2026-11-29)
+
+Appended 2026-11-29 under the Round S adjudication
+(`specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-29-round-s.md`,
+finding S-RT-R15). The original audit stands unedited.
+
+The audit's assurance at §"zero stage/status mismatches
+between any bundle and the ledger, for every claim present
+in both" is scoped exactly as its last clause states:
+**present in both**. The population the audit itself got
+wrong — the 45 F-era bundle claims it reported as never
+intaken — is by construction outside that assurance: a
+claim absent from one side cannot mismatch. The assurance
+therefore does not cover, and must never be quoted as
+covering, the presence/absence question; it covers
+stage/status agreement over the intersection only. The
+audit's census method is impeached on exactly that point:
+its entry-ID census misread presence, and the correction
+of record is the F-era intake's proposition-level census
+(all 45 already canonical as evidence instances), not this
+audit. PROGRAM-STATE's stale "never intaken" bullet beside
+the F-era discharge is corrected in the Round S landing.
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.

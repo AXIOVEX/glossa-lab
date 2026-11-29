@@ -281,3 +281,64 @@ output.json`, SHA-256
   `indus-structure-adjudication-verification-output.json`
   — the independent verification (PASS).
 - This record.
+
+---
+
+## Round S dated addendum — qualifications carried beside the outcome (2026-11-29)
+
+Appended 2026-11-29 under the Round S adjudication
+(`specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-29-round-s.md`).
+The filed outcome above is not edited; the disputes,
+recommendations and referrals live in the adjudication
+record. This addendum carries the material qualifications
+beside the quotable outcome, as S-RT-U20 and S-I-7 require.
+
+1. **B1 (S-RT-U12/U16, S-I-3).** B1's operational EXPLAINS
+   stands under its frozen rule. Its interpretation is
+   qualified: sufficiency is shown at unmatched inventory
+   only. The inventory-matched leg B1-b's realised
+   inventory is ≤ 325 types by construction — 56 types are
+   reserved to an affix pool reachable through only 9
+   positions (its filed validation reports 316–319 realised
+   types against the Indus 372) — and B1-b reached 0/20.
+   The native-composition controls at 0.7786 / 0.8073
+   already exceed the Indus level, so a leg's reaching does
+   not attribute the crossing to boundary removal. B1 does
+   not establish isolated, matched-inventory causal
+   sufficiency.
+2. **B2 (S-RT-U19, S-I-6).** B2-b's local leaves-band clause
+   fires as written, but the leg's compositions hold 5,611 /
+   3,116 / 11,222 tokens (from the public length histogram)
+   and therefore cannot be one token multiset, against §3's
+   governing sentence ("all comparisons hold the token
+   multiset exactly fixed within each leg; any leg that
+   cannot hold it fixed is void, not reinterpreted") and
+   against the design's own incompatible recipe
+   prescription. The doubled median (0.5377) also
+   under-produces the excursion by 0.0594 (about 70% of the
+   gap). B2's admissibility is REFERRED to the owner as an
+   author decision (void vs recipe-precedence waiver); the
+   consequences are stated in the adjudication record.
+   No verdict in this record changes unless the owner rules.
+3. **B3 (S-RT-U17/U18, S-I-4/S-I-5).** The adjudication
+   record states both constructions of the frozen rule and
+   the round's recommendation (the residual construction;
+   B3 INDETERMINATE stands), and REFERS the ruling to the
+   owner because a filed verdict's meaning was disputed on
+   the record. The mixture/composition reading of B3's
+   pattern is a named untested lead, not an identified
+   mechanism: the five displayed strata hold 1,141 texts /
+   4,818 tokens; 195 texts / 793 tokens are subfloor or
+   unassigned and form 42.25% of the post-removal
+   remainder, so the remainder comparison does not isolate
+   pooling among the named strata.
+4. **V-ORD (S-RT-U22, S-I-7).** The leg's frozen text says
+   "exactly; any deviation voids". The filed PASS rests on
+   identical integer counters with a 2.22e-16 summation-order
+   artifact. The original clause and the deviation are
+   preserved here and in the adjudication record; the
+   construction is REFERRED for the owner's narrow
+   ratification. It establishes no general tolerance waiver.
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.

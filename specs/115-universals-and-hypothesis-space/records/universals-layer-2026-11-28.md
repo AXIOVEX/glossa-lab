@@ -121,3 +121,24 @@ directory (`sources.md`, `statistics-and-envelopes.md`, `panel.md`,
 2026-11-28 under Spec 115 Part 1. Harness seed 115001. Panel pins and
 corpus hashes are in panel.md; the Indus and Meroitic pins are the
 custody spec105 builds of record (SHA-256 84476daa…, a8f551e5…).
+
+---
+
+## Round S dated note — cross-instrument scope (2026-11-29)
+
+Appended 2026-11-29 under the Round S adjudication
+(`specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-29-round-s.md`,
+finding S-RT-U7). This record stands unedited. Sequential
+statistics across Specs 110/115 are a single evidence
+family (see the identical note appended to the census
+methods note in the same landing). The falsifier-force
+question for this layer — whether an outside-envelope
+candidate is falsified or merely outside a panel-derived
+filter — is REFERRED to the owner in the Round S
+adjudication record (findings S-RT-U1/U4/U5, units S-I-9
+and S-M-10); the numeric PASS results are unchanged by
+the referral, and the panel pass is recorded there as
+in-sample construction consistency.
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.

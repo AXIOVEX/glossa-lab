@@ -40,3 +40,23 @@ residual, never a positive verdict).
 **Most decision-changing new datum:** Indus — a bilingual. Eteocypriot — a
 second, longer bilingual (failing that, any substantial new inscription).
 Meroitic — the Rilly 2010 lexique, digitised (Spec 102's armed trigger).
+
+---
+
+## Round S dated note — the headline travels with its qualifier (2026-11-29)
+
+Appended 2026-11-29 under the Round S adjudication
+(`specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-29-round-s.md`;
+full notes at `records/round-s-notes-2026-11-29.md`).
+The summary stands unedited. Its headline count travels
+only in this form: **8 cells with existing tests or
+partial instrumentation; four Indus cells (Classes 3, 5,
+6, 7) contribute, all partial, not whole-class decision
+licences; Eteocypriot's one TESTABLE NOW cell is a
+completed historical exclusion, not a powered live
+family/isolate test.** And the unit correction: ICS 196
+is one continuous inscription in 11 segments (54 signs),
+not "11 texts".
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.

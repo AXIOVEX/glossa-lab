@@ -207,3 +207,52 @@ standing moved.
 **AI disclosure:** executed by an AI agent (Muse,
 via Muse) at the direction of Tristen Pierson,
 2026-11-28.
+
+---
+
+## Round S dated note — the normalisation redefined the site estimand; the scoring statistic is licensed-but-unproven as a detector (2026-11-29)
+
+Appended 2026-11-29 under the Round S adjudication
+(`specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-29-round-s.md`,
+findings S-RT-M11 and S-RT-M12, unit S-M-3). The original
+record stands unedited; the re-registered pass stands as
+a separate outcome from the first registration's closure.
+
+1. **The estimand changed between registrations
+   (S-RT-M11).** No numerical threshold was lowered: the
+   floors are unchanged. But the normalisation table
+   redefined the site quantity being measured — F2 is
+   computed over normalised sites instead of raw
+   provenance strings — and for a common deterministic
+   coarsening of categories, total variation cannot
+   increase, so a reduction after coarsening is not
+   independent evidence of improved detection. The table
+   was frozen before the re-run, and the head-of-string
+   rule (R1) is the rule the first registration's
+   diagnosis prescribed; the rules were therefore
+   prospective to the re-run but designed after the
+   failure (F2 0.1506 against the 0.15 floor) and its
+   margin were known, and R1 is precisely the rule that
+   repairs the known failure driver. Any summary saying
+   "floors unchanged" or "floors NOT lowered" without
+   this estimand statement is incomplete; PROGRAM-STATE's
+   phrasing is qualified accordingly in the Round S
+   landing.
+2. **The detector has never run on a positive control
+   (S-RT-M12).** The executed preflight checks coverage
+   and metadata-profile agreement (F1/F2/F3). It does not
+   exercise the later candidate-signal statistic
+   (pooled Δ ≥ 0.05 ∧ > p99) on a known positive, and
+   that floor derives solely from the Spec 109 Indus
+   failure (0.00888 against p99 0.03371). The pass is
+   therefore **licensed-but-unproven as a detector**:
+   metadata-profile conformance, not demonstrated
+   sensitivity at Δ = 0.05 and not measured false-positive
+   behaviour on Meroitic inputs. Before any detector
+   validation is claimed, an appropriately registered
+   positive/negative control result for the actual
+   scoring machinery is required; none is commissioned
+   by this note.
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.
