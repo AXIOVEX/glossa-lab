@@ -4,14 +4,14 @@
    "by_class": {
     "closed_other": 2,
     "negative": 7,
-    "open": 1118,
+    "open": 1128,
     "positive": 10
    },
    "by_population": {
-    "bundle": 1114,
+    "bundle": 1124,
     "extracted": 23
    },
-   "total": 1137
+   "total": 1147
   },
   "domains": {
    "Anchors & readings": {
@@ -87,19 +87,19 @@
     }
    },
    "Program infrastructure": {
-    "claims": 349,
+    "claims": 359,
     "claims_by_class": {
      "closed_other": 1,
      "negative": 1,
-     "open": 347,
+     "open": 357,
      "positive": 0
     },
     "restricted_studies": 0,
-    "studies": 35,
+    "studies": 36,
     "studies_by_class": {
      "closed_other": 0,
      "negative": 1,
-     "open": 28,
+     "open": 29,
      "positive": 0,
      "unjudged": 6
     }
@@ -135,8 +135,8 @@
     "the_archaeology_and_epigraphy_of_indus_w_27f45a68_sign_val_0002",
     "without_kings_or_conquests_the_indus_scr_ce9d98cc_language_0001"
    ],
-   "present": 1128,
-   "total": 1137
+   "present": 1138,
+   "total": 1147
   },
   "judgment_call_studies": [],
   "multi_spec_claims": [
@@ -189,12 +189,12 @@
    "by_class": {
     "closed_other": 0,
     "negative": 1,
-    "open": 84,
+    "open": 85,
     "positive": 1,
     "unjudged": 28
    },
    "restricted": 1,
-   "total": 115
+   "total": 116
   },
   "unjudged_studies": [
    "001-glossa-lab-baseline",
@@ -15828,6 +15828,146 @@
    },
    {
     "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "115-universals-and-hypothesis-space/C115-1",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "115-universals-and-hypothesis-space",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "115-universals-and-hypothesis-space/C115-10",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "115-universals-and-hypothesis-space",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "115-universals-and-hypothesis-space/C115-2",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "115-universals-and-hypothesis-space",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "115-universals-and-hypothesis-space/C115-3",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "115-universals-and-hypothesis-space",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "115-universals-and-hypothesis-space/C115-4",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "115-universals-and-hypothesis-space",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "115-universals-and-hypothesis-space/C115-5",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "115-universals-and-hypothesis-space",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "115-universals-and-hypothesis-space/C115-6",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "115-universals-and-hypothesis-space",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "115-universals-and-hypothesis-space/C115-7",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "115-universals-and-hypothesis-space",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "115-universals-and-hypothesis-space/C115-8",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "115-universals-and-hypothesis-space",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "115-universals-and-hypothesis-space/C115-9",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "115-universals-and-hypothesis-space",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
     "document": "ancient_writing_and_modern_technologies_51831ac9",
     "domain": "Claim families by study line",
     "falsifier_present": false,
@@ -17982,14 +18122,30 @@
     },
     "restricted": false,
     "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "domain": "Program infrastructure",
+    "id": "115-universals-and-hypothesis-space",
+    "judgment_call": false,
+    "kind": "study",
+    "member_counts": {
+     "closed_other": 0,
+     "negative": 0,
+     "open": 10,
+     "positive": 0,
+     "total": 10
+    },
+    "restricted": false,
+    "subdomain": "Governance, lifecycle & generated layers"
    }
   ]
  },
  "stamp": {
   "ledger_latest_entry_date": "2026-11-28",
-  "ledger_lines": 1187,
+  "ledger_lines": 1197,
   "ledger_schema": "ledger-schema v1",
-  "ledger_sha256": "6cba356484754340545ef829819a6ea969be480d2a752c698059ca417446454b",
+  "ledger_sha256": "21a44e0f5da7272360a93ac48692a70a3a240443fde80ae84cf03903da57dd98",
   "program_map_defs": "program-map-defs v1",
   "program_map_taxonomy": "program-map-taxonomy v2"
  },

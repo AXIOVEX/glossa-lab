@@ -3,16 +3,16 @@
 Generated from `glossa-indus/ledger/claims.jsonl` by `tools/ledger/generate_matrix.py`. Do not hand-edit; regenerate.
 
 Definitions: matrix-defs v1 (`glossa-indus/matrix/DEFINITIONS.md`). Ledger schema: ledger-schema v1.
-As-of: ledger sha256 `6cba356484754340545ef829819a6ea969be480d2a752c698059ca417446454b`; 1187 ledger lines; ledger date 2026-11-28.
+As-of: ledger sha256 `21a44e0f5da7272360a93ac48692a70a3a240443fde80ae84cf03903da57dd98`; 1197 ledger lines; ledger date 2026-11-28.
 
-Rows: 1137 claims. Cells: 1660 (supports 1653, opposes 7, constrains 0).
+Rows: 1147 claims. Cells: 1670 (supports 1663, opposes 7, constrains 0).
 
 ## Cells by column class
 
 | Class | Columns | Borne | Cells | Supports | Opposes | Constrains |
 |---|---|---|---|---|---|---|
 | studies | 10 | 4 | 7 | 0 | 7 | 0 |
-| documents | 321 | 321 | 1653 | 1653 | 0 | 0 |
+| documents | 321 | 321 | 1663 | 1663 | 0 | 0 |
 | research_checks | 31 | 0 | 0 | 0 | 0 | 0 |
 | anchors | 287 | 0 | 0 | 0 | 0 | 0 |
 | corpus_texts | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -192,7 +192,7 @@ Rows: 1137 claims. Cells: 1660 (supports 1653, opposes 7, constrains 0).
 | scripts/global_class_stability.py | 2 | 2 | 0 | 0 |
 | spec section 0 (FF-6); reports/phase441_results.json census.token_999 | 1 | 1 | 0 | 0 |
 | spec section 3 (inputs) | 1 | 1 | 0 | 0 |
-| spec.md | 360 | 360 | 0 | 0 |
+| spec.md | 370 | 370 | 0 | 0 |
 | specs/019-phase125-cross-compilation-positional/spec.md | 1 | 1 | 0 | 0 |
 | specs/021-phase130-intake-pack/spec.md | 5 | 5 | 0 | 0 |
 | specs/023-keyed-transcription-layer/spec.md | 2 | 2 | 0 | 0 |
@@ -359,14 +359,14 @@ Rows: 1137 claims. Cells: 1660 (supports 1653, opposes 7, constrains 0).
 ```text
 Matrix generation — glossa-indus/matrix/ (matrix-defs v1; ledger-schema v1)
 generated from: glossa-indus/ledger/claims.jsonl
-ledger sha256: 6cba356484754340545ef829819a6ea969be480d2a752c698059ca417446454b
-ledger lines: 1187; ledger date: 2026-11-28
-rows: 1137 claims (1123 with at least one cell; 14 empty)
+ledger sha256: 21a44e0f5da7272360a93ac48692a70a3a240443fde80ae84cf03903da57dd98
+ledger lines: 1197; ledger date: 2026-11-28
+rows: 1147 claims (1133 with at least one cell; 14 empty)
 columns: studies 10, documents 321, research_checks 31, anchors 287, corpus_texts 0
-cells: 1660 (supports 1653, opposes 7, constrains 0)
-cells by class: studies 7, documents 1653, research_checks 0, anchors 0, corpus_texts 0
-falsifier coverage: 1128 of 1137 claim entries carry a falsifier
-falsifier coverage by population: bundle 1114/1114, extracted 14/23
+cells: 1670 (supports 1663, opposes 7, constrains 0)
+cells by class: studies 7, documents 1663, research_checks 0, anchors 0, corpus_texts 0
+falsifier coverage: 1138 of 1147 claim entries carry a falsifier
+falsifier coverage by population: bundle 1124/1124, extracted 14/23
 Coverage
 empty rows: 14
   ancient_writing_and_modern_technologies_51831ac9_sign_val_0002, ancient_writing_and_modern_technologies_51831ac9_sign_val_0003, indus_valley_script_deciphered_from_myth_65ff0a26_manual_001, indus_valley_script_deciphered_from_myth_65ff0a26_manual_002, indus_valley_script_deciphered_from_myth_65ff0a26_manual_003, indus_valley_script_deciphered_from_myth_65ff0a26_manual_004, parpola_2010_dravidian_solution_manual_001, parpola_2010_dravidian_solution_manual_002, the_archaeology_and_epigraphy_of_indus_w_27f45a68_sign_val_0001, the_archaeology_and_epigraphy_of_indus_w_27f45a68_sign_val_0002, without_kings_or_conquests_the_indus_scr_ce9d98cc_manual_001, without_kings_or_conquests_the_indus_scr_ce9d98cc_manual_002, without_kings_or_conquests_the_indus_scr_ce9d98cc_manual_004, without_kings_or_conquests_the_indus_scr_ce9d98cc_manual_005
