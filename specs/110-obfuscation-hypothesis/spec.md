@@ -275,3 +275,19 @@ revision's gate and execution records are
 records/revision-control-validation-2026-11-27.md
 and records/revision-execution-2026-11-27.md; its
 close is records/revision-close-2026-11-27.md.
+
+## 9. Correction pointer (2026-11-28)
+
+The registered design text above names the Family A
+statistic A4 "bigram mutual information". Round Q
+item Q-I-1 (2026-11-28) established that A4 as
+computed is H_all − H(Y|X), not bigram mutual
+information, and that A4 = H_all(1−A3), so A3 and
+A4 are algebraically linked, not independent
+measurements. The correction of record is
+records/correction-2026-11-28.md; it governs the
+identification of A4 wherever the design text uses
+the term, and A4 is not to be described as bigram
+mutual information. The registered text is not
+edited. The verdicts stand on the quantities as
+computed.
