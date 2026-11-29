@@ -245,3 +245,9 @@ Rests on: the latest records cited above, as filed in this package.
 Round E found the v3 paper's closing canonical block still quoting the superseded OD-22 summary as the canonical wording. The v4 release corrects exactly that block to the OD-C-5 summary adopted 2026-11-23 (Zenodo record 24545036, DOI 10.5281/zenodo.24545036; Academia work 181628423 updated and verified live; ResearchGate trailing under the shared daily budget). No verdict, standing, or tally changed.
 
 Rests on: `records/release-record-2026-11-22.md` (v4 addendum, 2026-11-25) and `specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-25.md` §§3.2, 7.
+
+### 2026-11-29 - Round R paper review — seven held items discharged against v4; v5 package prepared, not deposited
+
+Round R of the Co-scientist loop reviewed the deposited v4 Meroitic paper in full (session hash-matched the v4 attachment; 59 targeted checks passed). Section A found all seven held paper items already discharged by the v4 text (C-M-3, C-M-5, C-M-6, C-M-7, C-M-16, C-M-18, C-M-19; ledger rows moved accepted to done). Section B's eleven units (R-M-1 to R-M-11, all APPLY) are applied in the v5 revision package (16 pp; PDF SHA-256 `49488766...`; TeX SHA-256 `63c975ad...`), compiled and verified 2026-11-29 and NOT deposited; v4 remains the deposited version and no venue action was taken. Section C's four items (R-M-12 to R-M-15) are referred to the owner and not applied. No verdict, standing, or tally changed.
+
+Rests on: `records/paper-review-adjudication-2026-11-29-round-r.md`
