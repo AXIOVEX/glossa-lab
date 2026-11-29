@@ -1316,6 +1316,28 @@ is not the census of record, and the session
 proposed no amendment for it. No new ledger rows
 arise from round 3.
 
+### Loop Round 3 — Indus paper (2026-11-29)
+
+Run under the owner's order of 2026-11-29, Indus session
+only. Brief and verbatim response at the goal's
+`hidden_files/coscientist-loop-2026-11-29/` (`brief-indus-r3.txt`,
+3,461 chars, FNV-1a `7eebd24a`; `resp-indus-r3.txt`). The
+session re-read all 50 pages of the deposited v13 against
+the ledger at head `21641dc0`, found no new manuscript-text
+issue beyond the settled items, and returned one new
+record-only unit, session-flagged OWNER-HELD. It was
+red-teamed against the record before adjudication and
+sustained; it is not implemented and no version is
+deposited from this round. Adjudication:
+`records/coscientist-loop-adjudication-2026-11-29-round-3-indus.md`.
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| L-I-7 | Correct the v13 changelog's word-count difference: it calls 29,089 against 28,763 a "+324 tokenization delta"; the difference of the two recorded counts is +326 | accepted | SUSTAINED at adjudication (changelog text verified at the pin; subtraction checked first-hand); both input counts and the v13 total of 29,101 stand; session-flagged OWNER-HELD (numerical assertion in the paper's release record); NOT implemented; adjudication §1 |
+
+Totals after Loop Round 3 (Indus), recounted from the data
+rows: 245 rows — 186 done, 37 accepted, 0 open, 22 rejected.
+
 ## Briefing rule (closing note)
 
 Every future Co-scientist brief for any of the three
