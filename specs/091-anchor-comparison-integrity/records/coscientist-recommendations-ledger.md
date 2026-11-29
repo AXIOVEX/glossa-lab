@@ -1166,6 +1166,33 @@ Totals after Round S, recounted from the data rows:
 (Indus 64, Eteocypriot 57, Meroitic 90, cross-program
 red team 15).
 
+### Loop Round 1 — Eteocypriot paper (2026-11-29)
+
+Run under the owner's order of 2026-11-29 (iterate the
+Co-scientist loop per paper until a complete round returns
+no new suggestions), Eteocypriot session only. Brief and
+verbatim response at the goal's
+`hidden_files/coscientist-loop-2026-11-29/` (`brief-eteocypriot-r1.txt`,
+4,606 chars, FNV-1a `006567a8`; `resp-eteocypriot-r1.txt`).
+The session verified the deposited v5 itself (Zenodo
+record 24590530, SHA-256
+`61240b582f5e93a7eb5e55d83d0034f87e500e4656e26671b58b03aca89cba39`,
+all ten pages read) against the ledger at head `d7e92477`
+and returned one new item and one ruling on the brief's
+date-bound question. Both were red-teamed against the
+record before adjudication; neither moves a verdict,
+standing, bar, floor, gate, or claim. Adjudication:
+`specs/096-eteocypriot-program/records/paper-loop-adjudication-2026-11-29-round-1.md`.
+
+| ID | Item | Status | Adjudication |
+|---|---|---|---|
+| L-E-1 | EPR1-1: replace the descriptive reference placeholders [4] and [12] with source-identifying entries (Hermary & Hellmann 1980, Inscriptions d'Amathonte III, BCH 104(1), 259–275, DOI 10.3406/bch.1980.1967; Chadwick 1987, Linear B and Related Scripts, Trustees of the British Museum, the ICS 217 excerpt at p. 56 as reproduced in Wikipedia, "Idalion Tablet") | done | APPLY; sustained at adjudication: Persée's record for the article (title, BCH 104(1), first page 259, the Androkles dedication at §63) and `specs/096-eteocypriot-program/corpus/corpus.json`'s ICS 217 entry (Chadwick 1987, Linear B and Related Scripts, p. 56, Wikipedia reproduction) both support the replacements; no settled ledger item directs them (P-E-3 concerns reference [3], a different entry); applied in preprint v6 (Zenodo record 24649862, DOI 10.5281/zenodo.24649862), whose text diff against v5 is confined to the two entries, the DOI line, and the version lines; adjudication §3 |
+| L-E-2 | Date-bound ruling: retain the 23 November 2026 reporting cutoff; do not add a post-cutoff results note to the paper | accepted | Session recommendation adopted: the deposited text already implements the owner's OD-P-4 resolution; the post-cutoff results (the corrected Stage 4 preflight PASS with RANKING NULL standing, the Cypro-Minoan comparanda assembly and its corrections, the Round Q and Round S dispositions) belong to their own records and are not results of the pilot this paper reports; no text change arises; adjudication §2 |
+
+Totals after Loop Round 1 (Eteocypriot), recounted from
+the data rows: 233 rows — 179 done, 32 accepted, 0 open,
+22 rejected.
+
 ## Briefing rule (closing note)
 
 Every future Co-scientist brief for any of the three
