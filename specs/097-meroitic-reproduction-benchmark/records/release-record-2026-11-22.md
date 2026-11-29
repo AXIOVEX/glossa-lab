@@ -380,3 +380,81 @@ deposit.
   step is moot. It stands in the standing queue order.
 - **Loop wait:** the 1 hour post-publication wait runs
   from the Zenodo publication, 2026-11-29T04:53:07Z.
+
+## Addendum 2026-11-29 (v6 deposit)
+
+Under the owner's approval in the Glossa-Lab chat on
+2026-11-29 ("Deposit Meroitic v6 now"), given after
+Round S closed and after he approved the v6 package
+build and then the deposit of the finished text, the
+v6 package is deposited. The package carries the
+seven Round S corrections (R8, R9, R6, R3, R5, S-M-7,
+S-M-11). One change was made at deposit, on the
+owner's instruction: the paper's first-page DOI line,
+which in the build package carried the concept DOI
+labelled as such, is set to the v6 version DOI
+reserved at deposit; nothing else differs from the
+approved build.
+
+- **The package:** the approved build is file
+  `meroitic-reproduction-benchmark-v6.pdf`, 17 pages,
+  PDF SHA-256
+  `f9bbc65d97662f17656b4dc3359d600a4815175f948a1f5beebdcb48656118da`,
+  TeX SHA-256
+  `8237aa19bd4aa53d16d5307a04c5bfe8b8746c8d5f77a43f5ce8ae79b7d8e959`.
+  The new-version draft was created first and its DOI
+  reserved (record 24649486, DOI
+  10.5281/zenodo.24649486); the DOI line was then set
+  to that version DOI exactly, keeping the dated v5
+  release pointer beneath it, and the paper rebuilt.
+  The final deposit bytes are therefore not the
+  approved build's bytes: final PDF SHA-256
+  `b20a72bf9b05e027c11e2d682d3d48f1a51180c4573403345cc3fe1817079066`,
+  MD5 `fce82ee49d854896fc0569cef91bb2cb`, 238,416
+  bytes, 17 pages; final TeX SHA-256
+  `b5cb43d201612f375f216a0b6ad83269d43801fdc0b902e6ddcf7df9e68c5cdd`.
+  The pre-deposit build hash is superseded by this
+  DOI-line rebuild. Verified: three clean build
+  passes, zero undefined references, and a word-level
+  diff of the rebuilt text against the approved build
+  shows the DOI line as the only change, so all seven
+  corrections stand as approved.
+- **Zenodo:** record 24649486, DOI
+  10.5281/zenodo.24649486 (concept DOI
+  10.5281/zenodo.24449061), version label "v6",
+  published 2026-11-29T10:37:37Z (2026-11-29 05:37
+  ET) through the program's Zenodo deposit API route.
+  The description was set at deposit to the v6
+  abstract plus a v6 version note (the v5 note was not
+  carried forward). Verified from the served record:
+  title, creator (Pierson, Tristen Kyle, ORCID
+  0009-0003-7269-956X), version "v6", keywords and
+  related identifiers carried over, licence CC BY
+  4.0, and the file present at 238,416 bytes with the
+  served MD5 matching the final package MD5.
+- **Academia:** work 181628423 updated in place
+  through the tower-compute automation profile: the
+  v5 attachment was removed and the v6 file uploaded
+  (served as `meroitic_reproduction_benchmark_v6.pdf`,
+  attachment 136002195); the listing text was set to
+  the v6 abstract by a verified in-page method
+  (length 3,479 and FNV-1a `5c602f81` checked in the
+  page before saving) and the listing's DOI field was
+  set to 10.5281/zenodo.24649486. Verified on the
+  public page: the listing text is the v6 abstract
+  verbatim, the DOI field reads
+  10.5281/ZENODO.24649486 (the listing's uppercase
+  rendering), and the served file, downloaded through
+  the profile, is byte-identical to the final package
+  (SHA-256 as above).
+- **ResearchGate:** no edit made and no budget spent.
+  Publication 418214318 still carries v3; the owed
+  update is now v3 to v6 directly, sourced from
+  Zenodo record 24649486, standing second in the
+  standing queue order (the Eteocypriot v4 update
+  first).
+- **Loop wait:** the 1 hour post-publication wait
+  from the v5 deposit (2026-11-29T04:53:07Z) was long
+  satisfied before this deposit; a fresh 1 hour wait
+  runs from this publication, 2026-11-29T10:37:37Z,
+  for any later publication in the loop.
