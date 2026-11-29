@@ -257,3 +257,9 @@ Rests on: `records/paper-review-adjudication-2026-11-29-round-r.md`
 The owner approved Round R's referred item R-M-12 on 2026-11-28. The paper's section 3.3 statement that unseen-dictionary precision at 10 was 0.0 in the unsupervised cells was wrong: 7 of the 24 valid unsupervised runs scored 1.19 percent (one correct pair in 84). The v5 package's section 3.3 is corrected with a correction note dated 29 November 2026 in the paper (recompiled and re-verified 2026-11-29; 16 pp; TeX SHA-256 `dd687ebd...`; PDF SHA-256 `4ff1289d...`; NOT deposited, v4 remains the deposited version), and the same error in the 2026-11-20 outcome record is corrected by a dated correction record, the outcome record itself unedited. The "fixed points not held" conclusion and the Leg C verdict are unchanged. Ledger row R-M-12 stands done; R-M-13 to R-M-15 remain referred.
 
 Rests on: `records/leg-c-unsupervised-cells-correction-2026-11-29.md` and `records/paper-review-adjudication-2026-11-29-round-r.md` §8
+
+### 2026-11-29 - Meroitic paper v5 deposited (owner-approved 2026-11-28)
+
+The owner approved the deposit in the Glossa-Lab chat on 2026-11-28, after the four Round R referrals (R-M-12 to R-M-15) were decided and applied. V5 is deposited on Zenodo as record 24642720, DOI 10.5281/zenodo.24642720 (concept DOI 10.5281/zenodo.24449061), published 2026-11-29T04:53:07Z, the file byte-identical to the approved package (PDF SHA-256 `4ff1289d...`); the record's description was corrected by a metadata-only edit the same night to the v5 abstract plus a v5 version note. Academia work 181628423 serves the v5 file byte-identical with the v5 abstract as its listing text, both verified on the public page. ResearchGate publication 418214318 still carries v3; its owed update is now v3 to v5 directly.
+
+Rests on: `records/release-record-2026-11-22.md` (Addendum 2026-11-29, v5 deposit)

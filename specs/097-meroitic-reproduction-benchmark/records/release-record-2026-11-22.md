@@ -311,3 +311,72 @@ The scheduled ResearchGate v3 pass ran 2026-11-26 (browser task 11:04-11:14 ET).
 - **Source verification:** the v3 PDF was re-downloaded from Zenodo record 24533707 and its SHA-256 verified as `9c5df93d0761eac16ccd8bce637bc7316ee3c1fef3a0f980f170d85859313a5c`, matching this record before any upload.
 - **ResearchGate publication 418214318 updated and verified:** the v2 file was replaced with `meroitic-reproduction-benchmark-v3.pdf` as the sole public full-text, and the header DOI was set to 10.5281/zenodo.24533707 (from 10.5281/zenodo.24450095). Verified on the public page afterward: header DOI 10.5281/zenodo.24533707, Public File 1 is the v3 file, preview reads "Preprint v3".
 - **Budget:** this was 1 of the 2 Glossa v3 edits this day; with the Riemann curvature-v2 retry earlier the same morning, the account-wide budget of about 3 publication changes per day was fully used. No "Edit limit reached" message appeared. The v4 ResearchGate update still trails to a later day; Zenodo remains the record of record.
+
+## Addendum 2026-11-29 (v5 deposit)
+
+Under the owner's approval in the Glossa-Lab chat on
+2026-11-28 ("Deposit Meroitic v5 now"), given after all
+four Round R referrals (R-M-12 to R-M-15) were decided
+and applied, the v5 package prepared by Round R and
+corrected under R-M-12 is deposited. The package was
+deposited byte-identical; no text change was made at
+deposit.
+
+- **The package:** file
+  `meroitic-reproduction-benchmark-v5.pdf`, 16 pages, PDF
+  SHA-256
+  `4ff1289db26fbe2df65c5c3a31d6fecb809be99905993ed4f5adde7c9c061cfb`,
+  MD5 `0e5b7836e134aeb20a703f458e3c9770`; final TeX
+  SHA-256
+  `dd687ebd9af52b5817692f44b4d0da9fc53b3c9b6b7521dd711b5b81f6a1f571`.
+  It carries the Round R revisions R-M-1 to R-M-11 and
+  the owner-approved R-M-12 correction to section 3.3
+  with its dated in-paper correction note (see the Round
+  R adjudication record,
+  `records/paper-review-adjudication-2026-11-29-round-r.md`).
+- **Zenodo:** record 24642720, DOI 10.5281/zenodo.24642720
+  (concept DOI 10.5281/zenodo.24449061), version label
+  "v5", published 2026-11-29T04:53:07Z (2026-11-28
+  23:53 ET) through the program's Zenodo deposit API
+  route. Verified from the served record: title, creator
+  (Pierson, Tristen Kyle, ORCID 0009-0003-7269-956X),
+  version, related identifiers carried over
+  (AXIOVEX/glossa-lab isSupplementedBy;
+  axiovexsystems.com/research/glossa-lab/
+  isDocumentedBy), and the file present at 236,387 bytes
+  with the served MD5 matching the package MD5. The
+  record description at first publication was carried
+  over from v4 unchanged, including its v4 version note;
+  it was corrected the same night by a metadata-only edit
+  (record updated 2026-11-29T05:00:26Z; file and DOI
+  unchanged) to the v5 abstract plus a version note
+  stating the section 3.3 correction and the round's
+  additions. Noted: the v5 PDF's printed DOI line names
+  the v4 version DOI (10.5281/zenodo.24545036), the
+  package having been built before the v5 DOI existed;
+  the concept DOI resolves to v5.
+- **Academia:** work 181628423 updated in place through
+  the tower-compute automation profile: the v4 attachment
+  was removed and the v5 file uploaded (served as
+  `meroitic_reproduction_benchmark_v5.pdf`, attachment
+  135997648), and the listing text was set to the v5
+  abstract. Verified on the public page: the listing text
+  is the v5 abstract verbatim, and the served file,
+  downloaded through the profile, is byte-identical to
+  the package (SHA-256 as above). Two disclosures: the
+  first save persisted the file but not the listing text
+  (the form field had not registered the fill), and the
+  text was then set by a verified in-page method (length
+  and hash checked in the page before saving) and
+  re-verified on the public page; and the listing's DOI
+  field stands at 10.5281/zenodo.24545036, matching the
+  DOI line printed in the v5 paper itself, with the
+  concept DOI resolving to the current version.
+- **ResearchGate:** no edit made; the shared daily
+  budget governs and no budget was spent on this
+  deposit. Publication 418214318 still carries v3; the
+  owed update is now v3 to v5 directly, sourced from
+  Zenodo record 24642720, and the previously queued v4
+  step is moot. It stands in the standing queue order.
+- **Loop wait:** the 1 hour post-publication wait runs
+  from the Zenodo publication, 2026-11-29T04:53:07Z.
