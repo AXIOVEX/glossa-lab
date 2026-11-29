@@ -191,3 +191,65 @@ scored, and no standing moved.
 **AI disclosure:** executed by an AI agent (Muse,
 via Muse) at the direction of Tristen Pierson,
 2026-11-28.
+
+## 6. Conformance qualification — Round R item R-M-14 (owner-approved 2026-11-28; filed 2026-11-29)
+
+**Filed on the owner's approval, given in the
+Glossa-Lab chat on 2026-11-28: "File the R-M-14
+qualification."** This section qualifies the
+conformance of the preflight recorded in §5; it does
+not rerun, rescind, or re-score anything, and the
+record above stands unedited.
+
+**What stands.** The numerical pass stands exactly as
+executed and filed in §5: P1 recovery 1.000 (15 of
+15), P2 observed 1.000 above the label-permutation
+null's p99 of 0.4667 (B = 999, seed 113302). No
+corrected control is declared to fail, and the
+channel's licence to supply religious/royal candidates
+to the W3 gloss-induction design (its input I-3)
+stands as recorded in §5, now carrying this
+qualification.
+
+**The three findings** (raised by the Co-scientist
+Round R review of the Meroitic paper; adjudication
+record `specs/097-meroitic-reproduction-benchmark/records/paper-review-adjudication-2026-11-29-round-r.md`,
+item R-M-14):
+
+1. **The feature constructor uses the target's group
+   assignment.** §2 states the leave-one-out discipline
+   as "No form's identification is used as evidence
+   for itself." The harness's `context_profiles()`
+   obtains the target form's true group and forces
+   that group's co-occurrence coordinate to zero, so
+   the target's group assignment enters the
+   construction of its context profile before the
+   leave-one-out ranking runs; moving only a target's
+   group assignment changes its profile. The §2
+   sentence is therefore not accurate as a description
+   of the feature construction.
+2. **The temple/royal-kind share is broader than its
+   description.** The implemented share counts every
+   text kind except funerary and "not known", so a
+   synthetic graffito receives share 1, not zero. This
+   is an implementation/description discrepancy; its
+   incidence in the historical inputs was not measured.
+3. **The perfect recovery does not establish the
+   cult-context component's added value.** A bounded
+   diagnostic with all context vectors set to zero
+   still recovers 15/15 with the filed ranker, on the
+   name-form component and the frozen vocabulary alone.
+
+**Construed standing.** The §5 pass is construed as a
+**name-form recovery result**: the machinery recovered
+the filed identifications of the fifteen control forms
+under the registered floors, and that is what the pass
+establishes. The cult-context component's added value
+is **not established**. Any future scoring use of
+Channel 3 requires a corrected feature construction
+registered in advance, one in which no target's group
+assignment enters its own feature construction and the
+kind shares are implemented as described.
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.

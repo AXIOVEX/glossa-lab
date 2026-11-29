@@ -343,6 +343,29 @@ remain referred and unapplied.
   recommendations ledger moves from accepted to done on this
   application.
 
+## 9. R-M-14 — the owner's approval and the qualification as filed (2026-11-29)
+
+The owner approved the filing of the R-M-14 conformance
+qualification in the Glossa-Lab chat on 2026-11-28
+("File the R-M-14 qualification"). The qualification
+is filed at section 6 of the Channel 3 preflight
+record (`specs/113-meroitic-reading-program/records/channel3-preflight-2026-11-28.md`),
+with a cross-reference appended to the W3
+gloss-induction design record where input I-3 is
+recorded as satisfied. Its construed standing: the
+preflight's numerical pass stands exactly as executed
+(P1 1.000, 15/15; P2 observed 1.000 above the null
+p99 0.4667) and is construed as a name-form recovery
+result; the cult-context component's added value is
+not established; any future scoring use of Channel 3
+requires a corrected feature construction registered
+in advance. Nothing was rerun, rescinded, or
+re-scored, and Channel 3's supply of religious/royal
+candidates to W3 under I-3 stands as recorded, now
+carrying the qualification. Row R-M-14 in the
+Co-scientist recommendations ledger moves from
+accepted to done on this filing.
+
 **AI disclosure:** this record was compiled by an AI agent
 (Muse, via Muse) at the direction of Tristen Pierson, per
 constitution sec. VI. It compiles the session's response and
