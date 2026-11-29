@@ -28,3 +28,32 @@
   under the frozen decision rule of spec.md §4.5.
   No candidate scored; no standing moved. Cascade
   record: records/registration-cascade-2026-11-28.md.
+- **2026-11-29 — Part 3 adjudication executed
+  (T101).** The four batteries of the adjudication
+  design ran in the registered order on the
+  registered seeds and closed under the frozen
+  decision rule of design §5: outcome row 2 —
+  EXPLAINED BY [observation-unit mismatch, length
+  under matched multiset], with B3's attribution
+  leg INDETERMINATE filed as an open scope limit.
+  B1 EXPLAINS (both real-system legs reach 20/20
+  under the filed inventory caveat; the
+  inventory-matched SEG-SYNTH leg, registered and
+  validated before any run, reached 0/20 at A3
+  [0.4981, 0.5106]); B2 EXPLAINS on its B2-b leg
+  (the frozen generator's median A3 leaves the
+  band under length perturbation alone: halved
+  0.3948, doubled 0.5377, exact 0.4374); B3
+  INDETERMINATE (mixed stratum pattern;
+  attribution bar not met — pooled A3 minus both
+  excursioning strata 0.4917 against the band
+  maximum 0.4541); B4 DOES NOT EXPLAIN (V-REV
+  0.7581, V-FULL 0.6112, V-ORD machinery leg
+  PASS). Independent verification PASS (the rule
+  re-derived from the filed values; nine spot
+  recomputations bit-exact). The candidate is
+  discharged as a candidate; the outcome
+  establishes nothing about encryption or intent
+  in either direction and moves no standing by
+  itself. Execution record:
+  records/indus-structure-adjudication-execution-2026-11-29.md.

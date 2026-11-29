@@ -1,0 +1,49 @@
+{
+ "machinery": "SEG-SYNTH",
+ "spec": "115-part3-B1b",
+ "validation_seeds": [
+  "s115-adj-b1b-val-1",
+  "s115-adj-b1b-val-2",
+  "s115-adj-b1b-val-3"
+ ],
+ "checks": {
+  "V1_profile_exactness": {
+   "pass": true
+  },
+  "V2_no_stem_reuse": {
+   "pass": true,
+   "stem_draws": {
+    "s115-adj-b1b-val-1": 1678,
+    "s115-adj-b1b-val-2": 1704,
+    "s115-adj-b1b-val-3": 1692
+   }
+  },
+  "V3_inventory": {
+   "pass": true,
+   "realized_V": {
+    "s115-adj-b1b-val-1": 319,
+    "s115-adj-b1b-val-2": 319,
+    "s115-adj-b1b-val-3": 316
+   }
+  },
+  "V4_class_discipline": {
+   "pass": true
+  },
+  "V5_determinism": {
+   "pass": true,
+   "corpus_sha256": "389029578dc564b130a3108b8eb2b23a9fc79546779d177a4d94a70ef64df030"
+  }
+ },
+ "validation": "PASS",
+ "elapsed_s": 0.0,
+ "log": [
+  "s115-adj-b1b-val-1: built 1336 seqs, stem_draws=1678, used=1678, fallback=0",
+  "s115-adj-b1b-val-2: built 1336 seqs, stem_draws=1704, used=1704, fallback=0",
+  "s115-adj-b1b-val-3: built 1336 seqs, stem_draws=1692, used=1692, fallback=0",
+  "V1 profile exactness: PASS",
+  "V2 no stem reuse: PASS",
+  "V3 inventory: PASS {'s115-adj-b1b-val-1': 319, 's115-adj-b1b-val-2': 319, 's115-adj-b1b-val-3': 316}",
+  "V4 class discipline: PASS",
+  "V5 determinism: PASS"
+ ]
+}
