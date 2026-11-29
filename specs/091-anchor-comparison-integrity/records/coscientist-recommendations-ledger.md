@@ -1380,6 +1380,27 @@ Adjudication:
 Totals after Loop Round 5 (Indus), recounted from the data
 rows: 247 rows — 186 done, 39 accepted, 0 open, 22 rejected.
 
+### Loop Round 6 — Indus paper (2026-11-29)
+
+Run under the owner's order of 2026-11-29, Indus session
+only. Brief and verbatim response at the goal's
+`hidden_files/coscientist-loop-2026-11-29/` (`brief-indus-r6.txt`,
+3,972 chars, FNV-1a `d1a76a41`; `resp-indus-r6.txt`). The
+session re-read all 50 pages of the deposited v13 against
+the ledger at head `23b16f3a` and returned one new unit,
+session-flagged OWNER-HELD. It was red-teamed against the
+record before adjudication and sustained; it is not
+implemented and no version is deposited from this round.
+Adjudication:
+`records/coscientist-loop-adjudication-2026-11-29-round-6-indus.md`.
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| L-I-10 | Correct §2.2's file attribution: evidence-type labels are recorded in the status audit (`ANCHOR_STATUS_AUDIT.csv`, `EvidenceType` column), not in the anchor table, which records basis statements only | accepted | SUSTAINED at adjudication (sentence verified in the deposited source; both CSV headers verified first-hand — the anchor table has no evidence-type field, the status audit carries it, e.g. M342 ICONOGRAPHIC+DISTRIBUTIONAL); the settled no-criterion-fields limitation is unaffected; session-flagged OWNER-HELD (assertion about the evidence files' contents); NOT implemented; adjudication §1 |
+
+Totals after Loop Round 6 (Indus), recounted from the data
+rows: 248 rows — 186 done, 40 accepted, 0 open, 22 rejected.
+
 ## Briefing rule (closing note)
 
 Every future Co-scientist brief for any of the three
