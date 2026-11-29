@@ -341,3 +341,40 @@ this program.
 **AI disclosure:** executed by an AI agent (Muse,
 via Muse) at the direction of Tristen Pierson,
 2026-11-28.
+
+---
+
+## 9. Round S dated note — no integration rule exists for the I-4 terms (2026-11-29)
+
+Appended 2026-11-29 under the Round S adjudication
+(`specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-29-round-s.md`,
+finding S-RT-M18, unit S-M-4). Sections 1–8 stand
+unedited.
+
+§6 admits Channel 2's context terms as "additive evidence
+only, never a margin of their own", while the design's
+decision machinery retains a total penalised predictive
+margin in nats under the frozen `decide()` interface. No
+registered rule connects the I-4 terms to that margin:
+there is no conversion, gating, or combination rule, and
+no harness that exercises the complete null/control path
+with the context contribution present. The inherited
+context terms and the margin both use natural logarithms,
+but equal log units do not make an information summary a
+predictive log-likelihood ratio; a candidate-specific
+probabilistic combination is not specified anywhere in
+this design.
+
+**Consequence.** W3 is not ready to fire WITH I-4
+integrated until an integration rule is filed: a
+prospective, pinned specification of the candidate/rival
+likelihood model, the training boundary, the context
+contribution and the penalties, exercised on the complete
+null/control path — or a prospective withdrawal/deferment
+of I-4. Neither route permits lowering the decision bar
+or choosing a weight from candidate outcomes. The firing
+gate on Spec 102's freeze is unchanged for the design's
+other inputs.
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.

@@ -253,3 +253,60 @@ kind shares are implemented as described.
 
 **AI disclosure:** appended by an AI agent (Muse, via
 Muse) at the direction of Tristen Pierson, 2026-11-29.
+
+---
+
+## 7. Round S supplement — the label-permutation null construction and the narrowed construed standing (2026-11-29)
+
+Appended 2026-11-29 under the Round S adjudication
+(`specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-29-round-s.md`,
+findings S-RT-M13 and S-RT-M14, unit S-M-1). The original
+record, including §6, stands unedited.
+
+1. **The label-permutation null does not re-run the full
+   machinery (S-RT-M13, S-M-1).** §3 registers that "the
+   full leave-one-out machinery is re-run against the
+   permuted labels". In `channel3-preflight-harness.py`,
+   `main()` calls `context_profiles(groups, texts)` once,
+   before the permutation loop; the loop permutes labels
+   and calls `recovery(groups, plabels, profiles)` with
+   those unchanged profiles. Because profile construction
+   depends on the group assignments, the filed P2 null
+   (p99 0.4667) is a label-permutation null over profiles
+   built from the TRUE labels, not the registered
+   full-machinery construction. The §6 qualification does
+   not disclose this mismatch; this supplement does. The
+   executed measurements stand as executed; no corrected
+   hybrid null has been run, and no corrected-hybrid pass
+   is presumed. Before any future scoring use of Channel
+   3, the corrected feature/null construction must be
+   registered in advance and satisfy the governing
+   conformance requirement on that actual pipeline —
+   "scoring use" includes any candidate-supply ranking
+   using those features, not merely a later final
+   decision rule.
+2. **The construed standing is narrowed to
+   variant-family recovery (S-RT-M14).** The control
+   groups are spelling-variant families of filed
+   identifications. The name-form component is clean of
+   the group leakage, but the task it passes is variant
+   clustering: 15/15 establishes recovery of spelling
+   variants within five filed identification groups, not
+   identification of unfamiliar theonym families and not
+   demonstrated royal-vocabulary recovery. Recovering a
+   form from its other variants also does not test
+   Egyptian-versus-indigenous source inference; the
+   source identity is attached to the supplied group, not
+   independently discovered by the ranker. The §6
+   construed standing ("name-form recovery result") is
+   therefore read as **spelling-variant-family recovery**,
+   and the channel's conditional candidate-supply licence
+   stands only at that scope.
+3. **I-3 is not re-opened (S-RT-M15 ruling stands).** The
+   qualification, as supplemented here, is sufficient for
+   I-3's candidate-supply function as construed above;
+   the W3 design record's cross-reference at its §7
+   carries this supplement by reference.
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.

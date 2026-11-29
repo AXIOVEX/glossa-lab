@@ -230,3 +230,49 @@ provides.
 **AI disclosure:** executed by an AI agent (Muse,
 via Muse) at the direction of Tristen Pierson,
 2026-11-28.
+
+---
+
+## Round S dated note — Leg A licence scope and the Leg B p-values (2026-11-29)
+
+Appended 2026-11-29 under the Round S adjudication
+(`specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-29-round-s.md`,
+findings S-RT-M7 and S-RT-M8, unit S-M-2). The original
+record stands unedited; the preflight pass stands.
+
+1. **Leg A licence scope (S-RT-M7).** The filed controls
+   test within-family descent pairs and far unrelated
+   pairs. They do not include a near-neighbour control —
+   a closely related but distinct family of the kind a
+   Meroitic scoring run would need to discriminate
+   against. Leg A therefore licenses the machinery's
+   behaviour on the filed easy-relation / distant-unrelated
+   panel; discrimination among close alternatives (one
+   close family against another, descent against contact)
+   is unestablished, and the five significant p-values sit
+   at the resolution floor rather than measuring degrees
+   of genealogical discrimination. No stronger claim is
+   carried by this pass.
+2. **Leg B "reproduction" (S-RT-M8, S-M-2).** The S counts
+   are exact (S_R1 = 4, S_R2 = 1), the per-concept match
+   patterns are identical, and the pass/fail behaviour at
+   the 0.01 bar is unchanged. The p-values are NOT
+   reproduced exactly: Leg B reports p = 0.0323 and
+   p = 0.8261 against the filed 0.0326 and 0.8240. The
+   locus is the draw count, not a nondeterministic rerun:
+   the original campaign freeze (v2 §4) ran 10,000
+   permutations at seed 20261120 (326/10001 = 0.032596…;
+   8241/10001 = 0.824017…), while the W1 harness code
+   calls `perm_p(..., nperm=100000, seed=20261120)`.
+   Holding a seed fixed while increasing the draw count
+   tenfold changes a Monte Carlo estimate. The W1 record's
+   own text already states the differing p-values and
+   defines its pass by counts, coverage and decisions;
+   the word "exactly" is wrong wherever a summary of this
+   record says the filed behaviour is reproduced exactly,
+   and PROGRAM-STATE's line is corrected accordingly in
+   the Round S landing. No RNG defect is inferred and no
+   affiliation standing is reopened by this discrepancy.
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.

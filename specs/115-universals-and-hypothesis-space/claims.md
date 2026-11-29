@@ -228,3 +228,29 @@ outside Parts 2 and 3.
 *Does not establish:* that later acts under §5
 inherit this landing's exact footprint — each files
 its own.
+
+---
+
+## Round S dated qualification note — C115-2 and rule W (2026-11-29)
+
+Appended 2026-11-29 under the Round S adjudication
+(`specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-29-round-s.md`,
+finding S-RT-U2). No registered claim text above is
+rewritten; a claim amendment, if wanted, is the owner's.
+
+C115-2's ordering claim for widening rule W ("fixed in
+the harness code before any panel value was read") is
+downgraded, as a qualification on the claim's reading, to
+the harness comment's weaker wording, which the
+statistics record's §1 header also carries: **fixed
+before any program corpus was scored**. The stronger
+form is asserted, not demonstrable on the filed record
+(the harness, bounds and panel were committed together),
+and no evidence was found that W was tuned to the panel
+or the corpora. The `cond_ratio` post-run definition
+correction filed in the statistics record is
+cross-referenced here: it stands as filed there and is
+part of this claim's reading.
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.

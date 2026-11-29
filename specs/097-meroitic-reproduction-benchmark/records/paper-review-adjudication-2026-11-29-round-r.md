@@ -419,3 +419,46 @@ dated correction is appended at section 5 of
 landed in the same PR as this section. The paper is
 unchanged and the 662 measurement stands as filed.
 Ledger row R-M-15 stands done.
+
+---
+
+## Round S dated correction note (2026-11-29)
+
+Appended 2026-11-29 under the Round S adjudication
+(`specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-29-round-s.md`).
+This record stands unedited; the corrections below govern
+how it is cited.
+
+1. **The "59 targeted checks" framing (S-RT-R1).** The 59
+   checks were recomputations within the brief's framing:
+   recounts and recomputations of filed figures (ledger
+   rows, run reconciliations, model-conditional MDEs, a
+   normalised site distance, a synthetic fixture replay)
+   at pin `bd5e3332`. The underlying inputs were not
+   inspected — as this record's own §1 disclosure already
+   lists (original corpus and embedding inputs, custody
+   PDFs, source-page morphological witnesses, the new
+   14/7 extraction, correspondence inboxes, shipping
+   evidence). Wherever "59 checks" is cited, the scope is
+   cited with it.
+2. **H5 / M-P5 (S-RT-R2).** The H5 discharge is
+   **WITHDRAWN**. The Meroitic session itself withdraws
+   it in Round S: the v4 passage quoted states a condition
+   (an out-of-genre test closes the candidate only under a
+   separately justified occurrence prediction) and supplies
+   no occurrence prediction; no such test is registered.
+   The recommendations-ledger row C-M-16 (item M-P5)
+   reverts from done to accepted in the Round S landing,
+   and the item returns to the held set for the owner.
+3. **"At chance level" (S-RT-R6).** The phrase, carried in
+   the R-M-12 corrected sentence for the 1.19% (1/84)
+   values, has **no null anywhere in the record**: no
+   calibrated precision-at-10 null was found in the
+   inspected alignment records, and small scores alone do
+   not establish chance equivalence (nor does the absence
+   of calibration establish above-chance performance).
+   The record-side fact is stated here; the paper-side
+   phrase is held for the owner.
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.

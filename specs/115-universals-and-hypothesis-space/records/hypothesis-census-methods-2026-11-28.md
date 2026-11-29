@@ -73,3 +73,22 @@ A class marked TESTABLE NOW is a claim about an instrument, not about the
 class's truth; a class marked NOT TESTABLE is a claim about the surviving
 record, not about the class's falsity. Where the census and a filed record
 differ in wording, the filed record governs.
+
+---
+
+## Round S dated note — sequential statistics are a single evidence family (2026-11-29)
+
+Appended 2026-11-29 under the Round S adjudication
+(`specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-29-round-s.md`,
+finding S-RT-U7). The methods note stands unedited.
+Sequential statistics computed across Specs 110 and 115
+over the same corpora are a **single evidence family**,
+not independent confirmations of one another: the two
+instruments share corpora, derivations, and in part
+machinery lineage, so a result under one instrument and
+a result under the other may not be cited as two
+independent witnesses. The same sentence is appended to
+the universals layer record in this landing.
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.

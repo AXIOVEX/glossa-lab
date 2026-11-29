@@ -367,3 +367,53 @@ and count above was read in the source named during
 the sweep of 2026-11-28; where two listings disagreed
 (the MNL 28 amphora article's pages), the discrepancy
 is filed as found rather than resolved from memory.
+
+---
+
+## Round S dated correction — the MNL 27 count and the growth metric (2026-11-29)
+
+Appended 2026-11-29 under the Round S adjudication
+(`specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-29-round-s.md`,
+finding S-RT-R20, unit S-M-9). The original record stands
+unedited, including its own disclosure that issue 27's
+files are image-only; this correction states the
+consequences that disclosure carries, which the original
+framing did not.
+
+1. **The 49 MNL 27 entries are unread.** Issue 27's
+   harvested files are image-only scans with no text
+   layer. Its appendix range (REM 1279 to REM 1326A&B,
+   49 entries) is counted via MNL 28's own restatement
+   and Rilly 2016's bibliography — a bibliographic
+   entry-range count, not a transcription or a verified
+   text count. "Harvested" for these 49 means custody of
+   the image files; it does not mean transcribed, checked,
+   or read. Their status is kept separate in any future
+   accounting: acquired bytes / source-count attestation /
+   transcription and checking / identity reconciliation /
+   joined distinct texts are five different states, and
+   only the first two hold for MNL 27.
+2. **The 1278→1379 figure is an identifier metric.** "The
+   corpus's highest REM number of record moves from 1278
+   to 1379" states the movement of the maximum REM
+   identifier, nothing more. It is not a distinct-text
+   count and does not by itself establish effective corpus
+   growth. The arithmetic 49 + 16 + 25 + 13 = 103 supports
+   the record's entry count on its convention; it does not
+   establish 103 independent new text strings or
+   evaluation units, and no distinct-text-growth claim and
+   no fresh validation capacity may be discharged from
+   the identifier maximum or the 103-entry total alone.
+   The distinct-text position is: unestablished pending
+   transcription and identity reconciliation (suffixed
+   and cross-referenced entries, e.g. REM 0023F, REM
+   1370A, REM 1317/1168, require crosswalking before
+   old/new inscription independence is asserted).
+3. **Reserve consequence.** 54 of the 103 entries (MNL
+   28–30 ranges) are designated a sealed validation
+   reserve by the separate designation act of 2026-11-29
+   (`records/validation-reserve-designation-2026-11-29.md`);
+   the 49 MNL 27 entries are not designated, being unread.
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.
