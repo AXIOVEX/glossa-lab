@@ -195,3 +195,32 @@ structures that survive a real-ground-truth
 preflight — the precondition, under the owner's
 governance, for any later generation work on
 Meroitic to be worth adjudicating at all.
+
+## 9. Status update (2026-11-28, currency audit)
+
+The status block at the head of this spec is the
+registration act of 2026-11-28 and is not edited;
+its statement that no corpus output of any kind
+exists is superseded by the executions of the same
+day. The registered preflight was executed and
+FAILED all three legs (P-1 median boundary F1 = 0;
+P-2 sequence match 1/95; P-3 precision 1/9), and the
+induction did not run (records/preflight-2026-11-28.md;
+PR #814). A revision was registered (PR #815) and
+executed (PR #816): its fixture proofs passed in
+full, and its preflight FAILED all three legs again
+(P-1 median boundary F1 = 0; P-2 73/95; P-3
+precision 5/14), and the study CLOSED as filed
+(records/preflight-rev-2026-11-28.md;
+records/close-rev-2026-11-28.md). The Round Q
+calibration account
+(records/reference-calibration-account-2026-11-28.md)
+records that the two closures are failures of the
+specified designs, not a proven corpus information
+limit. Any future attempt requires a new
+registration on genuinely new information or a
+genuinely different design; the floors were never
+lowered. The successor design direction (Q-M-2)
+stands as an accepted row in Spec 091's
+recommendations ledger, awaiting commission and
+prospective registration.

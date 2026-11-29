@@ -361,3 +361,33 @@ evidence, passed preflights, and ranked candidates
 with honest margins — the preconditions, under the
 owner's governance, for a reading that would deserve
 to be believed when one comes.
+
+## 10. Status update (2026-11-28, currency audit)
+
+The status block at the head of this spec is the
+registration act of 2026-11-28 and is not edited;
+its statement that no channel of this program has
+been executed is superseded by the two waves of the
+same day. First wave (PRs #821–#824): Channel 1's
+comparanda assembly and conformance preflight
+PASSED, licensing the machinery to supply
+candidates; Channel 2 was registered and its
+preflight FAILED on F2 by 0.0006 (site-profile TVD
+0.1506 against the floor of 0.15), and the channel
+closed as filed under KC-1; the W3 gloss-induction
+design was registered ready to fire and its fixture
+leg PASSED; the Channel 4–6 constraint assemblies
+were filed. Second wave (PRs #825–#827): Channel
+3's preflight PASSED (theonym recovery 15/15
+against a null 99th percentile of 0.4667); Channel
+2 was re-registered under a frozen
+site-normalisation table, floors unchanged, and its
+preflight PASSED (F2 0.1403 against 0.15); the
+Belmonte et al. 2010 provenance was filed. The W3
+amendment admitting Channel 2's context terms landed
+as PR #828, and the Belmonte custody was completed
+as PR #829. Standing position at this update:
+Channels 1–3 are licensed; Channel 1's first
+scoring use and the W3 firing wait on Spec 102's
+freeze; Channels 4–6 admit constraints only through
+their registered preflight reproductions.
