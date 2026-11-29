@@ -89,3 +89,37 @@ record, as are freeze v2 and every Stage 4 result.
 **Payload verdict: reproduction executed end-to-end on the
 venue; outcome REPRODUCES EXACTLY (662 texts, 18,075 tokens,
 pools 178 / 11, copies summing to the file's 18,090 lines).**
+
+## 5. Dated correction — 2026-11-28: the section 1 source pin
+
+Section 1 above names the account's clone commit as
+`145af0836ce1e90ef7fca6a1bd6a25d3e7e9cd9d`. That pin is
+wrong and is corrected by this note; the original text
+above is preserved unedited.
+
+Verification, performed 2026-11-28 against the program's
+own clone of MikeKovetsky/meroitic on tower-compute
+(remote github.com/MikeKovetsky/meroitic): the filed pin
+`145af0836ce1e90ef7fca6a1bd6a25d3e7e9cd9d` resolves to
+no object in that repository, while the pin
+`145af0836c071e7c9796d37d4b36add00d347c8a` resolves to a
+commit dated 2026-11-17 ("Status log: the state on
+17 November after the caption pilot") whose tree carries
+REPORT.md and all five pipeline scripts named in
+section 1 (src/pool.py, src/dedup.py, src/collapse.py,
+src/corpus.py, src/clean_v2.py). The two pins share the
+prefix `145af0836c` and diverge after it: the filed pin
+is a transcription garble of the true one. The correct
+source pin for the account this record reproduces is
+`145af0836c071e7c9796d37d4b36add00d347c8a`, the same pin
+carried by the campaign freeze v2 record and by the
+deposited paper, which is unchanged.
+
+The correction is record-side only. The reproduction's
+figures and outcome (section 4: REPRODUCES EXACTLY, 662
+texts and 18,075 tokens) are unaffected, and nothing in
+sections 1 to 4 changes. The correction was raised as
+item R-M-15 of the Round R paper review (adjudication
+record `paper-review-adjudication-2026-11-29-round-r.md`,
+section 5) and was approved by the owner in chat on
+2026-11-28.
