@@ -1401,6 +1401,27 @@ Adjudication:
 Totals after Loop Round 6 (Indus), recounted from the data
 rows: 248 rows — 186 done, 40 accepted, 0 open, 22 rejected.
 
+### Loop Round 7 — Indus paper (2026-11-29)
+
+Run under the owner's order of 2026-11-29, Indus session
+only. Brief and verbatim response at the goal's
+`hidden_files/coscientist-loop-2026-11-29/` (`brief-indus-r7.txt`,
+4,069 chars, FNV-1a `08502b8c`; `resp-indus-r7.txt`). The
+session re-read all 50 pages of the deposited v13 against
+the ledger at head `676073ea` and returned one new unit,
+session-flagged OWNER-HELD. It was red-teamed against the
+record before adjudication and sustained; it is not
+implemented and no version is deposited from this round.
+Adjudication:
+`records/coscientist-loop-adjudication-2026-11-29-round-7-indus.md`.
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| L-I-11 | Bound §1.3 item 7 and §6 on the Basis column's completeness: 25 MEDIUM rows of the anchor table have a blank Basis field (21 of them also lack a DEDR entry), so the support of all 146 non-DEDR rows is not "stated row by row" in that column and not every row "gives the sign's reading and basis" | accepted | SUSTAINED at adjudication (full first-hand recount of `research/indus/anchor_table.csv`: 397 rows, 25 blank Basis all MEDIUM, 136/161 headline Basis nonblank, 21 of 146 non-DEDR headline rows blank-Basis, M053/M054/M058/M082 the blank-Basis rows with DEDR, all 25 retain Source; example rows M249/M074 verified; both passages verified in the deposited source); no reading's category or standing touched; session-flagged OWNER-HELD (evidence-table completeness assertions); NOT implemented; adjudication §1 |
+
+Totals after Loop Round 7 (Indus), recounted from the data
+rows: 249 rows — 186 done, 41 accepted, 0 open, 22 rejected.
+
 ## Briefing rule (closing note)
 
 Every future Co-scientist brief for any of the three
