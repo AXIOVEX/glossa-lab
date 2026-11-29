@@ -636,14 +636,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce (the five scenarios and the one comparison), field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261128T183524Z-9996b7, full-register settling-20261128T183535Z-d0420e); both result blocks are byte-equal to the superseded generation's (settling-20261128T115655Z-99df8e, settling-20261128T115655Z-9492cd), verified by direct comparison of the stored records, and every non-ledger input pin is identical across the generations. The Stage 4 dual-run comparison was re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json; its diff against the previous filing is exactly the ledger pin (sha256 + lines). Materialization re-run (settling-20261128T183557Z-a66f2c): the assignment sets are unchanged (incumbent 94 assignments, full-register 286, H003 out of frame)."
+  },
+  {
+   "date": "2026-11-28",
+   "act": "Spec 114 registration (branch spec-114-registration; record: specs/114-meroitic-joint-structure-induction/records/registration-cascade-2026-11-28.md). Seven claims (C114-1..C114-7) of the Meroitic joint structure induction study were intaken at registration through the sanctioned importer, under the owner's commission of 2026-11-28 in the Glossa-Lab chat (the never-idle order: the program is never to sit idle behind a single gate, a full plan ahead is a standing deliverable, and the Q-M-2 successor structure-induction design was commissioned by name as a running wave under that order). The study is the successor Round Q's accepted ledger row Q-M-2 specified and Spec 112's closure condition required: a genuinely different design (segmentation and role assignment chosen jointly at the form and text levels by one semi-Markov machinery, the realized role path as the slot statistic, paradigm evidence by span headship), judged at Spec 112's frozen preflight floors carried unchanged and evaluated under the successor's own registered constructions, with the measures read under the Q-M-1 calibration account. No corpus output exists, no preflight has run under this registration, and the registration states on its face that it writes nothing into Spec 102, Spec 109, or Spec 113, supplies no vocabulary to Spec 102, and assigns no gloss to any form. No standing, verdict or tally moved.",
+   "reason": "The claims ledger grew by append-only intake: seven proposition entries dated 2026-11-28 were appended through tools/ledger/import_bundle.py from specs/114-meroitic-joint-structure-induction/aee-claims.json, each at stage created, status draft, carrying its falsifier and its does-not-establish line. No existing entry was modified, and no other standing, verdict or tally moved.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "0e0f25419788fdd0da4d4a79f27e3ead5cabcec811d561d2dbbc5583e064eb55",
+    "lines": 1180
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "6cba356484754340545ef829819a6ea969be480d2a752c698059ca417446454b",
+    "lines": 1187
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce (the five scenarios and the one comparison), field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261129T030405Z-c2b54f, full-register settling-20261129T030405Z-7da10c); both result blocks are byte-equal to the superseded generation's (settling-20261128T183524Z-9996b7, settling-20261128T183535Z-d0420e), verified by direct comparison of the stored records block by block, the records being equal in every block except run and pins, and every non-ledger input pin is identical across the generations. The Stage 4 dual-run comparison was re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json; its diff against the previous filing is exactly the ledger pin (sha256 + lines). The materialization was re-run (settling-20261129T030434Z-a9a17c); the assignment sets are unchanged (incumbent 94 assignments, full-register 286, H003 out of frame)."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "0e0f25419788fdd0da4d4a79f27e3ead5cabcec811d561d2dbbc5583e064eb55",
-   "lines": 1180
+   "sha256_canonical": "6cba356484754340545ef829819a6ea969be480d2a752c698059ca417446454b",
+   "lines": 1187
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",

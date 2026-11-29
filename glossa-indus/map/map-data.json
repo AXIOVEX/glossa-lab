@@ -3,10 +3,10 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl through glossa-indus/matrix/matrix.json and the settling records of record",
  "generated_by": "tools/ledger/generate_map.py (backend/glossa_lab/map_generate.py)",
  "header": {
-  "claims_total": 1130,
+  "claims_total": 1137,
   "claims_by_status": {
    "contradicted": 4,
-   "draft": 1106,
+   "draft": 1113,
    "partially_falsified": 1,
    "partially_supported": 3,
    "strongly_supported": 2,
@@ -55,18 +55,18 @@
    "reason": "the anchors register records no review dates for the pending validations, so they appear as a count, not as dated items (decision Q4)"
   },
   "as_of": {
-   "ledger_sha256": "0e0f25419788fdd0da4d4a79f27e3ead5cabcec811d561d2dbbc5583e064eb55",
-   "ledger_lines": 1180,
+   "ledger_sha256": "6cba356484754340545ef829819a6ea969be480d2a752c698059ca417446454b",
+   "ledger_lines": 1187,
    "ledger_date": "2026-11-28",
    "ledger_schema": "ledger-schema v1",
    "matrix_defs": "matrix-defs v1",
    "map_defs": "map-defs v1",
    "settle_semantics": "glossa-settle-1",
-   "matrix_sha256": "0f91829ea71b12eb7b089490a01c5479ce3082bac40ec09df782bf4c465fb8ce",
+   "matrix_sha256": "3dd6dfae31ad218edd20f1804e14d6b76c11e0a0a27c6fa4e557107870f263dd",
    "anchors_register_sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-   "assignment_sets_sha256": "c40f109ce016796e8096f86fb817289b59b055e7eac1852f763b69b63a94146e",
-   "comparison_sha256": "7eb7e50a78fd4b87f239823fcfbbfc920d82b8c9d0166f7cdb6b866def9bbfb7",
-   "settling_canonical_sha256": "118d35999288841db4a39cbdd0db1ab9f0e3d9f8e1b65360abefcbef43d3f393"
+   "assignment_sets_sha256": "1274271e51d1ae336c6399800c51680157f082730e6792f2a1c0ae5f56cf40c6",
+   "comparison_sha256": "5d0f9b4455a9a28deee023f31d05cedeb43da8b2e9202984ff6ea156c446a31d",
+   "settling_canonical_sha256": "32e3555c077e9ae1bea663c6efc4e85e19df5a1350ed5564db8dfa8d6a86bbf3"
   }
  },
  "elements": [
@@ -9106,6 +9106,62 @@
    "kind": "claim",
    "id": "113-meroitic-reading-program/C113-8",
    "statement": "Channel 5 (chronology and environment) fixes which contact layers were possible when: its chronology table, preflighted against the dated control texts' filed anchors, bounds every contact and borrowing claim of the program, and a borrowing scored for a period the chronology excludes is a falsified run, not a finding. Does not establish: that the published chronology is exact at the resolution the table uses, or that a chronologically possible contact occurred.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "114-meroitic-joint-structure-induction/C114-4",
+   "statement": "The gated fixture proofs of spec.md section 4 pass before the preflight runs (the harness refuses otherwise), the conformance preflight of section 5 runs once and passes in full before any corpus output of this study is scoreable, and its figures are judged by an independent recomputation from the filed outputs (TC-114-05) that shares no code with the harness beyond the corpus pins. Does not establish: that a passed preflight makes the induction's corpus outputs true (it licenses them as candidates, nothing more), or that the ground-truth sets are beyond challenge by the program's expert-verification routes.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "114-meroitic-joint-structure-induction/C114-3",
+   "statement": "The preflight floors of spec.md section 5 are Spec 112's frozen floors without alteration (P-1 median boundary F1 at least 0.80; P-2 slot-sequence match at least 0.90 with the presentation slot highest-variance; P-3 precision at least 0.80 AND the character-shuffle proposal ratio at most 0.20 AND the slot-yield ratio at most 0.20), the ground-truth sets are byte-identical to Spec 112's filed sets, and the scoring rules are as registered in this spec, the P-2 construction being this design's own, as the successor's registration states (sections 3.2, 5). Does not establish: that the floors are the right floors (they are Spec 112's floors, carried by the kill-criterion discipline), or that meeting them validates the design's outputs as readings.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "114-meroitic-joint-structure-induction/C114-7",
+   "statement": "This study writes nothing into the trees of Spec 102, Spec 109, or Spec 113, changes no gate, source rule, pin, or channel of any of them, supplies no vocabulary to Spec 102, leaves Spec 109 Stage 5 gated on Spec 102 exactly as registered, and assigns no gloss to any Meroitic form. Does not establish: that this study's structures could never legitimately inform those studies, only that any such use is a separate, registered decision, not a consequence of this one.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "114-meroitic-joint-structure-induction/C114-5",
+   "statement": "A preflight pass in full licenses this study's corpus induction (ranked candidates with margins and full generation provenance, no meanings assigned) and nothing else; a failure of any gated fixture proof or any preflight leg closes the study as filed under section 8, and a further successor design is a new registration on a new owner commission, outside this registration, as this study itself was commissioned (the owner's order of 2026-11-28) rather than continued from Spec 112. Does not establish: that a passed study would constitute a decipherment result, or that a failed study falsifies structure induction for Meroitic in general; either outcome is a finding about this design at this corpus.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "114-meroitic-joint-structure-induction/C114-6",
+   "statement": "Every figure this study files is read as spec.md section 3.7 states: the reference labels are rule-constructed, per-form independent warrant is absent and marked absent, and P-3 precision is membership in the reference suffix inventory, not demonstrated morphemes. The study's verdicts are verdicts about the specified design against the operational reference on the pinned inputs. Does not establish: that the operational reference is worthless (it is the reference both Spec 112 executions were judged against, and comparability at an unmoved bar is the point of carrying it), or that no better reference can be constructed under a future registration.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "114-meroitic-joint-structure-induction/C114-2",
+   "statement": "The design of spec.md section 3 is the successor Round Q's ledger row Q-M-2 specified, and the registration states each element that row's discharge condition names: the objective (section 1), the priors (section 3.1 positional seeding and section 3.2's registered constants), the actual path statistic (section 3.2, the realized role path in first-occurrence order), the fixture and null contrasts (section 4, including reversed anchors, repeated and optional roles, ambiguous suffix-like stem endings, and count- and length-matched shuffle controls), the complexity control (section 3.5, fixed), the evaluation separation (section 3.6), and the dependence on Q-M-1 (section 3.7). Does not establish: that discharging the design direction makes the design correct, that it will pass the preflight, or that Q-M-2's direction was the only successor direction available.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "114-meroitic-joint-structure-induction/C114-1",
+   "statement": "The corpus pins of spec.md section 2, the joint design of section 3 (one semi-Markov machinery at the form and text levels; positional seeding only; the registered constants), the fixture proofs of section 4, the preflight of section 5, the execution sequence of section 7, and the kill criteria of section 8 are the joint structure-induction study of this spec, and no leg of it runs under any other design. It is corpus-internal structure only and assigns no gloss or meaning to any Meroitic form. Does not establish: that the induction's outputs are correct, that Meroitic has the structure the targets presuppose, or that any structure found is a fact about the language rather than a candidate about the corpus.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
@@ -29727,6 +29783,83 @@
    ]
   },
   {
+   "from": "spec.md",
+   "to": "114-meroitic-joint-structure-induction/C114-1",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "114-meroitic-joint-structure-induction/C114-1",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "114-meroitic-joint-structure-induction/C114-2",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "114-meroitic-joint-structure-induction/C114-2",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "114-meroitic-joint-structure-induction/C114-3",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "114-meroitic-joint-structure-induction/C114-3",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "114-meroitic-joint-structure-induction/C114-4",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "114-meroitic-joint-structure-induction/C114-4",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "114-meroitic-joint-structure-induction/C114-5",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "114-meroitic-joint-structure-induction/C114-5",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "114-meroitic-joint-structure-induction/C114-6",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "114-meroitic-joint-structure-induction/C114-6",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "114-meroitic-joint-structure-induction/C114-7",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "114-meroitic-joint-structure-induction/C114-7",
+    "spec.md"
+   ]
+  },
+  {
    "from": "055",
    "to": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "rel": "opposes",
@@ -35539,6 +35672,41 @@
    "constrains": 0
   },
   "113-meroitic-reading-program/C113-8": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "114-meroitic-joint-structure-induction/C114-4": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "114-meroitic-joint-structure-induction/C114-3": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "114-meroitic-joint-structure-induction/C114-7": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "114-meroitic-joint-structure-induction/C114-5": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "114-meroitic-joint-structure-induction/C114-6": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "114-meroitic-joint-structure-induction/C114-2": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "114-meroitic-joint-structure-induction/C114-1": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
@@ -42322,6 +42490,48 @@
    },
    {
     "id": "113-meroitic-reading-program/C113-8",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "114-meroitic-joint-structure-induction/C114-4",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "114-meroitic-joint-structure-induction/C114-3",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "114-meroitic-joint-structure-induction/C114-7",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "114-meroitic-joint-structure-induction/C114-5",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "114-meroitic-joint-structure-induction/C114-6",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "114-meroitic-joint-structure-induction/C114-2",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "114-meroitic-joint-structure-induction/C114-1",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
@@ -62945,6 +63155,83 @@
     ]
    },
    {
+    "row": "114-meroitic-joint-structure-induction/C114-1",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "114-meroitic-joint-structure-induction/C114-1",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "114-meroitic-joint-structure-induction/C114-2",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "114-meroitic-joint-structure-induction/C114-2",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "114-meroitic-joint-structure-induction/C114-3",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "114-meroitic-joint-structure-induction/C114-3",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "114-meroitic-joint-structure-induction/C114-4",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "114-meroitic-joint-structure-induction/C114-4",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "114-meroitic-joint-structure-induction/C114-5",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "114-meroitic-joint-structure-induction/C114-5",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "114-meroitic-joint-structure-induction/C114-6",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "114-meroitic-joint-structure-induction/C114-6",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "114-meroitic-joint-structure-induction/C114-7",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "114-meroitic-joint-structure-induction/C114-7",
+     "spec.md"
+    ]
+   },
+   {
     "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
     "column": "055",
     "column_class": "studies",
@@ -63112,8 +63399,8 @@
    }
   ],
   "coverage": {
-   "rows_total": 1130,
-   "rows_with_cells": 1116,
+   "rows_total": 1137,
+   "rows_with_cells": 1123,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -63471,30 +63758,30 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1653,
+   "cells_total": 1660,
    "cells_by_relation": {
-    "supports": 1646,
+    "supports": 1653,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1646,
+    "documents": 1653,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
    },
    "falsifier_coverage": {
-    "covered": 1121,
-    "total": 1130,
+    "covered": 1128,
+    "total": 1137,
     "by_population": {
      "extracted": {
       "covered": 14,
       "total": 23
      },
      "bundle": {
-      "covered": 1107,
-      "total": 1107
+      "covered": 1114,
+      "total": 1114
      }
     }
    },
@@ -68563,8 +68850,8 @@
    }
   },
   "matrix_coverage": {
-   "rows_total": 1130,
-   "rows_with_cells": 1116,
+   "rows_total": 1137,
+   "rows_with_cells": 1123,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -68922,15 +69209,15 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1653,
+   "cells_total": 1660,
    "cells_by_relation": {
-    "supports": 1646,
+    "supports": 1653,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1646,
+    "documents": 1653,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
@@ -68999,7 +69286,7 @@
   "claim_population": {
    "by_status": {
     "contradicted": 4,
-    "draft": 1106,
+    "draft": 1113,
     "partially_falsified": 1,
     "partially_supported": 3,
     "strongly_supported": 2,
@@ -69009,26 +69296,26 @@
    },
    "by_stage": {
     "checked": 3,
-    "created": 1075,
+    "created": 1082,
     "explained": 8
    },
    "no_stage_recorded": 44,
    "by_population": {
-    "bundle": 1107,
+    "bundle": 1114,
     "extracted": 23
    }
   },
   "falsifier_census": {
-   "covered": 1121,
-   "total": 1130,
+   "covered": 1128,
+   "total": 1137,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1107,
-     "total": 1107
+     "covered": 1114,
+     "total": 1114
     }
    },
    "gap_claims": [
@@ -69045,8 +69332,8 @@
   },
   "aee_state_census": {
    "with_state": 0,
-   "without_state": 1130,
-   "total": 1130
+   "without_state": 1137,
+   "total": 1137
   },
   "unresolved": {
    "sign_mentions": [
@@ -70532,7 +70819,7 @@
     "runs": [
      {
       "candidate": "incumbent",
-      "record": "settling-20261128T183524Z-9996b7",
+      "record": "settling-20261129T030405Z-c2b54f",
       "via_signs": [
        "mahadevan:70"
       ],
@@ -70546,7 +70833,7 @@
      },
      {
       "candidate": "full-register",
-      "record": "settling-20261128T183535Z-d0420e",
+      "record": "settling-20261129T030405Z-7da10c",
       "via_signs": [
        "mahadevan:72",
        "mahadevan:64",
@@ -178174,6 +178461,601 @@
     },
     "sign_records": []
    }
+  },
+  "114-meroitic-joint-structure-induction/C114-4": {
+   "id": "114-meroitic-joint-structure-induction/C114-4",
+   "statement": "The gated fixture proofs of spec.md section 4 pass before the preflight runs (the harness refuses otherwise), the conformance preflight of section 5 runs once and passes in full before any corpus output of this study is scoreable, and its figures are judged by an independent recomputation from the filed outputs (TC-114-05) that shares no code with the harness beyond the corpus pins. Does not establish: that a passed preflight makes the induction's corpus outputs true (it licenses them as candidates, nothing more), or that the ground-truth sets are beyond challenge by the program's expert-verification routes.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "A scoreable corpus output filed before a full preflight pass; the preflight run before the gated fixture proofs passed; a preflight figure the independent recomputation does not reproduce."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C114-4",
+     "document_id": null,
+     "path": "specs/114-meroitic-joint-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "f60bb6e6a859ca320dcbbe2a5fcc3f6728a41d67b13d68637abf3286721aae51",
+     "spec": "114-meroitic-joint-structure-induction"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "114-meroitic-joint-structure-induction/C114-4",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "114-meroitic-joint-structure-induction/C114-4",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C114-4",
+     "document_id": null,
+     "path": "specs/114-meroitic-joint-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "f60bb6e6a859ca320dcbbe2a5fcc3f6728a41d67b13d68637abf3286721aae51",
+     "spec": "114-meroitic-joint-structure-induction"
+    },
+    "sign_records": []
+   }
+  },
+  "114-meroitic-joint-structure-induction/C114-3": {
+   "id": "114-meroitic-joint-structure-induction/C114-3",
+   "statement": "The preflight floors of spec.md section 5 are Spec 112's frozen floors without alteration (P-1 median boundary F1 at least 0.80; P-2 slot-sequence match at least 0.90 with the presentation slot highest-variance; P-3 precision at least 0.80 AND the character-shuffle proposal ratio at most 0.20 AND the slot-yield ratio at most 0.20), the ground-truth sets are byte-identical to Spec 112's filed sets, and the scoring rules are as registered in this spec, the P-2 construction being this design's own, as the successor's registration states (sections 3.2, 5). Does not establish: that the floors are the right floors (they are Spec 112's floors, carried by the kill-criterion discipline), or that meeting them validates the design's outputs as readings.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "A floor differing in any particular from Spec 112's; a ground-truth set that does not recompute byte-identically to the filed set (TC-114-03); a scoring rule applied other than as registered; a floor met by redefinition after the run."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C114-3",
+     "document_id": null,
+     "path": "specs/114-meroitic-joint-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "f60bb6e6a859ca320dcbbe2a5fcc3f6728a41d67b13d68637abf3286721aae51",
+     "spec": "114-meroitic-joint-structure-induction"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "114-meroitic-joint-structure-induction/C114-3",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "114-meroitic-joint-structure-induction/C114-3",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C114-3",
+     "document_id": null,
+     "path": "specs/114-meroitic-joint-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "f60bb6e6a859ca320dcbbe2a5fcc3f6728a41d67b13d68637abf3286721aae51",
+     "spec": "114-meroitic-joint-structure-induction"
+    },
+    "sign_records": []
+   }
+  },
+  "114-meroitic-joint-structure-induction/C114-7": {
+   "id": "114-meroitic-joint-structure-induction/C114-7",
+   "statement": "This study writes nothing into the trees of Spec 102, Spec 109, or Spec 113, changes no gate, source rule, pin, or channel of any of them, supplies no vocabulary to Spec 102, leaves Spec 109 Stage 5 gated on Spec 102 exactly as registered, and assigns no gloss to any Meroitic form. Does not establish: that this study's structures could never legitimately inform those studies, only that any such use is a separate, registered decision, not a consequence of this one.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "An output of this study entered as an input to Spec 102's vocabulary, gates, or scoring, to Spec 109 Stage 5, or to any Spec 113 channel, without a new registration deciding that use on its own record; a write by this study into any of those trees; a gloss assigned anywhere in this study's records."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C114-7",
+     "document_id": null,
+     "path": "specs/114-meroitic-joint-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "f60bb6e6a859ca320dcbbe2a5fcc3f6728a41d67b13d68637abf3286721aae51",
+     "spec": "114-meroitic-joint-structure-induction"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "114-meroitic-joint-structure-induction/C114-7",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "114-meroitic-joint-structure-induction/C114-7",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C114-7",
+     "document_id": null,
+     "path": "specs/114-meroitic-joint-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "f60bb6e6a859ca320dcbbe2a5fcc3f6728a41d67b13d68637abf3286721aae51",
+     "spec": "114-meroitic-joint-structure-induction"
+    },
+    "sign_records": []
+   }
+  },
+  "114-meroitic-joint-structure-induction/C114-5": {
+   "id": "114-meroitic-joint-structure-induction/C114-5",
+   "statement": "A preflight pass in full licenses this study's corpus induction (ranked candidates with margins and full generation provenance, no meanings assigned) and nothing else; a failure of any gated fixture proof or any preflight leg closes the study as filed under section 8, and a further successor design is a new registration on a new owner commission, outside this registration, as this study itself was commissioned (the owner's order of 2026-11-28) rather than continued from Spec 112. Does not establish: that a passed study would constitute a decipherment result, or that a failed study falsifies structure induction for Meroitic in general; either outcome is a finding about this design at this corpus.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "The study continuing past a failed gated fixture proof or a failed preflight leg; a further successor executed under this registration; an induction output presented as a reading, a morpheme identification, or a translation."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C114-5",
+     "document_id": null,
+     "path": "specs/114-meroitic-joint-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "f60bb6e6a859ca320dcbbe2a5fcc3f6728a41d67b13d68637abf3286721aae51",
+     "spec": "114-meroitic-joint-structure-induction"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "114-meroitic-joint-structure-induction/C114-5",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "114-meroitic-joint-structure-induction/C114-5",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C114-5",
+     "document_id": null,
+     "path": "specs/114-meroitic-joint-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "f60bb6e6a859ca320dcbbe2a5fcc3f6728a41d67b13d68637abf3286721aae51",
+     "spec": "114-meroitic-joint-structure-induction"
+    },
+    "sign_records": []
+   }
+  },
+  "114-meroitic-joint-structure-induction/C114-6": {
+   "id": "114-meroitic-joint-structure-induction/C114-6",
+   "statement": "Every figure this study files is read as spec.md section 3.7 states: the reference labels are rule-constructed, per-form independent warrant is absent and marked absent, and P-3 precision is membership in the reference suffix inventory, not demonstrated morphemes. The study's verdicts are verdicts about the specified design against the operational reference on the pinned inputs. Does not establish: that the operational reference is worthless (it is the reference both Spec 112 executions were judged against, and comparability at an unmoved bar is the point of carrying it), or that no better reference can be constructed under a future registration.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "A figure of this study presented as a measurement of Meroitic morphology itself; a proposal described as a demonstrated morpheme; the calibration omitted from any record that files a verdict figure of this study."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C114-6",
+     "document_id": null,
+     "path": "specs/114-meroitic-joint-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "f60bb6e6a859ca320dcbbe2a5fcc3f6728a41d67b13d68637abf3286721aae51",
+     "spec": "114-meroitic-joint-structure-induction"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "114-meroitic-joint-structure-induction/C114-6",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "114-meroitic-joint-structure-induction/C114-6",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C114-6",
+     "document_id": null,
+     "path": "specs/114-meroitic-joint-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "f60bb6e6a859ca320dcbbe2a5fcc3f6728a41d67b13d68637abf3286721aae51",
+     "spec": "114-meroitic-joint-structure-induction"
+    },
+    "sign_records": []
+   }
+  },
+  "114-meroitic-joint-structure-induction/C114-2": {
+   "id": "114-meroitic-joint-structure-induction/C114-2",
+   "statement": "The design of spec.md section 3 is the successor Round Q's ledger row Q-M-2 specified, and the registration states each element that row's discharge condition names: the objective (section 1), the priors (section 3.1 positional seeding and section 3.2's registered constants), the actual path statistic (section 3.2, the realized role path in first-occurrence order), the fixture and null contrasts (section 4, including reversed anchors, repeated and optional roles, ambiguous suffix-like stem endings, and count- and length-matched shuffle controls), the complexity control (section 3.5, fixed), the evaluation separation (section 3.6), and the dependence on Q-M-1 (section 3.7). Does not establish: that discharging the design direction makes the design correct, that it will pass the preflight, or that Q-M-2's direction was the only successor direction available.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "An element of the Q-M-2 direction absent from the design as executed: segmentation and role assignment chosen in sequence rather than jointly; a reported sequence that is a grammar-order projection rather than the realized path; a fixture or null contrast of section 4 unrun or unfiled; a complexity term fitted against the preflight's ground truth; the ablation of section 4(g) unfiled."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C114-2",
+     "document_id": null,
+     "path": "specs/114-meroitic-joint-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "f60bb6e6a859ca320dcbbe2a5fcc3f6728a41d67b13d68637abf3286721aae51",
+     "spec": "114-meroitic-joint-structure-induction"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "114-meroitic-joint-structure-induction/C114-2",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "114-meroitic-joint-structure-induction/C114-2",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C114-2",
+     "document_id": null,
+     "path": "specs/114-meroitic-joint-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "f60bb6e6a859ca320dcbbe2a5fcc3f6728a41d67b13d68637abf3286721aae51",
+     "spec": "114-meroitic-joint-structure-induction"
+    },
+    "sign_records": []
+   }
+  },
+  "114-meroitic-joint-structure-induction/C114-1": {
+   "id": "114-meroitic-joint-structure-induction/C114-1",
+   "statement": "The corpus pins of spec.md section 2, the joint design of section 3 (one semi-Markov machinery at the form and text levels; positional seeding only; the registered constants), the fixture proofs of section 4, the preflight of section 5, the execution sequence of section 7, and the kill criteria of section 8 are the joint structure-induction study of this spec, and no leg of it runs under any other design. It is corpus-internal structure only and assigns no gloss or meaning to any Meroitic form. Does not establish: that the induction's outputs are correct, that Meroitic has the structure the targets presuppose, or that any structure found is a fact about the language rather than a candidate about the corpus.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-28",
+   "falsifier": [
+    "A leg of this study executed under a design other than its registration; a corpus other than the pinned corpus scored; a constant, floor, or threshold adjusted after the execution freeze; an output filed that is not the mechanical consequence of the registered induction over the filed pins; a gloss or meaning assigned to a form anywhere in this study's records."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C114-1",
+     "document_id": null,
+     "path": "specs/114-meroitic-joint-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "f60bb6e6a859ca320dcbbe2a5fcc3f6728a41d67b13d68637abf3286721aae51",
+     "spec": "114-meroitic-joint-structure-induction"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "114-meroitic-joint-structure-induction/C114-1",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "114-meroitic-joint-structure-induction/C114-1",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C114-1",
+     "document_id": null,
+     "path": "specs/114-meroitic-joint-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "f60bb6e6a859ca320dcbbe2a5fcc3f6728a41d67b13d68637abf3286721aae51",
+     "spec": "114-meroitic-joint-structure-induction"
+    },
+    "sign_records": []
+   }
   }
  },
  "settling": {
@@ -178181,7 +179063,7 @@
   "semantics": "glossa-settle-1",
   "assignment_sets": {
    "record": "glossa-indus/ledger/assignment-sets.json",
-   "sha256": "c40f109ce016796e8096f86fb817289b59b055e7eac1852f763b69b63a94146e",
+   "sha256": "1274271e51d1ae336c6399800c51680157f082730e6792f2a1c0ae5f56cf40c6",
    "register": {
     "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
     "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
@@ -178225,15 +179107,15 @@
   },
   "runs": [
    {
-    "record": "settling-20261128T183524Z-9996b7",
+    "record": "settling-20261129T030405Z-c2b54f",
     "scenario": "incumbent-over-subset",
     "candidate": "incumbent",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "0e0f25419788fdd0da4d4a79f27e3ead5cabcec811d561d2dbbc5583e064eb55",
-      "lines": 1180
+      "sha256": "6cba356484754340545ef829819a6ea969be480d2a752c698059ca417446454b",
+      "lines": 1187
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -178284,15 +179166,15 @@
     }
    },
    {
-    "record": "settling-20261128T183535Z-d0420e",
+    "record": "settling-20261129T030405Z-7da10c",
     "scenario": "full-register-over-subset",
     "candidate": "full-register",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "0e0f25419788fdd0da4d4a79f27e3ead5cabcec811d561d2dbbc5583e064eb55",
-      "lines": 1180
+      "sha256": "6cba356484754340545ef829819a6ea969be480d2a752c698059ca417446454b",
+      "lines": 1187
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -178347,7 +179229,7 @@
   ],
   "comparison": {
    "record": "specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json",
-   "sha256": "7eb7e50a78fd4b87f239823fcfbbfc920d82b8c9d0166f7cdb6b866def9bbfb7",
+   "sha256": "5d0f9b4455a9a28deee023f31d05cedeb43da8b2e9202984ff6ea156c446a31d",
    "result": {
     "claims_compared": [
      {
@@ -178595,7 +179477,7 @@
   },
   "canonicals": {
    "record": "glossa-indus/ledger/settling-canonical.json",
-   "sha256": "118d35999288841db4a39cbdd0db1ab9f0e3d9f8e1b65360abefcbef43d3f393",
+   "sha256": "32e3555c077e9ae1bea663c6efc4e85e19df5a1350ed5564db8dfa8d6a86bbf3",
    "scenarios": [
     {
      "id": "null-over-subset",
@@ -178930,8 +179812,8 @@
   },
   "reach": {
    "claims_with_sign_refs": 1,
-   "claims_total": 1130,
-   "claims_untouched_by_any_run": 1129,
+   "claims_total": 1137,
+   "claims_untouched_by_any_run": 1136,
    "s_r3": {
     "status": "UNMEASURED",
     "class_table": null,
