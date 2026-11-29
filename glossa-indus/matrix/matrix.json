@@ -3,8 +3,8 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "0e0f25419788fdd0da4d4a79f27e3ead5cabcec811d561d2dbbc5583e064eb55",
-  "ledger_lines": 1180,
+  "ledger_sha256": "6cba356484754340545ef829819a6ea969be480d2a752c698059ca417446454b",
+  "ledger_lines": 1187,
   "ledger_date": "2026-11-28",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
@@ -6786,6 +6786,48 @@
   },
   {
    "id": "113-meroitic-reading-program/C113-8",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "114-meroitic-joint-structure-induction/C114-4",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "114-meroitic-joint-structure-induction/C114-3",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "114-meroitic-joint-structure-induction/C114-7",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "114-meroitic-joint-structure-induction/C114-5",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "114-meroitic-joint-structure-induction/C114-6",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "114-meroitic-joint-structure-induction/C114-2",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "114-meroitic-joint-structure-induction/C114-1",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
@@ -27409,6 +27451,83 @@
    ]
   },
   {
+   "row": "114-meroitic-joint-structure-induction/C114-1",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "114-meroitic-joint-structure-induction/C114-1",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "114-meroitic-joint-structure-induction/C114-2",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "114-meroitic-joint-structure-induction/C114-2",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "114-meroitic-joint-structure-induction/C114-3",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "114-meroitic-joint-structure-induction/C114-3",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "114-meroitic-joint-structure-induction/C114-4",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "114-meroitic-joint-structure-induction/C114-4",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "114-meroitic-joint-structure-induction/C114-5",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "114-meroitic-joint-structure-induction/C114-5",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "114-meroitic-joint-structure-induction/C114-6",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "114-meroitic-joint-structure-induction/C114-6",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "114-meroitic-joint-structure-induction/C114-7",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "114-meroitic-joint-structure-induction/C114-7",
+    "spec.md"
+   ]
+  },
+  {
    "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "column": "055",
    "column_class": "studies",
@@ -27576,8 +27695,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1130,
-  "rows_with_cells": 1116,
+  "rows_total": 1137,
+  "rows_with_cells": 1123,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -27935,30 +28054,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1653,
+  "cells_total": 1660,
   "cells_by_relation": {
-   "supports": 1646,
+   "supports": 1653,
    "opposes": 7,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1646,
+   "documents": 1653,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1121,
-   "total": 1130,
+   "covered": 1128,
+   "total": 1137,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1107,
-     "total": 1107
+     "covered": 1114,
+     "total": 1114
     }
    }
   },
