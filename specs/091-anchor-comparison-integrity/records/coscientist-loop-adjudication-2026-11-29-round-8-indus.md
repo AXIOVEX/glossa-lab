@@ -56,3 +56,19 @@ in the loop.
 per constitution sec. VI. It compiles dispositions of record;
 it adjudicates nothing beyond the round it documents and
 changes no standing, class, verdict, or tally.
+
+**Addendum (2026-11-29): the held ten discharged; v14 deposited.**
+The ten owner-held corrections named above were presented to
+the owner one at a time on 2026-11-29 and all ten were ruled
+"apply"; the applications landed as PR #866 (merge `5820dc8e`)
+and the v14 package was built from the corrected source and
+held under the general deposit hold. Later the same day the
+owner ordered the deposit directly ("Deposit it"), lifting
+the hold for this item only. V14 is DEPOSITED: Zenodo record
+24656611, version DOI 10.5281/zenodo.24656611, published
+2026-11-29T16:07:52Z, deposited bytes identical to the built
+package (PDF SHA-256 `2fd28e03591c158f48371e52c8e71ee2f4c4135c5203b72a12b9987fd919eb55`).
+Academia work 181381094 carries the byte-identical file with
+the v14 abstract as its listing text and the v14 DOI in its
+DOI field. The deposit record is `glossa-corpus/indus/CHANGELOG-v14.md`
+(deposit addendum) and `glossa-corpus/indus/v14_version_note_DEPOSIT.md`.
