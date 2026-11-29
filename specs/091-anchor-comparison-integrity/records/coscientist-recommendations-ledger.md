@@ -494,6 +494,9 @@ SHA-256 `63c975ad...`), compiled and verified 2026-11-29;
 NOT deposited, deposit a separate owner-gated act.
 R-M-12 to R-M-15 stand accepted, referred to the owner
 2026-11-29 (Round R Section C), not applied in the v5 package.
+(R-M-12 was then approved by the owner on 2026-11-28 and
+applied on 2026-11-29; its row below stands done. R-M-13 to
+R-M-15 remain accepted and referred.)
 
 | ID | Recommendation (one line) | Status | Evidence / reason |
 |---|---|---|---|
@@ -508,7 +511,7 @@ R-M-12 to R-M-15 stand accepted, referred to the owner
 | R-M-9 | Distinguish the two model-conditional MDE grids (detectable-effect figures as ranges across the two grids: 0.43-0.44 at d = 1.0, 0.57-0.58 at d = 0.75, 0.85-0.87 at d = 0.5; each grid's values stated, grid ceilings noted, homogeneous-binomial qualification retained immediately below) | done | APPLY; applied in the v5 revision package (16 pp; PDF SHA-256 49488766...; TeX SHA-256 63c975ad...), compiled and verified 2026-11-29; NOT deposited, deposit a separate owner-gated act; adjudication Section B |
 | R-M-10 | Propagate the adopted dissemination-copy refusal supplement (the 2026-11-27 supplement expressly covers the paper's Zenodo versions, Academia and ResearchGate copies, supplements and controlled public summaries, with the linked notice and repository notification procedure for copies that cannot be removed, under the existing timetable) | done | APPLY; applied in the v5 revision package (16 pp; PDF SHA-256 49488766...; TeX SHA-256 63c975ad...), compiled and verified 2026-11-29; NOT deposited, deposit a separate owner-gated act; adjudication Section B |
 | R-M-11 | Repair identifiable bibliography and record-location gaps (Kuckertz 2021 given its identifiable entry; Griffith split into Meroitic Inscriptions I-II, London, and Karanog, Philadelphia; Rilly 2010 added as the awaited source, not presented as consulted; final program-records entry extended in plain descriptions so the new records are directly locatable) | done | APPLY; applied in the v5 revision package (16 pp; PDF SHA-256 49488766...; TeX SHA-256 63c975ad...), compiled and verified 2026-11-29; NOT deposited, deposit a separate owner-gated act; adjudication Section B |
-| R-M-12 | Correct the section 3.3 unsupervised-cells empirical statement (the statement of 0.0 in the unsupervised cells is contradicted by 7 of 24 valid unsupervised runs, each 1/84 = 1.19 percent; small nonzero unseen results occur in both seeded and unsupervised settings; the "fixed points not held" conclusion unaffected) | accepted | REFERRED TO THE OWNER 2026-11-29 (Round R Section C); not applied in the v5 package; awaits the owner's adjudication; ground: the section 3.3 unsupervised-cells statement contradicted by 7 of 24 valid unsupervised runs at 1.19 percent |
+| R-M-12 | Correct the section 3.3 unsupervised-cells empirical statement (the statement of 0.0 in the unsupervised cells is contradicted by 7 of 24 valid unsupervised runs, each 1/84 = 1.19 percent; small nonzero unseen results occur in both seeded and unsupervised settings; the "fixed points not held" conclusion unaffected) | done | APPLY, approved by the owner 2026-11-28 and applied 2026-11-29: the section 3.3 statement is corrected in the v5 package with a correction note dated 29 November 2026 in the paper (TeX SHA-256 dd687ebd...; PDF SHA-256 4ff1289d...; 16 pp; recompiled and re-verified; NOT deposited); the same error in the 2026-11-20 outcome narrative is corrected by the dated record `specs/097-meroitic-reproduction-benchmark/records/leg-c-unsupervised-cells-correction-2026-11-29.md` (the outcome record itself unedited); adjudication Section C as referred, application at Section 8 of the Round R adjudication record |
 | R-M-13 | Resolve prospective validation reuse before claiming untouched reading evidence (adjudicate the exposure and feature-construction boundary of the proposed 335/33 partition, whose 33 texts already produced public candidate outcomes and baseline analyses, and of whole-corpus context profiles built over all 368 distinct texts) | accepted | REFERRED TO THE OWNER 2026-11-29 (Round R Section C); not applied in the v5 package; awaits the owner's adjudication; ground: validation-reuse exposure of the 335/33 partition and whole-corpus profiles |
 | R-M-14 | Adjudicate the culture preflight's feature-construction qualifications before describing it as fully label-withheld cultural validation (target-group use in feature construction; the temple/royal share counting all non-funerary, non-unknown kinds; the zero-context ablation still recovering 15/15; the numerical pass preserved as executed) | accepted | REFERRED TO THE OWNER 2026-11-29 (Round R Section C); not applied in the v5 package; awaits the owner's adjudication; ground: culture-preflight feature-construction conformance |
 | R-M-15 | Reconcile the 662 reproduction record's full source pin (the record's pin 145af0836ce1e90ef... does not resolve, against the paper's resolving pin 145af0836c071e...; check the actual execution identity and decide whether the record needs a dated pin correction; record-side, the paper unchanged) | accepted | REFERRED TO THE OWNER 2026-11-29 (Round R Section C); not applied in the v5 package; awaits the owner's adjudication; ground: the 662 record's source pin does not resolve, the paper's pin does, record-side |
@@ -544,8 +547,8 @@ R-M-12 to R-M-15 stand accepted, referred to the owner
 | Indus, Round Q | 4 | 4 | 0 | 0 | 0 | 0 |
 | Eteocypriot, Round Q | 4 | 4 | 0 | 0 | 0 | 0 |
 | Meroitic, Round Q | 2 | 1 | 1 | 0 | 0 | 0 |
-| Meroitic, Round R | 15 | 11 | 4 | 0 | 0 | 0 |
-| **Total** | **183** | **141** | **21** | **0** | **0** | **21** |
+| Meroitic, Round R | 15 | 12 | 3 | 0 | 0 | 0 |
+| **Total** | **183** | **142** | **20** | **0** | **0** | **21** |
 
 Round D cross-check against the sweep adjudication record
 (5 units: 1 APPLY / 3 APPLY WITH MODIFICATION / 1 OWNER
@@ -996,6 +999,16 @@ amended for that circumstance, and the guarded send's
 native-setter state reset) are disclosed in the adjudication
 record. Totals after Round R, recounted from the data rows:
 183 rows - 141 done, 21 accepted, 0 open, 21 rejected
+(Indus 54, Eteocypriot 50, Meroitic 79).
+
+R-M-12 application (2026-11-29): the owner approved the
+R-M-12 correction on 2026-11-28; it was applied the next day
+(the v5 paper package's section 3.3 corrected with a dated
+in-paper correction note, and the 2026-11-20 outcome
+narrative corrected by a dated record; the v5 package remains
+NOT deposited). Row R-M-12 moves accepted to done. Totals
+after the R-M-12 application, recounted from the data rows:
+183 rows - 142 done, 20 accepted, 0 open, 21 rejected
 (Indus 54, Eteocypriot 50, Meroitic 79).
 
 ## Briefing rule (closing note)

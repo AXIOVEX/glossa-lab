@@ -305,6 +305,44 @@ No Zenodo, Academia, or ResearchGate action was taken in this
 round. Version 4 remains the deposited version. Any deposit of
 v5 remains the owner's separate act on the actual text.
 
+## 8. R-M-12 — the owner's approval and its application (2026-11-29)
+
+The owner approved the R-M-12 correction in the Glossa-Lab
+chat on 2026-11-28 ("Approve the R-M-12 correction"). It was
+applied on 2026-11-29, as follows. R-M-13, R-M-14, and R-M-15
+remain referred and unapplied.
+
+- **The paper.** The section 3.3 fixed-point sentence in the
+  v5 package now reads that unseen-dictionary precision at 10
+  "was not exactly 0 percent" (observed values {0.0, 1.19,
+  1.45, 1.72, 3.45} across the valid runs, the non-zero values
+  at chance level; in the unsupervised cells, 7 of the 24
+  valid runs scored 1.19 percent, one correct pair in 84, and
+  the rest scored 0.0), and a correction note dated
+  29 November 2026 follows the paragraph, stating the earlier
+  versions' error and that no conclusion changes. The
+  "fixed points not held" citation form is unchanged. The
+  package was recompiled (TeX Live 2026, three passes, exit 0;
+  16 pages; zero undefined references or citations) and
+  re-verified: the corrected sentence and the correction note
+  are present in the extracted text, the adopted closing
+  quotation is byte-identical to v4, and the banned-pattern
+  sweep is clean. New hashes: TeX SHA-256
+  `dd687ebd9af52b5817692f44b4d0da9fc53b3c9b6b7521dd711b5b81f6a1f571`;
+  PDF SHA-256
+  `4ff1289db26fbe2df65c5c3a31d6fecb809be99905993ed4f5adde7c9c061cfb`.
+  The v5 package remains NOT deposited; v4 remains the
+  deposited version.
+- **The outcome narrative.** The same error in the benchmark
+  outcome record of 2026-11-20 ("0.0 in the unsupervised
+  cells; the non-zero values are the seeded cells") is
+  corrected by the dated correction record
+  `records/leg-c-unsupervised-cells-correction-2026-11-29.md`;
+  the outcome record itself is not edited.
+- **The ledger.** Row R-M-12 in the Co-scientist
+  recommendations ledger moves from accepted to done on this
+  application.
+
 **AI disclosure:** this record was compiled by an AI agent
 (Muse, via Muse) at the direction of Tristen Pierson, per
 constitution sec. VI. It compiles the session's response and
