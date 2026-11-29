@@ -204,3 +204,32 @@ hash-verified upload and the persisted attachment record.
 publication for this paper waits at least one hour after
 it (not before 2026-11-29T12:06:37Z); briefing for the
 next round may proceed.
+
+## 6. Loop Round 2 and loop closure (2026-11-29)
+
+Round 2 was briefed against v6 as deposited (brief
+`brief-eteocypriot-r2.txt`, 2,751 chars / 2,765 UTF-8
+bytes, FNV-1a `4321d56b`; guarded send re-checked the
+session URL, length, and hash in the same invocation).
+The session read the Round 1 adjudication and the ledger
+closure, verified the deposited v6, and replied in full:
+
+"I'll verify the deposited v6 file, read all ten pages
+afresh, and check any potential findings against the
+pinned ledger. The Round 1 citation repair and cutoff
+decision remain closed. … After a full review of
+deposited v6, I have no new suggestions."
+
+(Verbatim capture: `resp-eteocypriot-r2.txt` in the same
+hidden_files directory.)
+
+A complete round has returned no new suggestions, so the
+loop's exit condition under the owner's 2026-11-29 order
+is met and the loop for this paper is closed. No ledger
+row arises from Round 2 (the Round F precedent), no paper
+text changed in Round 2, and nothing further was
+published; the one-hour publication gate recorded in §5
+is moot. Final state of the paper: preprint v6, Zenodo
+record 24649862, DOI 10.5281/zenodo.24649862, Academia
+work 181628208 serving the v6 file; the four verdicts
+stand exactly as registered.
