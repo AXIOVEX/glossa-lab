@@ -159,3 +159,48 @@ per constitution sec. VI. It compiles dispositions of
 record; it adjudicates nothing beyond the round it
 documents and changes no standing, class, verdict, or
 tally.
+
+## 5. Deposit addendum (2026-11-29)
+
+**Correction to §4.** The byte count in §4 (197,767) is
+the size of the first, defective build, whose text-escape
+fault §4 records. The final v6 build is 198,078 bytes.
+Its SHA-256, as printed in §4, is unchanged and correct:
+`d0cde2963a500e2a34a5412c78de31838a0665a5c065149f9f036098c7503f3e`.
+The extracted-text diff confinement recorded in §4 was
+re-verified on the final build.
+
+**Repo landing.** Ledger rows L-E-1/L-E-2 and this record
+landed as PR #851 (CI 10/10, all jobs pass on their own
+runs, no reruns), merged at `f8835dce`; branch deleted on
+merge; read-back of the ledger rows on main passed.
+
+**Zenodo (first, per the venue order).** New version of
+record 24590530 created through the deposit API:
+record 24649862, DOI 10.5281/zenodo.24649862 (concept DOI
+10.5281/zenodo.24449059 unchanged), version "v6",
+published 2026-11-29T11:06:37Z. The draft's carried-over
+v5 file was deleted and `eteocypriot-alignment-v6.pdf`
+uploaded in its place. The served file was downloaded
+back and verified byte-identical: 198,078 bytes, SHA-256
+`d0cde2963a500e2a34a5412c78de31838a0665a5c065149f9f036098c7503f3e`.
+No ResearchGate edit was made.
+
+**Academia.** Work 181628208 updated in the
+tower-compute automation Brave: the v6 file
+(`eteocypriot_alignment_v6_final.pdf`, staged bytes
+hash-verified to the same digest before upload) was
+uploaded, the v5 attachment removed, and the edit saved;
+a fresh load of the edit form lists the v6 attachment
+with no pending changes, confirming the save persisted.
+Verification boundary: Academia's signed download URL is
+session-bound and refused both direct and in-page
+retrieval from this route, so the served-file hash was
+not independently re-read; byte identity rests on the
+hash-verified upload and the persisted attachment record.
+
+**Loop timing.** This round's publication timestamp is
+2026-11-29T11:06:37Z. Under the loop rule, the next
+publication for this paper waits at least one hour after
+it (not before 2026-11-29T12:06:37Z); briefing for the
+next round may proceed.
