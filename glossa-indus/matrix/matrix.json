@@ -3,8 +3,8 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "6cba356484754340545ef829819a6ea969be480d2a752c698059ca417446454b",
-  "ledger_lines": 1187,
+  "ledger_sha256": "21a44e0f5da7272360a93ac48692a70a3a240443fde80ae84cf03903da57dd98",
+  "ledger_lines": 1197,
   "ledger_date": "2026-11-28",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
@@ -6828,6 +6828,66 @@
   },
   {
    "id": "114-meroitic-joint-structure-induction/C114-1",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "115-universals-and-hypothesis-space/C115-3",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "115-universals-and-hypothesis-space/C115-5",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "115-universals-and-hypothesis-space/C115-2",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "115-universals-and-hypothesis-space/C115-4",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "115-universals-and-hypothesis-space/C115-9",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "115-universals-and-hypothesis-space/C115-7",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "115-universals-and-hypothesis-space/C115-1",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "115-universals-and-hypothesis-space/C115-10",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "115-universals-and-hypothesis-space/C115-8",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "115-universals-and-hypothesis-space/C115-6",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
@@ -27528,6 +27588,116 @@
    ]
   },
   {
+   "row": "115-universals-and-hypothesis-space/C115-1",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-1",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "115-universals-and-hypothesis-space/C115-10",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-10",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "115-universals-and-hypothesis-space/C115-2",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-2",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "115-universals-and-hypothesis-space/C115-3",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-3",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "115-universals-and-hypothesis-space/C115-4",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-4",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "115-universals-and-hypothesis-space/C115-5",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-5",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "115-universals-and-hypothesis-space/C115-6",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-6",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "115-universals-and-hypothesis-space/C115-7",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-7",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "115-universals-and-hypothesis-space/C115-8",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-8",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "115-universals-and-hypothesis-space/C115-9",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "115-universals-and-hypothesis-space/C115-9",
+    "spec.md"
+   ]
+  },
+  {
    "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "column": "055",
    "column_class": "studies",
@@ -27695,8 +27865,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1137,
-  "rows_with_cells": 1123,
+  "rows_total": 1147,
+  "rows_with_cells": 1133,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -28054,30 +28224,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1660,
+  "cells_total": 1670,
   "cells_by_relation": {
-   "supports": 1653,
+   "supports": 1663,
    "opposes": 7,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1653,
+   "documents": 1663,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1128,
-   "total": 1137,
+   "covered": 1138,
+   "total": 1147,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1114,
-     "total": 1114
+     "covered": 1124,
+     "total": 1124
     }
    }
   },
