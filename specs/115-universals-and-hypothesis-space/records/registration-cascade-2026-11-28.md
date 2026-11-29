@@ -177,3 +177,146 @@ completion commit, following the Spec 112/113 form.
 
 *This record was executed by an AI agent (Muse, via Muse) at the
 direction of Tristen Pierson, per constitution sec. VI.*
+
+## Serialization postscript — second execution over the merged build (2026-11-28)
+
+Before PR #839 merged, main advanced: PR #840 landed Spec 114
+(`specs/114-meroitic-joint-structure-induction/`), whose own cascade
+appended 7 claims and took pin `re_derivations[39]`. The merge of
+this branch therefore conflicted on the shared cascade surfaces, and
+the cascade above was re-executed over the merged build, disclosed
+here — the program's known serialization pattern (the Spec 113
+cascade re-executed over advancing main; the E6 cascade ran four
+times). The first execution's figures above stand as filed and
+describe the first execution only; every figure below was measured
+in the worktree at re-execution time.
+
+### Baseline and merge
+
+- Baseline (origin/main at `5c87d52a`): ledger 1,187 lines,
+  canonical SHA-256
+  `6cba356484754340545ef829819a6ea969be480d2a752c698059ca417446454b`;
+  settling generation of record `settling-20261129T030405Z-c2b54f`
+  (incumbent), `settling-20261129T030405Z-7da10c` (full-register),
+  `settling-20261129T030434Z-a9a17c` (materialization); pin
+  `re_derivations[39]` taken by Spec 114; 40 re-derivations entries.
+- Merge commit `9439511a9737e6cd1633dac4be1aa7e1aa83c6dd`.
+  Resolution by surface class: (a) the Spec 115 package and records
+  (`specs/115-universals-and-hypothesis-space/**`) kept from the
+  branch — Spec 114 did not touch that tree (verified: the diff of
+  main against the merge base over that path is empty); (b) every
+  generated/cascade surface (the claims ledger,
+  `settling-canonical.json`, `runs/**`, `matrix/**`, `map/**`,
+  `assignment-sets.json`, the census-pin files in `backend/tests`
+  and `frontend/e2e`, `program-map-taxonomy.json`, and the Stage 4
+  comparison) took main's version as the base for re-execution,
+  including removal of the first execution's run records
+  (`eecfb5`, `8cbeb8`, `b2fab5`), which the re-execution
+  regenerates; (c) the AEE epistemic ledger, append-only: main's
+  16 lines plus the branch's Spec 115 assessment line appended —
+  17 lines, no line lost or duplicated, tip hash
+  `e71dbe856cc63361b871195668acecc040a9cb345e221718081bcd9b0be33179`,
+  the appended line's assessment SHA-256
+  `731b1aa306796662593bf7deef9ae75c7e215b6e899b6129b019a987167f7f46`
+  (Spec 114's line stands at sequence 16, tip
+  `2b221a796e8330361bf3d7efa472627a12b5e0440afc7b49084b1b2c1880ec22`),
+  and the anchor moved to entry_count 17 with that tip; (d) the
+  taxonomy: Spec 115 placed immediately after Spec 114 — 116 study
+  entries after re-execution.
+- Two execution incidents are disclosed on their face: (1) the
+  rename/rename resolution of the three run records of record first
+  carried conflict markers into the staged merge; the markers were
+  caught on a tree-wide scan before the cascade ran, the three
+  files were restored byte-for-byte from main (SHA-256 verified
+  against main's copies), and the merge commit was amended in
+  place — no other file carried markers. (2) The first T405-pair
+  attempt of the re-execution ran with an empty scope (the driver
+  read the canonical command at the wrong nesting of the stored
+  record) and wrote two run records
+  (`settling-20261129T035827Z-e1ae73`,
+  `settling-20261129T035827Z-5b7237`) and their index acts,
+  uncommitted; the run store was restored from the merge commit
+  and the pair re-executed with the canonical invocations (286
+  Mahadevan signs each) — no commit ever carried the empty-scope
+  records.
+
+### The re-execution
+
+- Intake: 10 appended, 0 already canonical, 10 propositions.
+  Ledger 1,187 → 1,197 lines. `validate_ledger` PASS, errors
+  none: 1,147 claims (bundle 1,124, extracted 23); falsifier
+  coverage 1,138 of 1,147.
+- Canonical verification before the pin moved: `verify-canonicals`
+  6/6 PASS over the grown build.
+- The T405 pair, re-executed with the canonical invocations:
+  incumbent run `settling-20261129T035922Z-0864c0`, full-register
+  run `settling-20261129T035923Z-189fb9`. Both result blocks are
+  byte-equal to the superseded generation's, and the records are
+  equal in every block except `run` and `pins` — the pins differ
+  only in the ledger pin. The Stage 4 dual-run comparison was
+  re-filed; its diff against the previous filing is exactly the
+  ledger pin (sha256 + lines).
+- Materialization re-run: `settling-20261129T035951Z-384ad6`; the
+  assignment sets are unchanged (incumbent 94 assignments,
+  full-register 286, H003 out of frame).
+- Canonical hash of the grown ledger:
+  `21a44e0f5da7272360a93ac48692a70a3a240443fde80ae84cf03903da57dd98`
+  (1,197 lines).
+- Pin refresh: re_derivations entry [40] appended to
+  `glossa-indus/ledger/settling-canonical.json` (prior pin
+  6cba3564…/1,187 → new pin 21a44e0f…/1,197, expectations_changed
+  false), and `provenance.ledger` moved in the same motion; the
+  file now carries 41 re_derivations entries.
+- Matrix: 1,670 cells (supports 1,663, opposes 7, constrains 0);
+  matrix.json SHA-256 `a925255e…`.
+- Evidence map: 1,796 elements (1,147 claims); edges 1,670;
+  falsifier census 1,138 of 1,147 claims carry a falsifier, the
+  same 9 pre-existing gaps; settling runs carried: 2 (the new
+  pair). Map generation first refused while the superseded
+  generation stood in the store pinned to the old ledger — the
+  departure-before-generation order its refusal states was
+  followed.
+- Program map: 1,147 claims · 116 studies · 28 unjudged studies ·
+  0 judgment calls; claims by governing class: positive 10,
+  negative 7, open 1,128, closed_other 2.
+- Registration commit (re-execution):
+  `de38938326a1c8ab6f9708a909d64f55bee0190e`.
+- Departures (this completion commit): the superseded generation's
+  three run records — the generation Spec 114's landing left
+  current, not the first execution's already-departed generation —
+  depart the store under run-defs v3 §7.1:
+  `settling-20261129T030405Z-c2b54f.json` (blob SHA-256
+  `5ed9e249c5549aff9af3ff72ab79f03ede6d9329fe98f1f6bc63b9ee45bd3943`,
+  git blob `b3a2c5264ee8e1c0341d12f7056e6900100eb884`),
+  `settling-20261129T030405Z-7da10c.json` (blob SHA-256
+  `8f452bd5b1f6becbaa44443300bc0951ac6df91bd8e52b83a684dd39402d67ad`,
+  git blob `6130a32c1e9f2b24e4a6a60f99bb2e80c72b5d00`),
+  `settling-20261129T030434Z-a9a17c.json` (blob SHA-256
+  `0f5696e1bc6ba858635a4bc98762b43d2f25ff5ce0146dc4d48e6898a6da7f4b`,
+  git blob `e5280955ffcb9c514a56f33dd8329939bcaa6496`); their
+  departure acts in `run-index.jsonl` name the records, their blob
+  hashes, and the re-execution registration commit as
+  `superseded_by_commit`. The legacy-index completion pass appended
+  the legacy entry act for re-derivation [40] (folded census 168
+  entries). Both gated publications were re-run over the final
+  tree and passed the full gate, so the published bytes are the
+  gated bytes.
+- Census pins updated from the regenerated actuals across the five
+  backend census files and the two frontend e2e census texts
+  (1,147). Census rounds, each a single detached instance: round 1
+  19 failed / 95 passed; round 2 114 passed — every failure a
+  census pin read from the regenerated actuals.
+- Ledger gate over the final tree: 32 PASS / 0 FAIL / 1 NOT-RUN —
+  RESULT: PASS.
+- CI history of PR #839 (first execution): CI reached 10/10
+  genuine; Backend attempts 1–2 failed on exactly the known
+  Spec 095 T404 flake pair, attempt 2 also carrying a teardown
+  ERROR in test_workspace_scope_check; attempt 3 was green. The
+  disclosure stands on the PR as a comment.
+- No standing, verdict or tally moved anywhere in the program: the
+  ten claims entered at stage created, status draft, and the
+  re-execution's only ledger effect is their intake over the
+  merged build.
+
+*This postscript was executed by an AI agent (Muse, via Muse) at
+the direction of Tristen Pierson, per constitution sec. VI.*

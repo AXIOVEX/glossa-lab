@@ -111,3 +111,16 @@ moved.
 
 **AI disclosure:** executed by an AI agent (Muse,
 via Muse) under the owner's 2026-11-28 direction.
+
+## Postscript — serialization re-execution (2026-11-28)
+
+Main advanced before this registration merged (Spec 114 landed and
+took pin `re_derivations[39]`), so the intake cascade re-executed
+over the merged build and this registration's pin is
+`re_derivations[40]`: ledger 1,187 → 1,197 lines, canonical SHA-256
+`21a44e0f5da7272360a93ac48692a70a3a240443fde80ae84cf03903da57dd98`,
+T405 pair `settling-20261129T035922Z-0864c0` /
+`settling-20261129T035923Z-189fb9`, census 114 passed, ledger gate
+32 PASS / 0 FAIL / 1 NOT-RUN. The full second-execution record is
+the serialization postscript to
+records/registration-cascade-2026-11-28.md.
