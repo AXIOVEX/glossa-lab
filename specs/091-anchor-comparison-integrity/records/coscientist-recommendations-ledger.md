@@ -1422,6 +1422,27 @@ Adjudication:
 Totals after Loop Round 7 (Indus), recounted from the data
 rows: 249 rows — 186 done, 41 accepted, 0 open, 22 rejected.
 
+### Loop Round 8 — Indus paper (2026-11-29) — loop closed
+
+Run under the owner's order of 2026-11-29, Indus session
+only. Brief and verbatim response at the goal's
+`hidden_files/coscientist-loop-2026-11-29/` (`brief-indus-r8.txt`,
+4,207 chars, FNV-1a `08b13dcc`; `resp-indus-r8.txt`). The
+session re-read all 50 pages of the deposited v13 against
+the ledger at head `94af3e3b`, screened all 249 rows and
+all seven prior Indus loop adjudications, and returned **no
+new suggestions** (0 exposition-only, 0 owner-held, 0
+release-record, 0 new studies). Under the loop's stopping
+rule this complete null round closes the Indus paper loop.
+No new rows arise; the ten held items (L-I-1, L-I-2, L-I-4
+to L-I-11) remain accepted, unimplemented, and held for the
+owner, and L-I-3 remains implemented in v13. Closure record:
+`records/coscientist-loop-adjudication-2026-11-29-round-8-indus.md`.
+
+Totals after Loop Round 8 (Indus), recounted from the data
+rows: 249 rows — 186 done, 41 accepted, 0 open, 22 rejected
+(unchanged from Round 7; the round added no rows).
+
 ## Briefing rule (closing note)
 
 Every future Co-scientist brief for any of the three
