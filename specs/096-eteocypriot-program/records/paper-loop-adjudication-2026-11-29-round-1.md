@@ -233,3 +233,57 @@ is moot. Final state of the paper: preprint v6, Zenodo
 record 24649862, DOI 10.5281/zenodo.24649862, Academia
 work 181628208 serving the v6 file; the four verdicts
 stand exactly as registered.
+
+## 7. Academia verification closure (2026-11-29)
+
+Section 5 left two verification gaps open: the served
+file's hash had not been independently re-read, and the
+listing's DOI field and description state were not on
+record. Both were closed on 2026-11-29 through the
+tower-compute automation Brave (the standing Academia
+route), with the following outcomes.
+
+**Served file (gap closed; byte identity does not hold
+through Academia's serving path).** The served file was
+downloaded through the profile session by a CDP-directed
+browser download from Academia's own CDN (attachment
+136002495, `eteocypriot_alignment_v6_final.pdf`):
+131,444 bytes, SHA-256
+`e87d5ba01b8dfe0b7ba24325c4df79fe2e009f0e7596d48a3cea48b2b8f7b7e6`.
+That is NOT byte-identical to the deposited v6
+(198,078 bytes, SHA-256 `d0cde296...` in full in §5).
+The served bytes are Academia's re-rendered rendition:
+the CDN serves the file under a "-libre" name and the
+served PDF's producer stamp reads GPL Ghostscript
+10.02.1, rendered 2026-11-29 06:22 EST, shortly after
+the §5 update. Content fidelity was verified against
+the deposited v6: 10 pages in both, 5,354 words in
+both, and a full extracted-text diff with exactly one
+difference, a glyph-codepoint variant (φ/ϕ) introduced
+by the re-render. The attachment of record remains the
+hash-verified v6 file (§5); the difference is the
+platform's serving transformation, not a wrong file,
+and no re-upload was made, because a re-upload cannot
+change the serving transformation.
+
+**Listing fields (one defect found and repaired).**
+Read from the work's public page before any repair:
+the description stands as the deposited v6's abstract
+verbatim (the abstract is unchanged between v5 and
+v6), which needed no repair; but the DOI field read
+10.5281/zenodo.24590530, the v5 DOI, carried over
+stale through the §5 update. The DOI field was set to
+10.5281/zenodo.24649862 in the edit form and saved.
+Verified from the public page after the save: Paper
+details now read "DOI: 10.5281/ZENODO.24649862"
+(Academia's uppercase rendering, as with the Meroitic
+listing), the v5 DOI no longer appears anywhere on the
+page, and the attachment and abstract are unchanged.
+
+No deposit was made and no other listing was touched.
+
+**AI disclosure:** this section was compiled by an AI
+agent (Muse, via Muse) at the direction of Tristen
+Pierson, per constitution sec. VI. It records a
+verification and a listing-field repair; it changes no
+standing, class, verdict, or tally.
