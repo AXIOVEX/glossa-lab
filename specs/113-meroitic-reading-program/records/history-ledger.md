@@ -205,3 +205,42 @@
   development/reuse check. No historical outcome
   is voided; no reading has yet been generated or
   scored; no gate, floor, or standing moved.
+- **2026-11-29 — I-4 integration rule filed (W3
+  design §10).** Round S (finding S-RT-M18) had
+  recorded that §6 admitted Channel 2's context
+  terms as additive evidence with no registered
+  rule connecting them to the design's decision
+  machinery, and that W3 was not ready to fire
+  with I-4 integrated until such a rule was
+  filed. Section 10 of the W3 design record now
+  files it. Every scored candidate carries two
+  margins: M, the frozen decide() margin of
+  §2.3, to which the I-4 terms contribute
+  nothing and on which standing alone moves;
+  and A, a bounded context adjunct — a pinned
+  predictive log-likelihood ratio for the
+  context channel (per-form context profiles
+  estimated on the development partition only,
+  against the corpus-marginal rival), gated by
+  Channel 2's registered scoring floor, capped
+  per family at the family's null 99th
+  percentile, and charged one free choice per
+  contributing form. The adjunct is
+  gloss-independent by construction, is reported
+  for every candidate as the triple (M, A,
+  M + A), and can neither create nor destroy a
+  pass: a candidate passing only on M + A is
+  filed as context-dependent and does not
+  advance. Its only other use is ordering
+  candidates for presentation and follow-up. A
+  firing-time integration exercise on the
+  null/control path, with a pinned calibration
+  closure, is registered. The R-M-13 boundary
+  is carried in full: estimation and scoring
+  touch development material and the 33-text
+  development/reuse batch only, and the sealed
+  validation reserve is used for nothing under
+  the rule. W3 is now ready to fire with I-4
+  integrated when I-1 lands; it does not
+  execute, no candidate was generated or
+  scored, and no standing moved.
