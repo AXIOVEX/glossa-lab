@@ -57,3 +57,20 @@
   in either direction and moves no standing by
   itself. Execution record:
   records/indus-structure-adjudication-execution-2026-11-29.md.
+- **2026-11-29 — Part 1 identity-candidate
+  computation (Round S item U6).** The identity
+  reading of the Indus corpus (signs at face value,
+  derivation build of record, 1,336 sequences /
+  5,611 tokens) scored under the layer as a
+  candidate object, on the owner's commission:
+  11 of the 12 statistics inside their filed
+  bounds; T11 pos_confined_share outside (0.8986
+  against [0.0, 0.5441]; 195 of 217 eligible types
+  confined to a single position class). Filed
+  under the owner's 2026-11-29 ruling that the
+  layer is a panel-derived filter, not a
+  falsifier: outside the filter on T11,
+  non-exclusion on the other eleven; no
+  falsification recorded, no standing moved.
+  Record:
+  records/universals-identity-candidate-2026-11-29.md.

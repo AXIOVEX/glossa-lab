@@ -1,0 +1,212 @@
+{
+ "act": "Spec 115 Part 1, Round S item U6: identity-candidate computation",
+ "date": "2026-11-29",
+ "candidate": {
+  "identity": "identity reading of the Indus corpus (signs at face value, corpus as segmented in the derivation build)",
+  "kind": "candidate object under the layer record, section 2 (a candidate reading scored on the statistics of the corpus as read under that candidate)",
+  "stratum": "sign",
+  "topk": 50
+ },
+ "inputs": {
+  "corpus": "glossa-custody/spec105/indus-derivation.json",
+  "corpus_sha256": "84476daa3a1d9ded33ee7c3eeaffb29fac0290ecf3507873206d4d60ac8b948b",
+  "harness": "universals-harness.py (imported unmodified)",
+  "harness_sha256": "07e903382a628ab94e95a5442b8dc22ffa6b7c57f7df72b622fcc5c5706a3adb",
+  "bounds_source": "universals-validation-output.json bounds.sign (filed 2026-11-28; read, not re-derived)",
+  "bounds_source_sha256": "976a34c9ef22d3c012261a4194e68410842fa56d263e2c5947338f2aa6220e50",
+  "panel_seed": 115001
+ },
+ "extraction": {
+  "n_sequences": 1336,
+  "n_tokens": 5611
+ },
+ "floors": {
+  "tokens_min": 1000,
+  "sequences_min": 50
+ },
+ "scoreable": true,
+ "statistics": {
+  "n_seq": 1336,
+  "N": 5611,
+  "V": 372,
+  "mean_len": 4.2,
+  "top1_share": 0.0841,
+  "tail50_mass": 0.2197,
+  "hapax_share": 0.2231,
+  "ttr": 0.0663,
+  "zipf_alpha": 1.1232,
+  "H1_bits": 6.2651,
+  "cond_ratio": 0.8711,
+  "MI_bits": 0.2983,
+  "heaps_beta": 0.4684,
+  "pos_confined_share": 0.8986,
+  "dup_rate": 0.009,
+  "H1_reduced_bits": 4.5431,
+  "Hcond_bits": 3.9575
+ },
+ "bounds": {
+  "V": [
+   14,
+   2012
+  ],
+  "top1_share": [
+   0.011,
+   0.2083
+  ],
+  "tail50_mass": [
+   0.0,
+   0.4999
+  ],
+  "hapax_share": [
+   0.0,
+   0.4527
+  ],
+  "ttr": [
+   0.0,
+   0.1937
+  ],
+  "zipf_alpha": [
+   0.6809,
+   2.3071
+  ],
+  "H1_bits": [
+   3.2341,
+   8.7437
+  ],
+  "cond_ratio": [
+   0.6281,
+   0.9433
+  ],
+  "MI_bits": [
+   0.2207,
+   1.8563
+  ],
+  "heaps_beta": [
+   -0.2,
+   0.812
+  ],
+  "pos_confined_share": [
+   0.0,
+   0.5441
+  ],
+  "dup_rate": [
+   0.0,
+   0.7459
+  ]
+ },
+ "check": {
+  "V": true,
+  "top1_share": true,
+  "tail50_mass": true,
+  "hapax_share": true,
+  "ttr": true,
+  "zipf_alpha": true,
+  "H1_bits": true,
+  "cond_ratio": true,
+  "MI_bits": true,
+  "heaps_beta": true,
+  "pos_confined_share": false,
+  "dup_rate": true
+ },
+ "detail": {
+  "V": {
+   "value": 372,
+   "bound": [
+    14,
+    2012
+   ],
+   "inside": true
+  },
+  "top1_share": {
+   "value": 0.0841,
+   "bound": [
+    0.011,
+    0.2083
+   ],
+   "inside": true
+  },
+  "tail50_mass": {
+   "value": 0.2197,
+   "bound": [
+    0.0,
+    0.4999
+   ],
+   "inside": true
+  },
+  "hapax_share": {
+   "value": 0.2231,
+   "bound": [
+    0.0,
+    0.4527
+   ],
+   "inside": true
+  },
+  "ttr": {
+   "value": 0.0663,
+   "bound": [
+    0.0,
+    0.1937
+   ],
+   "inside": true
+  },
+  "zipf_alpha": {
+   "value": 1.1232,
+   "bound": [
+    0.6809,
+    2.3071
+   ],
+   "inside": true
+  },
+  "H1_bits": {
+   "value": 6.2651,
+   "bound": [
+    3.2341,
+    8.7437
+   ],
+   "inside": true
+  },
+  "cond_ratio": {
+   "value": 0.8711,
+   "bound": [
+    0.6281,
+    0.9433
+   ],
+   "inside": true
+  },
+  "MI_bits": {
+   "value": 0.2983,
+   "bound": [
+    0.2207,
+    1.8563
+   ],
+   "inside": true
+  },
+  "heaps_beta": {
+   "value": 0.4684,
+   "bound": [
+    -0.2,
+    0.812
+   ],
+   "inside": true
+  },
+  "pos_confined_share": {
+   "value": 0.8986,
+   "bound": [
+    0.0,
+    0.5441
+   ],
+   "inside": false
+  },
+  "dup_rate": {
+   "value": 0.009,
+   "bound": [
+    0.0,
+    0.7459
+   ],
+   "inside": true
+  }
+ },
+ "n_inside": 11,
+ "n_statistics": 12,
+ "meaning": "Inside the envelope is non-exclusion on cognitive grounds only (a panel-derived filter, per the owner's ruling of 2026-11-29); it is not evidence that the corpus is writing or language, not a decipherment result, and not corroboration of any other instrument (the layer's sequential statistics and Spec 110/115 Part 3's A3 are a single evidence family)."
+}
