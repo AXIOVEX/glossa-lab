@@ -777,3 +777,28 @@ via Muse) at the direction of Tristen Pierson,
 2026-11-29. The rulings in §13.4 are the owner's,
 recorded as given; every other figure is read first-hand
 in the records named.
+
+## 14. Postscript (appended 2026-11-29): §13.4 item 9 superseded — U6 executed on the owner's order
+
+§13.4 item 9 above states of the identity-candidate
+computation (finding U6; §12 item 9) that "no ruling
+sought or given" and that the act "stays queued in the
+forward plan as a named act, unexecuted." That statement
+was written before the owner's ruling and is superseded
+by this postscript; the §13.4 bytes stand unedited, as
+filed.
+
+Later on 2026-11-29 the owner ordered the computation
+executed, and it was executed and landed the same day:
+PR #848 (merge `cd42a97d`), record
+`specs/115-universals-and-hypothesis-space/records/universals-identity-candidate-2026-11-29.md`.
+Result, in one line: the identity candidate is outside
+the panel-derived filter on statistic T11
+(pos_confined_share 0.8986 against the bound
+[0.0, 0.5441]) and non-excluded on the other eleven
+statistics; no falsification is recorded, per the
+owner's filter-not-falsifier ruling at §13.4 item 4.
+
+**AI disclosure:** §14 appended by an AI agent (Muse,
+via Muse) at the direction of Tristen Pierson,
+2026-11-29.
