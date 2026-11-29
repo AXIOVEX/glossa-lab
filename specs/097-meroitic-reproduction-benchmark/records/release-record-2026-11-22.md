@@ -458,3 +458,61 @@ approved build.
   satisfied before this deposit; a fresh 1 hour wait
   runs from this publication, 2026-11-29T10:37:37Z,
   for any later publication in the loop.
+
+## Addendum 2026-11-29 (v7 deposit)
+
+The Meroitic paper's Co-scientist loop round 1
+(2026-11-29) reviewed deposited v6 and returned three
+suggestions; adjudication at
+`specs/091-anchor-comparison-integrity/records/meroitic-paper-loop-adjudication-2026-11-29-round-1.md`,
+ledger rows L-M-3 to L-M-5. One item (L-M-3, the
+successor order-interpretation correction) is
+claim-changing at the prose-interpretation level and
+is HELD FOR OWNER, unimplemented. One implemented
+item (L-M-4) changes paper text: reference [13]'s
+structure-induction clause now also names the joint
+successor design's registration, preflight, closure,
+and correction and qualification of 29 November 2026.
+
+- **V7 built and verified:** from the v6 TeX; the
+  text diff against v6 is confined to the [13]
+  clause, the DOI line, the version line, the
+  previous-version pointer and the end line; 17
+  pages, zero undefined references, banned-pattern
+  sweep clean, the p. 12 adopted canonical wording
+  untouched.
+- **Zenodo (first venue):** new version on the
+  record; draft 24650231 assigned DOI
+  10.5281/zenodo.24650231; the paper's DOI line was
+  set to it and the deposited bytes are that rebuild:
+  record 24650231, DOI 10.5281/zenodo.24650231
+  (concept DOI 10.5281/zenodo.24449061), published
+  2026-11-29T11:20:11Z, file
+  `meroitic-reproduction-benchmark-v7.pdf`, PDF
+  SHA-256
+  `98221fe3447b65de0988fe705f3fbb41c99f8a0d952a05cf9a5a3384ab952371`;
+  the record's served-file MD5
+  (019bfeca6dc6947308599c9e59f7083f) matches the
+  deposited bytes. Timing note: this publication
+  landed 17 minutes before the 1-hour loop wait from
+  the v6 publication (2026-11-29T10:37:37Z) elapsed;
+  the fact is recorded here as it stands.
+- **Academia:** work 181628423 updated through the
+  tower-compute automation profile after the wait
+  elapsed: the v6 attachment was removed and the v7
+  file uploaded (served as
+  `meroitic_reproduction_benchmark_v7.pdf`,
+  attachment 136002894); the listing's DOI field was
+  set to 10.5281/zenodo.24650231 (public page renders
+  10.5281/ZENODO.24650231). The served file,
+  downloaded through the profile, is byte-identical
+  to the deposit (SHA-256 as above). The abstract is
+  unchanged from v6, so the listing text stands.
+- **ResearchGate:** no edit made and no budget
+  spent. Publication 418214318 still carries v3; the
+  owed update is now v3 to v7 directly, sourced from
+  Zenodo record 24650231, in the standing queue
+  order.
+- **Loop wait:** a fresh 1 hour wait runs from this
+  publication (2026-11-29T11:20:11Z) for the next
+  round's publication of this paper.
