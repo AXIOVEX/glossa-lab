@@ -159,3 +159,77 @@ per constitution sec. VI. It compiles dispositions of
 record; it adjudicates nothing beyond the round it
 documents and changes no standing, class, verdict, or
 tally.
+
+## 5. Deposit addendum (2026-11-29)
+
+**Correction to §4.** The byte count in §4 (197,767) is
+the size of the first, defective build, whose text-escape
+fault §4 records. The final v6 build is 198,078 bytes.
+Its SHA-256, as printed in §4, is unchanged and correct:
+`d0cde2963a500e2a34a5412c78de31838a0665a5c065149f9f036098c7503f3e`.
+The extracted-text diff confinement recorded in §4 was
+re-verified on the final build.
+
+**Repo landing.** Ledger rows L-E-1/L-E-2 and this record
+landed as PR #851 (CI 10/10, all jobs pass on their own
+runs, no reruns), merged at `f8835dce`; branch deleted on
+merge; read-back of the ledger rows on main passed.
+
+**Zenodo (first, per the venue order).** New version of
+record 24590530 created through the deposit API:
+record 24649862, DOI 10.5281/zenodo.24649862 (concept DOI
+10.5281/zenodo.24449059 unchanged), version "v6",
+published 2026-11-29T11:06:37Z. The draft's carried-over
+v5 file was deleted and `eteocypriot-alignment-v6.pdf`
+uploaded in its place. The served file was downloaded
+back and verified byte-identical: 198,078 bytes, SHA-256
+`d0cde2963a500e2a34a5412c78de31838a0665a5c065149f9f036098c7503f3e`.
+No ResearchGate edit was made.
+
+**Academia.** Work 181628208 updated in the
+tower-compute automation Brave: the v6 file
+(`eteocypriot_alignment_v6_final.pdf`, staged bytes
+hash-verified to the same digest before upload) was
+uploaded, the v5 attachment removed, and the edit saved;
+a fresh load of the edit form lists the v6 attachment
+with no pending changes, confirming the save persisted.
+Verification boundary: Academia's signed download URL is
+session-bound and refused both direct and in-page
+retrieval from this route, so the served-file hash was
+not independently re-read; byte identity rests on the
+hash-verified upload and the persisted attachment record.
+
+**Loop timing.** This round's publication timestamp is
+2026-11-29T11:06:37Z. Under the loop rule, the next
+publication for this paper waits at least one hour after
+it (not before 2026-11-29T12:06:37Z); briefing for the
+next round may proceed.
+
+## 6. Loop Round 2 and loop closure (2026-11-29)
+
+Round 2 was briefed against v6 as deposited (brief
+`brief-eteocypriot-r2.txt`, 2,751 chars / 2,765 UTF-8
+bytes, FNV-1a `4321d56b`; guarded send re-checked the
+session URL, length, and hash in the same invocation).
+The session read the Round 1 adjudication and the ledger
+closure, verified the deposited v6, and replied in full:
+
+"I'll verify the deposited v6 file, read all ten pages
+afresh, and check any potential findings against the
+pinned ledger. The Round 1 citation repair and cutoff
+decision remain closed. … After a full review of
+deposited v6, I have no new suggestions."
+
+(Verbatim capture: `resp-eteocypriot-r2.txt` in the same
+hidden_files directory.)
+
+A complete round has returned no new suggestions, so the
+loop's exit condition under the owner's 2026-11-29 order
+is met and the loop for this paper is closed. No ledger
+row arises from Round 2 (the Round F precedent), no paper
+text changed in Round 2, and nothing further was
+published; the one-hour publication gate recorded in §5
+is moot. Final state of the paper: preprint v6, Zenodo
+record 24649862, DOI 10.5281/zenodo.24649862, Academia
+work 181628208 serving the v6 file; the four verdicts
+stand exactly as registered.
