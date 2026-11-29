@@ -36,7 +36,7 @@ the deposited build (method: `pdftotext | wc -w`, rebuilt to the
 fixed point). Toolchain note: this environment's pdftotext
 tokenizes differently from the VM toolchain used for v12; the
 unedited v12 source measures 29,089 in this environment against
-v12's printed 28,763, a +324 tokenization delta that is
+v12's printed 28,763, a +326 tokenization delta that is
 environmental, not textual. The v13 figure is the honest
 measurement of the v13 build in the environment that built it.
 

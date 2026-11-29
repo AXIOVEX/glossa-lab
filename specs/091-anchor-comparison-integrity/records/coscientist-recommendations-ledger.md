@@ -1216,8 +1216,8 @@ standing, bar, floor, or gate. Adjudication:
 
 | ID | Recommendation (one line) | Status | Evidence / reason |
 |---|---|---|---|
-| L-I-1 | Bound the paper's reproducibility statements: the blanket "counts cannot be re-run until the Holdat corpus is released" (abstract, §5) overstates §6's bounded form, because the public derived sequence file reproduces the listed counts | accepted | SUSTAINED at adjudication (every count in the session's table reproduced first-hand from `outputs/phase100_full_corpus.json`, SHA-256 `c2b14e94971f438cfd25f24123db975de6c02980e0e425cffb91fbc4de4d578c`: 1,670 records, 7,002 tokens, 390 types, 5,332 bigram tokens, 2,647 distinct bigrams, M342 584/70, M176 356/68, pair 122); session-flagged OWNER-HELD (reproducibility/availability claim text, suggested wording for owner approval); NOT implemented; adjudication §1 |
-| L-I-2 | Remove the impossible threshold-overlap caveat in §3.31: with cut-offs 0.60/0.50/0.65 and positional fractions summing to 1, no sign can satisfy two thresholds (smallest pair sum 1.10) | accepted | SUSTAINED at adjudication (arithmetic verified from the printed thresholds); no number, classification, or result changes; session-flagged OWNER-HELD (methods-description assertion; proposed replacement not implemented); adjudication §2 |
+| L-I-1 | Bound the paper's reproducibility statements: the blanket "counts cannot be re-run until the Holdat corpus is released" (abstract, §5) overstates §6's bounded form, because the public derived sequence file reproduces the listed counts | done | SUSTAINED at adjudication (every count in the session's table reproduced first-hand from `outputs/phase100_full_corpus.json`, SHA-256 `c2b14e94971f438cfd25f24123db975de6c02980e0e425cffb91fbc4de4d578c`: 1,670 records, 7,002 tokens, 390 types, 5,332 bigram tokens, 2,647 distinct bigrams, M342 584/70, M176 356/68, pair 122); session-flagged OWNER-HELD (reproducibility/availability claim text, suggested wording for owner approval); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the bounded wording") and APPLIED 2026-11-29 to the paper source (`glossa-corpus/indus/pierson_2026_indus_decipherment_v13_deposit.tex`: abstract, §5 conclusion opening, §6 data availability) in the session's suggested wording verbatim; source-only application, no new version deposited (the approved wording ships in the batched deposit of the held Indus items once the set is decided); adjudication §1 |
+| L-I-2 | Remove the impossible threshold-overlap caveat in §3.31: with cut-offs 0.60/0.50/0.65 and positional fractions summing to 1, no sign can satisfy two thresholds (smallest pair sum 1.10) | done | SUSTAINED at adjudication (arithmetic verified from the printed thresholds); no number, classification, or result changes; session-flagged OWNER-HELD (methods-description assertion); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the replacement sentence") and APPLIED 2026-11-29 to the paper source (`glossa-corpus/indus/pierson_2026_indus_decipherment_v13_deposit.tex`, §3.31) in the session's proposed replacement verbatim; source-only application, no new version deposited (ships in the batched deposit of the held Indus items once the set is decided); adjudication §2 |
 | L-I-3 | Remove a correspondent's medical circumstances from Appendix D.11 (the cancer-examination and hospitalization details), preserving the engagement chronology and status | done | APPLY; sustained at adjudication (both details verified in the deposited v12 source, lines 1886–1898); exposition/privacy only; implemented in preprint v13 (Zenodo record 24650129, DOI 10.5281/zenodo.24650129): both clauses removed, surrounding text otherwise byte-identical, full diff confined to the removals and version mechanics; adjudication §3 |
 
 Totals after Loop Round 1 (Indus), recounted from the data
@@ -1280,9 +1280,9 @@ version is deposited from this round. Adjudication:
 
 | ID | Recommendation (one line) | Status | Evidence / reason |
 |---|---|---|---|
-| L-I-4 | Describe the §2.3 held-out training sites without ranking them: they are not "the three largest sites" (Chanhu-daro 78 ranks sixth by the paper's own §2.1 counts) and "the large sites" should read "the training sites" | accepted | SUSTAINED at adjudication (§2.1 counts verified in the deposited source; site recount from `outputs/phase100_full_corpus.json` reproduces every count and the 1,176 / 494 split exactly); split, sizes, and results unchanged; session-flagged OWNER-HELD (methods-description claim text); NOT implemented; adjudication §1 |
-| L-I-5 | Name v11 in §5's audit-chronology sentence instead of "this version's predecessor": in v13 the predecessor is v12 (deposited 22 November 2026), but the audit followed the v11 deposit (18–19 November) and preceded v12 | accepted | SUSTAINED at adjudication (sentence verified in the deposited source; chronology from the Zenodo records and Appendix D's dated account); the defect was introduced by the v13 version advance carrying the sentence unchanged; session-flagged OWNER-HELD (historical/chronological assertion text); NOT implemented; adjudication §2 |
-| L-I-6 | Correct §6's identification sentence: it promises a freeze-commit pointer "which that note records", but the deposited v13 version note records branch and SHA-256 hashes only, with no commit identifier | accepted | SUSTAINED at adjudication (the deposited note verified first-hand: no commit identifier occurs in it); hash-based identification and byte identity unaffected; session-flagged OWNER-HELD (document-identification assertion text; no deposit replacement authorized); NOT implemented; adjudication §3 |
+| L-I-4 | Describe the §2.3 held-out training sites without ranking them: they are not "the three largest sites" (Chanhu-daro 78 ranks sixth by the paper's own §2.1 counts) and "the large sites" should read "the training sites" | done | SUSTAINED at adjudication (§2.1 counts verified in the deposited source; site recount from `outputs/phase100_full_corpus.json` reproduces every count and the 1,176 / 494 split exactly); split, sizes, and results unchanged; session-flagged OWNER-HELD (methods-description claim text); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the correction") and APPLIED 2026-11-29 to the paper source (`glossa-corpus/indus/pierson_2026_indus_decipherment_v13_deposit.tex`, §2.3) in the session's proposed wording verbatim; source-only application, no new version deposited (ships in the batched deposit of the held Indus items once the set is decided); adjudication §1 |
+| L-I-5 | Name v11 in §5's audit-chronology sentence instead of "this version's predecessor": in v13 the predecessor is v12 (deposited 22 November 2026), but the audit followed the v11 deposit (18–19 November) and preceded v12 | done | SUSTAINED at adjudication (sentence verified in the deposited source; chronology from the Zenodo records and Appendix D's dated account); the defect was introduced by the v13 version advance carrying the sentence unchanged; session-flagged OWNER-HELD (historical/chronological assertion text); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the correction") and APPLIED 2026-11-29 to the paper source (`glossa-corpus/indus/pierson_2026_indus_decipherment_v13_deposit.tex`, §5) in the session's proposed wording verbatim ("after the v11 deposit"); source-only application, no new version deposited (ships in the batched deposit of the held Indus items once the set is decided); adjudication §2 |
+| L-I-6 | Correct §6's identification sentence: it promises a freeze-commit pointer "which that note records", but the deposited v13 version note records branch and SHA-256 hashes only, with no commit identifier | done | SUSTAINED at adjudication (the deposited note verified first-hand: no commit identifier occurs in it); hash-based identification and byte identity unaffected; session-flagged OWNER-HELD (document-identification assertion text; no deposit replacement authorized); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the replacement") and APPLIED 2026-11-29 to the paper source (`glossa-corpus/indus/pierson_2026_indus_decipherment_v13_deposit.tex`, §6 data availability) in the session's proposed replacement verbatim; source-only application, no new version deposited (ships in the batched deposit of the held Indus items once the set is decided); adjudication §3 |
 
 Totals after Loop Round 2 (Indus), recounted from the data
 rows: 244 rows — 186 done, 36 accepted, 0 open, 22 rejected
@@ -1333,7 +1333,7 @@ deposited from this round. Adjudication:
 
 | ID | Recommendation (one line) | Status | Evidence / reason |
 |---|---|---|---|
-| L-I-7 | Correct the v13 changelog's word-count difference: it calls 29,089 against 28,763 a "+324 tokenization delta"; the difference of the two recorded counts is +326 | accepted | SUSTAINED at adjudication (changelog text verified at the pin; subtraction checked first-hand); both input counts and the v13 total of 29,101 stand; session-flagged OWNER-HELD (numerical assertion in the paper's release record); NOT implemented; adjudication §1 |
+| L-I-7 | Correct the v13 changelog's word-count difference: it calls 29,089 against 28,763 a "+324 tokenization delta"; the difference of the two recorded counts is +326 | done | SUSTAINED at adjudication (changelog text verified at the pin; subtraction checked first-hand); both input counts and the v13 total of 29,101 stand; session-flagged OWNER-HELD (numerical assertion in the paper's release record); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the one-token fix") and APPLIED 2026-11-29 as the one-token fix in place in `glossa-corpus/indus/CHANGELOG-v13.md` ("a +324 tokenization delta" → "a +326 tokenization delta"; the changelog is a repository release record, not a deposited artifact, and the session's concrete fix was the in-place replacement); no new version deposited (ships in the batched deposit of the held Indus items once the set is decided); adjudication §1 |
 
 Totals after Loop Round 3 (Indus), recounted from the data
 rows: 245 rows — 186 done, 37 accepted, 0 open, 22 rejected.
@@ -1354,7 +1354,7 @@ Adjudication:
 
 | ID | Recommendation (one line) | Status | Evidence / reason |
 |---|---|---|---|
-| L-I-8 | Scope §3.15's single-name statement to its own check: Shu-ilishu is not "the one external name this program has tested against", since §§3.26/3.28 report tests of six and then 25 attested names | accepted | SUSTAINED at adjudication (sentence verified in the deposited source; §§3.26/3.28 statements verified; `phase164_meluhhan_names.json` reports 6 tested with 6 results and `phase167_meluhhan_names_expanded.json` reports 25 tested with 25 `all_results` entries); the §3.15 inventory check and all results unchanged; session-flagged OWNER-HELD (assertion about the scope/history of a methods check); NOT implemented; adjudication §1 |
+| L-I-8 | Scope §3.15's single-name statement to its own check: Shu-ilishu is not "the one external name this program has tested against", since §§3.26/3.28 report tests of six and then 25 attested names | done | SUSTAINED at adjudication (sentence verified in the deposited source; §§3.26/3.28 statements verified; `phase164_meluhhan_names.json` reports 6 tested with 6 results and `phase167_meluhhan_names_expanded.json` reports 25 tested with 25 `all_results` entries); the §3.15 inventory check and all results unchanged; session-flagged OWNER-HELD (assertion about the scope/history of a methods check); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the correction") and APPLIED 2026-11-29 to the paper source (`glossa-corpus/indus/pierson_2026_indus_decipherment_v13_deposit.tex`, §3.15) in the session's proposed wording verbatim; source-only application, no new version deposited (ships in the batched deposit of the held Indus items once the set is decided); adjudication §1 |
 
 Totals after Loop Round 4 (Indus), recounted from the data
 rows: 246 rows — 186 done, 38 accepted, 0 open, 22 rejected.
@@ -1375,7 +1375,7 @@ Adjudication:
 
 | ID | Recommendation (one line) | Status | Evidence / reason |
 |---|---|---|---|
-| L-I-9 | Bound §3.14's Rakhigarhi sentence to seven of eight sites: it is not the most divergent comparison for every other site (Banawali diverges more from Mohenjo-daro, 0.2548, than from Rakhigarhi, 0.2496) | accepted | SUSTAINED at adjudication (sentence verified in the deposited source; both matrix values verified in `backend/reports/phase151_site_kl_bootstrap.json`; all 36 pairs checked first-hand — Rakhigarhi top for 7 of 8, global maximum pair unchanged); maximum pair, interval, and descriptive-only caution stand; session-flagged OWNER-HELD (descriptive results assertion); NOT implemented; adjudication §1 |
+| L-I-9 | Bound §3.14's Rakhigarhi sentence to seven of eight sites: it is not the most divergent comparison for every other site (Banawali diverges more from Mohenjo-daro, 0.2548, than from Rakhigarhi, 0.2496) | done | SUSTAINED at adjudication (sentence verified in the deposited source; both matrix values verified in `backend/reports/phase151_site_kl_bootstrap.json`; all 36 pairs checked first-hand — Rakhigarhi top for 7 of 8, global maximum pair unchanged); maximum pair, interval, and descriptive-only caution stand; session-flagged OWNER-HELD (descriptive results assertion); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the bounded sentence") and APPLIED 2026-11-29 to the paper source (`glossa-corpus/indus/pierson_2026_indus_decipherment_v13_deposit.tex`, §3.14) in the session's proposed bounded sentence verbatim; source-only application, no new version deposited (ships in the batched deposit of the held Indus items once the set is decided); adjudication §1 |
 
 Totals after Loop Round 5 (Indus), recounted from the data
 rows: 247 rows — 186 done, 39 accepted, 0 open, 22 rejected.
@@ -1396,7 +1396,7 @@ Adjudication:
 
 | ID | Recommendation (one line) | Status | Evidence / reason |
 |---|---|---|---|
-| L-I-10 | Correct §2.2's file attribution: evidence-type labels are recorded in the status audit (`ANCHOR_STATUS_AUDIT.csv`, `EvidenceType` column), not in the anchor table, which records basis statements only | accepted | SUSTAINED at adjudication (sentence verified in the deposited source; both CSV headers verified first-hand — the anchor table has no evidence-type field, the status audit carries it, e.g. M342 ICONOGRAPHIC+DISTRIBUTIONAL); the settled no-criterion-fields limitation is unaffected; session-flagged OWNER-HELD (assertion about the evidence files' contents); NOT implemented; adjudication §1 |
+| L-I-10 | Correct §2.2's file attribution: evidence-type labels are recorded in the status audit (`ANCHOR_STATUS_AUDIT.csv`, `EvidenceType` column), not in the anchor table, which records basis statements only | done | SUSTAINED at adjudication (sentence verified in the deposited source; both CSV headers verified first-hand — the anchor table has no evidence-type field, the status audit carries it, e.g. M342 ICONOGRAPHIC+DISTRIBUTIONAL); the settled no-criterion-fields limitation is unaffected; session-flagged OWNER-HELD (assertion about the evidence files' contents); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the replacement") and APPLIED 2026-11-29 to the paper source (`glossa-corpus/indus/pierson_2026_indus_decipherment_v13_deposit.tex`, §2.2) in the session's proposed replacement verbatim; source-only application, no new version deposited (ships in the batched deposit of the held Indus items once the set is decided); adjudication §1 |
 
 Totals after Loop Round 6 (Indus), recounted from the data
 rows: 248 rows — 186 done, 40 accepted, 0 open, 22 rejected.
@@ -1417,7 +1417,7 @@ Adjudication:
 
 | ID | Recommendation (one line) | Status | Evidence / reason |
 |---|---|---|---|
-| L-I-11 | Bound §1.3 item 7 and §6 on the Basis column's completeness: 25 MEDIUM rows of the anchor table have a blank Basis field (21 of them also lack a DEDR entry), so the support of all 146 non-DEDR rows is not "stated row by row" in that column and not every row "gives the sign's reading and basis" | accepted | SUSTAINED at adjudication (full first-hand recount of `research/indus/anchor_table.csv`: 397 rows, 25 blank Basis all MEDIUM, 136/161 headline Basis nonblank, 21 of 146 non-DEDR headline rows blank-Basis, M053/M054/M058/M082 the blank-Basis rows with DEDR, all 25 retain Source; example rows M249/M074 verified; both passages verified in the deposited source); no reading's category or standing touched; session-flagged OWNER-HELD (evidence-table completeness assertions); NOT implemented; adjudication §1 |
+| L-I-11 | Bound §1.3 item 7 and §6 on the Basis column's completeness: 25 MEDIUM rows of the anchor table have a blank Basis field (21 of them also lack a DEDR entry), so the support of all 146 non-DEDR rows is not "stated row by row" in that column and not every row "gives the sign's reading and basis" | done | SUSTAINED at adjudication (full first-hand recount of `research/indus/anchor_table.csv`: 397 rows, 25 blank Basis all MEDIUM, 136/161 headline Basis nonblank, 21 of 146 non-DEDR headline rows blank-Basis, M053/M054/M058/M082 the blank-Basis rows with DEDR, all 25 retain Source; example rows M249/M074 verified; both passages verified in the deposited source); no reading's category or standing touched; session-flagged OWNER-HELD (evidence-table completeness assertions); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the bounded replacements") and APPLIED 2026-11-29 to the paper source (`glossa-corpus/indus/pierson_2026_indus_decipherment_v13_deposit.tex`, §1.3 item 7 and §6) in the session's proposed bounded replacements verbatim; source-only application, no new version deposited (ships in the batched deposit of the held Indus items once the set is decided); adjudication §1 |
 
 Totals after Loop Round 7 (Indus), recounted from the data
 rows: 249 rows — 186 done, 41 accepted, 0 open, 22 rejected.
@@ -1442,6 +1442,30 @@ owner, and L-I-3 remains implemented in v13. Closure record:
 Totals after Loop Round 8 (Indus), recounted from the data
 rows: 249 rows — 186 done, 41 accepted, 0 open, 22 rejected
 (unchanged from Round 7; the round added no rows).
+
+Applications of held items (2026-11-29): all ten held
+Indus items were ruled by the owner (Glossa-Lab chat,
+2026-11-29) and applied the same day — L-I-1 ("Apply the
+bounded wording"), L-I-2 ("Apply the replacement
+sentence"), L-I-4 ("Apply the correction"), L-I-5 ("Apply
+the correction"), L-I-6 ("Apply the replacement"), L-I-7
+("Apply the one-token fix"), L-I-8 ("Apply the
+correction"), L-I-9 ("Apply the bounded sentence"),
+L-I-10 ("Apply the replacement"), and L-I-11 ("Apply the
+bounded replacements") — each in the session's suggested
+wording verbatim, to the Indus paper source (L-I-1:
+abstract, §5 conclusion opening, §6 data availability;
+L-I-2: §3.31; L-I-4: §2.3; L-I-5: §5; L-I-6: §6 data
+availability; L-I-7: `CHANGELOG-v13.md`, one-token fix in
+place; L-I-8: §3.15; L-I-9: §3.14; L-I-10: §2.2; L-I-11:
+§1.3 item 7 and §6); source-only, no new version
+deposited — the approved wording ships in the batched
+deposit of the held Indus items once the set is decided,
+and the v14 package built from the corrected source is
+HELD under the owner's general deposit hold of
+2026-11-29. Totals after these applications, recounted
+from the data rows: 249 rows — 196 done, 31 accepted, 0
+open, 22 rejected.
 
 ## Briefing rule (closing note)
 
