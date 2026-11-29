@@ -1,0 +1,51 @@
+{
+ "spec": "115-part3-verification",
+ "checks": {
+  "A_B1": {
+   "derived": "EXPLAINS",
+   "filed": "EXPLAINS",
+   "agree": true
+  },
+  "A_B2": {
+   "derived": "EXPLAINS",
+   "filed": "EXPLAINS",
+   "agree": true,
+   "B2-b_medians_recomputed": {
+    "exact": 0.43740053340279916,
+    "halved": 0.3948005416312842,
+    "doubled": 0.5376779147809987
+   }
+  },
+  "A_B3": {
+   "derived": "INDETERMINATE",
+   "filed": "INDETERMINATE",
+   "agree": true
+  },
+  "A_B4": {
+   "derived": "DOES NOT EXPLAIN",
+   "filed": "DOES NOT EXPLAIN",
+   "agree": true
+  },
+  "A_row": {
+   "derived": 2,
+   "filed": 2,
+   "agree": true
+  },
+  "B_spots": {
+   "results": {
+    "indus_A3": true,
+    "B1-a_rep1": true,
+    "B1-c_rep1": true,
+    "B1-b_rep1": true,
+    "B2-b_exact_rep1": true,
+    "B3_MD_A3_and_band_rep1": true,
+    "B4_V-REV": true,
+    "B4_V-FULL": true,
+    "B2-c_rep1": true
+   },
+   "pass": true
+  }
+ },
+ "verification": "PASS",
+ "elapsed_s": 0.2
+}
