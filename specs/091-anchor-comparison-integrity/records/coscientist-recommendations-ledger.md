@@ -1338,6 +1338,27 @@ deposited from this round. Adjudication:
 Totals after Loop Round 3 (Indus), recounted from the data
 rows: 245 rows — 186 done, 37 accepted, 0 open, 22 rejected.
 
+### Loop Round 4 — Indus paper (2026-11-29)
+
+Run under the owner's order of 2026-11-29, Indus session
+only. Brief and verbatim response at the goal's
+`hidden_files/coscientist-loop-2026-11-29/` (`brief-indus-r4.txt`,
+3,741 chars, FNV-1a `b0cae104`; `resp-indus-r4.txt`). The
+session re-read all 50 pages of the deposited v13 against
+the ledger at head `b8b34661` and returned one new unit,
+session-flagged OWNER-HELD. It was red-teamed against the
+record before adjudication and sustained; it is not
+implemented and no version is deposited from this round.
+Adjudication:
+`records/coscientist-loop-adjudication-2026-11-29-round-4-indus.md`.
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| L-I-8 | Scope §3.15's single-name statement to its own check: Shu-ilishu is not "the one external name this program has tested against", since §§3.26/3.28 report tests of six and then 25 attested names | accepted | SUSTAINED at adjudication (sentence verified in the deposited source; §§3.26/3.28 statements verified; `phase164_meluhhan_names.json` reports 6 tested with 6 results and `phase167_meluhhan_names_expanded.json` reports 25 tested with 25 `all_results` entries); the §3.15 inventory check and all results unchanged; session-flagged OWNER-HELD (assertion about the scope/history of a methods check); NOT implemented; adjudication §1 |
+
+Totals after Loop Round 4 (Indus), recounted from the data
+rows: 246 rows — 186 done, 38 accepted, 0 open, 22 rejected.
+
 ## Briefing rule (closing note)
 
 Every future Co-scientist brief for any of the three
