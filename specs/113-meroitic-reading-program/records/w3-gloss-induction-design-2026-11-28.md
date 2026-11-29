@@ -273,3 +273,22 @@ this program, and no standing has moved.
 **AI disclosure:** executed by an AI agent (Muse,
 via Muse) at the direction of Tristen Pierson,
 2026-11-28.
+
+## 7. Cross-reference — the R-M-14 qualification of input I-3 (2026-11-29)
+
+Input I-3 (Channel 3's passed preflight, satisfied on
+the record by PR #825) now carries the conformance
+qualification filed at §6 of the Channel 3 preflight
+record (`records/channel3-preflight-2026-11-28.md`) on
+2026-11-29, on the owner's approval of 2026-11-28
+(Round R item R-M-14). The preflight's numerical pass
+stands as executed and is construed there as a
+name-form recovery result; the cult-context
+component's added value is not established; any future
+scoring use of Channel 3 requires a corrected feature
+construction registered in advance. I-3's satisfaction
+stands as recorded, carrying that qualification.
+Nothing in this design changes.
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.
