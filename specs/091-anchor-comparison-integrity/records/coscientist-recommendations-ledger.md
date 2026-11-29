@@ -1359,6 +1359,27 @@ Adjudication:
 Totals after Loop Round 4 (Indus), recounted from the data
 rows: 246 rows — 186 done, 38 accepted, 0 open, 22 rejected.
 
+### Loop Round 5 — Indus paper (2026-11-29)
+
+Run under the owner's order of 2026-11-29, Indus session
+only. Brief and verbatim response at the goal's
+`hidden_files/coscientist-loop-2026-11-29/` (`brief-indus-r5.txt`,
+3,910 chars, FNV-1a `dd0a8983`; `resp-indus-r5.txt`). The
+session re-read all 50 pages of the deposited v13 against
+the ledger at head `0305a920` and returned one new unit,
+session-flagged OWNER-HELD. It was red-teamed against the
+record before adjudication and sustained; it is not
+implemented and no version is deposited from this round.
+Adjudication:
+`records/coscientist-loop-adjudication-2026-11-29-round-5-indus.md`.
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| L-I-9 | Bound §3.14's Rakhigarhi sentence to seven of eight sites: it is not the most divergent comparison for every other site (Banawali diverges more from Mohenjo-daro, 0.2548, than from Rakhigarhi, 0.2496) | accepted | SUSTAINED at adjudication (sentence verified in the deposited source; both matrix values verified in `backend/reports/phase151_site_kl_bootstrap.json`; all 36 pairs checked first-hand — Rakhigarhi top for 7 of 8, global maximum pair unchanged); maximum pair, interval, and descriptive-only caution stand; session-flagged OWNER-HELD (descriptive results assertion); NOT implemented; adjudication §1 |
+
+Totals after Loop Round 5 (Indus), recounted from the data
+rows: 247 rows — 186 done, 39 accepted, 0 open, 22 rejected.
+
 ## Briefing rule (closing note)
 
 Every future Co-scientist brief for any of the three
