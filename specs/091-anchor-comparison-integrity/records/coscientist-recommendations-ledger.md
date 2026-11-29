@@ -1396,7 +1396,7 @@ Adjudication:
 
 | ID | Recommendation (one line) | Status | Evidence / reason |
 |---|---|---|---|
-| L-I-10 | Correct §2.2's file attribution: evidence-type labels are recorded in the status audit (`ANCHOR_STATUS_AUDIT.csv`, `EvidenceType` column), not in the anchor table, which records basis statements only | accepted | SUSTAINED at adjudication (sentence verified in the deposited source; both CSV headers verified first-hand — the anchor table has no evidence-type field, the status audit carries it, e.g. M342 ICONOGRAPHIC+DISTRIBUTIONAL); the settled no-criterion-fields limitation is unaffected; session-flagged OWNER-HELD (assertion about the evidence files' contents); NOT implemented; adjudication §1 |
+| L-I-10 | Correct §2.2's file attribution: evidence-type labels are recorded in the status audit (`ANCHOR_STATUS_AUDIT.csv`, `EvidenceType` column), not in the anchor table, which records basis statements only | done | SUSTAINED at adjudication (sentence verified in the deposited source; both CSV headers verified first-hand — the anchor table has no evidence-type field, the status audit carries it, e.g. M342 ICONOGRAPHIC+DISTRIBUTIONAL); the settled no-criterion-fields limitation is unaffected; session-flagged OWNER-HELD (assertion about the evidence files' contents); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the replacement") and APPLIED 2026-11-29 to the paper source (`glossa-corpus/indus/pierson_2026_indus_decipherment_v13_deposit.tex`, §2.2) in the session's proposed replacement verbatim; source-only application, no new version deposited (ships in the batched deposit of the held Indus items once the set is decided); adjudication §1 |
 
 Totals after Loop Round 6 (Indus), recounted from the data
 rows: 248 rows — 186 done, 40 accepted, 0 open, 22 rejected.
@@ -1443,25 +1443,26 @@ Totals after Loop Round 8 (Indus), recounted from the data
 rows: 249 rows — 186 done, 41 accepted, 0 open, 22 rejected
 (unchanged from Round 7; the round added no rows).
 
-Applications of held items (2026-11-29): eight of the ten
+Applications of held items (2026-11-29): nine of the ten
 held Indus items were ruled by the owner (Glossa-Lab chat,
 2026-11-29) and applied the same day — L-I-1 ("Apply the
 bounded wording"), L-I-2 ("Apply the replacement
 sentence"), L-I-4 ("Apply the correction"), L-I-5 ("Apply
 the correction"), L-I-6 ("Apply the replacement"), L-I-7
 ("Apply the one-token fix"), L-I-8 ("Apply the
-correction"), and L-I-9 ("Apply the bounded sentence") —
-each in the session's suggested wording verbatim, to the
-Indus paper source (L-I-1: abstract, §5 conclusion
-opening, §6 data availability; L-I-2: §3.31; L-I-4: §2.3;
-L-I-5: §5; L-I-6: §6 data availability; L-I-7:
-`CHANGELOG-v13.md`, one-token fix in place; L-I-8: §3.15;
-L-I-9: §3.14); source-only, no new version deposited — the
-approved wording ships in the batched deposit of the held
-Indus items once the set is decided. L-I-10 and L-I-11
-remain held for the owner. Totals after these
-applications, recounted from the data rows: 249 rows —
-194 done, 33 accepted, 0 open, 22 rejected.
+correction"), L-I-9 ("Apply the bounded sentence"), and
+L-I-10 ("Apply the replacement") — each in the session's
+suggested wording verbatim, to the Indus paper source
+(L-I-1: abstract, §5 conclusion opening, §6 data
+availability; L-I-2: §3.31; L-I-4: §2.3; L-I-5: §5; L-I-6:
+§6 data availability; L-I-7: `CHANGELOG-v13.md`, one-token
+fix in place; L-I-8: §3.15; L-I-9: §3.14; L-I-10: §2.2);
+source-only, no new version deposited — the approved
+wording ships in the batched deposit of the held Indus
+items once the set is decided. L-I-11 remains held for
+the owner. Totals after these applications, recounted
+from the data rows: 249 rows — 195 done, 32 accepted, 0
+open, 22 rejected.
 
 ## Briefing rule (closing note)
 
