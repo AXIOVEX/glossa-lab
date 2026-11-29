@@ -1262,6 +1262,34 @@ is not reissued.
 | L-M-6 | Correct the post-landing census in the round 1 adjudication's totals (and the round 2 brief): at f8835dce 233 rows (179 done / 32 accepted / 0 open / 22 rejected); at 74d05b1d 239 rows (184 done / 33 accepted / 0 open / 22 rejected) — the combined S-RT-M13/M14 row, counted once, evaded the counter used for the original totals | done | APPLY; sustained on recount by unique row ID at the pin (ledger blob 2844c2ba8f3dc06eac2068d6429f26160ef98b5a) plus the combined row counted once; figures corrected in place in the round 1 adjudication with a dated correction note; no data-row status changed; L-M-5 and its old-pin census untouched; adjudication §1 |
 | L-M-7 | Correct the v7 release addendum's summary-page locator: the adopted canonical wording stands on p. 15 of v7 ("Scope and standing position"), not p. 12 | done | APPLY; sustained by direct read of the deposited v7 PDF (heading located on p. 15; p. 12 opens §5); locator corrected in the addendum with a dated correction note; historical p. 12 locators for earlier versions untouched; no paper change or new deposit; adjudication §2 |
 
+### Loop Round 2 — Indus paper (2026-11-29)
+
+Run under the owner's order of 2026-11-29, Indus session
+only. Brief and verbatim response at the goal's
+`hidden_files/coscientist-loop-2026-11-29/` (`brief-indus-r2.txt`,
+2,915 chars, FNV-1a `83e8797c`; `resp-indus-r2.txt`). The
+session re-read all 50 pages of the deposited v13 (Zenodo
+record 24650129, DOI 10.5281/zenodo.24650129) against the
+ledger at head `0985bbd3`, confirmed L-I-3's implementation
+and that L-I-1/L-I-2 remain held and were not re-recommended,
+and returned three new units, all session-flagged OWNER-HELD.
+All three were red-teamed against the record before
+adjudication and sustained; none is implemented and no
+version is deposited from this round. Adjudication:
+`records/coscientist-loop-adjudication-2026-11-29-round-2-indus.md`.
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| L-I-4 | Describe the §2.3 held-out training sites without ranking them: they are not "the three largest sites" (Chanhu-daro 78 ranks sixth by the paper's own §2.1 counts) and "the large sites" should read "the training sites" | accepted | SUSTAINED at adjudication (§2.1 counts verified in the deposited source; site recount from `outputs/phase100_full_corpus.json` reproduces every count and the 1,176 / 494 split exactly); split, sizes, and results unchanged; session-flagged OWNER-HELD (methods-description claim text); NOT implemented; adjudication §1 |
+| L-I-5 | Name v11 in §5's audit-chronology sentence instead of "this version's predecessor": in v13 the predecessor is v12 (deposited 22 November 2026), but the audit followed the v11 deposit (18–19 November) and preceded v12 | accepted | SUSTAINED at adjudication (sentence verified in the deposited source; chronology from the Zenodo records and Appendix D's dated account); the defect was introduced by the v13 version advance carrying the sentence unchanged; session-flagged OWNER-HELD (historical/chronological assertion text); NOT implemented; adjudication §2 |
+| L-I-6 | Correct §6's identification sentence: it promises a freeze-commit pointer "which that note records", but the deposited v13 version note records branch and SHA-256 hashes only, with no commit identifier | accepted | SUSTAINED at adjudication (the deposited note verified first-hand: no commit identifier occurs in it); hash-based identification and byte identity unaffected; session-flagged OWNER-HELD (document-identification assertion text; no deposit replacement authorized); NOT implemented; adjudication §3 |
+
+Totals after Loop Round 2 (Indus), recounted from the data
+rows: 244 rows — 186 done, 36 accepted, 0 open, 22 rejected
+(the count includes the Meroitic loop's rows L-M-1 to L-M-7
+and its two closures, landed in parallel; this round's own
+addition is the three accepted rows above).
+
 ## Briefing rule (closing note)
 
 Every future Co-scientist brief for any of the three
