@@ -251,11 +251,11 @@ actual text; nothing is deposited on this round alone.
 
 | ID | Recommendation (one line) | Status | Evidence / reason |
 |---|---|---|---|
-| C-E-1 | §6's "falsifier is met" sentence: add the failure-to-validate vs falsification-of-the-registered-procedure distinction (NOT SUPPORTED stands) | accepted | APPLY WITH MODIFICATION; sustained against v2 §5.1/§5.2 (the verdict already rests on A2 and the floors); paper package item E-P1 |
+| C-E-1 | §6's "falsifier is met" sentence: add the failure-to-validate vs falsification-of-the-registered-procedure distinction (NOT SUPPORTED stands) | done | APPLY WITH MODIFICATION; sustained against v2 §5.1/§5.2 (the verdict already rests on A2 and the floors); paper package item E-P1; OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the distinction") and CLOSED on first-hand verification the same day: the distinction already stands verbatim in the deposited v6 text (§6, Claim 1 item: "What is established is failure to validate — the registered conjunction could not pass on the frozen holdings, and the executed unanchored implementation failed the two-correspondence ICS 196 criterion — not an uncontaminated experimental falsification of the registered alignment procedure, which was not faithfully tested in full"), verified 2026-11-29 in `pierson_2026_eteocypriot_program_preprint_v6.tex` (Zenodo record 24649862); the application predates the ruling in the deposited text, no source edit was required or made, and the ruling confirms it; E-P application note of 2026-11-29 below |
 | C-E-2 | Amend the OD-12 canonical wording: state the executable leg's missed criterion and the A2 deviation, not only the unavailable corpus (OD-C-1) | done | OWNER DECISION OD-C-1, decided by the owner 2026-11-23 (AMEND): the amended canonical wording is adopted in the §14 addendum (2026-11-23) to the refresh adjudication record, with the OD-12 wording preserved there as superseded; effective on the v3 release surfaces; ROUND E annotation (2026-11-25): the amendment reached the repository records and the Zenodo v3 description, but not the deposited v3 paper's own Scope-section quotation (p. 9), which still carries the pre-amendment form; that propagation leg is incomplete and is carried as row E-E-3 |
 | C-E-3 | The process verdict is a retrospective narrowing; owner adjudication authorises but does not independently validate | rejected | DO NOT APPLY: no change; v2 already cites C096-4 only in narrowed, self-assessed form |
-| C-E-4 | Repair §5.2's temporal inconsistency: "At the original run, no chance or control battery existed", cross-referencing §4.2 | accepted | APPLY; sustained on the v2 text (§5.2 present tense against §4.2's 2026-11-22 battery); paper package item E-P2 |
-| C-E-5 | Carry the preregistration qualification (repository-filed, no external timestamp, execution departed) on summary surfaces | accepted | APPLY WITH MODIFICATION; the qualification stands at §2 but not in the abstract or title; paper package item E-P3; OWNER RULING (2026-11-26): the title element of E-P3 is closed — the owner decided the paper's title is RETAINED unchanged (decision addendum at §4 of the Round C adjudication record) |
+| C-E-4 | Repair §5.2's temporal inconsistency: "At the original run, no chance or control battery existed", cross-referencing §4.2 | done | APPLY; sustained on the v2 text (§5.2 present tense against §4.2's 2026-11-22 battery); paper package item E-P2; OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the bounded wording") and CLOSED on first-hand verification the same day: §5.2 of the deposited v6 already reads "and at the original run no chance or control battery existed against which 1-of-2 or 0-of-2 could be read (the exploratory battery reported in §4.2 was run later, on 2026-11-22)", verified 2026-11-29 in `pierson_2026_eteocypriot_program_preprint_v6.tex` (Zenodo record 24649862); no source edit was required or made, and the ruling confirms the application; E-P application note of 2026-11-29 below |
+| C-E-5 | Carry the preregistration qualification (repository-filed, no external timestamp, execution departed) on summary surfaces | done | APPLY WITH MODIFICATION; the qualification stands at §2 but not in the abstract or title; paper package item E-P3; OWNER RULING (2026-11-26): the title element of E-P3 is closed — the owner decided the paper's title is RETAINED unchanged (decision addendum at §4 of the Round C adjudication record); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the qualification") and CLOSED on first-hand verification the same day: the abstract of the deposited v6 already carries the compressed qualification ("The registration was repository-filed without an external timestamp, and the execution departed from it in the A2 respect recorded in §5.2"), verified 2026-11-29 in `pierson_2026_eteocypriot_program_preprint_v6.tex` (Zenodo record 24649862); no source edit was required or made, and the ruling confirms the application; E-P application note of 2026-11-29 below |
 | C-E-6 | Weight framing: byte-identical rerun supports faithful repetition only, not transcription fidelity, assumption appropriateness, or registration compliance | rejected | DO NOT APPLY: no change; v2 §5.4 already scopes the reproduction to the executed bytes with F-2 flagged in the same section |
 | C-E-7 | State which implementation features the independent reimplementation exercised (the freeze omits the driver's consonant table) | accepted | APPLY WITH MODIFICATION; resolved on the record by the OD-8 audit §2 / finding F-4 (the two names' derivations are fixed by R1–R3 plus letter identity; no charged mapping exercised); paper package item E-P4 |
 | C-E-8 | Do not weaken the hash guard or reset the pin; cite the reproduction as historical-input reproduction with the reconstruction route named | accepted | APPLY WITH MODIFICATION; the citation form is adopted in the adjudication (freeze commit `173882a2`, verified hash chain); paper package item E-P5 |
@@ -1498,6 +1498,36 @@ on Egetmeyer's reply; B-M-18 and C-M-14 on the Rilly
 whose registered study execution was commissioned
 under the same census order and lands under its own
 record.
+
+**E-P application note (2026-11-29).** The owner ruled
+on the first three Eteocypriot paper package items in
+the Glossa-Lab chat on 2026-11-29: E-P1 (row C-E-1,
+"Apply the distinction"), E-P2 (row C-E-4, "Apply the
+bounded wording"), and E-P3 (row C-E-5, "Apply the
+qualification"). First-hand verification of the
+deposited v6 source (`pierson_2026_eteocypriot_program_
+preprint_v6.tex`, Zenodo record 24649862) on the same
+day found all three applications already standing
+verbatim in the deposited text: E-P1's distinction at
+§6's Claim 1 item, E-P2's bounded sentence at §5.2, and
+E-P3's compressed qualification in the abstract. The
+applications therefore predate the rulings in the
+deposited text; no source edit was required or made,
+the rulings confirm the applications, and the three
+rows are closed done on that evidence. The same
+verification found the remaining four package items
+also already standing verbatim in the deposited v6:
+E-P4 (row C-E-7, §5.4's reimplementation qualification),
+E-P5 (row C-E-8, §5.4's historical-input reproduction
+with the reconstruction route named), E-P6 (row C-E-9's
+paper residue, the abstract's "specific against the two
+exploratory null models as specified in §4.2"), and
+E-P7 (row C-E-11, §4.2's NC-1/NC-2 specification
+sentences). Those four rows remain accepted pending
+the owner's rulings, which will close them on the same
+evidence. Recounted from the data rows (the combined
+S-RT-M13/M14 row counted once): 249 rows — 214 done,
+13 accepted, 0 open, 22 rejected.
 
 ## Briefing rule (closing note)
 
