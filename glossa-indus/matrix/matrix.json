@@ -3,8 +3,8 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "6d4240450614638a39ca22ccd0ea8bd5d03bf4aaddbb313dd0f225fec2d8a04b",
-  "ledger_lines": 1190,
+  "ledger_sha256": "6cba356484754340545ef829819a6ea969be480d2a752c698059ca417446454b",
+  "ledger_lines": 1187,
   "ledger_date": "2026-11-28",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
@@ -6791,61 +6791,43 @@
    "stage": "created"
   },
   {
-   "id": "115-universals-and-hypothesis-space/C115-3",
+   "id": "114-meroitic-joint-structure-induction/C114-4",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
   },
   {
-   "id": "115-universals-and-hypothesis-space/C115-5",
+   "id": "114-meroitic-joint-structure-induction/C114-3",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
   },
   {
-   "id": "115-universals-and-hypothesis-space/C115-2",
+   "id": "114-meroitic-joint-structure-induction/C114-7",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
   },
   {
-   "id": "115-universals-and-hypothesis-space/C115-4",
+   "id": "114-meroitic-joint-structure-induction/C114-5",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
   },
   {
-   "id": "115-universals-and-hypothesis-space/C115-9",
+   "id": "114-meroitic-joint-structure-induction/C114-6",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
   },
   {
-   "id": "115-universals-and-hypothesis-space/C115-7",
+   "id": "114-meroitic-joint-structure-induction/C114-2",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
   },
   {
-   "id": "115-universals-and-hypothesis-space/C115-1",
-   "population": "bundle",
-   "status": "draft",
-   "stage": "created"
-  },
-  {
-   "id": "115-universals-and-hypothesis-space/C115-10",
-   "population": "bundle",
-   "status": "draft",
-   "stage": "created"
-  },
-  {
-   "id": "115-universals-and-hypothesis-space/C115-8",
-   "population": "bundle",
-   "status": "draft",
-   "stage": "created"
-  },
-  {
-   "id": "115-universals-and-hypothesis-space/C115-6",
+   "id": "114-meroitic-joint-structure-induction/C114-1",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
@@ -27469,112 +27451,79 @@
    ]
   },
   {
-   "row": "115-universals-and-hypothesis-space/C115-1",
+   "row": "114-meroitic-joint-structure-induction/C114-1",
    "column": "spec.md",
    "column_class": "documents",
    "relation": "supports",
    "rule": "R2",
    "citations": [
-    "115-universals-and-hypothesis-space/C115-1",
+    "114-meroitic-joint-structure-induction/C114-1",
     "spec.md"
    ]
   },
   {
-   "row": "115-universals-and-hypothesis-space/C115-10",
+   "row": "114-meroitic-joint-structure-induction/C114-2",
    "column": "spec.md",
    "column_class": "documents",
    "relation": "supports",
    "rule": "R2",
    "citations": [
-    "115-universals-and-hypothesis-space/C115-10",
+    "114-meroitic-joint-structure-induction/C114-2",
     "spec.md"
    ]
   },
   {
-   "row": "115-universals-and-hypothesis-space/C115-2",
+   "row": "114-meroitic-joint-structure-induction/C114-3",
    "column": "spec.md",
    "column_class": "documents",
    "relation": "supports",
    "rule": "R2",
    "citations": [
-    "115-universals-and-hypothesis-space/C115-2",
+    "114-meroitic-joint-structure-induction/C114-3",
     "spec.md"
    ]
   },
   {
-   "row": "115-universals-and-hypothesis-space/C115-3",
+   "row": "114-meroitic-joint-structure-induction/C114-4",
    "column": "spec.md",
    "column_class": "documents",
    "relation": "supports",
    "rule": "R2",
    "citations": [
-    "115-universals-and-hypothesis-space/C115-3",
+    "114-meroitic-joint-structure-induction/C114-4",
     "spec.md"
    ]
   },
   {
-   "row": "115-universals-and-hypothesis-space/C115-4",
+   "row": "114-meroitic-joint-structure-induction/C114-5",
    "column": "spec.md",
    "column_class": "documents",
    "relation": "supports",
    "rule": "R2",
    "citations": [
-    "115-universals-and-hypothesis-space/C115-4",
+    "114-meroitic-joint-structure-induction/C114-5",
     "spec.md"
    ]
   },
   {
-   "row": "115-universals-and-hypothesis-space/C115-5",
+   "row": "114-meroitic-joint-structure-induction/C114-6",
    "column": "spec.md",
    "column_class": "documents",
    "relation": "supports",
    "rule": "R2",
    "citations": [
-    "115-universals-and-hypothesis-space/C115-5",
+    "114-meroitic-joint-structure-induction/C114-6",
     "spec.md"
    ]
   },
   {
-   "row": "115-universals-and-hypothesis-space/C115-6",
+   "row": "114-meroitic-joint-structure-induction/C114-7",
    "column": "spec.md",
    "column_class": "documents",
    "relation": "supports",
    "rule": "R2",
    "citations": [
-    "115-universals-and-hypothesis-space/C115-6",
-    "spec.md"
-   ]
-  },
-  {
-   "row": "115-universals-and-hypothesis-space/C115-7",
-   "column": "spec.md",
-   "column_class": "documents",
-   "relation": "supports",
-   "rule": "R2",
-   "citations": [
-    "115-universals-and-hypothesis-space/C115-7",
-    "spec.md"
-   ]
-  },
-  {
-   "row": "115-universals-and-hypothesis-space/C115-8",
-   "column": "spec.md",
-   "column_class": "documents",
-   "relation": "supports",
-   "rule": "R2",
-   "citations": [
-    "115-universals-and-hypothesis-space/C115-8",
-    "spec.md"
-   ]
-  },
-  {
-   "row": "115-universals-and-hypothesis-space/C115-9",
-   "column": "spec.md",
-   "column_class": "documents",
-   "relation": "supports",
-   "rule": "R2",
-   "citations": [
-    "115-universals-and-hypothesis-space/C115-9",
+    "114-meroitic-joint-structure-induction/C114-7",
     "spec.md"
    ]
   },
@@ -27746,8 +27695,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1140,
-  "rows_with_cells": 1126,
+  "rows_total": 1137,
+  "rows_with_cells": 1123,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -28105,30 +28054,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1663,
+  "cells_total": 1660,
   "cells_by_relation": {
-   "supports": 1656,
+   "supports": 1653,
    "opposes": 7,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1656,
+   "documents": 1653,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1131,
-   "total": 1140,
+   "covered": 1128,
+   "total": 1137,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1117,
-     "total": 1117
+     "covered": 1114,
+     "total": 1114
     }
    }
   },

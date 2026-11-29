@@ -504,3 +504,65 @@ study converts its own output into a standing.
 
 **AI disclosure:** executed by an AI agent (Muse, via Muse)
 at the direction of Tristen Pierson, per constitution sec. VI.
+
+## 13. Status update (2026-11-28, currency audit)
+
+The status block at the head of this spec is the
+registration act of 2026-11-27 and is not edited.
+Since it was written, the stages have executed as
+follows, each on its own record. Stage 1 preflight
+landed 2026-11-27 (PR #802): G1 assignment search
+failed clause (i), G2 structure induction was
+licensed per output kind (positional classes and
+the numerical/metrological kind passed; segmentation
+failed and its family closed as filed; recurrent
+partials failed at the shuffle boundary), and G3,
+the context channel, passed. Stage 2 landed the
+same day (PR #803): Part 2 returned POSITIVE over
+the licensed families (108 structures filed to
+Spec 091 as gate candidates GF-109-091-001..108,
+candidates and not adjudications), and Part 3
+returned CHANNEL NULL, withdrawing the context term
+from this studys scoring. The G1 line then ran a
+
+## 13. Status update (2026-11-28, currency audit)
+
+The status block at the head of this spec is the
+registration act of 2026-11-27 and is not edited.
+Since it was written, the stages have executed as
+follows, each on its own record. Stage 1 preflight
+landed 2026-11-27 (PR #802): G1 assignment search
+failed clause (i), G2 structure induction was
+licensed per output kind (positional classes and
+the numerical/metrological kind passed; segmentation
+failed and its family closed as filed; recurrent
+partials failed at the shuffle boundary), and G3,
+the context channel, passed. Stage 2 landed the
+same day (PR #803): Part 2 returned POSITIVE over
+the licensed families (108 structures filed to
+Spec 091 as gate candidates GF-109-091-001..108,
+candidates and not adjudications), and Part 3
+returned CHANNEL NULL, withdrawing the context term
+from this study's scoring. The G1 line then ran a
+registered revision (PR #805, failed clause (i)
+again), an identifiability-scale study (PR #806,
+MIXED), and an enriched objective (PR #808, failed
+clause (i) a third time at the same floors); Part 1
+(Stage 3) is not commissioned and stands blocked at
+its generator. Stage 4 landed 2026-11-27 (PR #807)
+with verdict RANKING NULL; Round Q (2026-11-28)
+qualified its preflight's conformance — the
+numerical floors were met on the executed controls,
+but the registered derangement construction was not
+met in 3 of 5 replications — and the filed
+qualification stands at
+records/stage-4-round-q-addenda-2026-11-28.md. The
+corrected preflight under the registered derangement
+construction was registered and executed the same
+day and PASSED in full (51/51 verification; true
+derangements machine-checked at zero fixed points;
+PR #830), answering the qualification on the record
+while its history stands unedited
+(records/stage-4-corrected-preflight-2026-11-28.md
+and its close record). Stage 5 remains gated on
+Spec 102, unchanged.
