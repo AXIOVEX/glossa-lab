@@ -1,0 +1,103 @@
+{
+ "leg1": {
+  "index_rows": 652,
+  "distinct_row_ids": 652,
+  "rows_open_text_nonempty": 396,
+  "rows_any_open_reading": 396,
+  "open_rule_disagreement": 0,
+  "rows_no_open_reading": 256,
+  "rows_text_nonempty": 376,
+  "rows_open_but_text_empty": 20,
+  "open_only_preferred_is_open_counts": {
+   "False": 20
+  },
+  "rows_text_eq_open_text_when_both": 376,
+  "distinct_texts": 368,
+  "duplicate_groups": 7,
+  "rows_in_duplicate_groups": 15,
+  "duplicate_loss_rows": 8,
+  "duplicate_group_sizes": {
+   "2": 6,
+   "3": 1
+  },
+  "distinct_open_texts_crosscheck": 388
+ },
+ "basis": {
+  "dev": 335,
+  "held": 33,
+  "held_strata": {
+   "royal_temple": 10,
+   "graffito": 2,
+   "funerary": 16,
+   "document": 5
+  },
+  "dev_strata": {
+   "royal_temple": 41,
+   "graffito": 22,
+   "funerary": 223,
+   "other": 7,
+   "document": 42
+  }
+ },
+ "dep_a_identity": {
+  "held_with_dev_dependent": 0,
+  "effective_independent": 33,
+  "representative_only_crosscheck": 0
+ },
+ "dep_b_neardup": {
+  "held_with_dev_dependent": 0,
+  "effective_independent": 33,
+  "crossing_pairs_total": 0,
+  "max_similarity_per_held_sorted": [
+   0.0,
+   0.0,
+   0.0,
+   0.0429,
+   0.0541,
+   0.0833,
+   0.0976,
+   0.0984,
+   0.1111,
+   0.125,
+   0.1538,
+   0.1667,
+   0.1667,
+   0.1818,
+   0.2,
+   0.2093,
+   0.2222,
+   0.2222,
+   0.2273,
+   0.2353,
+   0.2727,
+   0.2941,
+   0.3,
+   0.3,
+   0.3158,
+   0.3333,
+   0.3333,
+   0.4483,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5714
+  ]
+ },
+ "dep_c_formula": {
+  "held_with_dev_dependent": 15,
+  "effective_independent": 18,
+  "dev_membership_by_class": {
+   "OFF": 152,
+   "CLOSE": 54,
+   "INV": 177,
+   "FIL": 3
+  },
+  "held_membership_by_class": {
+   "INV": 13,
+   "OFF": 11,
+   "CLOSE": 2
+  },
+  "held_with_no_class": 18
+ }
+}
