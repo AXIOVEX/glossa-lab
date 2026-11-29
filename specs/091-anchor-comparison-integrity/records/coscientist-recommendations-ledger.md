@@ -1417,7 +1417,7 @@ Adjudication:
 
 | ID | Recommendation (one line) | Status | Evidence / reason |
 |---|---|---|---|
-| L-I-11 | Bound §1.3 item 7 and §6 on the Basis column's completeness: 25 MEDIUM rows of the anchor table have a blank Basis field (21 of them also lack a DEDR entry), so the support of all 146 non-DEDR rows is not "stated row by row" in that column and not every row "gives the sign's reading and basis" | accepted | SUSTAINED at adjudication (full first-hand recount of `research/indus/anchor_table.csv`: 397 rows, 25 blank Basis all MEDIUM, 136/161 headline Basis nonblank, 21 of 146 non-DEDR headline rows blank-Basis, M053/M054/M058/M082 the blank-Basis rows with DEDR, all 25 retain Source; example rows M249/M074 verified; both passages verified in the deposited source); no reading's category or standing touched; session-flagged OWNER-HELD (evidence-table completeness assertions); NOT implemented; adjudication §1 |
+| L-I-11 | Bound §1.3 item 7 and §6 on the Basis column's completeness: 25 MEDIUM rows of the anchor table have a blank Basis field (21 of them also lack a DEDR entry), so the support of all 146 non-DEDR rows is not "stated row by row" in that column and not every row "gives the sign's reading and basis" | done | SUSTAINED at adjudication (full first-hand recount of `research/indus/anchor_table.csv`: 397 rows, 25 blank Basis all MEDIUM, 136/161 headline Basis nonblank, 21 of 146 non-DEDR headline rows blank-Basis, M053/M054/M058/M082 the blank-Basis rows with DEDR, all 25 retain Source; example rows M249/M074 verified; both passages verified in the deposited source); no reading's category or standing touched; session-flagged OWNER-HELD (evidence-table completeness assertions); OWNER RULED 2026-11-29 (Glossa-Lab chat: "Apply the bounded replacements") and APPLIED 2026-11-29 to the paper source (`glossa-corpus/indus/pierson_2026_indus_decipherment_v13_deposit.tex`, §1.3 item 7 and §6) in the session's proposed bounded replacements verbatim; source-only application, no new version deposited (ships in the batched deposit of the held Indus items once the set is decided); adjudication §1 |
 
 Totals after Loop Round 7 (Indus), recounted from the data
 rows: 249 rows — 186 done, 41 accepted, 0 open, 22 rejected.
@@ -1443,25 +1443,28 @@ Totals after Loop Round 8 (Indus), recounted from the data
 rows: 249 rows — 186 done, 41 accepted, 0 open, 22 rejected
 (unchanged from Round 7; the round added no rows).
 
-Applications of held items (2026-11-29): nine of the ten
-held Indus items were ruled by the owner (Glossa-Lab chat,
+Applications of held items (2026-11-29): all ten held
+Indus items were ruled by the owner (Glossa-Lab chat,
 2026-11-29) and applied the same day — L-I-1 ("Apply the
 bounded wording"), L-I-2 ("Apply the replacement
 sentence"), L-I-4 ("Apply the correction"), L-I-5 ("Apply
 the correction"), L-I-6 ("Apply the replacement"), L-I-7
 ("Apply the one-token fix"), L-I-8 ("Apply the
-correction"), L-I-9 ("Apply the bounded sentence"), and
-L-I-10 ("Apply the replacement") — each in the session's
-suggested wording verbatim, to the Indus paper source
-(L-I-1: abstract, §5 conclusion opening, §6 data
-availability; L-I-2: §3.31; L-I-4: §2.3; L-I-5: §5; L-I-6:
-§6 data availability; L-I-7: `CHANGELOG-v13.md`, one-token
-fix in place; L-I-8: §3.15; L-I-9: §3.14; L-I-10: §2.2);
-source-only, no new version deposited — the approved
-wording ships in the batched deposit of the held Indus
-items once the set is decided. L-I-11 remains held for
-the owner. Totals after these applications, recounted
-from the data rows: 249 rows — 195 done, 32 accepted, 0
+correction"), L-I-9 ("Apply the bounded sentence"),
+L-I-10 ("Apply the replacement"), and L-I-11 ("Apply the
+bounded replacements") — each in the session's suggested
+wording verbatim, to the Indus paper source (L-I-1:
+abstract, §5 conclusion opening, §6 data availability;
+L-I-2: §3.31; L-I-4: §2.3; L-I-5: §5; L-I-6: §6 data
+availability; L-I-7: `CHANGELOG-v13.md`, one-token fix in
+place; L-I-8: §3.15; L-I-9: §3.14; L-I-10: §2.2; L-I-11:
+§1.3 item 7 and §6); source-only, no new version
+deposited — the approved wording ships in the batched
+deposit of the held Indus items once the set is decided,
+and the v14 package built from the corrected source is
+HELD under the owner's general deposit hold of
+2026-11-29. Totals after these applications, recounted
+from the data rows: 249 rows — 196 done, 31 accepted, 0
 open, 22 rejected.
 
 ## Briefing rule (closing note)
