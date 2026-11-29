@@ -1586,6 +1586,44 @@ from the data rows (the combined S-RT-M13/M14 row
 counted once): 249 rows — 219 done, 8 accepted, 0
 open, 22 rejected.
 
+### Loop Round 1 — ELSEWHERE paper (2026-11-29)
+
+Run under the owner's order of 2026-11-29 (iterate the
+Co-scientist loop per paper until a complete round returns
+no new suggestions). The ELSEWHERE methods paper has no
+session of its own; the round 1 brief was run in the
+Meroitic and Eteocypriot sessions, each reviewing the
+deposited v2 as it stands (Zenodo record 24590521, DOI
+10.5281/zenodo.24590521, 9 pages, SHA-256
+`2331fce2350ab7f65a0dea1b2b2be8d150648bd49027ebbfb45131c597b56dd1`).
+Brief and verbatim responses at the goal's
+`hidden_files/coscientist-loop-2026-11-29/`
+(`brief-elsewhere-r1.txt`, `resp-elsewhere-meroitic-r1.txt`,
+`resp-elsewhere-eteocypriot-r1.txt`). The two sessions
+returned three items between them; all three were
+red-teamed against the record before adjudication; none
+moves a verdict, standing, bar, floor, gate, or result.
+Adjudication:
+`specs/106-elsewhere-world-model-templates/records/paper-loop-adjudication-2026-11-29-round-1.md`.
+The responses were captured on 2026-11-29 and stood
+unconsolidated until this landing; the adjudication
+records the lateness on its face.
+
+| ID | Item | Status | Adjudication |
+|---|---|---|---|
+| L-W-1 | EW-L1-1 (Meroitic session): give readers a versioned record and access route — replace the closing repository sentence with a Records and data access paragraph carrying a fixed repository revision, the custody status of the stripped sandbox datasets, and the distinction between inspecting the filed derivations and verdicts and a corpus-level replay | done | APPLY; sustained at adjudication: the closing sentence verified verbatim in the deposited v2 source (`elsewhere-framework-v2.tex`, SHA-256 `e3962db3e944785010afc4564cd83a874f28b7aa0159cdb2011581928d651540`); the custody ground verified first-hand (the Spec 105 Stage 1 outcome: the stripped datasets "are held in custody … and are not committed (decision D-105-8)"); the pinned revision `69d99f3c0a4ba81b3c79d78e0669c6fedc359524` contains the framework specification and the Spec 105/106 records (tree read at adjudication); not claim-changing on the session's classification and not flagged held; applied to the paper's source: the v3 source (`elsewhere-framework-v3.tex`, goal `files/` and the tower build tree, SHA-256 `8817834ea0173e61617aef2dff43d4c79d73312cb96d10a0df0fecf4fa9500f9`) carries the paragraph, copied forward from the deposited v2 source (left byte-unchanged); the v2-to-v3 diff is the header note and this paragraph only; source only, NOT built and NOT deposited (the general deposit hold stands), it ships in the next version; adjudication §2 |
+| L-W-2 | EW-L1-2 (Meroitic session): bound the dismissal of existing checking practices — replace the §1 paragraph beginning "The usual remedies do not reach the defect" (which carries "Peer review checks plausibility, and plausibility is the disease. Replication checks arithmetic, and the arithmetic was rarely the problem.") with a bounded account of what Elsewhere adds | accepted | HELD FOR OWNER; the session flags it claim-changing (it narrows a general methodological claim) and it is NOT implemented. The quoted sentences verified verbatim in the deposited v2 source (§1). The session's exact replacement wording is preserved in the response file and adjudication §3. No result, verdict, or standing moves either way; adjudication §3 |
+| L-W-3 | ELR1-1 (Eteocypriot session): correct the §5 absence-of-signary assertion — replace "For Indus, where no independent signary exists to check against, the gate was predictive." with "For Indus, where no independently established phonetic sign-value system is available to check against, the gate was predictive." | accepted | HELD FOR OWNER; the session flags it author-held (it changes the paper's factual assertion about available reference knowledge) and it is NOT implemented. The sentence verified verbatim in the deposited v2 source (§5); the session's evidence stands on the program's own records identifying published external sign lists (Mahadevan 1977; Wells 1998/2006) as inventory evidence distinct from established sign values; the Round P declined rewording concerned "the gate was predictive", which this item retains; no registered result, the G-IND score, its GOOD, or the normalization qualification is touched; adjudication §4 |
+
+Totals after Loop Round 1 (ELSEWHERE), recounted from
+the data rows: 252 rows — 220 done, 10 accepted, 0 open,
+22 rejected. The ELSEWHERE loop does NOT close in this
+landing: round 1 returned new suggestions, so the exit
+condition is unmet; closure waits on the owner's rulings
+on L-W-2 and L-W-3, their application to the v3 source,
+and a confirmation round briefed against the resulting
+text.
+
 ## Briefing rule (closing note)
 
 Every future Co-scientist brief for any of the three
