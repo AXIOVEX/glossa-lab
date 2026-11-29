@@ -254,3 +254,33 @@ part of this claim's reading.
 
 **AI disclosure:** appended by an AI agent (Muse, via
 Muse) at the direction of Tristen Pierson, 2026-11-29.
+
+---
+
+## Owner's ruling — C115-4/5: the layer is a panel-derived filter, not a falsifier (2026-11-29)
+
+Appended 2026-11-29 under the Round S adjudication
+(§4's referral; disposition at §13.4 of
+`specs/091-anchor-comparison-integrity/records/coscientist-sweep-adjudication-2026-11-29-round-s.md`).
+No registered claim text above is rewritten; this note
+is the dated amendment the ruling directs.
+
+The owner (Tristen Pierson), ruling in the Glossa-Lab
+chat on 2026-11-29, ruled the cognitive-universals
+layer a **panel-derived filter, not a falsifier**. A
+candidate object outside any applicable bound is
+outside a panel-derived filter; it is not falsified on
+cognitive grounds on that basis alone. C115-4's
+"standing falsifier" wording is read under this ruling
+from this date: the layer's screening, and the §2.3
+filing for an outside-bound candidate, stand — and the
+filing records an outside-the-filter result, not a
+falsification. This standing holds until the held-out
+validation remedy runs (the bounds tested against
+systems held out from their own derivation, rather
+than against the panel they were derived from). The
+layer's bounds, floors, and numeric validation results
+are unchanged, and C115-5's limits stand as filed.
+
+**AI disclosure:** appended by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-11-29.

@@ -608,3 +608,172 @@ Muse) at the direction of Tristen Pierson, 2026-11-29.
 Every figure above was read first-hand in the records
 named, or is quoted from the round's filed reports held at
 the goal's `hidden_files/round-s-2026-11-28/`.
+
+## 13. Errata and the owner's dispositions (appended 2026-11-29)
+
+This section is appended the same day, after the second
+attack pass over this round's landing (findings
+S2-1..S2-22, filed at the goal's
+`hidden_files/round-s-2026-11-28/redteam-second-pass.md`)
+and the owner's rulings on the §12 held referrals (given
+by Tristen Pierson in the Glossa-Lab chat on 2026-11-29,
+each referral presented singly and decided before the
+next was presented; the rulings are also filed at the
+goal's `hidden_files/round-s-rulings-2026-11-29.md`).
+Nothing in §§1–12 is edited. No verdict, standing, bar,
+floor, gate, claim text, or paper text changes by this
+section, beyond the dated amendments the rulings
+themselves direct.
+
+### 13.1 The landing figures, corrected (S2-1)
+
+The summary claim circulated with this round's landing —
+"all 14 modified repo files are pure appends, 0 deleted
+lines" — is WRONG on PR #846's own diff. The corrected
+figures: PR #846 touched **19 files — 15 modified and 4
+added** (the added four are this adjudication record,
+the validation-reserve designation, the Spec 114
+correction record, and the Spec 115 Round S notes). The
+recommendations ledger carried **4 deleted lines**: the
+C-M-6 row and the C-M-16 row, each replaced by the same
+row text plus an appended Round S suffix (the PARTIAL
+qualification on C-M-6; the REVERT note on C-M-16), and
+2 counts-table lines updated to the new totals. **No
+record content was removed.** The landing is append-only
+for record prose; the ledger's counts table is updated
+in place by that file's own convention, and this
+record's header scope sentence ("every record-side act
+below is a dated append or a dated new record") is to be
+read with that exception stated.
+
+### 13.2 The disposition mapping (S2-4)
+
+§11's counts reconcile exactly (verified by the second
+pass, S2-3), but twelve items carried no explicit
+disposition label in §§1–10, or carried two. Their
+primary dispositions, as counted in §11, are stated
+here explicitly: **S-RT-M15 — APPLIED** (its act is the
+Channel 3 supplement's ruling that I-3 is not re-opened;
+§7). **S-RT-M19 — APPLIED** (the PROGRAM-STATE
+corrections; §§7–8). **S-RT-U4 — REJECTED** as an
+independent act: §4's heading names the referral family
+(U1/U4/U5), but §4's body rejects U4's remainder as an
+independent act and §11 counts it rejected; the primary
+disposition is REJECTED, and the heading is not a second
+disposition. **S-RT-U5 — REJECTED** as an independent
+act, on the same basis. **S-RT-U8 — APPLIED** (the §10
+census-qualifier note). **S-RT-U13 — APPLIED** in part,
+the attack substantially answered (the phase100
+provenance completion; §6). **S-RT-U15 — APPLIED** (the
+article check, discharged as checked and clear; §9).
+**S-RT-U18 — APPLIED** in part (the mixture arm
+OVERSTATED in part and carried as a named untested lead;
+§1). **S-RT-U19 — APPLIED** (strengthening S-I-6; §2).
+**S-RT-U23 — APPLIED WITH MODIFICATION** (resolved
+downward to the verifier spot-check point; §2).
+**S-I-5 — APPLIED** (concurrence carried in §1).
+**S-I-10 — APPLIED** (the §10 note). No count in §11
+changes.
+
+### 13.3 The reserve summary, in its cautioned form (S2-13)
+
+§7's summary of the validation-reserve designation
+describes the 54 entries as "entries never transcribed,
+joined, profiled, or otherwise used". The final clause
+is broader than the designation's own cautioned text
+supports: report-presented texts inside the sealed
+ranges were read in the harvest sweep (REM 1333 and
+REM 1339 in the MNL 28 range; REM 1360 in the MNL 29
+range — harvest record §2). The form to quote when the
+reserve is cited from this record is the designation's:
+the entries were never transcribed, joined, or profiled;
+source reports in the same issues were read during the
+harvest; designation is not certification; entries can
+overlap prior identities; and an identity reconciliation
+is required before any validation use, performed without
+consuming the reserve's texts in construction. The
+designation record itself is unchanged, and its seal
+language stands as filed.
+
+### 13.4 The owner's dispositions of the §12 referrals
+
+Each ruling below was given by the owner, Tristen
+Pierson, in the Glossa-Lab chat on 2026-11-29.
+
+1. **B3 construction (§12 item 1; §1) — RULED: B3
+   INDETERMINATE stands**, on the Indus session's
+   residual construction (the EXPLAINS and DOES NOT
+   EXPLAIN outcomes are if-and-only-if conditions, both
+   fail on the observed pattern, and INDETERMINATE is
+   the remaining available filing). The red team's
+   exclusive-floor reading (the outcome is UNFILED) is
+   not adopted. No verdict, standing, or number changes.
+2. **B2-b (§12 item 2; §2) — RULED: B2-b is VOID**
+   under the design's governing sentence (a leg that
+   cannot hold the token multiset exactly fixed is void;
+   the three compositions total 5,611 / 3,116 / 11,222
+   tokens and are not one multiset). B2's EXPLAINS
+   falls; B2 is indeterminate under the rule's
+   remainder. The Part 3 adjudication's filed outcome is
+   restated on B1 alone: **EXPLAINED BY
+   [observation-unit mismatch]**, with length removed
+   from the named alternatives, and the candidate stands
+   discharged as a candidate on that basis; the
+   corrected, self-contained outcome statement (S-I-8)
+   is worded on this basis. The execution record's filed
+   bytes are not edited — this disposition and the
+   forward plan's restated line are the amendment of
+   record — and B2-b's historical numbers and
+   local-clause result are preserved.
+3. **V-ORD (§12 item 3; §3) — RULED: ratified,
+   narrowly.** The V-ORD leg's reading under the identity
+   tolerance is ratified for that leg only (identical
+   integer counters; the 2.22e-16 deviation is a
+   summation-order artifact). The ratification sets no
+   general tolerance precedent and generalises to no
+   other leg, battery, or record.
+4. **Universals falsifier force (§12 item 4; §4) —
+   RULED: the Spec 115 cognitive-universals layer is a
+   panel-derived filter, not a falsifier.** A candidate
+   outside its envelope is outside a panel-derived filter
+   and is not falsified on cognitive grounds on that
+   basis alone. The ruling stands until the held-out
+   validation remedy runs (the bounds tested against
+   systems held out from their own derivation). The
+   layer's numeric results are unchanged. A dated
+   amendment carrying this ruling is appended to the
+   Spec 115 claims record
+   (`specs/115-universals-and-hypothesis-space/claims.md`)
+   in this landing; no claim text is rewritten.
+5. **M-P5 / H5 (§12 item 5; §8 R2) — RULED: the item
+   stays in the held set**, undischarged. Ledger row
+   C-M-16 remains accepted. Discharge requires a
+   separately justified occurrence prediction, which does
+   not exist; none is commissioned by this ruling.
+6. **Paper items (§12 item 6) — RULED: the Meroitic v6
+   package is approved and commissioned**, carrying
+   exactly R8, R9, R6, R3, R5, S-M-7, and S-M-11. Build
+   only: no deposit is authorised by the ruling, and the
+   finished package returns to the owner for his approval
+   of the specific text. The build is a sibling worker's
+   act, in flight at this landing.
+7. **R17 (§12 item 7; §8) — RULED: the 45 F-era claims
+   stay at draft/created**, standing as permanent
+   evidence-instance drafts in their canonical entries.
+   No adjudication route is commissioned and no further
+   act is taken on them.
+8. **Spec 102 tooling (§12 item 8; §8 R18/R19) —
+   clearances given.** The owner cleared the flagged
+   clone `round-s-tooling-fix-20261129` by name; the
+   pre-freeze tooling fix executes there as the separate
+   worker's act. This errata act likewise executes on the
+   owner's named clearance of `round-s-errata-20261129`.
+9. **Identity-candidate computation (§12 item 9; §4) —
+   no ruling sought or given.** The act stays queued in
+   the forward plan as a named act, unexecuted.
+
+**AI disclosure:** §13 appended by an AI agent (Muse,
+via Muse) at the direction of Tristen Pierson,
+2026-11-29. The rulings in §13.4 are the owner's,
+recorded as given; every other figure is read first-hand
+in the records named.

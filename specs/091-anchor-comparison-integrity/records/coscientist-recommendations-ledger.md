@@ -596,6 +596,29 @@ in this section's landing (row S-RT-R2 below); row C-M-6
 | S-RT-R18 | Define form_norm's provenance in the Spec 102 workbook schema and stop the builder's single-token count silently preferring an upstream tokenisation | accepted | REFERRED to the separate Spec 102 tooling worker's pre-freeze act with row S-M-8; sustained as a hazard (the quarantine claim overstated), unresolved until the freeze defines form_norm's provenance; no code touched in this round; adjudication §8 |
 | S-RT-R19 | Make the Spec 102 check pass enforce the independence it records, and reject states the schema does not define | accepted | REFERRED to the separate Spec 102 tooling worker's pre-freeze act with row S-M-8; sustained as a design finding (WRONG as a design description: the machinery records independence without enforcing it, in the pipeline that will feed G-1); no code touched in this round; adjudication §8 |
 
+### Round S second pass (2026-11-29)
+
+Source: the second attack pass over the Round S landing
+itself (findings S2-1..S2-22, filed at the goal's
+`hidden_files/round-s-2026-11-28/redteam-second-pass.md`).
+The landing verified FAITHFUL/PASS on the disposition
+counts, all five mandated spot-checks, the ledger
+recount by an independent status-token method, the
+reserve designation, and CI. Five findings carried
+remedies; their rows are below, each discharged by the
+errata landing that carries them (the adjudication
+record's §13, and PROGRAM-STATE in place). The remaining
+second-pass findings verified the landing as filed and
+add no row.
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| S2-1 | Correct the Round S landing summary's file accounting: PR #846 touched 19 files (15 modified, 4 added), and the ledger carried 4 deleted lines (the C-M-6 and C-M-16 rows replaced by the same text plus a Round S suffix; 2 counts-table lines updated); no record content removed | done | APPLY; discharged by §13.1 of `records/coscientist-sweep-adjudication-2026-11-29-round-s.md`, appended in the errata landing |
+| S2-4 | State the primary disposition of the items §11 counts only by elimination (M15, M19, U4, U5, U8, U13, U15, U18, U19, U23, S-I-5, S-I-10), with U4/U5's primary disposition stated as REJECTED | done | APPLY; discharged by the disposition mapping at §13.2 of the Round S adjudication record, appended in the errata landing |
+| S2-13 | Carry the validation reserve in the designation's cautioned form wherever the adjudication summarises it: report-presented texts inside the sealed ranges were read in the harvest sweep, so "never transcribed, joined, or profiled" is the accurate form and "or otherwise used" overstates it | done | APPLY; discharged by the reserve-summary caution at §13.3 of the Round S adjudication record, appended in the errata landing; the designation record itself is unchanged |
+| S2-18 | Append the KC-2 qualifier to PROGRAM-STATE's Spec 114 close line, which cited KC-1 uncorrected against the Spec 114 correction record | done | APPLY; remedied in PROGRAM-STATE in place at the round's landing (the close line carries the Round S correction qualifier: the citation stands corrected to KC-2); verified first-hand at the errata landing |
+| S2-19 | Name owners on the forward plan's remaining queue lines (the Spec 115 acts line; the Eteocypriot front line) and qualify the R21 wording as owners named on the trigger and Round S queue lines | done | APPLY; remedied in PROGRAM-STATE in place at the round's landing (both lines carry "Owner: coordinator"); verified first-hand at the errata landing |
+
 ## Counts
 
 | Section | Rows | done | accepted | adjudicating | open | rejected |
@@ -632,7 +655,8 @@ in this section's landing (row S-RT-R2 below); row C-M-6
 | Eteocypriot, Round S | 7 | 6 | 0 | 0 | 0 | 1 |
 | Meroitic, Round S | 11 | 7 | 4 | 0 | 0 | 0 |
 | Cross-program (red team), Round S | 15 | 11 | 4 | 0 | 0 | 0 |
-| **Total** | **226** | **173** | **31** | **0** | **0** | **22** |
+| Cross-program (second pass), Round S | 5 | 5 | 0 | 0 | 0 | 0 |
+| **Total** | **231** | **178** | **31** | **0** | **0** | **22** |
 
 Round D cross-check against the sweep adjudication record
 (5 units: 1 APPLY / 3 APPLY WITH MODIFICATION / 1 OWNER
