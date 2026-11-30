@@ -524,3 +524,69 @@ and correction and qualification of 29 November 2026.
   stands under "Scope and standing position" on
   p. 15 (p. 12 opens §5). The locator is corrected
   above; no paper bytes change.
+
+## Addendum 2026-11-30 (v8 deposit)
+
+At the v7 deposit, ledger row L-M-3 (the successor
+order-interpretation correction) stood HELD FOR OWNER,
+unimplemented. The owner ruled "apply the correction"
+on 2026-11-29; the v8 source carrying only that
+correction was prepared and landed the same day
+(PR #873). The general deposit hold set on 2026-11-29
+was lifted by the owner on 2026-11-30 for this text
+and the ELSEWHERE v3 text only, with the
+publish-and-re-run-the-loop cycle ordered; the hold
+stands for everything else.
+
+- **V8 built and verified:** built on tower-compute
+  (TeX Live 2026) from the v8 source as prepared
+  (SHA-256
+  `106f2525e9b8c06dd9b10714132c74c2680db63e1fcdaa01f5360d513da8a8f6`);
+  the built copy brings the front matter current (DOI
+  line, version line, previous-version pointer, header
+  note; built TeX SHA-256
+  `6aa02243fbe4f02fe4f9d4f513b8928323e406d28862c54794cc5a8c6e8ac9c8`).
+  The text diff against deposited v7 is confined to
+  the section-5 passage stating the successor design's
+  34 order-only mismatches (22 model-assigned
+  closing-before-offering, 12 filiation-order
+  reversals, "Closing" a model label), the DOI line,
+  the version line and the previous-version pointer;
+  17 pages, no LaTeX errors.
+- **Zenodo (first venue):** new version on the
+  record; draft 24674803 reserved DOI
+  10.5281/zenodo.24674803 before the build, and the
+  paper's DOI line was set to it in the built copy, so
+  the deposited bytes are the single build (no
+  post-build DOI-line rebuild): record 24674803, DOI
+  10.5281/zenodo.24674803 (concept DOI
+  10.5281/zenodo.24449061), published
+  2026-11-30T07:46:48Z, file
+  `meroitic-reproduction-benchmark-v8.pdf` (238,788
+  bytes), PDF SHA-256
+  `b476ca40d43b99318deb546e5b59e2ec2e1e4a6811f2d7da3af5d9cf278ff3be`.
+  The served file, downloaded from the record,
+  hash-matches the built PDF exactly. The record's
+  description was set to the abstract plus a version 8
+  note (the version 6 note carried forward unchanged).
+- **Academia:** work 181628423 updated through the
+  tower-compute automation profile: the v7 attachment
+  was removed and the v8 file uploaded (served as
+  `meroitic_reproduction_benchmark_v8.pdf`, attachment
+  136024587); the listing's DOI field was set to
+  10.5281/zenodo.24674803 (rendered by the platform as
+  10.5281/ZENODO.24674803) and verified persisted on a
+  fresh load of the edit form. The served file,
+  downloaded through the profile after the save, is
+  byte-identical to the deposit (SHA-256 as above).
+  The abstract is unchanged from v7, so the listing
+  text stands. A first attempt to load the work page
+  in this cycle met an Academia HTTP 429; the update
+  ran on a spaced retry.
+- **ResearchGate:** no edit made and no budget
+  spent. Publication 418214318 still carries v3; the
+  owed update is now v3 to v8 directly, sourced from
+  Zenodo record 24674803, in the standing queue order.
+- **Loop wait:** a fresh 1 hour wait runs from this
+  publication (2026-11-30T07:46:48Z) for the next
+  round on this paper.
