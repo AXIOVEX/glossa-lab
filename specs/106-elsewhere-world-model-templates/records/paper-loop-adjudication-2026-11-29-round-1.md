@@ -185,6 +185,26 @@ GOOD, or the normalization qualification is touched
 either way. Discharge: the owner's ruling on the
 replacement sentence.
 
+**Disposition update (2026-11-29).** The owner ruled on
+2026-11-29 (19:35 ET): "Apply the correction
+(recommended)". The correction is applied to the v3
+source (`elsewhere-framework-v3.tex`, goal `files/` and
+the tower build tree, SHA-256
+`9acba6f63f4cfa4e400f0a4b086d4d5c760ec841cc51f7c00d72eb2f3c9bdcf2`):
+the §5 sentence now reads "For Indus, where no
+independently established phonetic sign-value system is
+available to check against, the gate was predictive."
+The original sentence was verified verbatim in the
+source before application (it stands as quoted at the
+head of this section) and the replacement verified
+verbatim in the source after application. The v3 source
+now carries all three round-1 changes (L-W-1, §2;
+L-W-2, §3; and this one) and its header note is updated
+accordingly. Source only: NOT built and NOT deposited
+(the owner's general deposit hold stands). No
+registered result, the G-IND score, its GOOD, or the
+normalization qualification is touched.
+
 ## 5. Loop state
 
 Round 1 returned new suggestions, so the loop's exit
@@ -202,6 +222,12 @@ owner and applied (§3, disposition update). Closure now
 waits on the owner's ruling on L-W-3, its application
 if approved, and the confirmation round briefed against
 the resulting text.
+
+**Update (2026-11-29, L-W-3).** L-W-3 has been ruled on
+by the owner and applied (§4, disposition update). All
+three round-1 items now stand applied to the v3 source.
+What remains for closure is the confirmation round
+briefed against the resulting text.
 
 **AI disclosure:** this record was compiled by an AI agent
 (Muse, via Muse) at the direction of Tristen Pierson,
