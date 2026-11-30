@@ -1640,6 +1640,26 @@ open, 22 rejected. All three round-1 items now stand
 applied; what remains for closure is the confirmation
 round briefed against the resulting v3 text.
 
+**Update (2026-11-29, confirmation round; loop
+closed).** The confirmation round was briefed against
+the resulting v3 text (full text attached to the
+brief, SHA-256 `9acba6f63f4cfa4e400f0a4b086d4d5c760ec841cc51f7c00d72eb2f3c9bdcf2`
+stated in the brief) to both round-1 sessions. Both
+returned no new suggestions. Meroitic session: "After
+reviewing this exact attached v3 text in full, I have
+no new suggestions. Its SHA-256 matches the supplied
+value, and L-W-1, L-W-2 and L-W-3 are present as
+adjudicated." Eteocypriot session: "After reviewing
+the full attached v3 source and verifying its SHA-256,
+I have no new suggestions. All three adopted changes
+are correctly incorporated." The loop's exit condition
+(a complete round returning no new suggestions) is met
+and the ELSEWHERE paper's loop is CLOSED. No new ledger
+rows arise; totals stand at 252 rows — 222 done, 8
+accepted, 0 open, 22 rejected. The v3 source remains
+unbuilt and undeposited under the general deposit hold;
+adjudication §6.
+
 ## Briefing rule (closing note)
 
 Every future Co-scientist brief for any of the three

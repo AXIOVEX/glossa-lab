@@ -229,6 +229,59 @@ three round-1 items now stand applied to the v3 source.
 What remains for closure is the confirmation round
 briefed against the resulting text.
 
+## 6. Confirmation round and loop closure (2026-11-29)
+
+With all three round-1 items applied, the confirmation
+round was briefed against the resulting v3 text. The
+brief (the goal's `hidden_files/coscientist-loop-2026-11-29/brief-elsewhere-confirm.txt`) carried the full v3 text
+as an attachment (`elsewhere-framework-v3.tex`) with
+its SHA-256 stated in the brief,
+`9acba6f63f4cfa4e400f0a4b086d4d5c760ec841cc51f7c00d72eb2f3c9bdcf2`,
+and was sent to both round-1 sessions through the
+tower-compute automation Brave (Meroitic session
+`11cac4f7-f109-4fac-bbb5-c670eb33b291`, sent 2026-11-30
+01:03 UTC; Eteocypriot session
+`1828e4db-cc7b-434a-891a-12aca9ad1b8a`, sent 01:05 UTC;
+each send verified in the composer by length and
+FNV-1a before sending and confirmed visible in the
+conversation after). Verbatim responses are held at
+`resp-elsewhere-confirm-meroitic.txt` and
+`resp-elsewhere-confirm-eteocypriot.txt` in the same
+folder.
+
+**Meroitic session — no new suggestions.** "After
+reviewing this exact attached v3 text in full, I have
+no new suggestions. Its SHA-256 matches the supplied
+value, and L-W-1, L-W-2 and L-W-3 are present as
+adjudicated. No further text, structure, framing or
+record correction is proposed. This clean confirmation
+round closes the paper's source-review loop. V3 remains
+unbuilt and unpublished; the author's deposit hold is
+unchanged." The session's own output file is
+`elsewhere-methods-v3-confirmation-2026-11-29.md` in
+its workspace.
+
+**Eteocypriot session — no new suggestions.** "After
+reviewing the full attached v3 source and verifying
+its SHA-256, I have no new suggestions. All three
+adopted changes are correctly incorporated. This is a
+source-only confirmation: v3 remains unbuilt and
+undeposited, and the author's deposit hold is
+unchanged."
+
+**Loop closure.** Both sessions returned no new items,
+so the loop's exit condition (a complete round
+returning no new suggestions) is met and the ELSEWHERE
+methods paper's Co-scientist loop is CLOSED. With this
+closure, all four papers in this program's scope have
+closed loops (Indus at Round 8, Eteocypriot on v6,
+Meroitic on v7, ELSEWHERE here). The v3 source is NOT
+built and NOT deposited, and no Academia republication
+was made: publication of the v3 text waits on the
+owner's general deposit hold lifting. Nothing in this
+round changes a standing, verdict, bar, floor, gate,
+tally, or claim.
+
 **AI disclosure:** this record was compiled by an AI agent
 (Muse, via Muse) at the direction of Tristen Pierson,
 per constitution sec. VI. It compiles dispositions of
