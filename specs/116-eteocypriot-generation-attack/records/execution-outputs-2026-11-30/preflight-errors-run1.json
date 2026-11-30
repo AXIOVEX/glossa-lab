@@ -1,0 +1,234 @@
+[
+ {
+  "unit": [
+   8,
+   0,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   1,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   6,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   2,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   4,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   5,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   3,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   10,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   8,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   7,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   9,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   11,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   12,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   13,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   14,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   16,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   17,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   15,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   18,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   8,
+   19,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 108, in run_unit\n    s116.candidate_accuracy(c, truth), 4)}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1342, in candidate_accuracy\n    return positional_accuracy(cand[\"decoded\"], truth[\"plain_segments\"])\n                                                ~~~~~^^^^^^^^^^^^^^^^^^\nKeyError: 'plain_segments'\n"
+ },
+ {
+  "unit": [
+   12,
+   1,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 154, in run_unit\n    scr = s116.mix_screen(segs, lm, pool)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in mix_screen\n    b = sum(logPu[t] for t in seg)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in <genexpr>\n    b = sum(logPu[t] for t in seg)\n            ~~~~~^^^\nKeyError: 51\n"
+ },
+ {
+  "unit": [
+   12,
+   2,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 154, in run_unit\n    scr = s116.mix_screen(segs, lm, pool)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in mix_screen\n    b = sum(logPu[t] for t in seg)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in <genexpr>\n    b = sum(logPu[t] for t in seg)\n            ~~~~~^^^\nKeyError: 51\n"
+ },
+ {
+  "unit": [
+   12,
+   6,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 154, in run_unit\n    scr = s116.mix_screen(segs, lm, pool)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in mix_screen\n    b = sum(logPu[t] for t in seg)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in <genexpr>\n    b = sum(logPu[t] for t in seg)\n            ~~~~~^^^\nKeyError: 51\n"
+ },
+ {
+  "unit": [
+   12,
+   11,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 154, in run_unit\n    scr = s116.mix_screen(segs, lm, pool)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in mix_screen\n    b = sum(logPu[t] for t in seg)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in <genexpr>\n    b = sum(logPu[t] for t in seg)\n            ~~~~~^^^\nKeyError: 51\n"
+ },
+ {
+  "unit": [
+   12,
+   19,
+   "true"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 154, in run_unit\n    scr = s116.mix_screen(segs, lm, pool)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in mix_screen\n    b = sum(logPu[t] for t in seg)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in <genexpr>\n    b = sum(logPu[t] for t in seg)\n            ~~~~~^^^\nKeyError: 51\n"
+ },
+ {
+  "unit": [
+   1,
+   3,
+   "guard"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 74, in run_unit\n    mix = s116.mix_screen(segs, lm, pool)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in mix_screen\n    b = sum(logPu[t] for t in seg)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in <genexpr>\n    b = sum(logPu[t] for t in seg)\n            ~~~~~^^^\nKeyError: 51\n"
+ },
+ {
+  "unit": [
+   1,
+   10,
+   "guard"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 74, in run_unit\n    mix = s116.mix_screen(segs, lm, pool)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in mix_screen\n    b = sum(logPu[t] for t in seg)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in <genexpr>\n    b = sum(logPu[t] for t in seg)\n            ~~~~~^^^\nKeyError: 51\n"
+ },
+ {
+  "unit": [
+   1,
+   9,
+   "guard"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 74, in run_unit\n    mix = s116.mix_screen(segs, lm, pool)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in mix_screen\n    b = sum(logPu[t] for t in seg)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in <genexpr>\n    b = sum(logPu[t] for t in seg)\n            ~~~~~^^^\nKeyError: 51\n"
+ },
+ {
+  "unit": [
+   1,
+   19,
+   "guard"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/run_preflight.py\", line 74, in run_unit\n    mix = s116.mix_screen(segs, lm, pool)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in mix_screen\n    b = sum(logPu[t] for t in seg)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/tpierson/.syncyard/worktrees/glossa/spec116-exec-20261130/specs/116-eteocypriot-generation-attack/harness/s116.py\", line 1286, in <genexpr>\n    b = sum(logPu[t] for t in seg)\n            ~~~~~^^^\nKeyError: 51\n"
+ }
+]

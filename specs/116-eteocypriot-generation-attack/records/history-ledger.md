@@ -61,3 +61,54 @@
   IG XV 1,7 divergence remains HELD under the
   owner's 2026-11-29 ruling. Cascade record:
   records/registration-cascade-2026-11-30.md.
+
+- **2026-11-30 — Execution.** Spec 116 executed as
+  registered in the worktree spec116-exec-20261130
+  on tower-compute (branch spec-116-execution off
+  main 6fe7f1c2) under the owner's per-instance
+  go-ahead naming that worktree (Glossa-Lab chat,
+  2026-11-30, ~13:05 ET); the execution-risk flag
+  did not re-trip. Pool verification (KC-1) PASS:
+  2,131 tokens, 54 of 55 values, king-word 14,
+  genitive signature 17 distinct words; the §3a
+  scratch-probe delta is stated in the execution
+  record with its basis. Preflight: 540 of 540
+  units, 0 errors, payload exit 0 (a first run
+  reached 511 of 540 with 29 errors from two
+  harness defects in accuracy/screen machinery;
+  its outputs were discarded in full, the defects
+  repaired, and the preflight re-run entire; four
+  harness repairs are filed in the execution
+  record, none touching a bar, scheme class,
+  language, pool rule, seed, or budget). Verdicts
+  against the frozen bars: cell 1 (F1) PASS
+  (identification 20/20, median boundary F1
+  0.9394, separation margin +22.1405 nats); every
+  other cell FAIL — F2 cells 2/3/4 (identification
+  16/4/7 of 20; cells 2 and 4 also fail
+  separation), F3 cells 5–10 (SUB recovery 0.0556,
+  SUB+TRN 0.0741; NUL identified 20/20 and
+  recovered at median 1.0 but fails separation),
+  F4 cells 11/12/13 (FRM misses separation by
+  0.0171 of its statistic; MIX median attribution
+  accuracy 0.5455; NOT mean score 0.5250).
+  Hallucination guard: F2 0/20 attributed (pass,
+  moot), F3 20/20 and F4 16/20 (FAIL, KC-3).
+  Licensed: F1 only. Part E ran for F1 (seeds
+  116901–116910): all 10 runs converged to one
+  segmentation at fit −54.6618, below the
+  admission line −25.5797 and below the
+  false-positive maximum −47.7202; 0 candidates
+  at or above the line; the candidate is filed
+  below the line in parte-f1.json with the Spec
+  115 Part 1 envelope status NOT TESTABLE on its
+  face (below that layer's floors). F5 and F3
+  subtype 3M close NOT EXECUTED as registered.
+  The study closes as executed — not a KC-2
+  closure (F1 passed its preflight); its result
+  is the measured identifiability bound of the
+  execution record §8. No bar was revised; no
+  candidate is a reading; no standing, verdict,
+  anchor, or tally moved. Execution record:
+  records/execution-2026-11-30.md; raw outputs in
+  records/execution-outputs-2026-11-30/.
