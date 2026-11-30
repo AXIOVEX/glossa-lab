@@ -3,9 +3,9 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "21a44e0f5da7272360a93ac48692a70a3a240443fde80ae84cf03903da57dd98",
-  "ledger_lines": 1197,
-  "ledger_date": "2026-11-28",
+  "ledger_sha256": "c8557e546ecb6cd0194caef1b43b8bbdf8c2c88863ad9a6795f29390850b4cde",
+  "ledger_lines": 1205,
+  "ledger_date": "2026-11-30",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
  },
@@ -6888,6 +6888,54 @@
   },
   {
    "id": "115-universals-and-hypothesis-space/C115-6",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "116-eteocypriot-generation-attack/C116-8",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "116-eteocypriot-generation-attack/C116-1",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "116-eteocypriot-generation-attack/C116-7",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "116-eteocypriot-generation-attack/C116-3",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "116-eteocypriot-generation-attack/C116-6",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "116-eteocypriot-generation-attack/C116-4",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "116-eteocypriot-generation-attack/C116-2",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "116-eteocypriot-generation-attack/C116-5",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
@@ -27698,6 +27746,94 @@
    ]
   },
   {
+   "row": "116-eteocypriot-generation-attack/C116-1",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-1",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "116-eteocypriot-generation-attack/C116-2",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-2",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "116-eteocypriot-generation-attack/C116-3",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-3",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "116-eteocypriot-generation-attack/C116-4",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-4",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "116-eteocypriot-generation-attack/C116-5",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-5",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "116-eteocypriot-generation-attack/C116-6",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-6",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "116-eteocypriot-generation-attack/C116-7",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-7",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "116-eteocypriot-generation-attack/C116-8",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-8",
+    "spec.md"
+   ]
+  },
+  {
    "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "column": "055",
    "column_class": "studies",
@@ -27865,8 +28001,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1147,
-  "rows_with_cells": 1133,
+  "rows_total": 1155,
+  "rows_with_cells": 1141,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -28224,30 +28360,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1670,
+  "cells_total": 1678,
   "cells_by_relation": {
-   "supports": 1663,
+   "supports": 1671,
    "opposes": 7,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1663,
+   "documents": 1671,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1138,
-   "total": 1147,
+   "covered": 1146,
+   "total": 1155,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1124,
-     "total": 1124
+     "covered": 1132,
+     "total": 1132
     }
    }
   },

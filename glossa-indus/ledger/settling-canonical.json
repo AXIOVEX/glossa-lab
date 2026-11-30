@@ -670,14 +670,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce (the five scenarios and the one comparison), field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261129T035922Z-0864c0, full-register settling-20261129T035923Z-189fb9); both result blocks are byte-equal to the superseded generation's (settling-20261129T030405Z-c2b54f, settling-20261129T030405Z-7da10c), verified by direct comparison of the stored records, the records being equal in every block except run and pins, and the pins differing only in the ledger pin. The Stage 4 dual-run comparison was re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json; its diff against the previous filing is exactly the ledger pin (sha256 + lines). Materialization re-run (settling-20261129T035951Z-384ad6): the assignment sets are unchanged (incumbent 94 assignments, full-register 286, H003 out of frame)."
+  },
+  {
+   "date": "2026-11-30",
+   "act": "Spec 116 registration (branch spec-116-registration; record: specs/116-eteocypriot-generation-attack/records/registration-cascade-2026-11-30.md). Eight claims (C116-1..C116-8) of the Eteocypriot Generation Attack were intaken at registration through the sanctioned importer, under the owner's commission of 2026-11-30 12:03 ET in the Glossa-Lab chat (a brute-force attempt on Eteocypriot decipherment, assuming it could be a coded language for obfuscation or something else, with a full context assembly across all variables - time period, DNA, people movement, architecture, politics, culture, wars, government, laws, religion, agriculture, nomadic vs settled - preflight first; the owner argued, and the program conceded, that the 2026-11-27 obfuscation precedent survey covers the attested and recognized record only, so destruction and mis-recognition biases make absence of precedent a prior, not a closure), under the discovery governance of 2026-11-27 (generation separate from adjudication, conformance preflights on known ground truth before scoreable output, ranked candidates never proclaimed results, kill-criterion discipline; governance core to VEXA). The registration constitutes a hypothesis census extension (Part A), an Iron Age Cyprus context assembly as constraint and priors only (Part B), a brute-force generator over the admissible families F1-F5 (Part C), and a conformance preflight at exactly the frozen corpus's size (Part D) that runs before any real-corpus output is scoreable; the executable language set is Ancient Greek (Cypriot dialect) alone, F5 SUBSTRATE and F3 subtype 3M are registered and not executed with their reasons on the record, and the bars of spec.md section 6.5 are frozen. No search has run, no candidate exists, and no standing, verdict or tally moved.",
+   "reason": "The claims ledger grew by append-only intake: eight proposition entries dated 2026-11-30 were appended through tools/ledger/import_bundle.py (specs/116-eteocypriot-generation-attack), taking the ledger from 1,197 to 1,205 lines. No other ledger entry changed.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "21a44e0f5da7272360a93ac48692a70a3a240443fde80ae84cf03903da57dd98",
+    "lines": 1197
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "c8557e546ecb6cd0194caef1b43b8bbdf8c2c88863ad9a6795f29390850b4cde",
+    "lines": 1205
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce (the five scenarios and the one comparison), field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261130T173244Z-cdb429, full-register settling-20261130T173245Z-8ce130); both result blocks are byte-equal to the superseded generation's (settling-20261129T035922Z-0864c0, settling-20261129T035923Z-189fb9), verified by direct comparison of the stored records, the records being equal in every block except run and pins, and the pins differing only in the ledger pin. The Stage 4 dual-run comparison was re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json; its diff against the previous filing is exactly the ledger pin (sha256 + lines). Materialization re-run (settling-20261130T173245Z-c2101b): the assignment sets are unchanged (incumbent 94 assignments, full-register 286, H003 out of frame)."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "21a44e0f5da7272360a93ac48692a70a3a240443fde80ae84cf03903da57dd98",
-   "lines": 1197
+   "sha256_canonical": "c8557e546ecb6cd0194caef1b43b8bbdf8c2c88863ad9a6795f29390850b4cde",
+   "lines": 1205
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
