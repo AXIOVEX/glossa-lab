@@ -135,6 +135,24 @@ implementation and review." Discharge: the owner adopts
 this or an equivalent bounded account, or explicitly
 rejects the framing change.
 
+**Disposition update (2026-11-29).** The owner ruled on
+2026-11-29 (19:34 ET): "Apply the replacement
+(recommended)". The replacement is applied to the v3
+source (`elsewhere-framework-v3.tex`, goal `files/` and
+the tower build tree, SHA-256
+`de84a3144bcf0c71b12f9dbd815eafb666f7b22f967daa0a17e2e11a0cc320b7`):
+the §1 paragraph beginning "The usual remedies do not
+reach the defect" is replaced in full by the session's
+exact text preserved above. The paragraph was verified
+verbatim in the source before application (it stands as
+quoted at the head of this section) and the replacement
+verified verbatim in the source after application. The
+v3 source now carries two changes (L-W-1, §2, and this
+one) and its header note is updated accordingly. Source
+only: NOT built and NOT deposited (the owner's general
+deposit hold stands). L-W-3 (§4) remains held for the
+owner's ruling.
+
 ## 4. L-W-3 (session ELR1-1, Eteocypriot session) — HELD FOR OWNER
 
 The session proposed correcting the §5 assertion (p. 6,
@@ -178,6 +196,12 @@ source; then a confirmation round briefed against the
 resulting text. Nothing was deposited or republished in
 this landing, and nothing in it changes a standing,
 verdict, bar, floor, gate, tally, or claim.
+
+**Update (2026-11-29).** L-W-2 has been ruled on by the
+owner and applied (§3, disposition update). Closure now
+waits on the owner's ruling on L-W-3, its application
+if approved, and the confirmation round briefed against
+the resulting text.
 
 **AI disclosure:** this record was compiled by an AI agent
 (Muse, via Muse) at the direction of Tristen Pierson,
