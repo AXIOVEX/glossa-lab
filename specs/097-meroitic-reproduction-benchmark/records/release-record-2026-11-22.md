@@ -639,3 +639,24 @@ or conclusion changed.
 - **Loop:** the 1 hour wait runs from publication,
   2026-11-30T09:02:27Z; a fresh round on v9 follows in
   the Meroitic session.
+
+## Addendum 2026-11-30 (post-publication loop closure, Meroitic)
+
+The fresh round on v9 ran in the Meroitic session
+after the 1 hour wait from publication. The session
+authenticated the deposited v9 (SHA-256 as in the v9
+addendum, independently matched) against the
+recommendations ledger at `a6cf700c` and returned:
+"After a full review, I have no new suggestions.
+This clean round on the deposited v9 meets the
+stated stopping condition for the Meroitic paper's
+post-publication cycle." L-M-8 was confirmed
+discharged, the front matter and closing marker now
+consistent. The Meroitic post-publication cycle is
+therefore closed on v9. The brief and the verbatim
+response are filed at the goal's
+`hidden_files/deposit-cycle-2026-11-30/`
+(`brief-meroitic-v9-r1.txt`,
+`resp-meroitic-v9-r1.txt`); the session's own output
+is `meroitic-v9-post-publication-review-2026-11-30.md`
+in its workspace.
