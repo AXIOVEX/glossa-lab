@@ -1672,6 +1672,39 @@ the recorded adjudication that answers them. A
 recommendation is never marked done from a summary: the
 evidence pointer in its row is the record that proves it.
 
+## Post-publication cycle (2026-11-30) — Meroitic v8/v9, ELSEWHERE v3
+
+On the owner's order of 2026-11-30 (the general
+deposit hold lifted for the Meroitic v8 and ELSEWHERE
+v3 texts only), both papers were deposited and the
+loop re-ran against the published texts. Meroitic v8:
+Zenodo record 24674803, DOI 10.5281/zenodo.24674803,
+published 2026-11-30T07:46:48Z, deposited PDF SHA-256
+`b476ca40d43b99318deb546e5b59e2ec2e1e4a6811f2d7da3af5d9cf278ff3be`.
+The post-publication round (Meroitic session; brief
+and verbatim response at the goal's
+`hidden_files/deposit-cycle-2026-11-30/`) authenticated
+the deposited PDF and returned one new item:
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| L-M-8 | Correct the Meroitic paper's closing version marker: p. 17 of deposited v8 reads "End of Preprint v7", carried forward from v7 while the front matter reads v8 (session item M8-PP-1) | done | APPLY; sustained by direct read of the deposited v8 (the closing line stands at line 1263 of the v8 build copy); session-classified minor metadata correction, expressly not claim-changing; applied in preprint v9 (Zenodo record 24678354, DOI 10.5281/zenodo.24678354, published 2026-11-30), whose closing marker reads "End of Preprint v9" consistently with its front matter, per the session's discharge condition; the v9 diff against v8 is confined to the version lines; no text, verdict, measurement, or conclusion changed |
+
+ELSEWHERE v3: Zenodo record 24674964, DOI
+10.5281/zenodo.24674964, published
+2026-11-30T07:49:24Z, deposited PDF SHA-256
+`13deb62ac173cc8ed8795dfa7e690935d9e3f7239b284d2e3c952651009d6d2a`.
+The post-publication round was briefed to both
+round-1 sessions; both authenticated the deposited
+PDF and returned no new suggestions, and the
+ELSEWHERE post-publication cycle closes on the
+published text (deposit record:
+`specs/106-elsewhere-world-model-templates/records/deposit-record-v3-2026-11-30.md`).
+
+Totals after the post-publication cycle, recounted
+from the data rows: 253 rows — 223 done, 8 accepted,
+0 open, 22 rejected.
+
 **AI disclosure:** this ledger was compiled by an AI agent
 (Muse, via Muse) at the direction of Tristen Pierson,
 per constitution sec. VI. It compiles dispositions of

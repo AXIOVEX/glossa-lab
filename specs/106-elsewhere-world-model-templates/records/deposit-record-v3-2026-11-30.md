@@ -56,3 +56,26 @@ stands for everything else.
 - **Loop wait:** a fresh 1 hour wait runs from this
   publication (2026-11-30T07:49:24Z) for the next
   round on this paper.
+
+## Post-publication loop outcome (2026-11-30)
+
+The 1 hour wait ran from publication
+(2026-11-30T07:49:24Z). The fresh round was briefed
+to both sessions that ran Round 1 (the Meroitic and
+Eteocypriot Co-scientist sessions) against the
+published v3, identified by record, DOI, and SHA-256;
+the brief and the verbatim responses are filed at the
+goal's `hidden_files/deposit-cycle-2026-11-30/`.
+Both sessions authenticated the deposited PDF and
+returned no new suggestions. The Meroitic session:
+"After a full review, I have no new suggestions. I
+authenticated the deposited v3 and reviewed all nine
+pages. L-W-1, L-W-2 and L-W-3 are correctly
+incorporated. This clean published-text round meets
+the stated stopping condition and closes this paper's
+cycle." The Eteocypriot session: "After reviewing
+all nine pages of the deposited v3 PDF and verifying
+its SHA-256 against the supplied value, I have no new
+suggestions." The ELSEWHERE post-publication cycle
+is therefore closed. No paper text, standing,
+verdict, or claim changed in the round.
