@@ -1,0 +1,3348 @@
+[
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -199.6977,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -187.9619,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -221.7404,
+    "k": 31,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -218.581,
+    "k": 5,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -226.4038,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -213.8239,
+    "k": 10,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_iid",
+  "gen_seed": 125021,
+  "kind": "fp",
+  "rep": 20,
+  "top_fit": -187.9619,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -215.0388,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -204.9487,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -222.4166,
+    "k": 36,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -221.3214,
+    "k": 39,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -237.8039,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -233.9665,
+    "k": 14,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_iid",
+  "gen_seed": 125022,
+  "kind": "fp",
+  "rep": 21,
+  "top_fit": -204.9487,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -223.0777,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -212.9251,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -231.7586,
+    "k": 39,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -231.8332,
+    "k": 40,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -254.9183,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -234.0599,
+    "k": 17,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_iid",
+  "gen_seed": 125023,
+  "kind": "fp",
+  "rep": 22,
+  "top_fit": -212.9251,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -220.0487,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -210.6295,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -231.8409,
+    "k": 35,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -227.7112,
+    "k": 37,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -234.8404,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -230.7842,
+    "k": 17,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_iid",
+  "gen_seed": 125024,
+  "kind": "fp",
+  "rep": 23,
+  "top_fit": -210.6295,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -223.8279,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -198.9841,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -224.2675,
+    "k": 44,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -231.9435,
+    "k": 41,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -239.901,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -236.3912,
+    "k": 14,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_iid",
+  "gen_seed": 125025,
+  "kind": "fp",
+  "rep": 24,
+  "top_fit": -198.9841,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -220.0434,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -206.7089,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -227.2547,
+    "k": 37,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -232.3006,
+    "k": 41,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -249.5637,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -227.9491,
+    "k": 17,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_iid",
+  "gen_seed": 125026,
+  "kind": "fp",
+  "rep": 25,
+  "top_fit": -206.7089,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -198.726,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -178.2457,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -220.6469,
+    "k": 8,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -224.2106,
+    "k": 11,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -235.711,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -210.4139,
+    "k": 12,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_iid",
+  "gen_seed": 125027,
+  "kind": "fp",
+  "rep": 26,
+  "top_fit": -178.2457,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -214.9796,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -205.1993,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -227.186,
+    "k": 37,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -232.6539,
+    "k": 42,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -242.0339,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -230.7907,
+    "k": 10,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_iid",
+  "gen_seed": 125028,
+  "kind": "fp",
+  "rep": 27,
+  "top_fit": -205.1993,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -227.8398,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -221.6046,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -233.977,
+    "k": 40,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -233.7741,
+    "k": 38,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -246.8762,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -242.4793,
+    "k": 11,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_iid",
+  "gen_seed": 125029,
+  "kind": "fp",
+  "rep": 28,
+  "top_fit": -221.6046,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -200.2502,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -186.1036,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -216.8455,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -222.5011,
+    "k": 36,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -233.4793,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -215.2713,
+    "k": 6,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_iid",
+  "gen_seed": 125030,
+  "kind": "fp",
+  "rep": 29,
+  "top_fit": -186.1036,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -214.5088,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -193.8563,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -235.5501,
+    "k": 40,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -239.4838,
+    "k": 42,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -259.0902,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -235.3459,
+    "k": 15,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_perm",
+  "gen_seed": 125031,
+  "kind": "fp",
+  "rep": 30,
+  "top_fit": -193.8563,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -221.5348,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -191.6836,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -236.9094,
+    "k": 46,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -243.6576,
+    "k": 44,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -271.8491,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -248.43,
+    "k": 11,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_perm",
+  "gen_seed": 125032,
+  "kind": "fp",
+  "rep": 31,
+  "top_fit": -191.6836,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -211.3523,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -196.9746,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -228.6536,
+    "k": 44,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -238.2253,
+    "k": 44,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -252.5962,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -219.9562,
+    "k": 9,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_perm",
+  "gen_seed": 125033,
+  "kind": "fp",
+  "rep": 32,
+  "top_fit": -196.9746,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -211.4436,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -195.8942,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -232.5611,
+    "k": 42,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -232.8328,
+    "k": 42,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -256.2911,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -221.3739,
+    "k": 8,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_perm",
+  "gen_seed": 125034,
+  "kind": "fp",
+  "rep": 33,
+  "top_fit": -195.8942,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -210.2752,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -187.8854,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -233.7103,
+    "k": 42,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -243.0864,
+    "k": 48,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -258.7822,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -246.0446,
+    "k": 10,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_perm",
+  "gen_seed": 125035,
+  "kind": "fp",
+  "rep": 34,
+  "top_fit": -187.8854,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -197.7442,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -168.0344,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -230.295,
+    "k": 36,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -219.4081,
+    "k": 19,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -233.7599,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -226.5203,
+    "k": 9,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_perm",
+  "gen_seed": 125036,
+  "kind": "fp",
+  "rep": 35,
+  "top_fit": -168.0344,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -205.6377,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -187.5695,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -224.5137,
+    "k": 35,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -226.1492,
+    "k": 38,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -244.2876,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -225.4342,
+    "k": 7,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_perm",
+  "gen_seed": 125037,
+  "kind": "fp",
+  "rep": 36,
+  "top_fit": -187.5695,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -232.0975,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -223.9624,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -230.2793,
+    "k": 37,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -227.0384,
+    "k": 41,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -275.9522,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -245.3451,
+    "k": 12,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_perm",
+  "gen_seed": 125038,
+  "kind": "fp",
+  "rep": 37,
+  "top_fit": -223.9624,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -224.3963,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -221.8403,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -223.4096,
+    "k": 41,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -231.2646,
+    "k": 39,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -255.2102,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -237.3625,
+    "k": 7,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_perm",
+  "gen_seed": 125039,
+  "kind": "fp",
+  "rep": 38,
+  "top_fit": -221.8403,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "fit": -205.5266,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "fit": -199.2088,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "fit": -231.3257,
+    "k": 39,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "fit": -233.8672,
+    "k": 19,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "fit": -235.2914,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "fit": -227.7003,
+    "k": 10,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": "fp_perm",
+  "gen_seed": 125040,
+  "kind": "fp",
+  "rep": 39,
+  "top_fit": -199.2088,
+  "top_scheme": "NUL"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.8519,
+    "fit": -180.8284,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.7407,
+    "fit": -171.738,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.7778,
+    "fit": -214.844,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.0,
+    "fit": -221.7473,
+    "k": 44,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.0926,
+    "fit": -241.3558,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.7593,
+    "fit": -213.1217,
+    "k": 4,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125001,
+  "kind": "true",
+  "rep": 0,
+  "top_accuracy": 0.7407,
+  "top_decoded": [
+   [
+    "ke"
+   ],
+   [
+    "lo",
+    "ti",
+    "o"
+   ],
+   [
+    "pi",
+    "la",
+    "i",
+    "ti"
+   ],
+   [
+    "si",
+    "o",
+    "ro",
+    "pi"
+   ],
+   [
+    "la",
+    "o"
+   ],
+   [
+    "mu",
+    "pi",
+    "la",
+    "pe",
+    "a"
+   ],
+   [
+    "ta",
+    "ni",
+    "pi",
+    "ke",
+    "a",
+    "ke",
+    "a",
+    "te"
+   ],
+   [
+    "ri",
+    "wo",
+    "mu",
+    "na",
+    "mu",
+    "na"
+   ],
+   [
+    "ke",
+    "zo",
+    "re",
+    "ka",
+    "sa"
+   ],
+   [
+    "lo",
+    "ti"
+   ],
+   [
+    "o",
+    "na",
+    "sa",
+    "ri"
+   ]
+  ],
+  "top_fit": -171.738,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "ko",
+    "nu"
+   ]
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.7593,
+    "fit": -189.4732,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.8148,
+    "fit": -176.1359,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.7037,
+    "fit": -206.5698,
+    "k": 8,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.037,
+    "fit": -225.6487,
+    "k": 40,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.1111,
+    "fit": -254.675,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.6852,
+    "fit": -208.2022,
+    "k": 5,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125002,
+  "kind": "true",
+  "rep": 1,
+  "top_accuracy": 0.8148,
+  "top_decoded": [
+   [
+    "zo",
+    "ti"
+   ],
+   [
+    "mo",
+    "e",
+    "we"
+   ],
+   [
+    "ti",
+    "mo",
+    "nu"
+   ],
+   [
+    "to"
+   ],
+   [
+    "sa",
+    "to",
+    "ro"
+   ],
+   [
+    "lu",
+    "sa",
+    "to",
+    "ro",
+    "lu"
+   ],
+   [
+    "nu",
+    "to",
+    "lu",
+    "a",
+    "pi",
+    "pa",
+    "lo",
+    "a",
+    "a"
+   ],
+   [
+    "o",
+    "i",
+    "ni",
+    "se",
+    "o",
+    "ko",
+    "ri"
+   ],
+   [
+    "o",
+    "u",
+    "se",
+    "ta",
+    "mo",
+    "te"
+   ],
+   [
+    "ne",
+    "ta"
+   ],
+   [
+    "te",
+    "a",
+    "ri",
+    "si",
+    "ta"
+   ]
+  ],
+  "top_fit": -176.1359,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "wo",
+    "za"
+   ]
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.7593,
+    "fit": -150.8242,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.7037,
+    "fit": -151.3572,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.5741,
+    "fit": -190.528,
+    "k": 10,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.0741,
+    "fit": -224.825,
+    "k": 45,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.1111,
+    "fit": -272.1651,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.7037,
+    "fit": -201.1926,
+    "k": 2,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125003,
+  "kind": "true",
+  "rep": 2,
+  "top_accuracy": 0.7593,
+  "top_decoded": [
+   [
+    "u",
+    "na"
+   ],
+   [
+    "se",
+    "to",
+    "lu"
+   ],
+   [
+    "sa",
+    "to",
+    "ro",
+    "u",
+    "na"
+   ],
+   [
+    "ri",
+    "e",
+    "u",
+    "na"
+   ],
+   [
+    "pa",
+    "si",
+    "le"
+   ],
+   [
+    "o",
+    "na",
+    "ta",
+    "si",
+    "wo",
+    "i"
+   ],
+   [
+    "pa",
+    "si",
+    "le",
+    "o",
+    "na",
+    "si",
+    "wo",
+    "i",
+    "pa",
+    "si"
+   ],
+   [
+    "le",
+    "wo",
+    "se",
+    "pa",
+    "ne",
+    "pa",
+    "si"
+   ],
+   [
+    "le",
+    "wo",
+    "na",
+    "ti",
+    "mo",
+    "ka",
+    "ri"
+   ],
+   [
+    "o",
+    "se"
+   ],
+   [
+    "pa",
+    "si",
+    "le",
+    "o",
+    "se"
+   ]
+  ],
+  "top_fit": -150.8242,
+  "top_scheme": "HOM",
+  "top_transform": {
+   "merges": {
+    "ko": "pa",
+    "ku": "si",
+    "wi": "o"
+   }
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 1.0,
+    "fit": -128.5354,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.7778,
+    "fit": -122.547,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.7778,
+    "fit": -151.3503,
+    "k": 8,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.037,
+    "fit": -205.6434,
+    "k": 38,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.1296,
+    "fit": -271.5801,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.7593,
+    "fit": -172.8197,
+    "k": 2,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125004,
+  "kind": "true",
+  "rep": 3,
+  "top_accuracy": 0.7778,
+  "top_decoded": [
+   [
+    "o"
+   ],
+   [
+    "le",
+    "o"
+   ],
+   [
+    "le",
+    "o",
+    "se",
+    "ti",
+    "mo"
+   ],
+   [
+    "ka",
+    "ri",
+    "wo"
+   ],
+   [
+    "se",
+    "ti",
+    "mo"
+   ],
+   [
+    "ka",
+    "ri",
+    "ni"
+   ],
+   [
+    "se",
+    "ti",
+    "mo",
+    "ka",
+    "ri",
+    "wo",
+    "pa",
+    "si",
+    "ni"
+   ],
+   [
+    "wo",
+    "ti",
+    "mo",
+    "ka",
+    "ri"
+   ],
+   [
+    "se",
+    "pa",
+    "si",
+    "le",
+    "wo",
+    "se",
+    "ti"
+   ],
+   [
+    "mo",
+    "ka"
+   ],
+   [
+    "ri",
+    "se",
+    "pa",
+    "si"
+   ]
+  ],
+  "top_fit": -122.547,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "ku",
+    "ta"
+   ]
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.9074,
+    "fit": -177.7894,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.8519,
+    "fit": -173.3013,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.8519,
+    "fit": -203.3104,
+    "k": 0,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.0185,
+    "fit": -230.2502,
+    "k": 39,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.1111,
+    "fit": -248.3211,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.7963,
+    "fit": -202.0802,
+    "k": 2,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125005,
+  "kind": "true",
+  "rep": 4,
+  "top_accuracy": 0.8519,
+  "top_decoded": [
+   [
+    "ki"
+   ],
+   [
+    "ti",
+    "mi",
+    "la"
+   ],
+   [
+    "ku",
+    "na",
+    "to",
+    "a"
+   ],
+   [
+    "ri",
+    "si",
+    "ti",
+    "ja"
+   ],
+   [
+    "u",
+    "e",
+    "mi"
+   ],
+   [
+    "to",
+    "re",
+    "lo",
+    "no",
+    "wo",
+    "e"
+   ],
+   [
+    "mi",
+    "ti",
+    "mo",
+    "ta",
+    "mo",
+    "ne",
+    "o",
+    "na",
+    "jo"
+   ],
+   [
+    "ka",
+    "e",
+    "pe",
+    "ta"
+   ],
+   [
+    "sa",
+    "ne",
+    "ta",
+    "i",
+    "i",
+    "sa",
+    "za"
+   ],
+   [
+    "ni"
+   ],
+   [
+    "ta",
+    "se",
+    "o",
+    "na",
+    "sa"
+   ]
+  ],
+  "top_fit": -173.3013,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "ma",
+    "mu"
+   ]
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.8519,
+    "fit": -162.1753,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.8333,
+    "fit": -157.0119,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.8704,
+    "fit": -177.1704,
+    "k": 0,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.1111,
+    "fit": -221.0114,
+    "k": 8,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.1111,
+    "fit": -223.7588,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.8333,
+    "fit": -176.2757,
+    "k": 2,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125006,
+  "kind": "true",
+  "rep": 5,
+  "top_accuracy": 0.8333,
+  "top_decoded": [
+   [
+    "sa",
+    "te"
+   ],
+   [
+    "ta"
+   ],
+   [
+    "e",
+    "u",
+    "ko",
+    "ne"
+   ],
+   [
+    "tu",
+    "ka",
+    "ne",
+    "to"
+   ],
+   [
+    "u",
+    "ta"
+   ],
+   [
+    "i",
+    "ka",
+    "te",
+    "ta",
+    "se"
+   ],
+   [
+    "i",
+    "tu",
+    "ka",
+    "i",
+    "a",
+    "ri",
+    "si",
+    "to",
+    "pa",
+    "to"
+   ],
+   [
+    "o",
+    "a",
+    "ri",
+    "si",
+    "ta",
+    "ko",
+    "ra"
+   ],
+   [
+    "u",
+    "ku",
+    "po",
+    "ro",
+    "ko",
+    "ra",
+    "ti"
+   ],
+   [
+    "wo"
+   ],
+   [
+    "e",
+    "mi",
+    "o",
+    "o",
+    "mo"
+   ]
+  ],
+  "top_fit": -157.0119,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "la",
+    "wa"
+   ]
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 1.0,
+    "fit": -139.0773,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.7593,
+    "fit": -146.7147,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.8333,
+    "fit": -175.3638,
+    "k": 0,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.1296,
+    "fit": -224.5475,
+    "k": 43,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.1111,
+    "fit": -275.338,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.7778,
+    "fit": -170.76,
+    "k": 3,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125007,
+  "kind": "true",
+  "rep": 6,
+  "top_accuracy": 1.0,
+  "top_decoded": [
+   [
+    "ri",
+    "wo"
+   ],
+   [
+    "se",
+    "pa",
+    "si"
+   ],
+   [
+    "le",
+    "wo",
+    "se",
+    "ti",
+    "mo"
+   ],
+   [
+    "ka",
+    "ri",
+    "wo",
+    "se"
+   ],
+   [
+    "pa",
+    "si",
+    "le"
+   ],
+   [
+    "wo",
+    "se",
+    "ti",
+    "mo",
+    "ka",
+    "ri"
+   ],
+   [
+    "wo",
+    "se",
+    "pa",
+    "si",
+    "le",
+    "wo",
+    "se",
+    "na",
+    "me",
+    "sa"
+   ],
+   [
+    "ta",
+    "si",
+    "wo",
+    "i",
+    "ko",
+    "ne",
+    "sa"
+   ],
+   [
+    "ta",
+    "si",
+    "wo",
+    "i",
+    "ko",
+    "ne",
+    "sa"
+   ],
+   [
+    "ta",
+    "si"
+   ],
+   [
+    "wo",
+    "i",
+    "ko",
+    "ne",
+    "sa"
+   ]
+  ],
+  "top_fit": -139.0773,
+  "top_scheme": "HOM",
+  "top_transform": {
+   "merges": {
+    "lu": "wo",
+    "ru": "se",
+    "zo": "si"
+   }
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.7963,
+    "fit": -201.8018,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.8333,
+    "fit": -204.692,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.3148,
+    "fit": -222.5725,
+    "k": 36,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.0741,
+    "fit": -226.99,
+    "k": 40,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.1481,
+    "fit": -266.9591,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.6667,
+    "fit": -232.0509,
+    "k": 7,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125008,
+  "kind": "true",
+  "rep": 7,
+  "top_accuracy": 0.7963,
+  "top_decoded": [
+   [
+    "tu",
+    "tu"
+   ],
+   [
+    "o",
+    "lo",
+    "mi"
+   ],
+   [
+    "la",
+    "a",
+    "la",
+    "mi",
+    "no"
+   ],
+   [
+    "a",
+    "pi",
+    "o",
+    "e"
+   ],
+   [
+    "ti",
+    "o",
+    "pi"
+   ],
+   [
+    "lo",
+    "o",
+    "o",
+    "se",
+    "ti",
+    "sa"
+   ],
+   [
+    "ti",
+    "o",
+    "to",
+    "ro",
+    "se",
+    "ta",
+    "se",
+    "ka",
+    "ri",
+    "po"
+   ],
+   [
+    "ke",
+    "wo",
+    "i",
+    "wa",
+    "to",
+    "ki",
+    "lo"
+   ],
+   [
+    "a",
+    "na",
+    "o",
+    "e",
+    "ke",
+    "pa",
+    "re"
+   ],
+   [
+    "wo",
+    "ro"
+   ],
+   [
+    "i",
+    "ko",
+    "pu",
+    "ru",
+    "wo"
+   ]
+  ],
+  "top_fit": -201.8018,
+  "top_scheme": "HOM",
+  "top_transform": {
+   "merges": {
+    "le": "o",
+    "pe": "se",
+    "ra": "to"
+   }
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.8889,
+    "fit": -178.319,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.8519,
+    "fit": -178.9495,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.8519,
+    "fit": -208.1962,
+    "k": 0,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.0741,
+    "fit": -226.0115,
+    "k": 3,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.1111,
+    "fit": -226.4158,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.7778,
+    "fit": -204.5269,
+    "k": 5,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125009,
+  "kind": "true",
+  "rep": 8,
+  "top_accuracy": 0.8889,
+  "top_decoded": [
+   [
+    "ka",
+    "wi"
+   ],
+   [
+    "to",
+    "i",
+    "ka"
+   ],
+   [
+    "si",
+    "ke",
+    "ne",
+    "to",
+    "i"
+   ],
+   [
+    "pi",
+    "me",
+    "ta",
+    "se"
+   ],
+   [
+    "e",
+    "mi",
+    "to"
+   ],
+   [
+    "po",
+    "e",
+    "mi",
+    "ti",
+    "se",
+    "ta"
+   ],
+   [
+    "lo",
+    "ne",
+    "pa",
+    "mi",
+    "to",
+    "ke",
+    "a",
+    "ke",
+    "o",
+    "na"
+   ],
+   [
+    "si",
+    "me",
+    "e",
+    "lo",
+    "o",
+    "ti",
+    "mo"
+   ],
+   [
+    "ka",
+    "sa",
+    "ko",
+    "a",
+    "ta",
+    "ti",
+    "ma"
+   ],
+   [
+    "a",
+    "ma"
+   ],
+   [
+    "o",
+    "o",
+    "na",
+    "te",
+    "o"
+   ]
+  ],
+  "top_fit": -178.319,
+  "top_scheme": "HOM",
+  "top_transform": {
+   "merges": {
+    "li": "o",
+    "ri": "to",
+    "wo": "mi"
+   }
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.8148,
+    "fit": -207.864,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.8148,
+    "fit": -197.0422,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.6667,
+    "fit": -225.5775,
+    "k": 9,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.0185,
+    "fit": -233.6795,
+    "k": 45,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.0926,
+    "fit": -242.426,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.7593,
+    "fit": -225.1128,
+    "k": 4,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125010,
+  "kind": "true",
+  "rep": 9,
+  "top_accuracy": 0.8148,
+  "top_decoded": [
+   [
+    "li",
+    "na"
+   ],
+   [
+    "sa",
+    "na",
+    "no"
+   ],
+   [
+    "ti",
+    "ma",
+    "ko",
+    "ti"
+   ],
+   [
+    "ma",
+    "ko",
+    "a",
+    "to"
+   ],
+   [
+    "o",
+    "ro"
+   ],
+   [
+    "sa",
+    "sa",
+    "ru",
+    "te",
+    "pa"
+   ],
+   [
+    "me",
+    "e",
+    "u",
+    "ti",
+    "mo",
+    "ka",
+    "u",
+    "ru",
+    "to",
+    "a"
+   ],
+   [
+    "sa",
+    "ta",
+    "la",
+    "o",
+    "lo",
+    "o",
+    "na"
+   ],
+   [
+    "pa",
+    "zo",
+    "re",
+    "li",
+    "o",
+    "te"
+   ],
+   [
+    "me",
+    "ri"
+   ],
+   [
+    "wa",
+    "ma",
+    "u"
+   ]
+  ],
+  "top_fit": -197.0422,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "ki",
+    "wo"
+   ]
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.7963,
+    "fit": -146.7638,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.7222,
+    "fit": -143.3661,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.8333,
+    "fit": -188.502,
+    "k": 0,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.0926,
+    "fit": -208.9919,
+    "k": 40,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.1481,
+    "fit": -276.4473,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.7963,
+    "fit": -188.4729,
+    "k": 3,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125011,
+  "kind": "true",
+  "rep": 10,
+  "top_accuracy": 0.7222,
+  "top_decoded": [
+   [
+    "ni",
+    "le"
+   ],
+   [
+    "wo",
+    "se",
+    "na"
+   ],
+   [
+    "me",
+    "sa",
+    "ta",
+    "si",
+    "wo"
+   ],
+   [
+    "i",
+    "ko",
+    "sa"
+   ],
+   [
+    "ta",
+    "si",
+    "wo"
+   ],
+   [
+    "i",
+    "ko",
+    "ta",
+    "si"
+   ],
+   [
+    "wo",
+    "i",
+    "ko",
+    "ta",
+    "ni",
+    "wo",
+    "i",
+    "ko"
+   ],
+   [
+    "pa",
+    "si",
+    "le",
+    "wo",
+    "se"
+   ],
+   [
+    "ta",
+    "ni",
+    "wo",
+    "i",
+    "ko"
+   ],
+   [
+    "ta",
+    "ni"
+   ],
+   [
+    "ka",
+    "i",
+    "ko",
+    "lo"
+   ]
+  ],
+  "top_fit": -143.3661,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "ku",
+    "ne"
+   ]
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.5926,
+    "fit": -164.0153,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.6667,
+    "fit": -152.9032,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.5185,
+    "fit": -204.4606,
+    "k": 17,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.1111,
+    "fit": -223.5797,
+    "k": 43,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.1481,
+    "fit": -273.4665,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.6296,
+    "fit": -225.1626,
+    "k": 5,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125012,
+  "kind": "true",
+  "rep": 11,
+  "top_accuracy": 0.6667,
+  "top_decoded": [
+   [
+    "wo",
+    "so"
+   ],
+   [
+    "pu",
+    "ru",
+    "wo"
+   ],
+   [
+    "so",
+    "pu",
+    "ru",
+    "wo",
+    "so"
+   ],
+   [
+    "pu",
+    "ru",
+    "wo",
+    "so"
+   ],
+   [
+    "se"
+   ],
+   [
+    "zo",
+    "mo",
+    "se"
+   ],
+   [
+    "mo",
+    "zo",
+    "ti",
+    "mo",
+    "ti",
+    "mo"
+   ],
+   [
+    "ti",
+    "mo",
+    "se",
+    "e",
+    "wi"
+   ],
+   [
+    "mo",
+    "e",
+    "ti",
+    "mo",
+    "e"
+   ],
+   [
+    "we"
+   ],
+   [
+    "se",
+    "lu",
+    "lu",
+    "sa",
+    "to"
+   ]
+  ],
+  "top_fit": -152.9032,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "re",
+    "wa"
+   ]
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.8333,
+    "fit": -175.0396,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.8333,
+    "fit": -160.468,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.8333,
+    "fit": -195.8462,
+    "k": 3,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.037,
+    "fit": -226.5663,
+    "k": 39,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.0926,
+    "fit": -266.6584,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.7222,
+    "fit": -191.9631,
+    "k": 5,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125013,
+  "kind": "true",
+  "rep": 12,
+  "top_accuracy": 0.8333,
+  "top_decoded": [
+   [
+    "o",
+    "na"
+   ],
+   [
+    "si",
+    "lo"
+   ],
+   [
+    "e",
+    "ro",
+    "to",
+    "me",
+    "u"
+   ],
+   [
+    "na",
+    "to",
+    "ti",
+    "we"
+   ],
+   [
+    "i",
+    "te",
+    "mi"
+   ],
+   [
+    "wo",
+    "se",
+    "se",
+    "to",
+    "lu",
+    "sa"
+   ],
+   [
+    "to",
+    "ro",
+    "u",
+    "se",
+    "to",
+    "lu",
+    "sa",
+    "ma",
+    "ro"
+   ],
+   [
+    "u",
+    "ri",
+    "e",
+    "u",
+    "pa"
+   ],
+   [
+    "si",
+    "le",
+    "wo",
+    "ta",
+    "wo"
+   ],
+   [
+    "i",
+    "ko"
+   ],
+   [
+    "le",
+    "wo",
+    "se"
+   ]
+  ],
+  "top_fit": -160.468,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "jo",
+    "ku"
+   ]
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.7963,
+    "fit": -166.2429,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.7407,
+    "fit": -165.7583,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.7222,
+    "fit": -205.8915,
+    "k": 4,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.037,
+    "fit": -227.4458,
+    "k": 46,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.0556,
+    "fit": -230.5032,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.6852,
+    "fit": -198.7918,
+    "k": 6,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125014,
+  "kind": "true",
+  "rep": 13,
+  "top_accuracy": 0.7407,
+  "top_decoded": [
+   [
+    "wo"
+   ],
+   [
+    "zo",
+    "u"
+   ],
+   [
+    "tu",
+    "a",
+    "ke",
+    "to"
+   ],
+   [
+    "ro",
+    "u",
+    "pa",
+    "po"
+   ],
+   [
+    "wo",
+    "ti"
+   ],
+   [
+    "mo",
+    "ke",
+    "re",
+    "to",
+    "se",
+    "e"
+   ],
+   [
+    "mi",
+    "e",
+    "te",
+    "u",
+    "ro",
+    "to",
+    "ku",
+    "po",
+    "ku"
+   ],
+   [
+    "si",
+    "le",
+    "wo",
+    "se",
+    "e",
+    "te"
+   ],
+   [
+    "to",
+    "ro",
+    "to",
+    "ku",
+    "po",
+    "ku",
+    "si"
+   ],
+   [
+    "le",
+    "wo"
+   ],
+   [
+    "e",
+    "pi",
+    "o",
+    "ro"
+   ]
+  ],
+  "top_fit": -165.7583,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "pe",
+    "wa"
+   ]
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.6481,
+    "fit": -183.6881,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.7407,
+    "fit": -163.6254,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.5741,
+    "fit": -212.0777,
+    "k": 7,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.0926,
+    "fit": -227.3941,
+    "k": 43,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.1296,
+    "fit": -246.241,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.7037,
+    "fit": -233.5726,
+    "k": 4,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125015,
+  "kind": "true",
+  "rep": 14,
+  "top_accuracy": 0.7407,
+  "top_decoded": [
+   [
+    "te"
+   ],
+   [
+    "te"
+   ],
+   [
+    "o",
+    "na",
+    "sa",
+    "ko",
+    "ku"
+   ],
+   [
+    "sa",
+    "ru",
+    "ta",
+    "a"
+   ],
+   [
+    "po"
+   ],
+   [
+    "ke",
+    "ke",
+    "ke"
+   ],
+   [
+    "ke",
+    "lo",
+    "o",
+    "pi",
+    "la",
+    "ko",
+    "ko"
+   ],
+   [
+    "si",
+    "o",
+    "ro",
+    "pi",
+    "la",
+    "ko",
+    "o"
+   ],
+   [
+    "o",
+    "pi",
+    "la",
+    "ko",
+    "pe",
+    "a",
+    "ta"
+   ],
+   [
+    "ni",
+    "pi"
+   ],
+   [
+    "po",
+    "a",
+    "ke",
+    "a"
+   ]
+  ],
+  "top_fit": -163.6254,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "nu",
+    "su"
+   ]
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.963,
+    "fit": -134.6587,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.7407,
+    "fit": -123.0657,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.7407,
+    "fit": -162.5894,
+    "k": 9,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.0,
+    "fit": -212.4443,
+    "k": 37,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.2222,
+    "fit": -271.1197,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.7407,
+    "fit": -194.9178,
+    "k": 2,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125016,
+  "kind": "true",
+  "rep": 15,
+  "top_accuracy": 0.7407,
+  "top_decoded": [
+   [
+    "se",
+    "pa"
+   ],
+   [
+    "si",
+    "le",
+    "wo"
+   ],
+   [
+    "le",
+    "o",
+    "la"
+   ],
+   [
+    "o",
+    "se",
+    "la",
+    "o"
+   ],
+   [
+    "ti",
+    "mo"
+   ],
+   [
+    "ka",
+    "ri",
+    "se",
+    "ti"
+   ],
+   [
+    "mo",
+    "ka",
+    "ri",
+    "wo",
+    "le",
+    "wo",
+    "se",
+    "ti",
+    "mo"
+   ],
+   [
+    "ka",
+    "ri",
+    "se",
+    "pa",
+    "si",
+    "le"
+   ],
+   [
+    "wo",
+    "ti",
+    "mo",
+    "ka",
+    "ri"
+   ],
+   [
+    "pa"
+   ],
+   [
+    "si",
+    "le",
+    "ti"
+   ]
+  ],
+  "top_fit": -123.0657,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "ne",
+    "su"
+   ]
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.9444,
+    "fit": -146.5737,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.8333,
+    "fit": -144.8837,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.7963,
+    "fit": -176.0044,
+    "k": 6,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.0556,
+    "fit": -215.8074,
+    "k": 38,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.1481,
+    "fit": -243.887,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.7963,
+    "fit": -186.5697,
+    "k": 3,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125017,
+  "kind": "true",
+  "rep": 16,
+  "top_accuracy": 0.8333,
+  "top_decoded": [
+   [
+    "e",
+    "pe"
+   ],
+   [
+    "se",
+    "ta"
+   ],
+   [
+    "o",
+    "pa",
+    "i",
+    "pa"
+   ],
+   [
+    "ra",
+    "me",
+    "no",
+    "ne"
+   ],
+   [
+    "ti",
+    "ma",
+    "ko"
+   ],
+   [
+    "ra",
+    "u",
+    "to",
+    "ke",
+    "ru",
+    "wo"
+   ],
+   [
+    "se",
+    "e",
+    "lo",
+    "ti",
+    "mo",
+    "ke",
+    "re",
+    "te",
+    "o"
+   ],
+   [
+    "to",
+    "to",
+    "ki",
+    "na",
+    "pi",
+    "o"
+   ],
+   [
+    "mi",
+    "e",
+    "lo",
+    "a",
+    "ri"
+   ],
+   [
+    "si",
+    "ti"
+   ],
+   [
+    "la",
+    "se",
+    "mi",
+    "e"
+   ]
+  ],
+  "top_fit": -144.8837,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "pu",
+    "xe"
+   ]
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.9444,
+    "fit": -191.9695,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.7963,
+    "fit": -187.3602,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.3704,
+    "fit": -219.3555,
+    "k": 36,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.0741,
+    "fit": -231.0119,
+    "k": 42,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.1111,
+    "fit": -265.1026,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.7778,
+    "fit": -221.2548,
+    "k": 2,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125018,
+  "kind": "true",
+  "rep": 17,
+  "top_accuracy": 0.7963,
+  "top_decoded": [
+   [
+    "mo"
+   ],
+   [
+    "tu",
+    "ko",
+    "zo"
+   ],
+   [
+    "pe",
+    "re",
+    "we",
+    "a"
+   ],
+   [
+    "ku",
+    "po",
+    "ro",
+    "ti"
+   ],
+   [
+    "ma",
+    "a",
+    "mi"
+   ],
+   [
+    "no",
+    "mo",
+    "te",
+    "la",
+    "ko"
+   ],
+   [
+    "ra",
+    "we",
+    "pa",
+    "mi",
+    "wo",
+    "i",
+    "ma"
+   ],
+   [
+    "ti",
+    "ri",
+    "a",
+    "ri",
+    "si"
+   ],
+   [
+    "o",
+    "na",
+    "si",
+    "ke",
+    "re",
+    "te",
+    "we"
+   ],
+   [
+    "to",
+    "zo"
+   ],
+   [
+    "wa",
+    "so",
+    "a",
+    "na",
+    "ja"
+   ]
+  ],
+  "top_fit": -187.3602,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "lu",
+    "u"
+   ]
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 0.9074,
+    "fit": -175.1423,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.8148,
+    "fit": -167.5845,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.7407,
+    "fit": -195.7502,
+    "k": 6,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.0185,
+    "fit": -226.4636,
+    "k": 41,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.1296,
+    "fit": -255.9613,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.8519,
+    "fit": -198.7344,
+    "k": 0,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125019,
+  "kind": "true",
+  "rep": 18,
+  "top_accuracy": 0.8148,
+  "top_decoded": [
+   [
+    "jo",
+    "se"
+   ],
+   [
+    "mi",
+    "so",
+    "mu"
+   ],
+   [
+    "ti",
+    "te",
+    "ro"
+   ],
+   [
+    "u",
+    "nu",
+    "sa",
+    "o"
+   ],
+   [
+    "ti",
+    "mo",
+    "ku"
+   ],
+   [
+    "po",
+    "ro",
+    "se",
+    "o",
+    "ti",
+    "mo"
+   ],
+   [
+    "ke",
+    "re",
+    "te",
+    "o",
+    "e",
+    "pe",
+    "se",
+    "ta"
+   ],
+   [
+    "ki",
+    "li",
+    "ka",
+    "wi",
+    "to",
+    "i",
+    "ka"
+   ],
+   [
+    "si",
+    "ke",
+    "ne",
+    "to",
+    "i",
+    "lo"
+   ],
+   [
+    "ta"
+   ],
+   [
+    "u",
+    "nu",
+    "a",
+    "po",
+    "e"
+   ]
+  ],
+  "top_fit": -167.5845,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "pi",
+    "zo"
+   ]
+  },
+  "true_scheme": "HOM"
+ },
+ {
+  "candidates": {
+   "HOM": {
+    "accuracy": 1.0,
+    "fit": -162.1096,
+    "k": 3,
+    "proposals": 160000
+   },
+   "NUL": {
+    "accuracy": 0.8148,
+    "fit": -161.4601,
+    "k": 2,
+    "proposals": 160000
+   },
+   "SUB": {
+    "accuracy": 0.8333,
+    "fit": -181.1085,
+    "k": 6,
+    "proposals": 160000
+   },
+   "SUB+TRN": {
+    "accuracy": 0.0926,
+    "fit": -215.5257,
+    "k": 4,
+    "proposals": 160000
+   },
+   "TRN-A": {
+    "accuracy": 0.0926,
+    "fit": -220.8169,
+    "k": 1,
+    "proposals": 0
+   },
+   "TRN-B": {
+    "accuracy": 0.8889,
+    "fit": -188.1695,
+    "k": 0,
+    "proposals": 160000
+   }
+  },
+  "cell": 9,
+  "fp_kind": null,
+  "gen_seed": 125020,
+  "kind": "true",
+  "rep": 19,
+  "top_accuracy": 0.8148,
+  "top_decoded": [
+   [
+    "o"
+   ],
+   [
+    "i",
+    "o",
+    "se"
+   ],
+   [
+    "e",
+    "mi",
+    "sa",
+    "ta",
+    "sa"
+   ],
+   [
+    "ko",
+    "ra",
+    "u",
+    "e"
+   ],
+   [
+    "mi",
+    "sa"
+   ],
+   [
+    "ta",
+    "ru",
+    "ro",
+    "o"
+   ],
+   [
+    "ru",
+    "ko",
+    "ra",
+    "u",
+    "to",
+    "ti",
+    "ma",
+    "ro",
+    "e"
+   ],
+   [
+    "mi",
+    "to",
+    "mo",
+    "sa",
+    "ko",
+    "ra"
+   ],
+   [
+    "u",
+    "mi",
+    "ti",
+    "wi",
+    "se",
+    "ta"
+   ],
+   [
+    "se",
+    "a"
+   ],
+   [
+    "pa",
+    "su",
+    "ko",
+    "ni",
+    "ka"
+   ]
+  ],
+  "top_fit": -161.4601,
+  "top_scheme": "NUL",
+  "top_transform": {
+   "nulls": [
+    "na",
+    "re"
+   ]
+  },
+  "true_scheme": "HOM"
+ }
+]

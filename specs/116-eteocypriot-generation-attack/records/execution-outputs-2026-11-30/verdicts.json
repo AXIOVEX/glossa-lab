@@ -1,0 +1,231 @@
+{
+ "cells": {
+  "1": {
+   "admission_line": -25.5797,
+   "cell_pass": true,
+   "identification": 20,
+   "identification_pass": true,
+   "identification_rule": "boundary F1 >= 0.5 (filed operationalization)",
+   "max_fp_fit": -47.7202,
+   "median_recovery": 0.9394,
+   "min_true_fit": -25.5797,
+   "recovery_pass": true,
+   "separation_margin": 22.1405,
+   "separation_pass": true
+  },
+  "10": {
+   "admission_line": -233.8367,
+   "cell_pass": false,
+   "identification": 0,
+   "identification_pass": false,
+   "max_fp_fit": -185.2522,
+   "median_recovery": 0.0741,
+   "min_true_fit": -233.8367,
+   "recovery_pass": false,
+   "separation_margin": -48.5845,
+   "separation_pass": false
+  },
+  "11": {
+   "admission_line": -1.0793,
+   "cell_pass": false,
+   "identification": 20,
+   "identification_pass": true,
+   "identification_rule": "slot-position F1 >= 0.5 (filed operationalization)",
+   "max_fp_statistic": -1.0622,
+   "median_recovery": 0.9036,
+   "min_true_statistic": -1.0793,
+   "recovery_pass": true,
+   "separation_margin": -0.0171,
+   "separation_pass": false
+  },
+  "12": {
+   "admission_line_accuracy": 0.2727,
+   "cell_pass": false,
+   "fp_share_greek_min": 0.0909,
+   "identification": 16,
+   "identification_pass": false,
+   "identification_rule": "per-replicate attribution accuracy >= 0.5 (filed operationalization)",
+   "median_recovery": 0.5455,
+   "min_true_accuracy": 0.2727,
+   "recovery_pass": false,
+   "separation_pass": false,
+   "separation_rule": "pure-Greek controls attribute >= 0.80 of sequences to Greek in >= 18/20 (spec.md 6.5 symmetric form)",
+   "symmetric_separation_count": 2
+  },
+  "13": {
+   "cell_pass": false,
+   "identification": 4,
+   "identification_pass": false,
+   "identification_rule": "both planted tally sequences flagged (score 1.0)",
+   "mean_recovery": 0.525,
+   "recovery_pass": false,
+   "recovery_rule": "bar applied to the mean score (spec.md 6.5)",
+   "separation_pass": false,
+   "separation_rule": "pure-Greek controls flag no sequence in >= 19/20 (spec.md 6.5 symmetric form)",
+   "symmetric_separation_count": 15
+  },
+  "2": {
+   "admission_line": -223.1734,
+   "cell_pass": false,
+   "identification": 16,
+   "identification_pass": false,
+   "max_fp_fit": -212.5094,
+   "median_recovery": 1.0,
+   "min_true_fit": -223.1734,
+   "recovery_pass": true,
+   "separation_margin": -10.664,
+   "separation_pass": false
+  },
+  "3": {
+   "admission_line": -216.9059,
+   "cell_pass": false,
+   "identification": 4,
+   "identification_pass": false,
+   "max_fp_fit": -220.8729,
+   "median_recovery": 0.9316,
+   "min_true_fit": -216.9059,
+   "recovery_pass": true,
+   "separation_margin": 3.967,
+   "separation_pass": true
+  },
+  "4": {
+   "admission_line": -224.6617,
+   "cell_pass": false,
+   "identification": 7,
+   "identification_pass": false,
+   "max_fp_fit": -208.5941,
+   "median_recovery": 1.0,
+   "min_true_fit": -224.6617,
+   "recovery_pass": true,
+   "separation_margin": -16.0676,
+   "separation_pass": false
+  },
+  "5": {
+   "admission_line": -230.337,
+   "cell_pass": false,
+   "identification": 1,
+   "identification_pass": false,
+   "max_fp_fit": -159.5904,
+   "median_recovery": 0.0556,
+   "min_true_fit": -230.337,
+   "recovery_pass": false,
+   "separation_margin": -70.7466,
+   "separation_pass": false
+  },
+  "6": {
+   "admission_line": -210.4746,
+   "cell_pass": false,
+   "identification": 13,
+   "identification_pass": false,
+   "max_fp_fit": -148.8763,
+   "median_recovery": 1.0,
+   "min_true_fit": -210.4746,
+   "recovery_pass": true,
+   "separation_margin": -61.5983,
+   "separation_pass": false
+  },
+  "7": {
+   "admission_line": -218.8718,
+   "cell_pass": false,
+   "identification": 0,
+   "identification_pass": false,
+   "max_fp_fit": -168.7694,
+   "median_recovery": 0.4259,
+   "min_true_fit": -218.8718,
+   "recovery_pass": false,
+   "separation_margin": -50.1024,
+   "separation_pass": false
+  },
+  "8": {
+   "admission_line": -200.2714,
+   "cell_pass": false,
+   "identification": 20,
+   "identification_pass": true,
+   "max_fp_fit": -167.6806,
+   "median_recovery": 1.0,
+   "min_true_fit": -200.2714,
+   "recovery_pass": true,
+   "separation_margin": -32.5908,
+   "separation_pass": false
+  },
+  "9": {
+   "admission_line": -201.8018,
+   "cell_pass": false,
+   "identification": 4,
+   "identification_pass": false,
+   "max_fp_fit": -168.0344,
+   "median_recovery": 0.8055,
+   "min_true_fit": -201.8018,
+   "recovery_pass": true,
+   "separation_margin": -33.7674,
+   "separation_pass": false
+  }
+ },
+ "families": {
+  "F1": {
+   "cell_pass": true,
+   "cells": [
+    1
+   ],
+   "family_pass": true,
+   "guard_applies": false
+  },
+  "F2": {
+   "cell_pass": false,
+   "cells": [
+    2,
+    3,
+    4
+   ],
+   "family_pass": false,
+   "guard_pass": true
+  },
+  "F3": {
+   "cell_pass": false,
+   "cells": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "family_pass": false,
+   "guard_pass": false
+  },
+  "F3-3M": {
+   "family_pass": false,
+   "state": "NOT EXECUTED - one stratum in the frozen corpus (registered)"
+  },
+  "F4": {
+   "cell_pass": false,
+   "cells": [
+    11,
+    12,
+    13
+   ],
+   "family_pass": false,
+   "guard_pass": false
+  },
+  "F5": {
+   "cells": [],
+   "family_pass": false,
+   "state": "NOT EXECUTED - NO PINNED PRIOR (registered)"
+  }
+ },
+ "guard": {
+  "f2_admission_line": -224.6617,
+  "f2_attributed": 0,
+  "f2_pass": true,
+  "f3_admission_line": -233.8367,
+  "f3_attributed": 20,
+  "f3_pass": false,
+  "f4_attributed": 16,
+  "f4_pass": false,
+  "frm_admission_line": -1.0793,
+  "rule": "spec.md 6.3: attribution at or above the family admission line in more than 2 of 20 isolate controls fails the guard"
+ },
+ "licensed_families": [
+  "F1"
+ ]
+}
