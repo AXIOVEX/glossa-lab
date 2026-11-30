@@ -1705,6 +1705,15 @@ Totals after the post-publication cycle, recounted
 from the data rows: 253 rows — 223 done, 8 accepted,
 0 open, 22 rejected.
 
+Closure note (2026-11-30): the fresh round on
+Meroitic v9 (Meroitic session, after the 1 hour wait
+from publication) authenticated the deposited PDF
+and returned no new suggestions; L-M-8 was confirmed
+discharged. The Meroitic post-publication cycle
+closes on v9. No row's disposition changed in the
+round; totals stand at 253 rows — 223 done,
+8 accepted, 0 open, 22 rejected.
+
 **AI disclosure:** this ledger was compiled by an AI agent
 (Muse, via Muse) at the direction of Tristen Pierson,
 per constitution sec. VI. It compiles dispositions of
