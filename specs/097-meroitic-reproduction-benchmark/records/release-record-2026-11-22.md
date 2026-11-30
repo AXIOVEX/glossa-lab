@@ -590,3 +590,52 @@ stands for everything else.
 - **Loop wait:** a fresh 1 hour wait runs from this
   publication (2026-11-30T07:46:48Z) for the next
   round on this paper.
+
+## Addendum 2026-11-30 (v9 deposit)
+
+Preprint v9 was deposited on 30 November 2026 as a new
+version in this record series: Zenodo record 24678354,
+DOI 10.5281/zenodo.24678354 (concept DOI
+10.5281/zenodo.24449061), file
+meroitic-reproduction-benchmark-v9.pdf, 238,761 bytes,
+17 pages, PDF SHA-256
+b7b3939628cdd2631378044d2a8ad1d23ecf8301ea02f70993422b62977d4a05.
+The served file was downloaded from the record and
+hash-matches the built PDF exactly.
+
+V9 exists because the post-publication Co-scientist
+round on v8 returned one item, M8-PP-1 (recommendations
+ledger row L-M-8): the closing line of the deposited
+v8 read "End of Preprint v7", carried forward from v7
+while the front matter read v8. The item was
+adjudicated sustained, a minor metadata correction,
+expressly not claim-changing, and applied under the
+owner's publish-and-re-run-the-loop order of
+2026-11-30. The v9 text diff against v8 is confined
+to the DOI line, the version line, the previous-version
+pointer, and the closing marker, which now reads
+"End of Preprint v9". No text, verdict, measurement,
+or conclusion changed.
+
+- **Academia:** work 181628423 updated through the
+  tower-compute automation profile: the v8 attachment
+  was removed and the v9 file uploaded (served as
+  `meroitic_reproduction_benchmark_v9.pdf`, attachment
+  136026114); the listing's DOI field was set to
+  10.5281/zenodo.24678354 (rendered by the platform as
+  10.5281/ZENODO.24678354) and verified persisted on a
+  fresh load of the edit form. The served file,
+  downloaded through the profile after the save, is
+  byte-identical to the deposit (SHA-256 as above).
+  The abstract is unchanged from v8, so the listing
+  text stands. The upload ran through an in-page route
+  after the profile's file-chooser upload step failed
+  twice in this cycle; the deposited bytes are
+  unaffected.
+- **ResearchGate:** no edit in this cycle; publication
+  418214318 still carries v3, and the owed update is
+  now v3 to v9 directly from record 24678354, in the
+  standing queue order.
+- **Loop:** the 1 hour wait runs from publication,
+  2026-11-30T09:02:27Z; a fresh round on v9 follows in
+  the Meroitic session.
