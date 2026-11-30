@@ -3,10 +3,10 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl through glossa-indus/matrix/matrix.json and the settling records of record",
  "generated_by": "tools/ledger/generate_map.py (backend/glossa_lab/map_generate.py)",
  "header": {
-  "claims_total": 1147,
+  "claims_total": 1155,
   "claims_by_status": {
    "contradicted": 4,
-   "draft": 1123,
+   "draft": 1131,
    "partially_falsified": 1,
    "partially_supported": 3,
    "strongly_supported": 2,
@@ -55,18 +55,18 @@
    "reason": "the anchors register records no review dates for the pending validations, so they appear as a count, not as dated items (decision Q4)"
   },
   "as_of": {
-   "ledger_sha256": "21a44e0f5da7272360a93ac48692a70a3a240443fde80ae84cf03903da57dd98",
-   "ledger_lines": 1197,
-   "ledger_date": "2026-11-28",
+   "ledger_sha256": "c8557e546ecb6cd0194caef1b43b8bbdf8c2c88863ad9a6795f29390850b4cde",
+   "ledger_lines": 1205,
+   "ledger_date": "2026-11-30",
    "ledger_schema": "ledger-schema v1",
    "matrix_defs": "matrix-defs v1",
    "map_defs": "map-defs v1",
    "settle_semantics": "glossa-settle-1",
-   "matrix_sha256": "a925255e721890842fb321de065da91789367675b45b21b97d4d352f0adb7092",
+   "matrix_sha256": "5425860c7b5224b4633d89b2f2193a3695a26b6bc8eec3d36045e2a435821851",
    "anchors_register_sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-   "assignment_sets_sha256": "7edc8ed0717442107a95e07b55336daf73ee3ce88278ede73fed54a48295691a",
-   "comparison_sha256": "4c8d012c2bc87576867a4779b1000356f18779eddf524b753049615721892840",
-   "settling_canonical_sha256": "b68240c5e09b032a8330551d0b19ffae76a8a64b2f8cd4f975c090d04349fccd"
+   "assignment_sets_sha256": "25b70c0649ca5d97a46a20a09657bd6657848c09461b8119b4e49fb1d4071a63",
+   "comparison_sha256": "02206373af4a15585104127c1be5b78659a4c273c1d02dc9bb1fb0a6ce0957c4",
+   "settling_canonical_sha256": "e0cd616be7c362e1787c1aab9cfaee19ab1a6d91dfc1ae5bdc6608569034fa8e"
   }
  },
  "elements": [
@@ -9242,6 +9242,70 @@
    "kind": "claim",
    "id": "115-universals-and-hypothesis-space/C115-6",
    "statement": "The 21 cells of records/hypothesis-census-2026-11-28.md carry the classes, discriminators, instrument powers, and testability verdicts there filed (8 TESTABLE NOW, 4 TESTABLE WITH NAMED NEW DATA, 9 NOT TESTABLE), with Spec 110's and Spec 111's results cited as inputs and the precedent survey's Class 3 finding carried into every Class 3 cell; the census moves no standing and is not a test. Does not establish: that any class is true of any language, or that a TESTABLE NOW cell will be tested on any schedule.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "116-eteocypriot-generation-attack/C116-8",
+   "statement": "If every executable family fails its preflight, the study closes with the measured identifiability bound — per-cell identification, recovery, and separation figures at 54 tokens — as its result; if a family passes, the study closes with its Part E candidates filed as candidates; a failed family is retried, if at all, only under a registered amendment that revises the search design, never the bar. Does not establish: that the bound is a property of the corpus rather than of the registered searches at this size, or that a future, larger corpus would meet the same bound.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "116-eteocypriot-generation-attack/C116-1",
+   "statement": "The objective of spec.md section 1, the corpus and pins of section 2, the census extension of section 3, the context assembly's role of section 4, the generator of section 5, the preflight of section 6, the real-corpus discipline of section 7, the sequencing and closure of section 8, the non-interference of section 9, and the kill criteria of section 10 are the Eteocypriot Generation Attack of this spec, and no work under it runs under any other design. Does not establish: that any family will pass, that any candidate will be found, or that the study will reach any particular verdict.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "116-eteocypriot-generation-attack/C116-7",
+   "statement": "Part E runs only for preflight-licensed families, with the identical harness and the registered Part E seeds; its candidates are filed with provenance, fits against the families' admission lines, and the ICS 196 anchor diagnostic reported and never scored; no standing, verdict, anchor, or tally in any program is moved by this study, and any adjudication of a candidate is future work through the existing frozen gates under a new freeze. Does not establish: that an above-line candidate is a reading, that a below-line result excludes its family, or that the gates will ever take any candidate up.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "116-eteocypriot-generation-attack/C116-3",
+   "statement": "The assembly of records/context-assembly-2026-11-30.md fixes the admissible source languages and convention classes for the generator from sourced Iron Age Cyprus evidence across the owner's variables; every factual claim in it carries a verifiable citation; what is not known is stated as such; ancient DNA is used as population evidence only, under the ancestry-is-not-language caution; and no candidate's fit, ranking, or filing cites the assembly as evidence for a reading. Does not establish: that the admissible set is complete, that presence on Cyprus makes any language the corpus's language, or that any reading is more likely because the assembly admits its family.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "116-eteocypriot-generation-attack/C116-6",
+   "statement": "The Part D preflight is executed before any real-corpus run; every control matches the length vector exactly; the bars are identification at least 18 of 20, median recovery at least 0.80, and strict separation, with the symmetric forms of spec.md section 6.5 for F4-MIX and F4-NOT; the cross-family guard of section 6.3 is executed for every scoring family; a family that fails its preflight, or the guard, produces no scoreable output on the real corpus. Does not establish: that a passed family is the corpus's family, or that a failed family is false of the corpus — the verdicts are about the generator's identifiability at 54 tokens, not about the past.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "116-eteocypriot-generation-attack/C116-4",
+   "statement": "The corpus of this study is Spec 110's registered derivation over specs/096-eteocypriot-program/corpus/corpus.json at its filed SHA-256, reproducing 11 sequences with length vector [2, 3, 5, 4, 3, 6, 10, 7, 7, 2, 5], 54 tokens, 32 types; the frozen transcription stands; the IG XV 1,7 divergence held by the owner's 2026-11-29 ruling is nowhere adopted, used, or scored in this study. Does not establish: that the frozen transcription is the only defensible one, or that the corpus so derived is all the Eteocypriot there is.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "116-eteocypriot-generation-attack/C116-2",
+   "statement": "The families F1-F5 of records/hypothesis-census-extension-2026-11-30.md map to the Spec 115 Part 2 classes as that record states; every family carries its predictions, its kill evidence, and its bounded parameter space; the owner's 2026-11-30 point on the precedent survey's scope is recorded there in substance; F5 and subtype 3M are registered with their inexecutability and its reasons stated, not silently dropped. Does not establish: that any family's description of the corpus is true, or that the census's testability verdicts are the last word.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "116-eteocypriot-generation-attack/C116-5",
+   "statement": "The fit functions (spec.md sections 5.1 and 5.4), the closed convention set {ID, D1, D2}, the closed scheme set {SUB, TRN(a), TRN(b), NUL, HOM, SUB+TRN}, the search budget and schedule, the 2-nats-per-free-choice penalty, and the add-0.1 smoothing are exactly as registered; every candidate the study files carries full generation provenance (family, scheme, language, seed, restart, proposals consumed, the transformation in full, the penalized fit, the data pins); every output is a ranked candidate set with margins. Does not establish: that the best candidate is correct, that the search found the global optimum of its own fit function, or that a high fit is evidence of anything beyond the preflight's license.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
@@ -30050,6 +30114,94 @@
    ]
   },
   {
+   "from": "spec.md",
+   "to": "116-eteocypriot-generation-attack/C116-1",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-1",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "116-eteocypriot-generation-attack/C116-2",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-2",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "116-eteocypriot-generation-attack/C116-3",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-3",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "116-eteocypriot-generation-attack/C116-4",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-4",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "116-eteocypriot-generation-attack/C116-5",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-5",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "116-eteocypriot-generation-attack/C116-6",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-6",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "116-eteocypriot-generation-attack/C116-7",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-7",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "116-eteocypriot-generation-attack/C116-8",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "116-eteocypriot-generation-attack/C116-8",
+    "spec.md"
+   ]
+  },
+  {
    "from": "055",
    "to": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "rel": "opposes",
@@ -35947,6 +36099,46 @@
    "constrains": 0
   },
   "115-universals-and-hypothesis-space/C115-6": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "116-eteocypriot-generation-attack/C116-8": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "116-eteocypriot-generation-attack/C116-1": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "116-eteocypriot-generation-attack/C116-7": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "116-eteocypriot-generation-attack/C116-3": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "116-eteocypriot-generation-attack/C116-6": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "116-eteocypriot-generation-attack/C116-4": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "116-eteocypriot-generation-attack/C116-2": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "116-eteocypriot-generation-attack/C116-5": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
@@ -42832,6 +43024,54 @@
    },
    {
     "id": "115-universals-and-hypothesis-space/C115-6",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "116-eteocypriot-generation-attack/C116-8",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "116-eteocypriot-generation-attack/C116-1",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "116-eteocypriot-generation-attack/C116-7",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "116-eteocypriot-generation-attack/C116-3",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "116-eteocypriot-generation-attack/C116-6",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "116-eteocypriot-generation-attack/C116-4",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "116-eteocypriot-generation-attack/C116-2",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "116-eteocypriot-generation-attack/C116-5",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
@@ -63642,6 +63882,94 @@
     ]
    },
    {
+    "row": "116-eteocypriot-generation-attack/C116-1",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "116-eteocypriot-generation-attack/C116-1",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "116-eteocypriot-generation-attack/C116-2",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "116-eteocypriot-generation-attack/C116-2",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "116-eteocypriot-generation-attack/C116-3",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "116-eteocypriot-generation-attack/C116-3",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "116-eteocypriot-generation-attack/C116-4",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "116-eteocypriot-generation-attack/C116-4",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "116-eteocypriot-generation-attack/C116-5",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "116-eteocypriot-generation-attack/C116-5",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "116-eteocypriot-generation-attack/C116-6",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "116-eteocypriot-generation-attack/C116-6",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "116-eteocypriot-generation-attack/C116-7",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "116-eteocypriot-generation-attack/C116-7",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "116-eteocypriot-generation-attack/C116-8",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "116-eteocypriot-generation-attack/C116-8",
+     "spec.md"
+    ]
+   },
+   {
     "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
     "column": "055",
     "column_class": "studies",
@@ -63809,8 +64137,8 @@
    }
   ],
   "coverage": {
-   "rows_total": 1147,
-   "rows_with_cells": 1133,
+   "rows_total": 1155,
+   "rows_with_cells": 1141,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -64168,30 +64496,30 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1670,
+   "cells_total": 1678,
    "cells_by_relation": {
-    "supports": 1663,
+    "supports": 1671,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1663,
+    "documents": 1671,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
    },
    "falsifier_coverage": {
-    "covered": 1138,
-    "total": 1147,
+    "covered": 1146,
+    "total": 1155,
     "by_population": {
      "extracted": {
       "covered": 14,
       "total": 23
      },
      "bundle": {
-      "covered": 1124,
-      "total": 1124
+      "covered": 1132,
+      "total": 1132
      }
     }
    },
@@ -69260,8 +69588,8 @@
    }
   },
   "matrix_coverage": {
-   "rows_total": 1147,
-   "rows_with_cells": 1133,
+   "rows_total": 1155,
+   "rows_with_cells": 1141,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -69619,15 +69947,15 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1670,
+   "cells_total": 1678,
    "cells_by_relation": {
-    "supports": 1663,
+    "supports": 1671,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1663,
+    "documents": 1671,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
@@ -69696,7 +70024,7 @@
   "claim_population": {
    "by_status": {
     "contradicted": 4,
-    "draft": 1123,
+    "draft": 1131,
     "partially_falsified": 1,
     "partially_supported": 3,
     "strongly_supported": 2,
@@ -69706,26 +70034,26 @@
    },
    "by_stage": {
     "checked": 3,
-    "created": 1092,
+    "created": 1100,
     "explained": 8
    },
    "no_stage_recorded": 44,
    "by_population": {
-    "bundle": 1124,
+    "bundle": 1132,
     "extracted": 23
    }
   },
   "falsifier_census": {
-   "covered": 1138,
-   "total": 1147,
+   "covered": 1146,
+   "total": 1155,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1124,
-     "total": 1124
+     "covered": 1132,
+     "total": 1132
     }
    },
    "gap_claims": [
@@ -69742,8 +70070,8 @@
   },
   "aee_state_census": {
    "with_state": 0,
-   "without_state": 1147,
-   "total": 1147
+   "without_state": 1155,
+   "total": 1155
   },
   "unresolved": {
    "sign_mentions": [
@@ -71229,7 +71557,7 @@
     "runs": [
      {
       "candidate": "incumbent",
-      "record": "settling-20261129T035922Z-0864c0",
+      "record": "settling-20261130T173244Z-cdb429",
       "via_signs": [
        "mahadevan:70"
       ],
@@ -71243,7 +71571,7 @@
      },
      {
       "candidate": "full-register",
-      "record": "settling-20261129T035923Z-189fb9",
+      "record": "settling-20261130T173245Z-8ce130",
       "via_signs": [
        "mahadevan:72",
        "mahadevan:64",
@@ -180316,6 +180644,686 @@
     },
     "sign_records": []
    }
+  },
+  "116-eteocypriot-generation-attack/C116-8": {
+   "id": "116-eteocypriot-generation-attack/C116-8",
+   "statement": "If every executable family fails its preflight, the study closes with the measured identifiability bound — per-cell identification, recovery, and separation figures at 54 tokens — as its result; if a family passes, the study closes with its Part E candidates filed as candidates; a failed family is retried, if at all, only under a registered amendment that revises the search design, never the bar. Does not establish: that the bound is a property of the corpus rather than of the registered searches at this size, or that a future, larger corpus would meet the same bound.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-30",
+   "falsifier": [
+    "A closure in any other form; a bar lowered, waived, or reinterpreted after execution; a retry executed under this registration after a failure."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C116-8",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "116-eteocypriot-generation-attack/C116-8",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "116-eteocypriot-generation-attack/C116-8",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C116-8",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    },
+    "sign_records": []
+   }
+  },
+  "116-eteocypriot-generation-attack/C116-1": {
+   "id": "116-eteocypriot-generation-attack/C116-1",
+   "statement": "The objective of spec.md section 1, the corpus and pins of section 2, the census extension of section 3, the context assembly's role of section 4, the generator of section 5, the preflight of section 6, the real-corpus discipline of section 7, the sequencing and closure of section 8, the non-interference of section 9, and the kill criteria of section 10 are the Eteocypriot Generation Attack of this spec, and no work under it runs under any other design. Does not establish: that any family will pass, that any candidate will be found, or that the study will reach any particular verdict.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-30",
+   "falsifier": [
+    "Work executed under a design other than its registration; a bar, scheme class, convention, pool rule, or seed applied other than as filed; an output filed that is not the mechanical consequence of a registered act over its filed pins."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C116-1",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "116-eteocypriot-generation-attack/C116-1",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "116-eteocypriot-generation-attack/C116-1",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C116-1",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    },
+    "sign_records": []
+   }
+  },
+  "116-eteocypriot-generation-attack/C116-7": {
+   "id": "116-eteocypriot-generation-attack/C116-7",
+   "statement": "Part E runs only for preflight-licensed families, with the identical harness and the registered Part E seeds; its candidates are filed with provenance, fits against the families' admission lines, and the ICS 196 anchor diagnostic reported and never scored; no standing, verdict, anchor, or tally in any program is moved by this study, and any adjudication of a candidate is future work through the existing frozen gates under a new freeze. Does not establish: that an above-line candidate is a reading, that a below-line result excludes its family, or that the gates will ever take any candidate up.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-30",
+   "falsifier": [
+    "A Part E run by an unlicensed family; a candidate filed without its admission-line comparison or its anchor diagnostic (where applicable); any standing change attributed to this study."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C116-7",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "116-eteocypriot-generation-attack/C116-7",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "116-eteocypriot-generation-attack/C116-7",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C116-7",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    },
+    "sign_records": []
+   }
+  },
+  "116-eteocypriot-generation-attack/C116-3": {
+   "id": "116-eteocypriot-generation-attack/C116-3",
+   "statement": "The assembly of records/context-assembly-2026-11-30.md fixes the admissible source languages and convention classes for the generator from sourced Iron Age Cyprus evidence across the owner's variables; every factual claim in it carries a verifiable citation; what is not known is stated as such; ancient DNA is used as population evidence only, under the ancestry-is-not-language caution; and no candidate's fit, ranking, or filing cites the assembly as evidence for a reading. Does not establish: that the admissible set is complete, that presence on Cyprus makes any language the corpus's language, or that any reading is more likely because the assembly admits its family.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-30",
+   "falsifier": [
+    "An assembly claim with no citation or with a citation that does not resolve to the claim's source; a generator run over a language the assembly grades inadmissible or not executable; a fit or candidate record that cites the assembly as reading evidence; an ancestry claim stated as a language claim."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C116-3",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "116-eteocypriot-generation-attack/C116-3",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "116-eteocypriot-generation-attack/C116-3",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C116-3",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    },
+    "sign_records": []
+   }
+  },
+  "116-eteocypriot-generation-attack/C116-6": {
+   "id": "116-eteocypriot-generation-attack/C116-6",
+   "statement": "The Part D preflight is executed before any real-corpus run; every control matches the length vector exactly; the bars are identification at least 18 of 20, median recovery at least 0.80, and strict separation, with the symmetric forms of spec.md section 6.5 for F4-MIX and F4-NOT; the cross-family guard of section 6.3 is executed for every scoring family; a family that fails its preflight, or the guard, produces no scoreable output on the real corpus. Does not establish: that a passed family is the corpus's family, or that a failed family is false of the corpus — the verdicts are about the generator's identifiability at 54 tokens, not about the past.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-30",
+   "falsifier": [
+    "A real-corpus run by a family whose preflight failed or was not executed; a control at any other size; a verdict computed under any other bars; a guard not run."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C116-6",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "116-eteocypriot-generation-attack/C116-6",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "116-eteocypriot-generation-attack/C116-6",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C116-6",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    },
+    "sign_records": []
+   }
+  },
+  "116-eteocypriot-generation-attack/C116-4": {
+   "id": "116-eteocypriot-generation-attack/C116-4",
+   "statement": "The corpus of this study is Spec 110's registered derivation over specs/096-eteocypriot-program/corpus/corpus.json at its filed SHA-256, reproducing 11 sequences with length vector [2, 3, 5, 4, 3, 6, 10, 7, 7, 2, 5], 54 tokens, 32 types; the frozen transcription stands; the IG XV 1,7 divergence held by the owner's 2026-11-29 ruling is nowhere adopted, used, or scored in this study. Does not establish: that the frozen transcription is the only defensible one, or that the corpus so derived is all the Eteocypriot there is.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-30",
+   "falsifier": [
+    "A run over any other derivation, count, or transcription; a control corpus not matching the length vector exactly; any use of the underdotted-ro re-segmentation of ICS 196."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C116-4",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "116-eteocypriot-generation-attack/C116-4",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "116-eteocypriot-generation-attack/C116-4",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C116-4",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    },
+    "sign_records": []
+   }
+  },
+  "116-eteocypriot-generation-attack/C116-2": {
+   "id": "116-eteocypriot-generation-attack/C116-2",
+   "statement": "The families F1-F5 of records/hypothesis-census-extension-2026-11-30.md map to the Spec 115 Part 2 classes as that record states; every family carries its predictions, its kill evidence, and its bounded parameter space; the owner's 2026-11-30 point on the precedent survey's scope is recorded there in substance; F5 and subtype 3M are registered with their inexecutability and its reasons stated, not silently dropped. Does not establish: that any family's description of the corpus is true, or that the census's testability verdicts are the last word.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-30",
+   "falsifier": [
+    "A family in the extension with no Spec 115 mapping or no stated predictions, kill evidence, or parameter space; a Spec 115 cell restated with a different verdict; F5 or 3M executed under this commission."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C116-2",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "116-eteocypriot-generation-attack/C116-2",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "116-eteocypriot-generation-attack/C116-2",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C116-2",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    },
+    "sign_records": []
+   }
+  },
+  "116-eteocypriot-generation-attack/C116-5": {
+   "id": "116-eteocypriot-generation-attack/C116-5",
+   "statement": "The fit functions (spec.md sections 5.1 and 5.4), the closed convention set {ID, D1, D2}, the closed scheme set {SUB, TRN(a), TRN(b), NUL, HOM, SUB+TRN}, the search budget and schedule, the 2-nats-per-free-choice penalty, and the add-0.1 smoothing are exactly as registered; every candidate the study files carries full generation provenance (family, scheme, language, seed, restart, proposals consumed, the transformation in full, the penalized fit, the data pins); every output is a ranked candidate set with margins. Does not establish: that the best candidate is correct, that the search found the global optimum of its own fit function, or that a high fit is evidence of anything beyond the preflight's license.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-11-30",
+   "falsifier": [
+    "A candidate filed without complete provenance; a fit computed under any other function, penalty, or smoothing; a search run outside the registered budget or seed formula; a candidate presented, anywhere in the study's records, as a reading of a text."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C116-5",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "116-eteocypriot-generation-attack/C116-5",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "116-eteocypriot-generation-attack/C116-5",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C116-5",
+     "document_id": null,
+     "path": "specs/116-eteocypriot-generation-attack/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "51e584a3636508e51a1464877ce0e5e2ed2ae1c5885066171b30dc3eb3f15387",
+     "spec": "116-eteocypriot-generation-attack"
+    },
+    "sign_records": []
+   }
   }
  },
  "settling": {
@@ -180323,7 +181331,7 @@
   "semantics": "glossa-settle-1",
   "assignment_sets": {
    "record": "glossa-indus/ledger/assignment-sets.json",
-   "sha256": "7edc8ed0717442107a95e07b55336daf73ee3ce88278ede73fed54a48295691a",
+   "sha256": "25b70c0649ca5d97a46a20a09657bd6657848c09461b8119b4e49fb1d4071a63",
    "register": {
     "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
     "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
@@ -180367,15 +181375,15 @@
   },
   "runs": [
    {
-    "record": "settling-20261129T035922Z-0864c0",
+    "record": "settling-20261130T173244Z-cdb429",
     "scenario": "incumbent-over-subset",
     "candidate": "incumbent",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "21a44e0f5da7272360a93ac48692a70a3a240443fde80ae84cf03903da57dd98",
-      "lines": 1197
+      "sha256": "c8557e546ecb6cd0194caef1b43b8bbdf8c2c88863ad9a6795f29390850b4cde",
+      "lines": 1205
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -180426,15 +181434,15 @@
     }
    },
    {
-    "record": "settling-20261129T035923Z-189fb9",
+    "record": "settling-20261130T173245Z-8ce130",
     "scenario": "full-register-over-subset",
     "candidate": "full-register",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "21a44e0f5da7272360a93ac48692a70a3a240443fde80ae84cf03903da57dd98",
-      "lines": 1197
+      "sha256": "c8557e546ecb6cd0194caef1b43b8bbdf8c2c88863ad9a6795f29390850b4cde",
+      "lines": 1205
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -180489,7 +181497,7 @@
   ],
   "comparison": {
    "record": "specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json",
-   "sha256": "4c8d012c2bc87576867a4779b1000356f18779eddf524b753049615721892840",
+   "sha256": "02206373af4a15585104127c1be5b78659a4c273c1d02dc9bb1fb0a6ce0957c4",
    "result": {
     "claims_compared": [
      {
@@ -180737,7 +181745,7 @@
   },
   "canonicals": {
    "record": "glossa-indus/ledger/settling-canonical.json",
-   "sha256": "b68240c5e09b032a8330551d0b19ffae76a8a64b2f8cd4f975c090d04349fccd",
+   "sha256": "e0cd616be7c362e1787c1aab9cfaee19ab1a6d91dfc1ae5bdc6608569034fa8e",
    "scenarios": [
     {
      "id": "null-over-subset",
@@ -181072,8 +182080,8 @@
   },
   "reach": {
    "claims_with_sign_refs": 1,
-   "claims_total": 1147,
-   "claims_untouched_by_any_run": 1146,
+   "claims_total": 1155,
+   "claims_untouched_by_any_run": 1154,
    "s_r3": {
     "status": "UNMEASURED",
     "class_table": null,
