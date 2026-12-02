@@ -687,14 +687,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce (the five scenarios and the one comparison), field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261130T173244Z-cdb429, full-register settling-20261130T173245Z-8ce130); both result blocks are byte-equal to the superseded generation's (settling-20261129T035922Z-0864c0, settling-20261129T035923Z-189fb9), verified by direct comparison of the stored records, the records being equal in every block except run and pins, and the pins differing only in the ledger pin. The Stage 4 dual-run comparison was re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json; its diff against the previous filing is exactly the ledger pin (sha256 + lines). Materialization re-run (settling-20261130T173245Z-c2101b): the assignment sets are unchanged (incumbent 94 assignments, full-register 286, H003 out of frame)."
+  },
+  {
+   "date": "2026-12-01",
+   "act": "Spec 117 registration (branch spec-117-registration; record: specs/117-ics196-edition-check/records/registration-cascade-2026-12-01.md). Six claims (C117-1..C117-6) of the ICS 196 Edition Check were intaken at registration through the sanctioned importer, under the owner's commission of 2026-12-01 19:19 ET in the Glossa-Lab chat (register the edition check of the frozen ICS 196 transcription against the Masson edition copy that arrived in program custody the same day), exercising the route fixed by his ruling of 2026-11-29 (personalized-tasks triage item C-4: HOLD - the frozen transcription stands, the IG XV 1,7 divergence stays open, and it is revisited only when the Masson portion copy or a reply to the Steele second-reader letter lands, and then only through a fresh registration; the Masson copy landed 2026-12-01, the Steele letter remaining unanswered and a parallel input, not a dependency). The registration fixes the frozen object (the ICS 196 entry of the Spec 096 frozen corpus, pinned by the corpus file's SHA-256), the witness (the Masson portion copy in tower custody, pinned by custody path and SHA-256, with the absence of the photographic plate Pl. XXIX, 2 stated on its face), the named positions (23, 33, 40; the boundaries after positions 10 and 14 with the -i signs at those positions; position 31), a two-pass position-by-position comparison protocol over all 54 positions and 10 boundaries under the classes AGREE / SIGN / CERTAINTY / SEGMENTATION, and a consequence map under which the study files the comparison and changes no standing by itself under any outcome, an Outcome B filing stopping at the filed disagreement and naming a corpus-amendment proposal for the owner's adjudication that the study does not execute. Registration only: no pass was made, no position was compared, and no transcription, frequency, denominator, floor, or standing changed.",
+   "reason": "The claims ledger grew by append-only intake: six proposition entries dated 2026-12-01 were appended through tools/ledger/import_bundle.py (specs/117-ics196-edition-check), taking the ledger from 1,205 to 1,211 lines. No other ledger entry changed.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "c8557e546ecb6cd0194caef1b43b8bbdf8c2c88863ad9a6795f29390850b4cde",
+    "lines": 1205
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "09218bc137960d1eeb3251dbcca57fdb1d9351147c5aaa4f23a242d7c7cad37c",
+    "lines": 1211
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce (the five scenarios and the one comparison), field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261202T002950Z-a50263, full-register settling-20261202T002950Z-ac78e3); both result blocks are byte-equal to the superseded generation's (settling-20261130T173244Z-cdb429, settling-20261130T173245Z-8ce130), verified by direct comparison of the stored records, the records being equal in every block except run and pins, and the pins differing only in the ledger pin. The Stage 4 dual-run comparison was re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json; its diff against the previous filing is exactly the ledger pin (sha256 + lines). Materialization re-run (settling-20261202T003125Z-907f24): the assignment sets are unchanged (incumbent 94 assignments, full-register 286, H003 out of frame)."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "c8557e546ecb6cd0194caef1b43b8bbdf8c2c88863ad9a6795f29390850b4cde",
-   "lines": 1205
+   "sha256_canonical": "09218bc137960d1eeb3251dbcca57fdb1d9351147c5aaa4f23a242d7c7cad37c",
+   "lines": 1211
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
