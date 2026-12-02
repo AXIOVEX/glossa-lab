@@ -3,10 +3,10 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl through glossa-indus/matrix/matrix.json and the settling records of record",
  "generated_by": "tools/ledger/generate_map.py (backend/glossa_lab/map_generate.py)",
  "header": {
-  "claims_total": 1155,
+  "claims_total": 1161,
   "claims_by_status": {
    "contradicted": 4,
-   "draft": 1131,
+   "draft": 1137,
    "partially_falsified": 1,
    "partially_supported": 3,
    "strongly_supported": 2,
@@ -55,18 +55,18 @@
    "reason": "the anchors register records no review dates for the pending validations, so they appear as a count, not as dated items (decision Q4)"
   },
   "as_of": {
-   "ledger_sha256": "c8557e546ecb6cd0194caef1b43b8bbdf8c2c88863ad9a6795f29390850b4cde",
-   "ledger_lines": 1205,
-   "ledger_date": "2026-11-30",
+   "ledger_sha256": "09218bc137960d1eeb3251dbcca57fdb1d9351147c5aaa4f23a242d7c7cad37c",
+   "ledger_lines": 1211,
+   "ledger_date": "2026-12-01",
    "ledger_schema": "ledger-schema v1",
    "matrix_defs": "matrix-defs v1",
    "map_defs": "map-defs v1",
    "settle_semantics": "glossa-settle-1",
-   "matrix_sha256": "5425860c7b5224b4633d89b2f2193a3695a26b6bc8eec3d36045e2a435821851",
+   "matrix_sha256": "65d44ee25a94fcf869b62da0c8fbf3c938e05cb4566570a176f6b05635bfb179",
    "anchors_register_sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-   "assignment_sets_sha256": "25b70c0649ca5d97a46a20a09657bd6657848c09461b8119b4e49fb1d4071a63",
-   "comparison_sha256": "02206373af4a15585104127c1be5b78659a4c273c1d02dc9bb1fb0a6ce0957c4",
-   "settling_canonical_sha256": "e0cd616be7c362e1787c1aab9cfaee19ab1a6d91dfc1ae5bdc6608569034fa8e"
+   "assignment_sets_sha256": "d60713635c0dbf9adc5f0eed83387b4d0acb7ed51cbb67c8e17672a80106cc82",
+   "comparison_sha256": "be341b63891328f0efa51fe1462318899eef4a902bdf092ac8667c9b8c6528cb",
+   "settling_canonical_sha256": "9bebcacfb28937c6ee2f6994f94153a314c3ba53fa0763f3a69cd789c92bf7fa"
   }
  },
  "elements": [
@@ -9306,6 +9306,54 @@
    "kind": "claim",
    "id": "116-eteocypriot-generation-attack/C116-5",
    "statement": "The fit functions (spec.md sections 5.1 and 5.4), the closed convention set {ID, D1, D2}, the closed scheme set {SUB, TRN(a), TRN(b), NUL, HOM, SUB+TRN}, the search budget and schedule, the 2-nats-per-free-choice penalty, and the add-0.1 smoothing are exactly as registered; every candidate the study files carries full generation provenance (family, scheme, language, seed, restart, proposals consumed, the transformation in full, the penalized fit, the data pins); every output is a ranked candidate set with margins. Does not establish: that the best candidate is correct, that the search found the global optimum of its own fit function, or that a high fit is evidence of anything beyond the preflight's license.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "117-ics196-edition-check/C117-2",
+   "statement": "The frozen ICS 196 entry stands in specs/096-eteocypriot-program/corpus/corpus.json (corpus_id eteocypriot-pilot-corpus, version 1.1.1, SHA-256 2954283d6250803d25c98679174e2e534cb7a2c11e57b10711f9873198d23597), with 11 segments of lengths [2, 3, 5, 4, 3, 6, 10, 7, 7, 2, 5] and 54 signs; -se stands at positions 23, 33, and 40; the -i signs at positions 10 and 14 are segment-final under the frozen boundaries after those positions; ko stands at position 31. This is the object the check compares against, and it is not edited by this study under any outcome. Does not establish: that the frozen transcription is correct — that is what the check examines.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "117-ics196-edition-check/C117-1",
+   "statement": "The objective of spec.md §1, the objects and pins of §2, the named positions of §3, the comparison protocol of §4, the consequence map of §5, the sequencing and closure of §6, the non-interference of §7, and the kill criteria of §8 are the ICS 196 Edition Check of this spec, and no work under it runs under any other design. Does not establish: that the comparison will agree or disagree at any position, or that the study will reach any particular outcome.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "117-ics196-edition-check/C117-3",
+   "statement": "The edition witness of this check is the Masson portion copy in program custody at glossa-custody/spec096/ics196-masson-ill-2026-12-01/masson-ics-pp206-209.pdf, SHA-256 629d6829234b6c3b2bc0ef28c30e63e0515147275f3e401866389cd24809d72f, carrying printed pp. 206–209 and the title page, held for private study only, never redistributed and never committed to this repository, and cited by custody path and hash only. Its limit stands on the registration's face: the photographic plate Pl. XXIX, 2 was not supplied, so the check runs against Masson's printed transliteration and the Fig. 57 facsimile, not the Sittig photograph. Does not establish: that the supplied pages are legible at every position — KC-1 governs that case.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "117-ics196-edition-check/C117-4",
+   "statement": "The execution performs two independent passes over the witness's page images, adjudicates their disagreements with reasons recorded, and compares position by position over all 54 positions and all 10 boundaries of the frozen entry under the four classes of §4 (AGREE, SIGN, CERTAINTY, SEGMENTATION), with the named positions of §3 (23, 33, 40; the boundaries after 10 and 14 with the -i signs at 10 and 14; position 31) reported on their own lines whatever the aggregate says. Does not establish: that any position will classify in any particular class.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "117-ics196-edition-check/C117-6",
+   "statement": "This registration moves no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program: the frozen ICS 196 transcription stands as filed, Spec 101's C101-1 stands as filed, Spec 109 Stage 4's RANKING NULL stands, Spec 116's Part E candidate stands as filed, and the sealed validation reserve is not touched. Does not establish: that the program's other standings are correct — only that this registration does not move them.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "117-ics196-edition-check/C117-5",
+   "statement": "The study reports the comparison and files it; it changes no standing, verdict, frequency, denominator, floor, anchor, or tally by itself under any outcome. Under Outcome B the execution files the disagreement and stops; the corpus-amendment proposal the map names is laid before the owner for adjudication and is not executed by this study. The Steele second-reader letter is a parallel input, not a dependency, and neither gates nor is gated by this check. Does not establish: that the owner will adjudicate any proposal in any particular way, or that C-E-19's ICS 196 half closes — Outcome A permits its annotation; it does not compel it.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
@@ -30202,6 +30250,72 @@
    ]
   },
   {
+   "from": "spec.md",
+   "to": "117-ics196-edition-check/C117-1",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "117-ics196-edition-check/C117-1",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "117-ics196-edition-check/C117-2",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "117-ics196-edition-check/C117-2",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "117-ics196-edition-check/C117-3",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "117-ics196-edition-check/C117-3",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "117-ics196-edition-check/C117-4",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "117-ics196-edition-check/C117-4",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "117-ics196-edition-check/C117-5",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "117-ics196-edition-check/C117-5",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "117-ics196-edition-check/C117-6",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "117-ics196-edition-check/C117-6",
+    "spec.md"
+   ]
+  },
+  {
    "from": "055",
    "to": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "rel": "opposes",
@@ -36139,6 +36253,36 @@
    "constrains": 0
   },
   "116-eteocypriot-generation-attack/C116-5": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "117-ics196-edition-check/C117-2": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "117-ics196-edition-check/C117-1": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "117-ics196-edition-check/C117-3": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "117-ics196-edition-check/C117-4": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "117-ics196-edition-check/C117-6": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "117-ics196-edition-check/C117-5": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
@@ -43072,6 +43216,42 @@
    },
    {
     "id": "116-eteocypriot-generation-attack/C116-5",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "117-ics196-edition-check/C117-2",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "117-ics196-edition-check/C117-1",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "117-ics196-edition-check/C117-3",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "117-ics196-edition-check/C117-4",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "117-ics196-edition-check/C117-6",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "117-ics196-edition-check/C117-5",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
@@ -63970,6 +64150,72 @@
     ]
    },
    {
+    "row": "117-ics196-edition-check/C117-1",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "117-ics196-edition-check/C117-1",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "117-ics196-edition-check/C117-2",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "117-ics196-edition-check/C117-2",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "117-ics196-edition-check/C117-3",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "117-ics196-edition-check/C117-3",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "117-ics196-edition-check/C117-4",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "117-ics196-edition-check/C117-4",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "117-ics196-edition-check/C117-5",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "117-ics196-edition-check/C117-5",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "117-ics196-edition-check/C117-6",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "117-ics196-edition-check/C117-6",
+     "spec.md"
+    ]
+   },
+   {
     "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
     "column": "055",
     "column_class": "studies",
@@ -64137,8 +64383,8 @@
    }
   ],
   "coverage": {
-   "rows_total": 1155,
-   "rows_with_cells": 1141,
+   "rows_total": 1161,
+   "rows_with_cells": 1147,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -64496,30 +64742,30 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1678,
+   "cells_total": 1684,
    "cells_by_relation": {
-    "supports": 1671,
+    "supports": 1677,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1671,
+    "documents": 1677,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
    },
    "falsifier_coverage": {
-    "covered": 1146,
-    "total": 1155,
+    "covered": 1152,
+    "total": 1161,
     "by_population": {
      "extracted": {
       "covered": 14,
       "total": 23
      },
      "bundle": {
-      "covered": 1132,
-      "total": 1132
+      "covered": 1138,
+      "total": 1138
      }
     }
    },
@@ -69588,8 +69834,8 @@
    }
   },
   "matrix_coverage": {
-   "rows_total": 1155,
-   "rows_with_cells": 1141,
+   "rows_total": 1161,
+   "rows_with_cells": 1147,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -69947,15 +70193,15 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1678,
+   "cells_total": 1684,
    "cells_by_relation": {
-    "supports": 1671,
+    "supports": 1677,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1671,
+    "documents": 1677,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
@@ -70024,7 +70270,7 @@
   "claim_population": {
    "by_status": {
     "contradicted": 4,
-    "draft": 1131,
+    "draft": 1137,
     "partially_falsified": 1,
     "partially_supported": 3,
     "strongly_supported": 2,
@@ -70034,26 +70280,26 @@
    },
    "by_stage": {
     "checked": 3,
-    "created": 1100,
+    "created": 1106,
     "explained": 8
    },
    "no_stage_recorded": 44,
    "by_population": {
-    "bundle": 1132,
+    "bundle": 1138,
     "extracted": 23
    }
   },
   "falsifier_census": {
-   "covered": 1146,
-   "total": 1155,
+   "covered": 1152,
+   "total": 1161,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1132,
-     "total": 1132
+     "covered": 1138,
+     "total": 1138
     }
    },
    "gap_claims": [
@@ -70070,8 +70316,8 @@
   },
   "aee_state_census": {
    "with_state": 0,
-   "without_state": 1155,
-   "total": 1155
+   "without_state": 1161,
+   "total": 1161
   },
   "unresolved": {
    "sign_mentions": [
@@ -71557,7 +71803,7 @@
     "runs": [
      {
       "candidate": "incumbent",
-      "record": "settling-20261130T173244Z-cdb429",
+      "record": "settling-20261202T002950Z-a50263",
       "via_signs": [
        "mahadevan:70"
       ],
@@ -71571,7 +71817,7 @@
      },
      {
       "candidate": "full-register",
-      "record": "settling-20261130T173245Z-8ce130",
+      "record": "settling-20261202T002950Z-ac78e3",
       "via_signs": [
        "mahadevan:72",
        "mahadevan:64",
@@ -181324,6 +181570,516 @@
     },
     "sign_records": []
    }
+  },
+  "117-ics196-edition-check/C117-2": {
+   "id": "117-ics196-edition-check/C117-2",
+   "statement": "The frozen ICS 196 entry stands in specs/096-eteocypriot-program/corpus/corpus.json (corpus_id eteocypriot-pilot-corpus, version 1.1.1, SHA-256 2954283d6250803d25c98679174e2e534cb7a2c11e57b10711f9873198d23597), with 11 segments of lengths [2, 3, 5, 4, 3, 6, 10, 7, 7, 2, 5] and 54 signs; -se stands at positions 23, 33, and 40; the -i signs at positions 10 and 14 are segment-final under the frozen boundaries after those positions; ko stands at position 31. This is the object the check compares against, and it is not edited by this study under any outcome. Does not establish: that the frozen transcription is correct — that is what the check examines.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-01",
+   "falsifier": [
+    "The corpus file at its pin failing to reproduce the stated entry, segment lengths, or named positions on re-derivation; any edit of the frozen entry under colour of this study."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C117-2",
+     "document_id": null,
+     "path": "specs/117-ics196-edition-check/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d7203543a9f4512f472534632b358a32ec16fb9fb7a2578fcfd959d9e7f69b15",
+     "spec": "117-ics196-edition-check"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "117-ics196-edition-check/C117-2",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "117-ics196-edition-check/C117-2",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C117-2",
+     "document_id": null,
+     "path": "specs/117-ics196-edition-check/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d7203543a9f4512f472534632b358a32ec16fb9fb7a2578fcfd959d9e7f69b15",
+     "spec": "117-ics196-edition-check"
+    },
+    "sign_records": []
+   }
+  },
+  "117-ics196-edition-check/C117-1": {
+   "id": "117-ics196-edition-check/C117-1",
+   "statement": "The objective of spec.md §1, the objects and pins of §2, the named positions of §3, the comparison protocol of §4, the consequence map of §5, the sequencing and closure of §6, the non-interference of §7, and the kill criteria of §8 are the ICS 196 Edition Check of this spec, and no work under it runs under any other design. Does not establish: that the comparison will agree or disagree at any position, or that the study will reach any particular outcome.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-01",
+   "falsifier": [
+    "Work executed under a design other than its registration; a pass made from a source other than the pinned custody copy's page images; a position compared other than under §4's classification; an outcome filed that is not the mechanical consequence of a registered act over its filed pins."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C117-1",
+     "document_id": null,
+     "path": "specs/117-ics196-edition-check/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d7203543a9f4512f472534632b358a32ec16fb9fb7a2578fcfd959d9e7f69b15",
+     "spec": "117-ics196-edition-check"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "117-ics196-edition-check/C117-1",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "117-ics196-edition-check/C117-1",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C117-1",
+     "document_id": null,
+     "path": "specs/117-ics196-edition-check/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d7203543a9f4512f472534632b358a32ec16fb9fb7a2578fcfd959d9e7f69b15",
+     "spec": "117-ics196-edition-check"
+    },
+    "sign_records": []
+   }
+  },
+  "117-ics196-edition-check/C117-3": {
+   "id": "117-ics196-edition-check/C117-3",
+   "statement": "The edition witness of this check is the Masson portion copy in program custody at glossa-custody/spec096/ics196-masson-ill-2026-12-01/masson-ics-pp206-209.pdf, SHA-256 629d6829234b6c3b2bc0ef28c30e63e0515147275f3e401866389cd24809d72f, carrying printed pp. 206–209 and the title page, held for private study only, never redistributed and never committed to this repository, and cited by custody path and hash only. Its limit stands on the registration's face: the photographic plate Pl. XXIX, 2 was not supplied, so the check runs against Masson's printed transliteration and the Fig. 57 facsimile, not the Sittig photograph. Does not establish: that the supplied pages are legible at every position — KC-1 governs that case.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-01",
+   "falsifier": [
+    "A copy of the witness, in whole or in part, appearing in this repository's tree; a pass made from any other copy, scan, or reproduction; the registration or any execution record presenting the check as made against the Sittig photograph."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C117-3",
+     "document_id": null,
+     "path": "specs/117-ics196-edition-check/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d7203543a9f4512f472534632b358a32ec16fb9fb7a2578fcfd959d9e7f69b15",
+     "spec": "117-ics196-edition-check"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "117-ics196-edition-check/C117-3",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "117-ics196-edition-check/C117-3",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C117-3",
+     "document_id": null,
+     "path": "specs/117-ics196-edition-check/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d7203543a9f4512f472534632b358a32ec16fb9fb7a2578fcfd959d9e7f69b15",
+     "spec": "117-ics196-edition-check"
+    },
+    "sign_records": []
+   }
+  },
+  "117-ics196-edition-check/C117-4": {
+   "id": "117-ics196-edition-check/C117-4",
+   "statement": "The execution performs two independent passes over the witness's page images, adjudicates their disagreements with reasons recorded, and compares position by position over all 54 positions and all 10 boundaries of the frozen entry under the four classes of §4 (AGREE, SIGN, CERTAINTY, SEGMENTATION), with the named positions of §3 (23, 33, 40; the boundaries after 10 and 14 with the -i signs at 10 and 14; position 31) reported on their own lines whatever the aggregate says. Does not establish: that any position will classify in any particular class.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-01",
+   "falsifier": [
+    "A comparison filed over a subset of positions; a named position reported only inside an aggregate; a pass shown to have been made with sight of the other pass's output or of the frozen text as a witness; OCR output filed as a transcription of record."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C117-4",
+     "document_id": null,
+     "path": "specs/117-ics196-edition-check/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d7203543a9f4512f472534632b358a32ec16fb9fb7a2578fcfd959d9e7f69b15",
+     "spec": "117-ics196-edition-check"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "117-ics196-edition-check/C117-4",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "117-ics196-edition-check/C117-4",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C117-4",
+     "document_id": null,
+     "path": "specs/117-ics196-edition-check/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d7203543a9f4512f472534632b358a32ec16fb9fb7a2578fcfd959d9e7f69b15",
+     "spec": "117-ics196-edition-check"
+    },
+    "sign_records": []
+   }
+  },
+  "117-ics196-edition-check/C117-6": {
+   "id": "117-ics196-edition-check/C117-6",
+   "statement": "This registration moves no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program: the frozen ICS 196 transcription stands as filed, Spec 101's C101-1 stands as filed, Spec 109 Stage 4's RANKING NULL stands, Spec 116's Part E candidate stands as filed, and the sealed validation reserve is not touched. Does not establish: that the program's other standings are correct — only that this registration does not move them.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-01",
+   "falsifier": [
+    "A diff attributable to this registration in any other spec's standings, records of outcome, or frozen objects, beyond the cascade surfaces the registration record names (the claims ledger, the canonical pin, the settling run store, the generated layers, and the census pins)."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C117-6",
+     "document_id": null,
+     "path": "specs/117-ics196-edition-check/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d7203543a9f4512f472534632b358a32ec16fb9fb7a2578fcfd959d9e7f69b15",
+     "spec": "117-ics196-edition-check"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "117-ics196-edition-check/C117-6",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "117-ics196-edition-check/C117-6",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C117-6",
+     "document_id": null,
+     "path": "specs/117-ics196-edition-check/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d7203543a9f4512f472534632b358a32ec16fb9fb7a2578fcfd959d9e7f69b15",
+     "spec": "117-ics196-edition-check"
+    },
+    "sign_records": []
+   }
+  },
+  "117-ics196-edition-check/C117-5": {
+   "id": "117-ics196-edition-check/C117-5",
+   "statement": "The study reports the comparison and files it; it changes no standing, verdict, frequency, denominator, floor, anchor, or tally by itself under any outcome. Under Outcome B the execution files the disagreement and stops; the corpus-amendment proposal the map names is laid before the owner for adjudication and is not executed by this study. The Steele second-reader letter is a parallel input, not a dependency, and neither gates nor is gated by this check. Does not establish: that the owner will adjudicate any proposal in any particular way, or that C-E-19's ICS 196 half closes — Outcome A permits its annotation; it does not compel it.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-01",
+   "falsifier": [
+    "Any standing, frequency, denominator, or floor changed under colour of this study without the owner's adjudication; an Outcome B filing that proceeds to amend the corpus; the execution held for, or credited to, the Steele correspondence."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C117-5",
+     "document_id": null,
+     "path": "specs/117-ics196-edition-check/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d7203543a9f4512f472534632b358a32ec16fb9fb7a2578fcfd959d9e7f69b15",
+     "spec": "117-ics196-edition-check"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "117-ics196-edition-check/C117-5",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "117-ics196-edition-check/C117-5",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C117-5",
+     "document_id": null,
+     "path": "specs/117-ics196-edition-check/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "d7203543a9f4512f472534632b358a32ec16fb9fb7a2578fcfd959d9e7f69b15",
+     "spec": "117-ics196-edition-check"
+    },
+    "sign_records": []
+   }
   }
  },
  "settling": {
@@ -181331,7 +182087,7 @@
   "semantics": "glossa-settle-1",
   "assignment_sets": {
    "record": "glossa-indus/ledger/assignment-sets.json",
-   "sha256": "25b70c0649ca5d97a46a20a09657bd6657848c09461b8119b4e49fb1d4071a63",
+   "sha256": "d60713635c0dbf9adc5f0eed83387b4d0acb7ed51cbb67c8e17672a80106cc82",
    "register": {
     "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
     "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
@@ -181375,15 +182131,15 @@
   },
   "runs": [
    {
-    "record": "settling-20261130T173244Z-cdb429",
+    "record": "settling-20261202T002950Z-a50263",
     "scenario": "incumbent-over-subset",
     "candidate": "incumbent",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "c8557e546ecb6cd0194caef1b43b8bbdf8c2c88863ad9a6795f29390850b4cde",
-      "lines": 1205
+      "sha256": "09218bc137960d1eeb3251dbcca57fdb1d9351147c5aaa4f23a242d7c7cad37c",
+      "lines": 1211
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -181434,15 +182190,15 @@
     }
    },
    {
-    "record": "settling-20261130T173245Z-8ce130",
+    "record": "settling-20261202T002950Z-ac78e3",
     "scenario": "full-register-over-subset",
     "candidate": "full-register",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "c8557e546ecb6cd0194caef1b43b8bbdf8c2c88863ad9a6795f29390850b4cde",
-      "lines": 1205
+      "sha256": "09218bc137960d1eeb3251dbcca57fdb1d9351147c5aaa4f23a242d7c7cad37c",
+      "lines": 1211
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -181497,7 +182253,7 @@
   ],
   "comparison": {
    "record": "specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json",
-   "sha256": "02206373af4a15585104127c1be5b78659a4c273c1d02dc9bb1fb0a6ce0957c4",
+   "sha256": "be341b63891328f0efa51fe1462318899eef4a902bdf092ac8667c9b8c6528cb",
    "result": {
     "claims_compared": [
      {
@@ -181745,7 +182501,7 @@
   },
   "canonicals": {
    "record": "glossa-indus/ledger/settling-canonical.json",
-   "sha256": "e0cd616be7c362e1787c1aab9cfaee19ab1a6d91dfc1ae5bdc6608569034fa8e",
+   "sha256": "9bebcacfb28937c6ee2f6994f94153a314c3ba53fa0763f3a69cd789c92bf7fa",
    "scenarios": [
     {
      "id": "null-over-subset",
@@ -182080,8 +182836,8 @@
   },
   "reach": {
    "claims_with_sign_refs": 1,
-   "claims_total": 1155,
-   "claims_untouched_by_any_run": 1154,
+   "claims_total": 1161,
+   "claims_untouched_by_any_run": 1160,
    "s_r3": {
     "status": "UNMEASURED",
     "class_table": null,

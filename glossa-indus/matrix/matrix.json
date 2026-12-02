@@ -3,9 +3,9 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "c8557e546ecb6cd0194caef1b43b8bbdf8c2c88863ad9a6795f29390850b4cde",
-  "ledger_lines": 1205,
-  "ledger_date": "2026-11-30",
+  "ledger_sha256": "09218bc137960d1eeb3251dbcca57fdb1d9351147c5aaa4f23a242d7c7cad37c",
+  "ledger_lines": 1211,
+  "ledger_date": "2026-12-01",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
  },
@@ -6936,6 +6936,42 @@
   },
   {
    "id": "116-eteocypriot-generation-attack/C116-5",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "117-ics196-edition-check/C117-2",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "117-ics196-edition-check/C117-1",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "117-ics196-edition-check/C117-3",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "117-ics196-edition-check/C117-4",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "117-ics196-edition-check/C117-6",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "117-ics196-edition-check/C117-5",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
@@ -27834,6 +27870,72 @@
    ]
   },
   {
+   "row": "117-ics196-edition-check/C117-1",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "117-ics196-edition-check/C117-1",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "117-ics196-edition-check/C117-2",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "117-ics196-edition-check/C117-2",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "117-ics196-edition-check/C117-3",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "117-ics196-edition-check/C117-3",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "117-ics196-edition-check/C117-4",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "117-ics196-edition-check/C117-4",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "117-ics196-edition-check/C117-5",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "117-ics196-edition-check/C117-5",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "117-ics196-edition-check/C117-6",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "117-ics196-edition-check/C117-6",
+    "spec.md"
+   ]
+  },
+  {
    "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "column": "055",
    "column_class": "studies",
@@ -28001,8 +28103,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1155,
-  "rows_with_cells": 1141,
+  "rows_total": 1161,
+  "rows_with_cells": 1147,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -28360,30 +28462,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1678,
+  "cells_total": 1684,
   "cells_by_relation": {
-   "supports": 1671,
+   "supports": 1677,
    "opposes": 7,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1671,
+   "documents": 1677,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1146,
-   "total": 1155,
+   "covered": 1152,
+   "total": 1161,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1132,
-     "total": 1132
+     "covered": 1138,
+     "total": 1138
     }
    }
   },
