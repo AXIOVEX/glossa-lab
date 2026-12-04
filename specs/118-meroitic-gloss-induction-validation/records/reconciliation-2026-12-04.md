@@ -1,0 +1,85 @@
+# Spec 118 — Validation reserve identity reconciliation (2026-12-04)
+
+**Kind:** execution record, filed under Spec 118 §6 and
+tasks T011 (the reconciliation is filed first, before
+any validation use). Executed 2026-12-04 on
+tower-compute under the owner's Phase C execution
+commission of 2026-12-03. Run directory:
+`glossa/spec118-run-2026-12-04/` (harness
+`spec118_exec.py`, output `reconciliation.json`).
+
+## Method — identity level only
+
+The 54 designated entries (REM 1327–1342, 1343–1367,
+0023F, 1368–1379; designation act of 2026-11-29) were
+crosswalked by identifier and metadata only against:
+
+- the Kovetsky inscription index of record
+  (`inscriptions.jsonl`, 652 rows, SHA-256
+  `1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4`),
+  id field and suffixed sub-entry ids;
+- the REM plate index (`rem-plate-index-v1.csv`,
+  SHA-256 `cc5e22d145d6d544c4aed61cf1535dde3f2e5056788eb148a007e7f3e02f0a0b`),
+  covering the REM tomes I–III (REM 0001–1278);
+- the Channel 2 metadata join of record (368 distinct
+  texts; SHA-pinned in its custody manifest).
+
+**No reserve text was read, transcribed, profiled, or
+scored in this reconciliation.** The only reserve-side
+input was the HF package's reference rows
+(`validation-reserve.jsonl`, SHA-256
+`856871cd08526dd910cccadfb01f08e5aa35f45e90267fca7e80430d3a8ccce4`:
+corpus ID + hash + designated context metadata), as
+the designation act requires ("performed without
+consuming the reserve's texts in construction").
+
+## Result — three identity classes
+
+- **Class A — no prior identity: 37 entries.** No row
+  in the Kovetsky index, no suffixed sub-entries, absent
+  from the plate index and from the Channel 2 join.
+- **Class B — identity row of record, no text: 11
+  entries** (REM 1332, 1333, 1335, 1336, 1337, 1339,
+  1341, 1342, 1360, 1367, 1378). A Kovetsky index row
+  exists carrying kind and word-count metadata only;
+  the row's text and open_text fields are empty, and
+  the entry is absent from the 368 distinct-text
+  corpus, from the Channel 2 join, and from every
+  induction corpus, profiling, and scoring the program
+  has run. The identity is of record; the text is
+  untouched.
+- **Class C — identity present in parts or as a base
+  identity: 6 entries, excluded from the validation
+  population pending identity resolution.**
+  - REM 1334, 1338, 1340, 1347, 1361: the Kovetsky
+    index carries only suffixed sub-entries (REM 1334A;
+    REM 1338B, 1338C; REM 1340A, 1340B; REM 1347A–1347H;
+    REM 1361A–1361D), so the designated entry's identity
+    against those parts is unresolved on the filed
+    record.
+  - REM 0023F: a fragment designation of REM 0023, an
+    existing corpus identity (Kovetsky index row
+    REM 0023; plate index row REM 0023). Its material
+    cannot be certified untouched, so it is excluded.
+
+## The reconciled validation population
+
+**48 entries** — classes A (37) + B (11): the entries
+whose texts are untouched by any part of the program's
+construction, under the R-M-13 boundary. The raw 54 is
+not the validation population; the 6 class-C entries
+are excluded pending an identity resolution this
+reconciliation does not perform. Per-entry classes are
+filed in the run output (`reconciliation.json`).
+
+## State after this record
+
+The reconciliation is filed. The reserve otherwise
+remains sealed: this record performs no validation
+use, and (see the preflight outcome record of the same
+date) no validation use followed, because KC-1 closed
+the study at the preflight gate before §6's step could
+run.
+
+**AI disclosure:** executed by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, 2026-12-04.

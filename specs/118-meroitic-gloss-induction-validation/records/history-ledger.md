@@ -37,3 +37,42 @@
   reserve text was touched. Claims C118-1..C118-8
   intaken at registration; the cascade figures are
   filed in records/registration-cascade-2026-12-03.md.
+
+- **2026-12-04 — Execution: reconciliation filed;
+  preflight FAILED; study closed under KC-1.**
+  Executed on tower-compute under the owner's Phase C
+  execution commission of 2026-12-03 (run directory
+  `glossa/spec118-run-2026-12-04/`). The §6 identity
+  reconciliation was performed at ID/metadata level
+  only, no reserve text consumed: of the 54 designated
+  entries, 37 carry no prior identity, 11 (REM 1332,
+  1333, 1335, 1336, 1337, 1339, 1341, 1342, 1360,
+  1367, 1378) are identity rows of record in the
+  Kovetsky index carrying no text, and 6 are excluded
+  pending identity resolution (REM 0023F, a fragment
+  of the existing REM 0023; REM 1334, 1338, 1340,
+  1347, 1361, present only as suffixed sub-entries).
+  The reconciled validation population is 48 entries
+  (records/reconciliation-2026-12-04.md). The §4
+  generator conformance preflight (generator of record
+  spec118-generator-v1, the Channel 1 graded-T ranking
+  machinery) then ran leave-one-out over the confirmed
+  anchors: the filed apparatus enumerates 40 certain
+  lexemes sourced to Rilly 2016 or Rilly & de Voogt
+  2012, not the registered 39 (a discrepancy filed on
+  the outcome record's face; no lexeme was dropped to
+  force the count, and the bar was applied in both
+  registered forms). Result: top-5 in 1 of 40 rotations
+  (bar ≥ 32 of 39); aggregate margin −21 against the
+  label-permutation null's 99th percentile of −17
+  (B = 999, seed 11801). Only 8 of the 40 rotations
+  have any filed comparandum in the ASJP concept frame;
+  the candidate supply cannot express the other
+  anchors' glosses. **KC-1 fires: no scoreable output
+  was produced; generation and scoring were not run;
+  none of the three §6 closures was run; the reserve
+  was not opened.** The failure is filed as a finding
+  about the search design (records/preflight-outcome-
+  2026-12-04.md); the bar was not moved, and no tuning
+  or rerun was attempted. No standing, verdict,
+  anchor, or tally moved.
