@@ -704,14 +704,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce (the five scenarios and the one comparison), field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261202T002950Z-a50263, full-register settling-20261202T002950Z-ac78e3); both result blocks are byte-equal to the superseded generation's (settling-20261130T173244Z-cdb429, settling-20261130T173245Z-8ce130), verified by direct comparison of the stored records, the records being equal in every block except run and pins, and the pins differing only in the ledger pin. The Stage 4 dual-run comparison was re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json; its diff against the previous filing is exactly the ledger pin (sha256 + lines). Materialization re-run (settling-20261202T003125Z-907f24): the assignment sets are unchanged (incumbent 94 assignments, full-register 286, H003 out of frame)."
+  },
+  {
+   "date": "2026-12-03",
+   "act": "Spec 118 registration (branch spec-118-registration; record: specs/118-meroitic-gloss-induction-validation/records/registration-cascade-2026-12-03.md). Eight claims (C118-1..C118-8) of the Meroitic Gloss Induction study were intaken at registration through the sanctioned importer, under the owner's commission of 2026-12-03 in the Glossa-Lab chat (Phase C of the major commission of that day: register, do not execute, the Meroitic context-channel gloss-induction study; discovery part 4 scored by discovery part 3). The registration fixes whole-corpus generation by constraint propagation from the 39 confirmed anchor lexemes and the funerary formula skeleton; the three scoring channels and their separation (the context channel under the registered normalisation tables and the Spec 113 W3 sec.10 integration rule; family-prior lexicon pools per rival, separately - NES pool under R1, Afroasiatic pool under R2, no pool under the isolate-null R3; and the Egyptian genre-convention channel as cultural-contact evidence only, structurally incapable of counting as family evidence, because Egyptian is Afroasiatic and contact resemblance scored as family evidence would smuggle rival R2's conclusion into the priors); the generator conformance preflight (leave-one-out over the 39 anchors at its frozen bar) before any scoreable output; ranked candidate sets with margins under the frozen decide(), generation and adjudication separate; the sealed validation reserve (REM 1327-1342, 1343-1367, 0023F, 1368-1379; 54 entries) designated for this validation use only, with all three closures (Forward, Backward, Shuffle) required at their frozen bars; and the kill discipline that a failure revises the search design, never the bar. Registration only: no gloss was induced, no candidate was generated, no preflight was run, and no reserve text was touched.",
+   "reason": "The claims ledger grew by append-only intake: eight proposition entries dated 2026-12-03 were appended through tools/ledger/import_bundle.py (specs/118-meroitic-gloss-induction-validation), taking the ledger from 1,211 to 1,219 lines. No other ledger entry changed.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "09218bc137960d1eeb3251dbcca57fdb1d9351147c5aaa4f23a242d7c7cad37c",
+    "lines": 1211
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "fe44e4c1fd3e7c1fc99917bec369ae540f8f8b6bffb7fb798f39ad0e140b2338",
+    "lines": 1219
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce (the five scenarios and the one comparison), field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261204T042728Z-8c2ef2, full-register settling-20261204T042728Z-f5b599; 286 Mahadevan signs); both result blocks are byte-equal to the superseded generation's (settling-20261202T002950Z-a50263, settling-20261202T002950Z-ac78e3), the records equal in every block except run and pins, and the pins differing only in the ledger pin."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "09218bc137960d1eeb3251dbcca57fdb1d9351147c5aaa4f23a242d7c7cad37c",
-   "lines": 1211
+   "sha256_canonical": "fe44e4c1fd3e7c1fc99917bec369ae540f8f8b6bffb7fb798f39ad0e140b2338",
+   "lines": 1219
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
