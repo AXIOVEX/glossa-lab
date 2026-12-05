@@ -88,9 +88,11 @@ silently.
 Registration landing first (this PR). Execution
 landing second (task T006), in a follow-up PR off the
 merged registration, exactly as spec.md §4 registers.
-The claims (C120-1..C120-6) stand at stage `created`,
-status `draft` in the spec's own bundle at this
-landing.
+The claims (C120-1..C120-6) were intaken through the
+sanctioned importer in this landing's cascade and
+stand at stage `created`, status `draft` in the
+canonical ledger; the cascade figures are filed in
+`records/registration-cascade-2026-12-04.md`.
 
 *Filed by an AI agent (Muse, via Muse) at the
 direction of Tristen Pierson, per constitution sec. VI.*
