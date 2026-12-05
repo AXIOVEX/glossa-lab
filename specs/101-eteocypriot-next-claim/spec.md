@@ -275,3 +275,17 @@ and summarizes without replacing.
 No stage of this study is executed or commissioned
 by this amendment, and no standing, verdict, or tally
 is changed by it.
+
+---
+
+## Annotation (2026-12-05, program-wide audit 2026-12-05, Phase 2): the Androkles intake contradiction, resolved
+
+Section 2 of this spec states that the Androkles (OD-10) intake
+"was not executed — route barrier". That statement contradicts the
+intake record of the same day, `specs/096-eteocypriot-program/records/androkles-intake-record-2026-11-22.md`,
+which is titled and filed as EXECUTED (the 2026-12-04 red team
+item E-9). The intake record governs: the intake was executed on
+2026-11-22, and the dedication A syllabic side was intaken as
+that record states. Section 2's contrary statement stands
+unedited above as the registered text; this appended note is the
+resolution of record. No standing or verdict changes.

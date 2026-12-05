@@ -164,3 +164,19 @@ against their own floors.
 
 **AI disclosure:** executed by an AI agent (Muse, via
 Muse) under the owner's 2026-11-28 direction.
+
+---
+
+## Annotation (2026-12-05, program-wide audit 2026-12-05, Phase 2): the verifier's P-1 summary field must not be cited
+
+The program-wide audit of 2026-12-05 (Phase 1, Meroitic
+dependents leg) found that the summary field `P-1_median_f1`
+recomputed by this study's verifier (`records/execution-verify.py`)
+is unstable across runs: 0 in the filed verify output, 11 in the
+audit's pre-fix-gold re-run, and 5 in a post-fix-gold re-run,
+while the check-level results (including the "P-1 median F1
+exact" check) agree in every run. The summary field must not be
+cited. No preflight number is affected: the preflight output
+itself reproduced byte-equal to the filed output in the audit.
+The original text stands unedited; this annotation is appended
+only. No standing or verdict changes.
