@@ -101,7 +101,8 @@
      "other": 10,
      "initial": 1
     }
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 171
   },
   {
    "form": "at",
@@ -169,7 +170,8 @@
     "left_context": {
      "other": 7
     }
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 155
   },
   {
    "form": "mẖe",
@@ -229,7 +231,8 @@
     "left_context": {
      "other": 17
     }
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 289
   },
   {
    "form": "mlo",
@@ -290,7 +293,8 @@
     "left_context": {
      "other": 1
     }
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 25
   },
   {
    "form": "kdi",
@@ -350,7 +354,8 @@
     "left_context": {
      "other": 1
     }
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 6
   },
   {
    "form": "lẖ",
@@ -423,7 +428,8 @@
     "left_context": {
      "other": 1
     }
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 7
   },
   {
    "form": "mk",
@@ -483,7 +489,8 @@
     "left_context": {
      "other": 1
     }
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 3
   },
   {
    "form": "wide",
@@ -536,7 +543,8 @@
     "by_stratum": {},
     "position": {},
     "left_context": {}
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 41
   },
   {
    "form": "mte",
@@ -598,7 +606,8 @@
     "by_stratum": {},
     "position": {},
     "left_context": {}
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 8
   },
   {
    "form": "ste",
@@ -657,7 +666,8 @@
     "left_context": {
      "other": 1
     }
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 2
   },
   {
    "form": "sem",
@@ -710,7 +720,8 @@
     "by_stratum": {},
     "position": {},
     "left_context": {}
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 2
   },
   {
    "form": "nbr",
@@ -750,7 +761,8 @@
     "by_stratum": {},
     "position": {},
     "left_context": {}
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 1
   }
  ],
  "formative_controls": [
@@ -1410,7 +1422,8 @@
      "initial": 12,
      "other": 3
     }
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 195
   },
   {
    "form": "sorey",
@@ -1466,7 +1479,8 @@
     "by_stratum": {},
     "position": {},
     "left_context": {}
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 4
   },
   {
    "form": "amni",
@@ -1531,7 +1545,8 @@
      "initial": 1,
      "other": 1
     }
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 14
   },
   {
    "form": "amnpte",
@@ -1585,7 +1600,8 @@
     "left_context": {
      "other": 1
     }
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 4
   },
   {
    "form": "apedemk",
@@ -1651,7 +1667,8 @@
     "left_context": {
      "initial": 1
     }
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 2
   },
   {
    "form": "bedewe",
@@ -1694,7 +1711,8 @@
     "by_stratum": {},
     "position": {},
     "left_context": {}
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 0
   },
   {
    "form": "tolkte",
@@ -1729,7 +1747,8 @@
     "by_stratum": {},
     "position": {},
     "left_context": {}
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 0
   },
   {
    "form": "qoreti",
@@ -1770,7 +1789,8 @@
     "by_stratum": {},
     "position": {},
     "left_context": {}
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 0
   }
  ],
  "formula_template_controls": [
@@ -1840,7 +1860,8 @@
     "by_stratum": {},
     "position": {},
     "left_context": {}
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 1
   },
   {
    "form": "terike",
@@ -1906,7 +1927,8 @@
     "by_stratum": {},
     "position": {},
     "left_context": {}
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 3
   },
   {
    "form": "yetmde",
@@ -1958,7 +1980,8 @@
     "by_stratum": {},
     "position": {},
     "left_context": {}
-   }
+   },
+   "lexicon_corpus_token_count_registered_basis": 2
   },
   {
    "form": "-kete",
@@ -2194,5 +2217,6 @@
     "left_context": {}
    }
   }
- ]
+ ],
+ "audit_amendment_2026_12_05": "Amendment 2026-12-05 (records/amendment-2026-12-05.md item A-5): lexicon_corpus_token_count_as_filed is retained as filed; lexicon_corpus_token_count_registered_basis carries the corrected registered-basis count from the corrected custody gold lexicon (new SHA-256 pin in records/custody-amendment-2026-12-05.md). No computation consumes either field."
 }

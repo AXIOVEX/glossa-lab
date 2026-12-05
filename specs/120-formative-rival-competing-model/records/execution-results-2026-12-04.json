@@ -151,5 +151,14 @@
    "outcome": "UNRESOLVED",
    "insufficient_held_data": true
   }
- ]
+ ],
+ "audit_amendment_2026_12_05": {
+  "note": "Amendment 2026-12-05 (records/amendment-2026-12-05.md). No filed value in this artefact is changed.",
+  "p99_correction_B2_C2": {
+   "filed_soreyi_null_p99": 8.505747907563833,
+   "corrected_soreyi_null_p99_nearest_rank": 8.5148,
+   "reason": "filed code took sorted index int(0.99*999)-1 (989th of 999, ~98.9th percentile); nearest-rank 99th percentile is the 990th. Bar was slightly easier as filed; soreyi outcome UNRESOLVED under both."
+  },
+  "best_rival_tiebreak_F7": "For pxolkete and wisi (zero held occurrences) the filed best_rival/second_rival fields are a dictionary-order tie-break over empty scores (all template scores 0, R-SEG -2.0 charge on nothing); no best rival exists. The outcome record corrects this to a dash on its face."
+ }
 }
