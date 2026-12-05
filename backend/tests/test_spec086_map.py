@@ -237,8 +237,8 @@ def test_sections_census(built) -> None:
     assert system["falsifier_census"]["total"] == 1175
     assert system["aee_state_census"] == {
         "with_state": 0,
-        "without_state": 1169,
-        "total": 1169,
+        "without_state": 1175,
+        "total": 1175,
     }
     assert system["claim_population"]["no_stage_recorded"] == 44
 
