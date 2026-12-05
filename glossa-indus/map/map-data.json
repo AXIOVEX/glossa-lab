@@ -3,10 +3,10 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl through glossa-indus/matrix/matrix.json and the settling records of record",
  "generated_by": "tools/ledger/generate_map.py (backend/glossa_lab/map_generate.py)",
  "header": {
-  "claims_total": 1169,
+  "claims_total": 1175,
   "claims_by_status": {
    "contradicted": 4,
-   "draft": 1145,
+   "draft": 1151,
    "partially_falsified": 1,
    "partially_supported": 3,
    "strongly_supported": 2,
@@ -55,18 +55,18 @@
    "reason": "the anchors register records no review dates for the pending validations, so they appear as a count, not as dated items (decision Q4)"
   },
   "as_of": {
-   "ledger_sha256": "fe44e4c1fd3e7c1fc99917bec369ae540f8f8b6bffb7fb798f39ad0e140b2338",
-   "ledger_lines": 1219,
-   "ledger_date": "2026-12-03",
+   "ledger_sha256": "eeeceefdc9789e5a8d113edbb137bac02035ef53dd9004d49579e15a018eaa9e",
+   "ledger_lines": 1225,
+   "ledger_date": "2026-12-04",
    "ledger_schema": "ledger-schema v1",
    "matrix_defs": "matrix-defs v1",
    "map_defs": "map-defs v1",
    "settle_semantics": "glossa-settle-1",
-   "matrix_sha256": "0ff8d373f6166eb5402d99d7d5f26dc2c4023d6be5be5403a4868392c550ed7a",
+   "matrix_sha256": "673f189890105119d66538db787313345a94f4b70e0ea50c5a1f6a08527e57ac",
    "anchors_register_sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-   "assignment_sets_sha256": "c3e454f0b5a371d9d10e99a25131f7e231cd4ee450f5c0ca6d062d31e9698377",
-   "comparison_sha256": "c9301d75a6b4c3ec64145bd91a397304c00e21dde98d4097fddb2a780566227f",
-   "settling_canonical_sha256": "8236b8f6afcb8a324ddff16a92197631a4c2d1dcafb0be8a2c2f1e66097e120e"
+   "assignment_sets_sha256": "5ec7f129ec385501b2b10ca89cef50aa93c5eccf26f486d52a465fe6eb0e2dc7",
+   "comparison_sha256": "deb44ce123df20119acb5a68205059e3d0f7dac7d415282f6e1f0c091fe97b9c",
+   "settling_canonical_sha256": "c1ad6cf4fc3ed8695d506495255f67286642b351e763cc0d9fc6dc10348d6a1c"
   }
  },
  "elements": [
@@ -9418,6 +9418,54 @@
    "kind": "claim",
    "id": "118-meroitic-gloss-induction-validation/C118-8",
    "statement": "A failed preflight or a failed closure revises the search design, never the bar; a negative result is filed as a finding about the search; no frozen bar in secs.3, 4, or 6 is lowered, waived, or re-derived from candidate outcomes. This registration moves no standing, verdict, anchor, or tally anywhere in the program, executes no part of the study, and leaves Spec 113 W3 and Spec 102 exactly as filed. Does not establish: that the program's other standings are correct - only that this registration does not move them.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "120-formative-rival-competing-model/C120-6",
+   "statement": "Consequence path and non-interference.** Spec 120 outcomes are Spec 120 findings: they change no standing in Spec 097 (the Stage 4.3 screen's filed standing, Stage 4.4's standings, and soreyi's OD-20 bounded standing all stand exactly as filed), and the execution outcome record's only consequence is the dated per-candidate rival statement of spec.md §7, which future citations of the screen's rivals must accompany. This registration executes no part of the test and consumes no reserve or held material. Does not establish: that Spec 097's standings are correct — only that this study does not move them.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "120-formative-rival-competing-model/C120-1",
+   "statement": "The program as filed is the program the registration specifies.** spec.md §§1–8 (objective, inventory, corrected basis, competing-model test, self-check, kill criteria, sequencing and consequence path, non-interference) are the X2 study of this spec, answering red-team finding M-1, and no work under it runs under any other design. Does not establish: that any candidate belongs to any rival category, or that the test will discriminate.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "120-formative-rival-competing-model/C120-2",
+   "statement": "The control inventory is anchored and two-pass reviewed.** At least 10 independent lexical controls and at least 10 independent formative controls, each sourced from the gold lexicon or gold morphology of record with its apparatus, its category assigned in Pass A from the source and re-derived in Pass B under the registered rule, with every disagreement registered in the inventory (D-1…D-10), not averaged away; the gold inventory's C-6, C-8 and C-9 cautions observed on the face of the inventory. Does not establish: that the source's categories are correct — only that they are carried and reviewed as filed.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "120-formative-rival-competing-model/C120-5",
+   "statement": "Kill discipline.** KC-1…KC-4 of spec.md §6 bind the execution: inventory or template failure stops the study with no candidate outcome filed; leakage voids a run in full; no bar is lowered, waived, or re-derived from candidate outcomes; a negative or unresolved result revises the search design, never the bar. Does not establish: that the program's other bars are correct — only that this study does not move its own.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "120-formative-rival-competing-model/C120-3",
+   "statement": "The measurement basis is the corrected one.** All counting under this spec uses spec.md §3: 368 distinct texts, example phrases excluded entirely, exact-token matching under norm_form, the frozen Stage 4.4 partition (335 development / 33 held), no substring or endswith matching anywhere; the -l figures are stated on their three bases (filed 438; registered-basis recount 249; this study's 37) and the Stage 4.3 screen is cited only as a min-count + name-rival screen until this study's execution lands. Does not establish: that the Stage 4.2 formative leg changes — it passes on the registered basis (249) as the red team found; this study's stricter basis governs this study only.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "120-formative-rival-competing-model/C120-4",
+   "statement": "The competing-model test is frozen.** The measurement set (the six filed Stage 4.3 forms), the five rivals, the model form (pooled control templates over stratum/position/left-context, add-1 smoothed; R-SEG as the remainder-form model with its 2-nat charge), and the bar (≥ 3 held occurrences; penalized margin ≥ 10 nats; above the permutation null's 99th percentile, B = 999, seed 12001) are fixed in spec.md §4 before any candidate is scored, and the control self-check of §5 precedes any candidate score. The 33 held texts are a known partition (Stage 4.4's), re-used as registered — held-out relative to this test's fitting, not a blind test — and the 54-entry sealed reserve is not designated or consumed. Does not establish: that the test will support any rival for any candidate — UNRESOLVED is a registered outcome for every candidate.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
@@ -30468,6 +30516,72 @@
    ]
   },
   {
+   "from": "spec.md",
+   "to": "120-formative-rival-competing-model/C120-1",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "120-formative-rival-competing-model/C120-1",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "120-formative-rival-competing-model/C120-2",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "120-formative-rival-competing-model/C120-2",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "120-formative-rival-competing-model/C120-3",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "120-formative-rival-competing-model/C120-3",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "120-formative-rival-competing-model/C120-4",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "120-formative-rival-competing-model/C120-4",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "120-formative-rival-competing-model/C120-5",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "120-formative-rival-competing-model/C120-5",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "120-formative-rival-competing-model/C120-6",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "120-formative-rival-competing-model/C120-6",
+    "spec.md"
+   ]
+  },
+  {
    "from": "055",
    "to": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "rel": "opposes",
@@ -36475,6 +36589,36 @@
    "constrains": 0
   },
   "118-meroitic-gloss-induction-validation/C118-8": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "120-formative-rival-competing-model/C120-6": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "120-formative-rival-competing-model/C120-1": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "120-formative-rival-competing-model/C120-2": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "120-formative-rival-competing-model/C120-5": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "120-formative-rival-competing-model/C120-3": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "120-formative-rival-competing-model/C120-4": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
@@ -43492,6 +43636,42 @@
    },
    {
     "id": "118-meroitic-gloss-induction-validation/C118-8",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "120-formative-rival-competing-model/C120-6",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "120-formative-rival-competing-model/C120-1",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "120-formative-rival-competing-model/C120-2",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "120-formative-rival-competing-model/C120-5",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "120-formative-rival-competing-model/C120-3",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "120-formative-rival-competing-model/C120-4",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
@@ -64544,6 +64724,72 @@
     ]
    },
    {
+    "row": "120-formative-rival-competing-model/C120-1",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "120-formative-rival-competing-model/C120-1",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "120-formative-rival-competing-model/C120-2",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "120-formative-rival-competing-model/C120-2",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "120-formative-rival-competing-model/C120-3",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "120-formative-rival-competing-model/C120-3",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "120-formative-rival-competing-model/C120-4",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "120-formative-rival-competing-model/C120-4",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "120-formative-rival-competing-model/C120-5",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "120-formative-rival-competing-model/C120-5",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "120-formative-rival-competing-model/C120-6",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "120-formative-rival-competing-model/C120-6",
+     "spec.md"
+    ]
+   },
+   {
     "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
     "column": "055",
     "column_class": "studies",
@@ -64711,8 +64957,8 @@
    }
   ],
   "coverage": {
-   "rows_total": 1169,
-   "rows_with_cells": 1155,
+   "rows_total": 1175,
+   "rows_with_cells": 1161,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -65070,30 +65316,30 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1692,
+   "cells_total": 1698,
    "cells_by_relation": {
-    "supports": 1685,
+    "supports": 1691,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1685,
+    "documents": 1691,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
    },
    "falsifier_coverage": {
-    "covered": 1160,
-    "total": 1169,
+    "covered": 1166,
+    "total": 1175,
     "by_population": {
      "extracted": {
       "covered": 14,
       "total": 23
      },
      "bundle": {
-      "covered": 1146,
-      "total": 1146
+      "covered": 1152,
+      "total": 1152
      }
     }
    },
@@ -70162,8 +70408,8 @@
    }
   },
   "matrix_coverage": {
-   "rows_total": 1169,
-   "rows_with_cells": 1155,
+   "rows_total": 1175,
+   "rows_with_cells": 1161,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -70521,15 +70767,15 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1692,
+   "cells_total": 1698,
    "cells_by_relation": {
-    "supports": 1685,
+    "supports": 1691,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1685,
+    "documents": 1691,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
@@ -70598,7 +70844,7 @@
   "claim_population": {
    "by_status": {
     "contradicted": 4,
-    "draft": 1145,
+    "draft": 1151,
     "partially_falsified": 1,
     "partially_supported": 3,
     "strongly_supported": 2,
@@ -70608,26 +70854,26 @@
    },
    "by_stage": {
     "checked": 3,
-    "created": 1114,
+    "created": 1120,
     "explained": 8
    },
    "no_stage_recorded": 44,
    "by_population": {
-    "bundle": 1146,
+    "bundle": 1152,
     "extracted": 23
    }
   },
   "falsifier_census": {
-   "covered": 1160,
-   "total": 1169,
+   "covered": 1166,
+   "total": 1175,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1146,
-     "total": 1146
+     "covered": 1152,
+     "total": 1152
     }
    },
    "gap_claims": [
@@ -70644,8 +70890,8 @@
   },
   "aee_state_census": {
    "with_state": 0,
-   "without_state": 1169,
-   "total": 1169
+   "without_state": 1175,
+   "total": 1175
   },
   "unresolved": {
    "sign_mentions": [
@@ -72131,7 +72377,7 @@
     "runs": [
      {
       "candidate": "incumbent",
-      "record": "settling-20261204T042728Z-8c2ef2",
+      "record": "settling-20261205T051827Z-0b47d1",
       "via_signs": [
        "mahadevan:70"
       ],
@@ -72145,7 +72391,7 @@
      },
      {
       "candidate": "full-register",
-      "record": "settling-20261204T042728Z-f5b599",
+      "record": "settling-20261205T051827Z-3034e2",
       "via_signs": [
        "mahadevan:72",
        "mahadevan:64",
@@ -183088,6 +183334,516 @@
     },
     "sign_records": []
    }
+  },
+  "120-formative-rival-competing-model/C120-6": {
+   "id": "120-formative-rival-competing-model/C120-6",
+   "statement": "Consequence path and non-interference.** Spec 120 outcomes are Spec 120 findings: they change no standing in Spec 097 (the Stage 4.3 screen's filed standing, Stage 4.4's standings, and soreyi's OD-20 bounded standing all stand exactly as filed), and the execution outcome record's only consequence is the dated per-candidate rival statement of spec.md §7, which future citations of the screen's rivals must accompany. This registration executes no part of the test and consumes no reserve or held material. Does not establish: that Spec 097's standings are correct — only that this study does not move them.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "a standing, verdict, anchor, tally, or paper text changed under colour of this registration; an execution outcome record asserting a consequence beyond §7's."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C120-6",
+     "document_id": null,
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "120-formative-rival-competing-model/C120-6",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "120-formative-rival-competing-model/C120-6",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C120-6",
+     "document_id": null,
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
+    },
+    "sign_records": []
+   }
+  },
+  "120-formative-rival-competing-model/C120-1": {
+   "id": "120-formative-rival-competing-model/C120-1",
+   "statement": "The program as filed is the program the registration specifies.** spec.md §§1–8 (objective, inventory, corrected basis, competing-model test, self-check, kill criteria, sequencing and consequence path, non-interference) are the X2 study of this spec, answering red-team finding M-1, and no work under it runs under any other design. Does not establish: that any candidate belongs to any rival category, or that the test will discriminate.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "work executed under a design other than its registration; a count taken on a basis other than §3's; a candidate scored other than under §4."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C120-1",
+     "document_id": null,
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "120-formative-rival-competing-model/C120-1",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "120-formative-rival-competing-model/C120-1",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C120-1",
+     "document_id": null,
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
+    },
+    "sign_records": []
+   }
+  },
+  "120-formative-rival-competing-model/C120-2": {
+   "id": "120-formative-rival-competing-model/C120-2",
+   "statement": "The control inventory is anchored and two-pass reviewed.** At least 10 independent lexical controls and at least 10 independent formative controls, each sourced from the gold lexicon or gold morphology of record with its apparatus, its category assigned in Pass A from the source and re-derived in Pass B under the registered rule, with every disagreement registered in the inventory (D-1…D-10), not averaged away; the gold inventory's C-6, C-8 and C-9 cautions observed on the face of the inventory. Does not establish: that the source's categories are correct — only that they are carried and reviewed as filed.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "a control without a sourced entry; a category assignment with no Pass B derivation; a disagreement between the passes absent from the inventory's register."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C120-2",
+     "document_id": null,
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "120-formative-rival-competing-model/C120-2",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "120-formative-rival-competing-model/C120-2",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C120-2",
+     "document_id": null,
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
+    },
+    "sign_records": []
+   }
+  },
+  "120-formative-rival-competing-model/C120-5": {
+   "id": "120-formative-rival-competing-model/C120-5",
+   "statement": "Kill discipline.** KC-1…KC-4 of spec.md §6 bind the execution: inventory or template failure stops the study with no candidate outcome filed; leakage voids a run in full; no bar is lowered, waived, or re-derived from candidate outcomes; a negative or unresolved result revises the search design, never the bar. Does not establish: that the program's other bars are correct — only that this study does not move its own.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "a candidate outcome filed after a KC-1 or KC-2 stop; a run continued after a KC-3 leakage; a bar changed under colour of this study."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C120-5",
+     "document_id": null,
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "120-formative-rival-competing-model/C120-5",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "120-formative-rival-competing-model/C120-5",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C120-5",
+     "document_id": null,
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
+    },
+    "sign_records": []
+   }
+  },
+  "120-formative-rival-competing-model/C120-3": {
+   "id": "120-formative-rival-competing-model/C120-3",
+   "statement": "The measurement basis is the corrected one.** All counting under this spec uses spec.md §3: 368 distinct texts, example phrases excluded entirely, exact-token matching under norm_form, the frozen Stage 4.4 partition (335 development / 33 held), no substring or endswith matching anywhere; the -l figures are stated on their three bases (filed 438; registered-basis recount 249; this study's 37) and the Stage 4.3 screen is cited only as a min-count + name-rival screen until this study's execution lands. Does not establish: that the Stage 4.2 formative leg changes — it passes on the registered basis (249) as the red team found; this study's stricter basis governs this study only.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "any count in a Spec 120 record taken over the example phrases, by substring or endswith matching, or on the un-deduplicated 652 rows; any Spec 120 record citing the Stage 4.3 screen as a two-rival screen."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C120-3",
+     "document_id": null,
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "120-formative-rival-competing-model/C120-3",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "120-formative-rival-competing-model/C120-3",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C120-3",
+     "document_id": null,
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
+    },
+    "sign_records": []
+   }
+  },
+  "120-formative-rival-competing-model/C120-4": {
+   "id": "120-formative-rival-competing-model/C120-4",
+   "statement": "The competing-model test is frozen.** The measurement set (the six filed Stage 4.3 forms), the five rivals, the model form (pooled control templates over stratum/position/left-context, add-1 smoothed; R-SEG as the remainder-form model with its 2-nat charge), and the bar (≥ 3 held occurrences; penalized margin ≥ 10 nats; above the permutation null's 99th percentile, B = 999, seed 12001) are fixed in spec.md §4 before any candidate is scored, and the control self-check of §5 precedes any candidate score. The 33 held texts are a known partition (Stage 4.4's), re-used as registered — held-out relative to this test's fitting, not a blind test — and the 54-entry sealed reserve is not designated or consumed. Does not establish: that the test will support any rival for any candidate — UNRESOLVED is a registered outcome for every candidate.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "a candidate scored before the self-check passes; a bar, seed, or model form other than §4's at execution; a reserve text touched under colour of this spec."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C120-4",
+     "document_id": null,
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "120-formative-rival-competing-model/C120-4",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "120-formative-rival-competing-model/C120-4",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C120-4",
+     "document_id": null,
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
+    },
+    "sign_records": []
+   }
   }
  },
  "settling": {
@@ -183095,7 +183851,7 @@
   "semantics": "glossa-settle-1",
   "assignment_sets": {
    "record": "glossa-indus/ledger/assignment-sets.json",
-   "sha256": "c3e454f0b5a371d9d10e99a25131f7e231cd4ee450f5c0ca6d062d31e9698377",
+   "sha256": "5ec7f129ec385501b2b10ca89cef50aa93c5eccf26f486d52a465fe6eb0e2dc7",
    "register": {
     "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
     "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
@@ -183139,15 +183895,15 @@
   },
   "runs": [
    {
-    "record": "settling-20261204T042728Z-8c2ef2",
+    "record": "settling-20261205T051827Z-0b47d1",
     "scenario": "incumbent-over-subset",
     "candidate": "incumbent",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "fe44e4c1fd3e7c1fc99917bec369ae540f8f8b6bffb7fb798f39ad0e140b2338",
-      "lines": 1219
+      "sha256": "eeeceefdc9789e5a8d113edbb137bac02035ef53dd9004d49579e15a018eaa9e",
+      "lines": 1225
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -183198,15 +183954,15 @@
     }
    },
    {
-    "record": "settling-20261204T042728Z-f5b599",
+    "record": "settling-20261205T051827Z-3034e2",
     "scenario": "full-register-over-subset",
     "candidate": "full-register",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "fe44e4c1fd3e7c1fc99917bec369ae540f8f8b6bffb7fb798f39ad0e140b2338",
-      "lines": 1219
+      "sha256": "eeeceefdc9789e5a8d113edbb137bac02035ef53dd9004d49579e15a018eaa9e",
+      "lines": 1225
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -183261,7 +184017,7 @@
   ],
   "comparison": {
    "record": "specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json",
-   "sha256": "c9301d75a6b4c3ec64145bd91a397304c00e21dde98d4097fddb2a780566227f",
+   "sha256": "deb44ce123df20119acb5a68205059e3d0f7dac7d415282f6e1f0c091fe97b9c",
    "result": {
     "claims_compared": [
      {
@@ -183509,7 +184265,7 @@
   },
   "canonicals": {
    "record": "glossa-indus/ledger/settling-canonical.json",
-   "sha256": "8236b8f6afcb8a324ddff16a92197631a4c2d1dcafb0be8a2c2f1e66097e120e",
+   "sha256": "c1ad6cf4fc3ed8695d506495255f67286642b351e763cc0d9fc6dc10348d6a1c",
    "scenarios": [
     {
      "id": "null-over-subset",
@@ -183844,8 +184600,8 @@
   },
   "reach": {
    "claims_with_sign_refs": 1,
-   "claims_total": 1169,
-   "claims_untouched_by_any_run": 1168,
+   "claims_total": 1175,
+   "claims_untouched_by_any_run": 1174,
    "s_r3": {
     "status": "UNMEASURED",
     "class_table": null,
