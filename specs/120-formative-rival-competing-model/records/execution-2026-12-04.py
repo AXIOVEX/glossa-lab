@@ -111,7 +111,12 @@ for f in CAND:
         s2={r: ll(templates[r], sample) for r in templates}
         s2["R-SEG"]=ll(seg_dists, sample) - 2.0
         r2=sorted(s2.values(), reverse=True); null.append(r2[0]-r2[1])
-    null.sort(); p99=null[int(0.99*len(null))-1] if null else 0.0
+    null.sort()
+    # AMENDED 2026-12-05 (audit B-2/C-2): the filed line used index int(0.99*len(null))-1
+    # (989th smallest of 999, ~98.9th percentile). Corrected to the nearest-rank 99th
+    # percentile (990th smallest). Filed soreyi p99 8.5057; corrected 8.5148. The bar was
+    # biased slightly easier as filed; the outcome is unchanged (see records/amendment-2026-12-05.md).
+    import math as _math; p99=null[_math.ceil(0.99*len(null))-1] if null else 0.0
     supported = len(feats)>=3 and margin>=10.0 and margin>p99
     results.append({"form":f,"held_occurrences":len(feats),"scores":scores,"best_rival":ranked[0][0],
       "second_rival":ranked[1][0],"penalized_margin":margin,"null_p99":p99,
