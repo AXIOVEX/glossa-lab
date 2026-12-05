@@ -74,8 +74,8 @@ def test_model_generic_layer_names_no_script_specific_assumption():
 def test_indus_claims_census_unchanged():
     rows = _ledger_rows()
     claims = [r for r in rows if r.get("kind") == "claim"]
-    assert len(rows) == 1219
-    assert len(claims) == 1169
+    assert len(rows) == 1233
+    assert len(claims) == 1183
     # Non-claim lines: 31 annotations, plus nineteen
     # reclassifications (the C101-1 adjudication and the five E6
     # falsifier amendments of 2026-11-27, Spec 091; the eight
@@ -88,8 +88,8 @@ def test_indus_claims_census_unchanged():
     annotations = [r for r in rows if r.get("kind") == "annotation"]
     assert len(annotations) == 31
     assert len(rows) - len(claims) - len(annotations) == 19
-    # Falsifier coverage: 1160 of 1169; the 9 without are GR-088-21.
-    assert sum(1 for r in claims if r.get("falsifier")) == 1160
+    # Falsifier coverage: 1174 of 1183; the 9 without are GR-088-21.
+    assert sum(1 for r in claims if r.get("falsifier")) == 1174
     # Claim -> Sign linkage: exactly one claim carries sign_refs
     # (3 references) — the GR-088-07 gap, stated in the mapping.
     with_refs = [r for r in claims if r.get("sign_refs")]
@@ -120,7 +120,7 @@ def test_indus_corpus_registry_unchanged():
 
 def test_indus_matrix_census_unchanged():
     matrix = json.loads((ROOT / "glossa-indus" / "matrix" / "matrix.json").read_text(encoding="utf-8"))
-    assert len(matrix["rows"]) == 1169
+    assert len(matrix["rows"]) == 1183
     assert len(matrix["columns"]) == 649
 
 
