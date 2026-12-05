@@ -3,10 +3,10 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl through glossa-indus/matrix/matrix.json and the settling records of record",
  "generated_by": "tools/ledger/generate_map.py (backend/glossa_lab/map_generate.py)",
  "header": {
-  "claims_total": 1169,
+  "claims_total": 1183,
   "claims_by_status": {
    "contradicted": 4,
-   "draft": 1145,
+   "draft": 1159,
    "partially_falsified": 1,
    "partially_supported": 3,
    "strongly_supported": 2,
@@ -55,18 +55,18 @@
    "reason": "the anchors register records no review dates for the pending validations, so they appear as a count, not as dated items (decision Q4)"
   },
   "as_of": {
-   "ledger_sha256": "fe44e4c1fd3e7c1fc99917bec369ae540f8f8b6bffb7fb798f39ad0e140b2338",
-   "ledger_lines": 1219,
-   "ledger_date": "2026-12-03",
+   "ledger_sha256": "260d53bcf38de48b8495f1efefe66be15e1ee8953a1882d11d036ab5b6d5f493",
+   "ledger_lines": 1233,
+   "ledger_date": "2026-12-04",
    "ledger_schema": "ledger-schema v1",
    "matrix_defs": "matrix-defs v1",
    "map_defs": "map-defs v1",
    "settle_semantics": "glossa-settle-1",
-   "matrix_sha256": "0ff8d373f6166eb5402d99d7d5f26dc2c4023d6be5be5403a4868392c550ed7a",
+   "matrix_sha256": "d927cda6d1dcbb21c652ec56c16a84395e9d88f93727b9e92ffad88500994bd3",
    "anchors_register_sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-   "assignment_sets_sha256": "c3e454f0b5a371d9d10e99a25131f7e231cd4ee450f5c0ca6d062d31e9698377",
-   "comparison_sha256": "c9301d75a6b4c3ec64145bd91a397304c00e21dde98d4097fddb2a780566227f",
-   "settling_canonical_sha256": "8236b8f6afcb8a324ddff16a92197631a4c2d1dcafb0be8a2c2f1e66097e120e"
+   "assignment_sets_sha256": "e71ee28414f911de4008f1ddbba8138bc535dd86f2e40506a53d7c794d410895",
+   "comparison_sha256": "d6b34ee46d8fbde8f003d424225e9df8c35b32d02557e8f4c0bfcc5282fe4bf4",
+   "settling_canonical_sha256": "2b9007bcc8f36fcaeb773db857d632164933f8523fc69aa1f6156bff11d6e7cd"
   }
  },
  "elements": [
@@ -9418,6 +9418,118 @@
    "kind": "claim",
    "id": "118-meroitic-gloss-induction-validation/C118-8",
    "statement": "A failed preflight or a failed closure revises the search design, never the bar; a negative result is filed as a finding about the search; no frozen bar in secs.3, 4, or 6 is lowered, waived, or re-derived from candidate outcomes. This registration moves no standing, verdict, anchor, or tally anywhere in the program, executes no part of the study, and leaves Spec 113 W3 and Spec 102 exactly as filed. Does not establish: that the program's other standings are correct - only that this registration does not move them.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "119-permutation-native-power-audit/C119-4",
+   "statement": "The grid is 2 pools x k in {0, 3, 6, 9, 12} x r in {0.50, 0.75, 1.00} = 30 cells, 500 replicates per cell, with per-replicate seeds derived by §5's formula (injection seed 119000000 + pi*1000000 + c*1000 + j; perm seed 219000000 + pi*1000000 + c*1000 + j) and the frozen B = 10,000 in every perm_p call. Does not establish: that 500 replicates settle a proportion beyond its stated Monte Carlo error (at most approx. 0.022), which the outcome record carries beside every estimate.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "119-permutation-native-power-audit/C119-2",
+   "statement": "The audit runs Spec 097's Stage 4.2 vocabulary test exactly as frozen in freeze v2 §4: the 182-form vocabulary from the gold lexicon at SHA-256 a7d0b0a9ea0ce0a0bdc6648025bf3661126073df252750cb72109b09b87fbb99, the 12 scored concepts (12, 15, 16, 17, 21, 46, 55, 62, 70, 72, 75, 97), the ASJP comparator pools from custody forms.csv at SHA-256 4ee30b771a2cba59e7e904587f7f60dc3d823824a7b9aae9dd6f73a960139321 (R1 NES 374 forms, R2 Afroasiatic 496 forms, each over 100 concepts), the skeleton match rule, the statistic S, and perm_p at B = 10,000 shuffling across all 100 pool concepts, imported unchanged from the published pipeline of record (SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb); the bar is p < 0.01 AND S >= 5, unmoved. Does not establish: that the frozen test is a good test — measuring what it can detect is the audit's whole object.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "119-permutation-native-power-audit/C119-5",
+   "statement": "Per cell, the filed outputs are P(pass) and P(S <= S_obs) as fractions of the cell's own 500 replicates (pass under the frozen bar; S_rep against the pool's filed S_obs, 4 for R1 and 1 for R2), with the mean and the full histogram of S_rep and every replicate's (S_rep, p_rep, pass_rep) filed machine-readably. No fitted law — binomial or other — enters any filed figure. Does not establish: the operating characteristics of any test other than the frozen one, or of this test off the registered grid.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "119-permutation-native-power-audit/C119-3",
+   "statement": "Every synthetic world is built by adding exactly one synthetic comparator form per designated concept to an in-memory copy of the real pool (a realised correspondence's form constructed so the frozen match() scores it against that concept's Meroitic form; an unrealised correspondence's form verified non-matching against every Meroitic form of that concept), and S and p are then whatever the frozen gloss_score() and perm_p() return over the injected pool. No code path sets, offsets, or adjusts S. Does not establish: that the constructed forms are plausible historical forms — they are instruments for measuring the test, not linguistic proposals.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "119-permutation-native-power-audit/C119-6",
+   "statement": "Question A asks whether the specified strong Afroasiatic model (R2, k = 9, r = 1.00) is excluded, exclusion iff P(S <= 1) < 0.05 in that cell, a statement about the specified model only. Question B asks whether the specified moderate NES model (R1, k = 6, r = 0.75) is compatible, compatibility iff P(S <= 4) >= 0.05 in that cell, and compatibility is non-exclusion, never affiliation. Until the execution lands, the binomial theta bounds of OD-15 are cited only as model-conditional. Does not establish: any affiliation verdict — Spec 097's Stage 4.2 UNDECIDABLE AT THIS POWER stands as filed whatever the answers are.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "119-permutation-native-power-audit/C119-7",
+   "statement": "This registration moves no standing, verdict, anchor, tally, or bar anywhere in the program: Stage 4.2's verdict stands as filed, OD-15's record is unaltered, no paper text changes, the sealed validation reserve is not touched, and no corpus file is modified (the injection operates on in-memory pool copies only). Does not establish: that the program's other standings are correct — only that this registration does not move them.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "119-permutation-native-power-audit/C119-1",
+   "statement": "The objective of spec.md §1, the frozen machinery and pins of §2, the (k, r) injection parameterisation of §3, the grid of §4, the replicate protocol of §5, the reproduction gate and decision frame of §6, the claim discipline of §7, the kill criteria of §8, the sequencing of §9, and the non-interference of §10 are the Permutation-Native Power Audit of this spec, and no work under it runs under any other design. Does not establish: that any cell will return any particular value, or that either question will be answered either way.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "122-eteocypriot-stratification/C122-6",
+   "statement": "The execution landing adjudicates the Androkles name-bearing question on the record from the intake evidence of section 2, stating which segment, if any, is name-bearing and at what certainty the edition carries it, and what the adjudication does and does not do to floor F-E1b; and it files the one-paragraph correction note in Spec 101's package pointing Spec 101 section 2 at the executed intake record. Does not establish: that floor F-E1b is satisfied for any future design; whether the segment counts as legible for a floor is a future registration's design decision, and Spec 096's frozen verdicts do not move.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "122-eteocypriot-stratification/C122-4",
+   "statement": "The execution classifies all 224 pinned rows, each exactly once, and each filed row carries its institution, its record identifier, the evidence text relied on, the section 4 rule that produced the verdict, and its evidence grade. Does not establish: that the classification of any individual row is correct beyond its cited evidence; each verdict stands or falls with the record it cites.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "122-eteocypriot-stratification/C122-1",
+   "statement": "The objective of spec.md section 1, the objects and pins of section 2, the fields of section 3, the rule table of section 4, the consequence map of section 5, the E-9 and correction-note scope of section 6, the sequencing and closure of section 7, the non-interference of section 8, and the kill criteria of section 9 are the Eteocypriot 224-Record Stratification of this spec, and no work under it runs under any other design. Does not establish: that any row will classify in any particular stratum, or that the study will reach any particular count.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "122-eteocypriot-stratification/C122-2",
+   "statement": "The pass's object is the 224 Tier A rows of the Eteocypriot package as staged (witnesses-dev.jsonl, 78 rows, SHA-256 2cfe5caa...; witnesses-generation.jsonl, 146 rows, SHA-256 028a6fca...; split pins of record as filed in spec.md section 2): 224 distinct record_ids, 137 witness rows and 87 context rows, every row carrying language: eteocypriot and sign_id_sequence: null, transcription not started on any witness row. Does not establish: that the package's rows describe their objects correctly; the pass classifies from the institutions' records as captured.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "122-eteocypriot-stratification/C122-5",
+   "statement": "The counts of strata (a), (b), and (c) are computed from the filed per-row fields under section 4's mechanical stratum rule, with the unit (records) named; and the execution files the honest count statement of section 5 in place of any statement of the form 'we hold N Eteocypriot witnesses' about this package. Does not establish: that stratum (a)'s rows are corpus members; corpus membership remains what the frozen corpus and its registered intakes say it is.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "122-eteocypriot-stratification/C122-3",
+   "statement": "For every row, script and language class are recorded as independent fields, each from the holding institution's own record and the identities of section 4 alone; a Cypriot-syllabic script verdict never by itself produces an Eteocypriot language verdict; and a record whose institution record states neither script nor language is filed UNDETERMINED in both, never guessed in either direction. Does not establish: that the institutions' records are complete; a record that states nothing yields UNDETERMINED however inscribed the object may be in fact.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "122-eteocypriot-stratification/C122-7",
+   "statement": "This registration moves no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program: the frozen corpus file is byte-identical to its pin, Spec 101's C101-1 stands as filed and Spec 101 is not executed, Spec 117's Outcome B filing and the Spec 096 corpus amendment of 2026-12-04 stand as filed, the sealed validation reserve is not touched, the published Hugging Face dataset is not modified, and PROGRAM-STATE.md is not edited by this leg. Does not establish: that the program's other standings are correct; only that this study does not move them.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
@@ -30468,6 +30580,160 @@
    ]
   },
   {
+   "from": "spec.md",
+   "to": "119-permutation-native-power-audit/C119-1",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "119-permutation-native-power-audit/C119-1",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "119-permutation-native-power-audit/C119-2",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "119-permutation-native-power-audit/C119-2",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "119-permutation-native-power-audit/C119-3",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "119-permutation-native-power-audit/C119-3",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "119-permutation-native-power-audit/C119-4",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "119-permutation-native-power-audit/C119-4",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "119-permutation-native-power-audit/C119-5",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "119-permutation-native-power-audit/C119-5",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "119-permutation-native-power-audit/C119-6",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "119-permutation-native-power-audit/C119-6",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "119-permutation-native-power-audit/C119-7",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "119-permutation-native-power-audit/C119-7",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "122-eteocypriot-stratification/C122-1",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "122-eteocypriot-stratification/C122-1",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "122-eteocypriot-stratification/C122-2",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "122-eteocypriot-stratification/C122-2",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "122-eteocypriot-stratification/C122-3",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "122-eteocypriot-stratification/C122-3",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "122-eteocypriot-stratification/C122-4",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "122-eteocypriot-stratification/C122-4",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "122-eteocypriot-stratification/C122-5",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "122-eteocypriot-stratification/C122-5",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "122-eteocypriot-stratification/C122-6",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "122-eteocypriot-stratification/C122-6",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "122-eteocypriot-stratification/C122-7",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "122-eteocypriot-stratification/C122-7",
+    "spec.md"
+   ]
+  },
+  {
    "from": "055",
    "to": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "rel": "opposes",
@@ -36475,6 +36741,76 @@
    "constrains": 0
   },
   "118-meroitic-gloss-induction-validation/C118-8": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "119-permutation-native-power-audit/C119-4": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "119-permutation-native-power-audit/C119-2": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "119-permutation-native-power-audit/C119-5": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "119-permutation-native-power-audit/C119-3": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "119-permutation-native-power-audit/C119-6": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "119-permutation-native-power-audit/C119-7": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "119-permutation-native-power-audit/C119-1": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "122-eteocypriot-stratification/C122-6": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "122-eteocypriot-stratification/C122-4": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "122-eteocypriot-stratification/C122-1": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "122-eteocypriot-stratification/C122-2": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "122-eteocypriot-stratification/C122-5": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "122-eteocypriot-stratification/C122-3": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "122-eteocypriot-stratification/C122-7": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
@@ -43492,6 +43828,90 @@
    },
    {
     "id": "118-meroitic-gloss-induction-validation/C118-8",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "119-permutation-native-power-audit/C119-4",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "119-permutation-native-power-audit/C119-2",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "119-permutation-native-power-audit/C119-5",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "119-permutation-native-power-audit/C119-3",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "119-permutation-native-power-audit/C119-6",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "119-permutation-native-power-audit/C119-7",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "119-permutation-native-power-audit/C119-1",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "122-eteocypriot-stratification/C122-6",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "122-eteocypriot-stratification/C122-4",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "122-eteocypriot-stratification/C122-1",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "122-eteocypriot-stratification/C122-2",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "122-eteocypriot-stratification/C122-5",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "122-eteocypriot-stratification/C122-3",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "122-eteocypriot-stratification/C122-7",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
@@ -64544,6 +64964,160 @@
     ]
    },
    {
+    "row": "119-permutation-native-power-audit/C119-1",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "119-permutation-native-power-audit/C119-1",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "119-permutation-native-power-audit/C119-2",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "119-permutation-native-power-audit/C119-2",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "119-permutation-native-power-audit/C119-3",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "119-permutation-native-power-audit/C119-3",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "119-permutation-native-power-audit/C119-4",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "119-permutation-native-power-audit/C119-4",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "119-permutation-native-power-audit/C119-5",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "119-permutation-native-power-audit/C119-5",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "119-permutation-native-power-audit/C119-6",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "119-permutation-native-power-audit/C119-6",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "119-permutation-native-power-audit/C119-7",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "119-permutation-native-power-audit/C119-7",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "122-eteocypriot-stratification/C122-1",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "122-eteocypriot-stratification/C122-1",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "122-eteocypriot-stratification/C122-2",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "122-eteocypriot-stratification/C122-2",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "122-eteocypriot-stratification/C122-3",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "122-eteocypriot-stratification/C122-3",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "122-eteocypriot-stratification/C122-4",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "122-eteocypriot-stratification/C122-4",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "122-eteocypriot-stratification/C122-5",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "122-eteocypriot-stratification/C122-5",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "122-eteocypriot-stratification/C122-6",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "122-eteocypriot-stratification/C122-6",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "122-eteocypriot-stratification/C122-7",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "122-eteocypriot-stratification/C122-7",
+     "spec.md"
+    ]
+   },
+   {
     "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
     "column": "055",
     "column_class": "studies",
@@ -64711,8 +65285,8 @@
    }
   ],
   "coverage": {
-   "rows_total": 1169,
-   "rows_with_cells": 1155,
+   "rows_total": 1183,
+   "rows_with_cells": 1169,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -65070,30 +65644,30 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1692,
+   "cells_total": 1706,
    "cells_by_relation": {
-    "supports": 1685,
+    "supports": 1699,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1685,
+    "documents": 1699,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
    },
    "falsifier_coverage": {
-    "covered": 1160,
-    "total": 1169,
+    "covered": 1174,
+    "total": 1183,
     "by_population": {
      "extracted": {
       "covered": 14,
       "total": 23
      },
      "bundle": {
-      "covered": 1146,
-      "total": 1146
+      "covered": 1160,
+      "total": 1160
      }
     }
    },
@@ -70162,8 +70736,8 @@
    }
   },
   "matrix_coverage": {
-   "rows_total": 1169,
-   "rows_with_cells": 1155,
+   "rows_total": 1183,
+   "rows_with_cells": 1169,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -70521,15 +71095,15 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1692,
+   "cells_total": 1706,
    "cells_by_relation": {
-    "supports": 1685,
+    "supports": 1699,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1685,
+    "documents": 1699,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
@@ -70598,7 +71172,7 @@
   "claim_population": {
    "by_status": {
     "contradicted": 4,
-    "draft": 1145,
+    "draft": 1159,
     "partially_falsified": 1,
     "partially_supported": 3,
     "strongly_supported": 2,
@@ -70608,26 +71182,26 @@
    },
    "by_stage": {
     "checked": 3,
-    "created": 1114,
+    "created": 1128,
     "explained": 8
    },
    "no_stage_recorded": 44,
    "by_population": {
-    "bundle": 1146,
+    "bundle": 1160,
     "extracted": 23
    }
   },
   "falsifier_census": {
-   "covered": 1160,
-   "total": 1169,
+   "covered": 1174,
+   "total": 1183,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1146,
-     "total": 1146
+     "covered": 1160,
+     "total": 1160
     }
    },
    "gap_claims": [
@@ -70644,8 +71218,8 @@
   },
   "aee_state_census": {
    "with_state": 0,
-   "without_state": 1169,
-   "total": 1169
+   "without_state": 1183,
+   "total": 1183
   },
   "unresolved": {
    "sign_mentions": [
@@ -72131,7 +72705,7 @@
     "runs": [
      {
       "candidate": "incumbent",
-      "record": "settling-20261204T042728Z-8c2ef2",
+      "record": "settling-20261205T045810Z-58fe69",
       "via_signs": [
        "mahadevan:70"
       ],
@@ -72145,7 +72719,7 @@
      },
      {
       "candidate": "full-register",
-      "record": "settling-20261204T042728Z-f5b599",
+      "record": "settling-20261205T045336Z-9a3709",
       "via_signs": [
        "mahadevan:72",
        "mahadevan:64",
@@ -183088,6 +183662,1196 @@
     },
     "sign_records": []
    }
+  },
+  "119-permutation-native-power-audit/C119-4": {
+   "id": "119-permutation-native-power-audit/C119-4",
+   "statement": "The grid is 2 pools x k in {0, 3, 6, 9, 12} x r in {0.50, 0.75, 1.00} = 30 cells, 500 replicates per cell, with per-replicate seeds derived by §5's formula (injection seed 119000000 + pi*1000000 + c*1000 + j; perm seed 219000000 + pi*1000000 + c*1000 + j) and the frozen B = 10,000 in every perm_p call. Does not establish: that 500 replicates settle a proportion beyond its stated Monte Carlo error (at most approx. 0.022), which the outcome record carries beside every estimate.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "A cell run at any other (k, r), a cell filed on fewer than 500 replicates without the KC-4 not-run filing, a seed used that §5's formula does not produce, or a perm_p call at any other B."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C119-4",
+     "document_id": null,
+     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
+     "spec": "119-permutation-native-power-audit"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "119-permutation-native-power-audit/C119-4",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "119-permutation-native-power-audit/C119-4",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C119-4",
+     "document_id": null,
+     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
+     "spec": "119-permutation-native-power-audit"
+    },
+    "sign_records": []
+   }
+  },
+  "119-permutation-native-power-audit/C119-2": {
+   "id": "119-permutation-native-power-audit/C119-2",
+   "statement": "The audit runs Spec 097's Stage 4.2 vocabulary test exactly as frozen in freeze v2 §4: the 182-form vocabulary from the gold lexicon at SHA-256 a7d0b0a9ea0ce0a0bdc6648025bf3661126073df252750cb72109b09b87fbb99, the 12 scored concepts (12, 15, 16, 17, 21, 46, 55, 62, 70, 72, 75, 97), the ASJP comparator pools from custody forms.csv at SHA-256 4ee30b771a2cba59e7e904587f7f60dc3d823824a7b9aae9dd6f73a960139321 (R1 NES 374 forms, R2 Afroasiatic 496 forms, each over 100 concepts), the skeleton match rule, the statistic S, and perm_p at B = 10,000 shuffling across all 100 pool concepts, imported unchanged from the published pipeline of record (SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb); the bar is p < 0.01 AND S >= 5, unmoved. Does not establish: that the frozen test is a good test — measuring what it can detect is the audit's whole object.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "The execution importing any other implementation of the vocabulary builder, the pool extractor, the statistic, or the permutation test; a pin failing to verify at execution; a bar other than p < 0.01 AND S >= 5 applied to any replicate."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C119-2",
+     "document_id": null,
+     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
+     "spec": "119-permutation-native-power-audit"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "119-permutation-native-power-audit/C119-2",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "119-permutation-native-power-audit/C119-2",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C119-2",
+     "document_id": null,
+     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
+     "spec": "119-permutation-native-power-audit"
+    },
+    "sign_records": []
+   }
+  },
+  "119-permutation-native-power-audit/C119-5": {
+   "id": "119-permutation-native-power-audit/C119-5",
+   "statement": "Per cell, the filed outputs are P(pass) and P(S <= S_obs) as fractions of the cell's own 500 replicates (pass under the frozen bar; S_rep against the pool's filed S_obs, 4 for R1 and 1 for R2), with the mean and the full histogram of S_rep and every replicate's (S_rep, p_rep, pass_rep) filed machine-readably. No fitted law — binomial or other — enters any filed figure. Does not establish: the operating characteristics of any test other than the frozen one, or of this test off the registered grid.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "A filed cell figure that does not recompute from the filed replicates; a figure derived from a binomial or other surrogate law presented as a cell result."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C119-5",
+     "document_id": null,
+     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
+     "spec": "119-permutation-native-power-audit"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "119-permutation-native-power-audit/C119-5",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "119-permutation-native-power-audit/C119-5",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C119-5",
+     "document_id": null,
+     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
+     "spec": "119-permutation-native-power-audit"
+    },
+    "sign_records": []
+   }
+  },
+  "119-permutation-native-power-audit/C119-3": {
+   "id": "119-permutation-native-power-audit/C119-3",
+   "statement": "Every synthetic world is built by adding exactly one synthetic comparator form per designated concept to an in-memory copy of the real pool (a realised correspondence's form constructed so the frozen match() scores it against that concept's Meroitic form; an unrealised correspondence's form verified non-matching against every Meroitic form of that concept), and S and p are then whatever the frozen gloss_score() and perm_p() return over the injected pool. No code path sets, offsets, or adjusts S. Does not establish: that the constructed forms are plausible historical forms — they are instruments for measuring the test, not linguistic proposals.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "An injected pool differing from the real pool by anything other than the k added forms; a realised form the frozen match() does not score; an unrealised form it does; any execution code that writes to S other than through gloss_score()."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C119-3",
+     "document_id": null,
+     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
+     "spec": "119-permutation-native-power-audit"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "119-permutation-native-power-audit/C119-3",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "119-permutation-native-power-audit/C119-3",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C119-3",
+     "document_id": null,
+     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
+     "spec": "119-permutation-native-power-audit"
+    },
+    "sign_records": []
+   }
+  },
+  "119-permutation-native-power-audit/C119-6": {
+   "id": "119-permutation-native-power-audit/C119-6",
+   "statement": "Question A asks whether the specified strong Afroasiatic model (R2, k = 9, r = 1.00) is excluded, exclusion iff P(S <= 1) < 0.05 in that cell, a statement about the specified model only. Question B asks whether the specified moderate NES model (R1, k = 6, r = 0.75) is compatible, compatibility iff P(S <= 4) >= 0.05 in that cell, and compatibility is non-exclusion, never affiliation. Until the execution lands, the binomial theta bounds of OD-15 are cited only as model-conditional. Does not establish: any affiliation verdict — Spec 097's Stage 4.2 UNDECIDABLE AT THIS POWER stands as filed whatever the answers are.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "An outcome record answering either question from any other cell, at any other level, or in any other terms; a compatibility answer stated as evidence for affiliation; a binomial theta bound cited without its model condition while this audit is unlanded."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C119-6",
+     "document_id": null,
+     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
+     "spec": "119-permutation-native-power-audit"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "119-permutation-native-power-audit/C119-6",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "119-permutation-native-power-audit/C119-6",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C119-6",
+     "document_id": null,
+     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
+     "spec": "119-permutation-native-power-audit"
+    },
+    "sign_records": []
+   }
+  },
+  "119-permutation-native-power-audit/C119-7": {
+   "id": "119-permutation-native-power-audit/C119-7",
+   "statement": "This registration moves no standing, verdict, anchor, tally, or bar anywhere in the program: Stage 4.2's verdict stands as filed, OD-15's record is unaltered, no paper text changes, the sealed validation reserve is not touched, and no corpus file is modified (the injection operates on in-memory pool copies only). Does not establish: that the program's other standings are correct — only that this registration does not move them.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "A diff attributable to this registration in any other spec's standings, records of outcome, or frozen objects, beyond the cascade surfaces the registration record names (the claims ledger, the canonical pin, the settling run store, the generated layers, and the census pins); a corpus or pool file whose bytes change under colour of this study."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C119-7",
+     "document_id": null,
+     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
+     "spec": "119-permutation-native-power-audit"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "119-permutation-native-power-audit/C119-7",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "119-permutation-native-power-audit/C119-7",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C119-7",
+     "document_id": null,
+     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
+     "spec": "119-permutation-native-power-audit"
+    },
+    "sign_records": []
+   }
+  },
+  "119-permutation-native-power-audit/C119-1": {
+   "id": "119-permutation-native-power-audit/C119-1",
+   "statement": "The objective of spec.md §1, the frozen machinery and pins of §2, the (k, r) injection parameterisation of §3, the grid of §4, the replicate protocol of §5, the reproduction gate and decision frame of §6, the claim discipline of §7, the kill criteria of §8, the sequencing of §9, and the non-interference of §10 are the Permutation-Native Power Audit of this spec, and no work under it runs under any other design. Does not establish: that any cell will return any particular value, or that either question will be answered either way.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "Work executed under a design other than its registration; a replicate run off the registered grid, seeds, or protocol; an outcome filed that is not the mechanical consequence of a registered act over its filed pins."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C119-1",
+     "document_id": null,
+     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
+     "spec": "119-permutation-native-power-audit"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "119-permutation-native-power-audit/C119-1",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "119-permutation-native-power-audit/C119-1",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C119-1",
+     "document_id": null,
+     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
+     "spec": "119-permutation-native-power-audit"
+    },
+    "sign_records": []
+   }
+  },
+  "122-eteocypriot-stratification/C122-6": {
+   "id": "122-eteocypriot-stratification/C122-6",
+   "statement": "The execution landing adjudicates the Androkles name-bearing question on the record from the intake evidence of section 2, stating which segment, if any, is name-bearing and at what certainty the edition carries it, and what the adjudication does and does not do to floor F-E1b; and it files the one-paragraph correction note in Spec 101's package pointing Spec 101 section 2 at the executed intake record. Does not establish: that floor F-E1b is satisfied for any future design; whether the segment counts as legible for a floor is a future registration's design decision, and Spec 096's frozen verdicts do not move.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "An execution landing without the adjudication or without the correction note; an adjudication resting on evidence other than the intake record and the edition statements it transcribes; a correction note that amends Spec 101's claim, preconditions, or design, or that executes any part of Spec 101."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C122-6",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "122-eteocypriot-stratification/C122-6",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "122-eteocypriot-stratification/C122-6",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C122-6",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    },
+    "sign_records": []
+   }
+  },
+  "122-eteocypriot-stratification/C122-4": {
+   "id": "122-eteocypriot-stratification/C122-4",
+   "statement": "The execution classifies all 224 pinned rows, each exactly once, and each filed row carries its institution, its record identifier, the evidence text relied on, the section 4 rule that produced the verdict, and its evidence grade. Does not establish: that the classification of any individual row is correct beyond its cited evidence; each verdict stands or falls with the record it cites.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "A pinned row absent from the filed table or present twice; a filed row without an institution, a record identifier, or a cited rule; a count in the execution's summary that does not re-derive from the filed rows."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C122-4",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "122-eteocypriot-stratification/C122-4",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "122-eteocypriot-stratification/C122-4",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C122-4",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    },
+    "sign_records": []
+   }
+  },
+  "122-eteocypriot-stratification/C122-1": {
+   "id": "122-eteocypriot-stratification/C122-1",
+   "statement": "The objective of spec.md section 1, the objects and pins of section 2, the fields of section 3, the rule table of section 4, the consequence map of section 5, the E-9 and correction-note scope of section 6, the sequencing and closure of section 7, the non-interference of section 8, and the kill criteria of section 9 are the Eteocypriot 224-Record Stratification of this spec, and no work under it runs under any other design. Does not establish: that any row will classify in any particular stratum, or that the study will reach any particular count.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "Work executed under a design other than its registration; a row classified other than under section 4's rule table; an outcome filed that is not the mechanical consequence of a registered act over its filed pins; Spec 101 or Spec 117 T009 executed under colour of this spec."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C122-1",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "122-eteocypriot-stratification/C122-1",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "122-eteocypriot-stratification/C122-1",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C122-1",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    },
+    "sign_records": []
+   }
+  },
+  "122-eteocypriot-stratification/C122-2": {
+   "id": "122-eteocypriot-stratification/C122-2",
+   "statement": "The pass's object is the 224 Tier A rows of the Eteocypriot package as staged (witnesses-dev.jsonl, 78 rows, SHA-256 2cfe5caa...; witnesses-generation.jsonl, 146 rows, SHA-256 028a6fca...; split pins of record as filed in spec.md section 2): 224 distinct record_ids, 137 witness rows and 87 context rows, every row carrying language: eteocypriot and sign_id_sequence: null, transcription not started on any witness row. Does not establish: that the package's rows describe their objects correctly; the pass classifies from the institutions' records as captured.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "Either file at its pin failing to reproduce the stated row counts, record classes, or field states on re-derivation; a row classified that is not in the pinned files; a pinned row left unclassified by the execution."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C122-2",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "122-eteocypriot-stratification/C122-2",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "122-eteocypriot-stratification/C122-2",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C122-2",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    },
+    "sign_records": []
+   }
+  },
+  "122-eteocypriot-stratification/C122-5": {
+   "id": "122-eteocypriot-stratification/C122-5",
+   "statement": "The counts of strata (a), (b), and (c) are computed from the filed per-row fields under section 4's mechanical stratum rule, with the unit (records) named; and the execution files the honest count statement of section 5 in place of any statement of the form 'we hold N Eteocypriot witnesses' about this package. Does not establish: that stratum (a)'s rows are corpus members; corpus membership remains what the frozen corpus and its registered intakes say it is.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "A stratum count that does not re-derive from the filed table under the registered rule; an execution summary that counts a stratum (a) row as a corpus intake, a transcribed witness, or a sign count; a program statement after this pass that cites the package as N Eteocypriot witnesses in the blanket form."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C122-5",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "122-eteocypriot-stratification/C122-5",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "122-eteocypriot-stratification/C122-5",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C122-5",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    },
+    "sign_records": []
+   }
+  },
+  "122-eteocypriot-stratification/C122-3": {
+   "id": "122-eteocypriot-stratification/C122-3",
+   "statement": "For every row, script and language class are recorded as independent fields, each from the holding institution's own record and the identities of section 4 alone; a Cypriot-syllabic script verdict never by itself produces an Eteocypriot language verdict; and a record whose institution record states neither script nor language is filed UNDETERMINED in both, never guessed in either direction. Does not establish: that the institutions' records are complete; a record that states nothing yields UNDETERMINED however inscribed the object may be in fact.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "A filed row whose language verdict is Eteocypriot resting on script evidence alone; a filed UNDETERMINED row whose institution record in fact states a script or a language the table omits; a verdict resting on the package's blanket language field."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C122-3",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "122-eteocypriot-stratification/C122-3",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "122-eteocypriot-stratification/C122-3",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C122-3",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    },
+    "sign_records": []
+   }
+  },
+  "122-eteocypriot-stratification/C122-7": {
+   "id": "122-eteocypriot-stratification/C122-7",
+   "statement": "This registration moves no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program: the frozen corpus file is byte-identical to its pin, Spec 101's C101-1 stands as filed and Spec 101 is not executed, Spec 117's Outcome B filing and the Spec 096 corpus amendment of 2026-12-04 stand as filed, the sealed validation reserve is not touched, the published Hugging Face dataset is not modified, and PROGRAM-STATE.md is not edited by this leg. Does not establish: that the program's other standings are correct; only that this study does not move them.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "A diff attributable to this registration in any other spec's standings, records of outcome, or frozen objects, beyond the cascade surfaces the registration record names (the claims ledger, the canonical pin, the settling run store, the generated layers, and the census pins) and, at execution, the Spec 101 section 2 correction note the registration itself specifies."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C122-7",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "122-eteocypriot-stratification/C122-7",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "122-eteocypriot-stratification/C122-7",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C122-7",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    },
+    "sign_records": []
+   }
   }
  },
  "settling": {
@@ -183095,7 +184859,7 @@
   "semantics": "glossa-settle-1",
   "assignment_sets": {
    "record": "glossa-indus/ledger/assignment-sets.json",
-   "sha256": "c3e454f0b5a371d9d10e99a25131f7e231cd4ee450f5c0ca6d062d31e9698377",
+   "sha256": "e71ee28414f911de4008f1ddbba8138bc535dd86f2e40506a53d7c794d410895",
    "register": {
     "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
     "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
@@ -183139,15 +184903,15 @@
   },
   "runs": [
    {
-    "record": "settling-20261204T042728Z-8c2ef2",
+    "record": "settling-20261205T045810Z-58fe69",
     "scenario": "incumbent-over-subset",
     "candidate": "incumbent",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "fe44e4c1fd3e7c1fc99917bec369ae540f8f8b6bffb7fb798f39ad0e140b2338",
-      "lines": 1219
+      "sha256": "260d53bcf38de48b8495f1efefe66be15e1ee8953a1882d11d036ab5b6d5f493",
+      "lines": 1233
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -183198,15 +184962,15 @@
     }
    },
    {
-    "record": "settling-20261204T042728Z-f5b599",
+    "record": "settling-20261205T045336Z-9a3709",
     "scenario": "full-register-over-subset",
     "candidate": "full-register",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "fe44e4c1fd3e7c1fc99917bec369ae540f8f8b6bffb7fb798f39ad0e140b2338",
-      "lines": 1219
+      "sha256": "260d53bcf38de48b8495f1efefe66be15e1ee8953a1882d11d036ab5b6d5f493",
+      "lines": 1233
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -183261,7 +185025,7 @@
   ],
   "comparison": {
    "record": "specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json",
-   "sha256": "c9301d75a6b4c3ec64145bd91a397304c00e21dde98d4097fddb2a780566227f",
+   "sha256": "d6b34ee46d8fbde8f003d424225e9df8c35b32d02557e8f4c0bfcc5282fe4bf4",
    "result": {
     "claims_compared": [
      {
@@ -183509,7 +185273,7 @@
   },
   "canonicals": {
    "record": "glossa-indus/ledger/settling-canonical.json",
-   "sha256": "8236b8f6afcb8a324ddff16a92197631a4c2d1dcafb0be8a2c2f1e66097e120e",
+   "sha256": "2b9007bcc8f36fcaeb773db857d632164933f8523fc69aa1f6156bff11d6e7cd",
    "scenarios": [
     {
      "id": "null-over-subset",
@@ -183844,8 +185608,8 @@
   },
   "reach": {
    "claims_with_sign_refs": 1,
-   "claims_total": 1169,
-   "claims_untouched_by_any_run": 1168,
+   "claims_total": 1183,
+   "claims_untouched_by_any_run": 1182,
    "s_r3": {
     "status": "UNMEASURED",
     "class_table": null,

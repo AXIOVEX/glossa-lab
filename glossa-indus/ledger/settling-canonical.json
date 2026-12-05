@@ -721,14 +721,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce (the five scenarios and the one comparison), field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261204T042728Z-8c2ef2, full-register settling-20261204T042728Z-f5b599; 286 Mahadevan signs); both result blocks are byte-equal to the superseded generation's (settling-20261202T002950Z-a50263, settling-20261202T002950Z-ac78e3), the records equal in every block except run and pins, and the pins differing only in the ledger pin."
+  },
+  {
+   "date": "2026-12-04",
+   "act": "Spec 119 registration (branch spec-119-registration; record: specs/119-permutation-native-power-audit/records/registration-cascade-2026-12-04.md). Seven claims (C119-1..C119-7) of the Permutation-Native Power Audit (RT-M2) were intaken at registration through the sanctioned importer, under the owner commission of 2026-12-04 (23:42 ET) in the Glossa-Lab chat (rolling forward plan Phase 2 item 1). The registration fixes the audit of Spec 097 Stage 4.2 affiliation test: the frozen machinery and pins (the published pipeline of record, the gold lexicon and ASJP custody pins, the 12 scored concepts, the R1 NES and R2 Afroasiatic pools, the unmoved bar p < 0.01 AND S >= 5); the (k, r) injection parameterisation (k injected concepts of 12, r correspondence strength, injected through the matching machinery into the real pools, never into the statistic); the grid (2 pools x k in {0, 3, 6, 9, 12} x r in {0.50, 0.75, 1.00}, 30 cells, 500 replicates per cell, the frozen perm_p at B = 10,000 per replicate, derived seeds); the outputs read from the permutation distribution directly (P(pass) and P(S <= S_obs) per cell); the two-question decision frame (Question A: exclusion of the specified strong Afroasiatic model, R2 k = 9 r = 1.00, iff P(S <= 1) < 0.05; Question B: compatibility of the specified moderate NES model, R1 k = 6 r = 0.75, iff P(S <= 4) >= 0.05, compatibility as non-exclusion never affiliation); the citation rule that the binomial theta bounds of OD-15 are cited only as model-conditional until the execution lands; and kill criteria KC-1..KC-4. Registration only: no replicate was run, no form was injected, and no question was answered. INTERLEAVE NOTE: this cascade and the Spec 122 registration cascade ran concurrently in the standing landing clone and interleaved on the shared ledger and settling store; under the coordinator sequencing order of 2026-12-04 the combined ledger (carrying both intakes) is landed by this registration, and Spec 122 sequence follows.",
+   "reason": "The claims ledger grew by append-only intake: fourteen proposition entries dated 2026-12-04 were appended through tools/ledger/import_bundle.py (seven for specs/119-permutation-native-power-audit and, in the interleaved Spec 122 cascade, seven for specs/122-eteocypriot-stratification), taking the ledger from 1,219 to 1,233 lines. No other ledger entry changed.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "fe44e4c1fd3e7c1fc99917bec369ae540f8f8b6bffb7fb798f39ad0e140b2338",
+    "lines": 1219
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "260d53bcf38de48b8495f1efefe66be15e1ee8953a1882d11d036ab5b6d5f493",
+    "lines": 1233
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce (the five scenarios and the one comparison), field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261205T045335Z-4405e2 over the 1,226-line intermediate build, full-register settling-20261205T045336Z-9a3709 over the 1,233-line combined build; both result blocks byte-equal to the superseded generation (settling-20261204T042728Z-8c2ef2, settling-20261204T042728Z-f5b599), the records equal in every block except run and pins, and the pins differing only in the ledger pin. Because the pair straddled the interleave, the incumbent leg was re-executed once more over the combined build (settling-20261205T045810Z-58fe69) so the Stage 4 dual-run comparison is one ledger build read two ways; the comparison was re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json, its diff against the previous filing exactly the ledger pin (sha256 + lines). Materialization re-run (settling-20261205T045810Z-5e3db2): the assignment sets are unchanged (incumbent 94 assignments, full-register 286, H003 out of frame)."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "fe44e4c1fd3e7c1fc99917bec369ae540f8f8b6bffb7fb798f39ad0e140b2338",
-   "lines": 1219
+   "sha256_canonical": "260d53bcf38de48b8495f1efefe66be15e1ee8953a1882d11d036ab5b6d5f493",
+   "lines": 1233
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",

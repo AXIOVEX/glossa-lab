@@ -1,0 +1,1323 @@
+{
+  "schema_version": "1.0",
+  "methodology_version": "2.0",
+  "project": "119-permutation-native-power-audit",
+  "phase": "after_plan",
+  "outcome": "iterate",
+  "summary": "Assessed 7 claim(s); found 31 failure mode(s); 7 claim(s) below the 0.70 confidence threshold. Shared evidence: 1 supporting source(s) shared across 7 of 7 claim(s); the same evidence set supports multiple claims (FR-2.8, reporting only, no outcome effect in this phase). Draft cap: 7 draft claim(s) capped at gather_evidence/iterate (FR-2.3). Stage cap: 7 claim(s) below stage 'explained'; the outcome cannot be 'pass' (Spec 004 R1.4). Not understood: 14 residual unknown(s) are recorded on this assessment (Spec 004 R5.2). Lane 1 (machine verification): outcome iterate; 0 claim(s) at or above the 0.70 threshold, 7 below. Lane 2 (human acceptance): stages by effective stage: created 7. Lane-2 lag: 7 claim(s) below explained.",
+  "created_at": "2026-12-05T04:52:20.549947Z",
+  "claims": [
+    {
+      "id": "C119-1",
+      "text": "The objective of spec.md \u00a71, the frozen machinery and pins of \u00a72, the (k, r) injection parameterisation of \u00a73, the grid of \u00a74, the replicate protocol of \u00a75, the reproduction gate and decision frame of \u00a76, the claim discipline of \u00a77, the kill criteria of \u00a78, the sequencing of \u00a79, and the non-interference of \u00a710 are the Permutation-Native Power Audit of this spec, and no work under it runs under any other design. Does not establish: that any cell will return any particular value, or that either question will be answered either way.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-04 (23:42 ET) in the Glossa-Lab chat (register and execute RT-M2, the permutation-native power audit, Phase 2 item 1 of the rolling forward plan); census-and-plan.md \u00a712 entry RT-M2 (inject synthetic correspondences into the real ASJP pools at a grid, run the frozen perm_p machinery per replicate, at least 500 replicates per cell, report P(pass) and P(S<=S_obs) from the permutation distribution directly; the OD-15 \u00a74 injection frame as the prototype, never run as the prospective frame); red-team finding M-10 of 2026-12-04 (the filed power audit's theta bounds ride on a homogeneous-binomial law its own Round D annotation withdraws as a description of the frozen test; the bounds are model-conditional until a permutation-native computation lands); the ChatGPT response adjudication of 2026-12-04, item M4 (the (k, r) parameterisation \u2014 injected-concept count x correspondence strength, injected through the matching machinery rather than into the statistic \u2014 and the two-question decision frame: Question A, exclusion of a specified strong Afroasiatic model; Question B, compatibility of a specified moderate NES model, non-exclusion not affiliation \u2014 attached to RT-M2 as sound elaborations); Spec 097 freeze v2 \u00a74 (the frozen vocabulary of 182 forms, the 12 scored concepts, the ASJP pins, the skeleton match rule, the statistic S, 10,000 permutations at seed 20261120, the bar p < 0.01 AND S >= 5) and the filed Stage 4.2 results (R1 S = 4, p = 0.032596740325967405; R2 S = 1, p = 0.824017598240176); OD-15, the power-simulation audit of 2026-11-22 with its Round D annotation of 2026-11-23; and the published CODECHECK pipeline of record, pipeline-v2.py at SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb, whose pool extractions from the package's filtered ASJP extract are verified identical to the custody pools (R1 374 forms, R2 496 forms).",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "Work executed under a design other than its registration; a replicate run off the registered grid, seeds, or protocol; an outcome filed that is not the mechanical consequence of a registered act over its filed pins."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C119-1-BOUNDARY-CHALLENGE",
+          "claim_id": "C119-1",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-1-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C119-1",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-1-INDEPENDENCE-UNMODELED",
+          "claim_id": "C119-1",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C119-2, C119-3, C119-4, C119-5, C119-6, C119-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-1-DRAFT-CAP",
+          "claim_id": "C119-1",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C119-2",
+      "text": "The audit runs Spec 097's Stage 4.2 vocabulary test exactly as frozen in freeze v2 \u00a74: the 182-form vocabulary from the gold lexicon at SHA-256 a7d0b0a9ea0ce0a0bdc6648025bf3661126073df252750cb72109b09b87fbb99, the 12 scored concepts (12, 15, 16, 17, 21, 46, 55, 62, 70, 72, 75, 97), the ASJP comparator pools from custody forms.csv at SHA-256 4ee30b771a2cba59e7e904587f7f60dc3d823824a7b9aae9dd6f73a960139321 (R1 NES 374 forms, R2 Afroasiatic 496 forms, each over 100 concepts), the skeleton match rule, the statistic S, and perm_p at B = 10,000 shuffling across all 100 pool concepts, imported unchanged from the published pipeline of record (SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb); the bar is p < 0.01 AND S >= 5, unmoved. Does not establish: that the frozen test is a good test \u2014 measuring what it can detect is the audit's whole object.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-04 (23:42 ET) in the Glossa-Lab chat (register and execute RT-M2, the permutation-native power audit, Phase 2 item 1 of the rolling forward plan); census-and-plan.md \u00a712 entry RT-M2 (inject synthetic correspondences into the real ASJP pools at a grid, run the frozen perm_p machinery per replicate, at least 500 replicates per cell, report P(pass) and P(S<=S_obs) from the permutation distribution directly; the OD-15 \u00a74 injection frame as the prototype, never run as the prospective frame); red-team finding M-10 of 2026-12-04 (the filed power audit's theta bounds ride on a homogeneous-binomial law its own Round D annotation withdraws as a description of the frozen test; the bounds are model-conditional until a permutation-native computation lands); the ChatGPT response adjudication of 2026-12-04, item M4 (the (k, r) parameterisation \u2014 injected-concept count x correspondence strength, injected through the matching machinery rather than into the statistic \u2014 and the two-question decision frame: Question A, exclusion of a specified strong Afroasiatic model; Question B, compatibility of a specified moderate NES model, non-exclusion not affiliation \u2014 attached to RT-M2 as sound elaborations); Spec 097 freeze v2 \u00a74 (the frozen vocabulary of 182 forms, the 12 scored concepts, the ASJP pins, the skeleton match rule, the statistic S, 10,000 permutations at seed 20261120, the bar p < 0.01 AND S >= 5) and the filed Stage 4.2 results (R1 S = 4, p = 0.032596740325967405; R2 S = 1, p = 0.824017598240176); OD-15, the power-simulation audit of 2026-11-22 with its Round D annotation of 2026-11-23; and the published CODECHECK pipeline of record, pipeline-v2.py at SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb, whose pool extractions from the package's filtered ASJP extract are verified identical to the custody pools (R1 374 forms, R2 496 forms).",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "The execution importing any other implementation of the vocabulary builder, the pool extractor, the statistic, or the permutation test; a pin failing to verify at execution; a bar other than p < 0.01 AND S >= 5 applied to any replicate."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C119-2-BOUNDARY-CHALLENGE",
+          "claim_id": "C119-2",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-2-PRECISION-CHALLENGE",
+          "claim_id": "C119-2",
+          "challenge": "Precision challenge",
+          "breakpoint": "Claim contains an undefined or non-measurable term",
+          "severity": "medium",
+          "category": "ambiguous_requirement",
+          "recovery_hint": "Replace vague language with a threshold, observable, or decision rule.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-2-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C119-2",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-2-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C119-2",
+          "challenge": "Counterexample challenge",
+          "breakpoint": "Absolute language is used without a bounded domain",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-2-INDEPENDENCE-UNMODELED",
+          "claim_id": "C119-2",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C119-1, C119-3, C119-4, C119-5, C119-6, C119-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-2-DRAFT-CAP",
+          "claim_id": "C119-2",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C119-3",
+      "text": "Every synthetic world is built by adding exactly one synthetic comparator form per designated concept to an in-memory copy of the real pool (a realised correspondence's form constructed so the frozen match() scores it against that concept's Meroitic form; an unrealised correspondence's form verified non-matching against every Meroitic form of that concept), and S and p are then whatever the frozen gloss_score() and perm_p() return over the injected pool. No code path sets, offsets, or adjusts S. Does not establish: that the constructed forms are plausible historical forms \u2014 they are instruments for measuring the test, not linguistic proposals.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-04 (23:42 ET) in the Glossa-Lab chat (register and execute RT-M2, the permutation-native power audit, Phase 2 item 1 of the rolling forward plan); census-and-plan.md \u00a712 entry RT-M2 (inject synthetic correspondences into the real ASJP pools at a grid, run the frozen perm_p machinery per replicate, at least 500 replicates per cell, report P(pass) and P(S<=S_obs) from the permutation distribution directly; the OD-15 \u00a74 injection frame as the prototype, never run as the prospective frame); red-team finding M-10 of 2026-12-04 (the filed power audit's theta bounds ride on a homogeneous-binomial law its own Round D annotation withdraws as a description of the frozen test; the bounds are model-conditional until a permutation-native computation lands); the ChatGPT response adjudication of 2026-12-04, item M4 (the (k, r) parameterisation \u2014 injected-concept count x correspondence strength, injected through the matching machinery rather than into the statistic \u2014 and the two-question decision frame: Question A, exclusion of a specified strong Afroasiatic model; Question B, compatibility of a specified moderate NES model, non-exclusion not affiliation \u2014 attached to RT-M2 as sound elaborations); Spec 097 freeze v2 \u00a74 (the frozen vocabulary of 182 forms, the 12 scored concepts, the ASJP pins, the skeleton match rule, the statistic S, 10,000 permutations at seed 20261120, the bar p < 0.01 AND S >= 5) and the filed Stage 4.2 results (R1 S = 4, p = 0.032596740325967405; R2 S = 1, p = 0.824017598240176); OD-15, the power-simulation audit of 2026-11-22 with its Round D annotation of 2026-11-23; and the published CODECHECK pipeline of record, pipeline-v2.py at SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb, whose pool extractions from the package's filtered ASJP extract are verified identical to the custody pools (R1 374 forms, R2 496 forms).",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "An injected pool differing from the real pool by anything other than the k added forms; a realised form the frozen match() does not score; an unrealised form it does; any execution code that writes to S other than through gloss_score()."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.08875000000000002,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C119-3-BOUNDARY-CHALLENGE",
+          "claim_id": "C119-3",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-3-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C119-3",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-3-INDEPENDENCE-UNMODELED",
+          "claim_id": "C119-3",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C119-1, C119-2, C119-4, C119-5, C119-6, C119-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-3-DRAFT-CAP",
+          "claim_id": "C119-3",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C119-4",
+      "text": "The grid is 2 pools x k in {0, 3, 6, 9, 12} x r in {0.50, 0.75, 1.00} = 30 cells, 500 replicates per cell, with per-replicate seeds derived by \u00a75's formula (injection seed 119000000 + pi*1000000 + c*1000 + j; perm seed 219000000 + pi*1000000 + c*1000 + j) and the frozen B = 10,000 in every perm_p call. Does not establish: that 500 replicates settle a proportion beyond its stated Monte Carlo error (at most approx. 0.022), which the outcome record carries beside every estimate.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-04 (23:42 ET) in the Glossa-Lab chat (register and execute RT-M2, the permutation-native power audit, Phase 2 item 1 of the rolling forward plan); census-and-plan.md \u00a712 entry RT-M2 (inject synthetic correspondences into the real ASJP pools at a grid, run the frozen perm_p machinery per replicate, at least 500 replicates per cell, report P(pass) and P(S<=S_obs) from the permutation distribution directly; the OD-15 \u00a74 injection frame as the prototype, never run as the prospective frame); red-team finding M-10 of 2026-12-04 (the filed power audit's theta bounds ride on a homogeneous-binomial law its own Round D annotation withdraws as a description of the frozen test; the bounds are model-conditional until a permutation-native computation lands); the ChatGPT response adjudication of 2026-12-04, item M4 (the (k, r) parameterisation \u2014 injected-concept count x correspondence strength, injected through the matching machinery rather than into the statistic \u2014 and the two-question decision frame: Question A, exclusion of a specified strong Afroasiatic model; Question B, compatibility of a specified moderate NES model, non-exclusion not affiliation \u2014 attached to RT-M2 as sound elaborations); Spec 097 freeze v2 \u00a74 (the frozen vocabulary of 182 forms, the 12 scored concepts, the ASJP pins, the skeleton match rule, the statistic S, 10,000 permutations at seed 20261120, the bar p < 0.01 AND S >= 5) and the filed Stage 4.2 results (R1 S = 4, p = 0.032596740325967405; R2 S = 1, p = 0.824017598240176); OD-15, the power-simulation audit of 2026-11-22 with its Round D annotation of 2026-11-23; and the published CODECHECK pipeline of record, pipeline-v2.py at SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb, whose pool extractions from the package's filtered ASJP extract are verified identical to the custody pools (R1 374 forms, R2 496 forms).",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A cell run at any other (k, r), a cell filed on fewer than 500 replicates without the KC-4 not-run filing, a seed used that \u00a75's formula does not produce, or a perm_p call at any other B."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C119-4-BOUNDARY-CHALLENGE",
+          "claim_id": "C119-4",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-4-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C119-4",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-4-INDEPENDENCE-UNMODELED",
+          "claim_id": "C119-4",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C119-1, C119-2, C119-3, C119-5, C119-6, C119-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-4-DRAFT-CAP",
+          "claim_id": "C119-4",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C119-5",
+      "text": "Per cell, the filed outputs are P(pass) and P(S <= S_obs) as fractions of the cell's own 500 replicates (pass under the frozen bar; S_rep against the pool's filed S_obs, 4 for R1 and 1 for R2), with the mean and the full histogram of S_rep and every replicate's (S_rep, p_rep, pass_rep) filed machine-readably. No fitted law \u2014 binomial or other \u2014 enters any filed figure. Does not establish: the operating characteristics of any test other than the frozen one, or of this test off the registered grid.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-04 (23:42 ET) in the Glossa-Lab chat (register and execute RT-M2, the permutation-native power audit, Phase 2 item 1 of the rolling forward plan); census-and-plan.md \u00a712 entry RT-M2 (inject synthetic correspondences into the real ASJP pools at a grid, run the frozen perm_p machinery per replicate, at least 500 replicates per cell, report P(pass) and P(S<=S_obs) from the permutation distribution directly; the OD-15 \u00a74 injection frame as the prototype, never run as the prospective frame); red-team finding M-10 of 2026-12-04 (the filed power audit's theta bounds ride on a homogeneous-binomial law its own Round D annotation withdraws as a description of the frozen test; the bounds are model-conditional until a permutation-native computation lands); the ChatGPT response adjudication of 2026-12-04, item M4 (the (k, r) parameterisation \u2014 injected-concept count x correspondence strength, injected through the matching machinery rather than into the statistic \u2014 and the two-question decision frame: Question A, exclusion of a specified strong Afroasiatic model; Question B, compatibility of a specified moderate NES model, non-exclusion not affiliation \u2014 attached to RT-M2 as sound elaborations); Spec 097 freeze v2 \u00a74 (the frozen vocabulary of 182 forms, the 12 scored concepts, the ASJP pins, the skeleton match rule, the statistic S, 10,000 permutations at seed 20261120, the bar p < 0.01 AND S >= 5) and the filed Stage 4.2 results (R1 S = 4, p = 0.032596740325967405; R2 S = 1, p = 0.824017598240176); OD-15, the power-simulation audit of 2026-11-22 with its Round D annotation of 2026-11-23; and the published CODECHECK pipeline of record, pipeline-v2.py at SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb, whose pool extractions from the package's filtered ASJP extract are verified identical to the custody pools (R1 374 forms, R2 496 forms).",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A filed cell figure that does not recompute from the filed replicates; a figure derived from a binomial or other surrogate law presented as a cell result."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.08875000000000002,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C119-5-BOUNDARY-CHALLENGE",
+          "claim_id": "C119-5",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-5-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C119-5",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-5-INDEPENDENCE-UNMODELED",
+          "claim_id": "C119-5",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C119-1, C119-2, C119-3, C119-4, C119-6, C119-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-5-DRAFT-CAP",
+          "claim_id": "C119-5",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C119-6",
+      "text": "Question A asks whether the specified strong Afroasiatic model (R2, k = 9, r = 1.00) is excluded, exclusion iff P(S <= 1) < 0.05 in that cell, a statement about the specified model only. Question B asks whether the specified moderate NES model (R1, k = 6, r = 0.75) is compatible, compatibility iff P(S <= 4) >= 0.05 in that cell, and compatibility is non-exclusion, never affiliation. Until the execution lands, the binomial theta bounds of OD-15 are cited only as model-conditional. Does not establish: any affiliation verdict \u2014 Spec 097's Stage 4.2 UNDECIDABLE AT THIS POWER stands as filed whatever the answers are.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-04 (23:42 ET) in the Glossa-Lab chat (register and execute RT-M2, the permutation-native power audit, Phase 2 item 1 of the rolling forward plan); census-and-plan.md \u00a712 entry RT-M2 (inject synthetic correspondences into the real ASJP pools at a grid, run the frozen perm_p machinery per replicate, at least 500 replicates per cell, report P(pass) and P(S<=S_obs) from the permutation distribution directly; the OD-15 \u00a74 injection frame as the prototype, never run as the prospective frame); red-team finding M-10 of 2026-12-04 (the filed power audit's theta bounds ride on a homogeneous-binomial law its own Round D annotation withdraws as a description of the frozen test; the bounds are model-conditional until a permutation-native computation lands); the ChatGPT response adjudication of 2026-12-04, item M4 (the (k, r) parameterisation \u2014 injected-concept count x correspondence strength, injected through the matching machinery rather than into the statistic \u2014 and the two-question decision frame: Question A, exclusion of a specified strong Afroasiatic model; Question B, compatibility of a specified moderate NES model, non-exclusion not affiliation \u2014 attached to RT-M2 as sound elaborations); Spec 097 freeze v2 \u00a74 (the frozen vocabulary of 182 forms, the 12 scored concepts, the ASJP pins, the skeleton match rule, the statistic S, 10,000 permutations at seed 20261120, the bar p < 0.01 AND S >= 5) and the filed Stage 4.2 results (R1 S = 4, p = 0.032596740325967405; R2 S = 1, p = 0.824017598240176); OD-15, the power-simulation audit of 2026-11-22 with its Round D annotation of 2026-11-23; and the published CODECHECK pipeline of record, pipeline-v2.py at SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb, whose pool extractions from the package's filtered ASJP extract are verified identical to the custody pools (R1 374 forms, R2 496 forms).",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "An outcome record answering either question from any other cell, at any other level, or in any other terms; a compatibility answer stated as evidence for affiliation; a binomial theta bound cited without its model condition while this audit is unlanded."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.08875000000000002,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C119-6-BOUNDARY-CHALLENGE",
+          "claim_id": "C119-6",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-6-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C119-6",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-6-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C119-6",
+          "challenge": "Counterexample challenge",
+          "breakpoint": "Absolute language is used without a bounded domain",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-6-INDEPENDENCE-UNMODELED",
+          "claim_id": "C119-6",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C119-1, C119-2, C119-3, C119-4, C119-5, C119-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-6-DRAFT-CAP",
+          "claim_id": "C119-6",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C119-7",
+      "text": "This registration moves no standing, verdict, anchor, tally, or bar anywhere in the program: Stage 4.2's verdict stands as filed, OD-15's record is unaltered, no paper text changes, the sealed validation reserve is not touched, and no corpus file is modified (the injection operates on in-memory pool copies only). Does not establish: that the program's other standings are correct \u2014 only that this registration does not move them.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-04 (23:42 ET) in the Glossa-Lab chat (register and execute RT-M2, the permutation-native power audit, Phase 2 item 1 of the rolling forward plan); census-and-plan.md \u00a712 entry RT-M2 (inject synthetic correspondences into the real ASJP pools at a grid, run the frozen perm_p machinery per replicate, at least 500 replicates per cell, report P(pass) and P(S<=S_obs) from the permutation distribution directly; the OD-15 \u00a74 injection frame as the prototype, never run as the prospective frame); red-team finding M-10 of 2026-12-04 (the filed power audit's theta bounds ride on a homogeneous-binomial law its own Round D annotation withdraws as a description of the frozen test; the bounds are model-conditional until a permutation-native computation lands); the ChatGPT response adjudication of 2026-12-04, item M4 (the (k, r) parameterisation \u2014 injected-concept count x correspondence strength, injected through the matching machinery rather than into the statistic \u2014 and the two-question decision frame: Question A, exclusion of a specified strong Afroasiatic model; Question B, compatibility of a specified moderate NES model, non-exclusion not affiliation \u2014 attached to RT-M2 as sound elaborations); Spec 097 freeze v2 \u00a74 (the frozen vocabulary of 182 forms, the 12 scored concepts, the ASJP pins, the skeleton match rule, the statistic S, 10,000 permutations at seed 20261120, the bar p < 0.01 AND S >= 5) and the filed Stage 4.2 results (R1 S = 4, p = 0.032596740325967405; R2 S = 1, p = 0.824017598240176); OD-15, the power-simulation audit of 2026-11-22 with its Round D annotation of 2026-11-23; and the published CODECHECK pipeline of record, pipeline-v2.py at SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb, whose pool extractions from the package's filtered ASJP extract are verified identical to the custody pools (R1 374 forms, R2 496 forms).",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A diff attributable to this registration in any other spec's standings, records of outcome, or frozen objects, beyond the cascade surfaces the registration record names (the claims ledger, the canonical pin, the settling run store, the generated layers, and the census pins); a corpus or pool file whose bytes change under colour of this study."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C119-7-BOUNDARY-CHALLENGE",
+          "claim_id": "C119-7",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-7-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C119-7",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-7-INDEPENDENCE-UNMODELED",
+          "claim_id": "C119-7",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C119-1, C119-2, C119-3, C119-4, C119-5, C119-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C119-7-DRAFT-CAP",
+          "claim_id": "C119-7",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    }
+  ],
+  "scores": {
+    "C119-1": {
+      "claim_id": "C119-1",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C119-2": {
+      "claim_id": "C119-2",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C119-3": {
+      "claim_id": "C119-3",
+      "direct_score": 0.08875000000000002,
+      "propagated_score": 0.08875000000000002,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 0.5,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Falsification test 'An injected pool differing from the real pool by anything other than the k added forms; a realised form the frozen match() does not score; an unrealised form it does; any execution code that writes to S other than through gloss_score().' earns partial credit (FR-8.7): failed criteria: no checkable condition (no numeric bound, comparator, or observation/action term)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C119-4": {
+      "claim_id": "C119-4",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C119-5": {
+      "claim_id": "C119-5",
+      "direct_score": 0.08875000000000002,
+      "propagated_score": 0.08875000000000002,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 0.5,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Falsification test 'A filed cell figure that does not recompute from the filed replicates; a figure derived from a binomial or other surrogate law presented as a cell result.' earns partial credit (FR-8.7): failed criteria: no checkable condition (no numeric bound, comparator, or observation/action term)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C119-6": {
+      "claim_id": "C119-6",
+      "direct_score": 0.08875000000000002,
+      "propagated_score": 0.08875000000000002,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 0.5,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Falsification test 'An outcome record answering either question from any other cell, at any other level, or in any other terms; a compatibility answer stated as evidence for affiliation; a binomial theta bound cited without its model condition while this audit is unlanded.' earns partial credit (FR-8.7): failed criteria: no checkable condition (no numeric bound, comparator, or observation/action term)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C119-7": {
+      "claim_id": "C119-7",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    }
+  },
+  "verdicts": {},
+  "recoveries": [
+    {
+      "failure_id": "AEE-C119-1-BOUNDARY-CHALLENGE",
+      "claim_id": "C119-1",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C119-2-BOUNDARY-CHALLENGE",
+      "claim_id": "C119-2",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C119-2-COUNTEREXAMPLE-CHALLENGE",
+      "claim_id": "C119-2",
+      "strategy": "narrow_boundary",
+      "action": "Narrow the claim or document evidence covering the entire domain.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C119-3-BOUNDARY-CHALLENGE",
+      "claim_id": "C119-3",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C119-4-BOUNDARY-CHALLENGE",
+      "claim_id": "C119-4",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C119-5-BOUNDARY-CHALLENGE",
+      "claim_id": "C119-5",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C119-6-BOUNDARY-CHALLENGE",
+      "claim_id": "C119-6",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C119-6-COUNTEREXAMPLE-CHALLENGE",
+      "claim_id": "C119-6",
+      "strategy": "narrow_boundary",
+      "action": "Narrow the claim or document evidence covering the entire domain.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C119-7-BOUNDARY-CHALLENGE",
+      "claim_id": "C119-7",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C119-1-INDEPENDENCE-UNMODELED",
+      "claim_id": "C119-1",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C119-1-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C119-1",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C119-2-INDEPENDENCE-UNMODELED",
+      "claim_id": "C119-2",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C119-2-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C119-2",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C119-2-PRECISION-CHALLENGE",
+      "claim_id": "C119-2",
+      "strategy": "clarify",
+      "action": "Replace vague language with a threshold, observable, or decision rule.",
+      "priority": 3,
+      "verification": "The revised claim contains a measurable observable or decision rule."
+    },
+    {
+      "failure_id": "AEE-C119-3-INDEPENDENCE-UNMODELED",
+      "claim_id": "C119-3",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C119-3-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C119-3",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C119-4-INDEPENDENCE-UNMODELED",
+      "claim_id": "C119-4",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C119-4-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C119-4",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C119-5-INDEPENDENCE-UNMODELED",
+      "claim_id": "C119-5",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C119-5-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C119-5",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C119-6-INDEPENDENCE-UNMODELED",
+      "claim_id": "C119-6",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C119-6-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C119-6",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C119-7-INDEPENDENCE-UNMODELED",
+      "claim_id": "C119-7",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C119-7-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C119-7",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C119-1-DRAFT-CAP",
+      "claim_id": "C119-1",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C119-2-DRAFT-CAP",
+      "claim_id": "C119-2",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C119-3-DRAFT-CAP",
+      "claim_id": "C119-3",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C119-4-DRAFT-CAP",
+      "claim_id": "C119-4",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C119-5-DRAFT-CAP",
+      "claim_id": "C119-5",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C119-6-DRAFT-CAP",
+      "claim_id": "C119-6",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C119-7-DRAFT-CAP",
+      "claim_id": "C119-7",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    }
+  ],
+  "metadata": {
+    "threshold": 0.7,
+    "input": "/home/tpierson/.syncyard/worktrees/glossa/round-s-tooling-fix-20261129/specs/119-permutation-native-power-audit/aee-claims.json",
+    "ledger": {
+      "mode": "custom",
+      "path": "/home/tpierson/.syncyard/worktrees/glossa/round-s-tooling-fix-20261129/.specify/extensions/aee/ledger/epistemic-ledger.jsonl"
+    },
+    "engine_version": "1.5.3"
+  },
+  "reported_statuses": {
+    "C119-1": "draft",
+    "C119-2": "draft",
+    "C119-3": "draft",
+    "C119-4": "draft",
+    "C119-5": "draft",
+    "C119-6": "draft",
+    "C119-7": "draft"
+  },
+  "stage_caps": [],
+  "not_understood": [
+    "C119-1: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C119-1: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C119-2: open challenges this assessment does not resolve: ambiguous_requirement, assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C119-2: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C119-3: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C119-3: propagated score 0.089 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C119-4: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C119-4: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C119-5: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C119-5: propagated score 0.089 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C119-6: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C119-6: propagated score 0.089 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C119-7: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C119-7: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded."
+  ],
+  "lanes": {
+    "lane_1": {
+      "label": "machine verification",
+      "outcome": "iterate",
+      "threshold": 0.7,
+      "claims_at_or_above_threshold": 0,
+      "claims_below_threshold": 7
+    },
+    "lane_2": {
+      "label": "human acceptance",
+      "stage_counts": {
+        "created": 7,
+        "checked": 0,
+        "explained": 0,
+        "accepted": 0,
+        "digested": 0
+      },
+      "claims_below_explained": 7,
+      "exposition_covered_claims": 0,
+      "exposition_missing_claims": 7,
+      "verified_unexplained_claims": 0,
+      "stage_capped_claims": 0,
+      "attribution_contested_claims": 0
+    },
+    "per_claim": {
+      "C119-1": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C119-2": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C119-3": {
+        "lane_1": {
+          "score": 0.08875000000000002,
+          "direct_score": 0.08875000000000002,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C119-4": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C119-5": {
+        "lane_1": {
+          "score": 0.08875000000000002,
+          "direct_score": 0.08875000000000002,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C119-6": {
+        "lane_1": {
+          "score": 0.08875000000000002,
+          "direct_score": 0.08875000000000002,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C119-7": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      }
+    }
+  },
+  "digestion": {
+    "C119-1": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C119-2": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C119-3": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C119-4": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C119-5": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C119-6": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C119-7": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    }
+  }
+}
