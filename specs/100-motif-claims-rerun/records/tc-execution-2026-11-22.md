@@ -73,3 +73,23 @@ answering to the source's filename exists in an archived
 pytest scratch tree on this host; its SHA-256 is
 `253f7569…`, not the pin, so it is not the build of
 record and was not used.)
+
+---
+
+## Re-pin of the corrected tools (2026-12-05, program-wide audit 2026-12-05, Phase 2)
+
+The pipeline pins at the head of this record are the
+registration-time pins. The tools were subsequently corrected by
+the RT6 correction execution (2026-11-22) and the RT7 correction
+execution (2026-11-23), and no re-pin of the corrected tools was
+filed at the time. The corrected tools, as they stand in the
+repository, hash to:
+
+- `tools/motif_rerun.py`:
+  `a6aed7059e1ff623562942386933b4836216b72afada1014e43f79ee4e768b1d`
+- `tools/deposit_extract.py`:
+  `97ac01c9a448c15386a6143d13002dd2ef1e336e9fed9d307e99b4a8c8523c92`
+
+This re-pin is appended only; the registration-time pins above
+stand unedited as the pins of record for the registration
+execution. No standing or verdict changes.

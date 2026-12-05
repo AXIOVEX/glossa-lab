@@ -83,3 +83,33 @@ run.
 
 **AI disclosure:** executed by an AI agent (Muse, via
 Muse) at the direction of Tristen Pierson, 2026-12-04.
+
+---
+
+## Audit determination (2026-12-05, program-wide audit 2026-12-05, Phase 2): NOT REPRODUCIBLE
+
+The program-wide audit of 2026-12-05 (Phase 1, Meroitic
+dependents leg) determines this reserve reconciliation
+**NOT REPRODUCIBLE**: the harness's reserve input,
+`validation-reserve.jsonl`, and the `hf-packages-2026-12-03`
+package tree through which the harness addresses its HF inputs,
+were deleted in the 2026-12-04 tower cleanup and exist nowhere
+on tower-compute today; the harness fails at its pin-computation
+step on that missing path, before any reconciliation number is
+computed. The filed 54-entry designation and 48-entry
+reconciled population (classes A 37 + B 11, 6 class-C entries
+excluded) stand as a record only, internally consistent as
+filed, not independently re-executable from the surviving
+artefacts.
+
+The surviving execution harness, `spec118_exec.py` from the run
+directory `~/.syncyard/worktrees/glossa/spec118-run-2026-12-04/`
+on tower-compute, is filed with this landing at
+`records/spec118_exec.py`, byte-identical to the run-directory
+original (SHA-256
+`8437b2d3a880e3aa4c8d94a80053f014af96e3a3e0418a96c5053e5600c24ab6`),
+with its provenance recorded in
+`records/spec118-exec-harness-provenance-2026-12-05.md`, the way
+the Spec 120 audit filed its builder. The original text of this
+record stands unedited; this determination is appended only.
+No standing or verdict changes.

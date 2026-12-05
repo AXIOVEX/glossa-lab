@@ -1,5 +1,12 @@
 # Spec 040 — Outcome record (SKELETON — NOT EXECUTED)
 
+> **Execution pointer (2026-12-05, program-wide audit 2026-12-05, Phase 2; red team item I-11):**
+> this study was executed on 2026-10-24 under Phase-439, with
+> outcome **NOT-YET-TESTABLE**. The executed record is
+> `step0-record.md` in this directory, with
+> `retrospective-2026-12-04.md` in this directory. The skeleton
+> text below stands unedited.
+
 > ## NOT EXECUTED — 2026-10-20
 >
 > This is the pre-written outcome skeleton for
