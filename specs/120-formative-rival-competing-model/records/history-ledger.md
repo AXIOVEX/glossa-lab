@@ -9,3 +9,4 @@
   test registered over the six Stage 4.3 candidate
   forms (five rivals, frozen bar, seed 12001).
   Execution is a separate landing (task T006).
+| 2026-12-04 | Spec 120 executed as registered: control self-checks passed (R-LEX, R-FORM, R-NAME; R-FORMULA not applicable at 2 pooled held occurrences); all six candidates UNRESOLVED at the registered bar; no Spec 097 standing moved (records/execution-outcome-2026-12-04.md). |
