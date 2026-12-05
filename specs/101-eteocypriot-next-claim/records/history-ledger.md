@@ -103,3 +103,20 @@ Rests on: the latest records cited above, as filed in this package.
   qualified by records/tc101-06-qualification-2026-11-27.md; the
   behavioral coverage gap stands on the record. No standing,
   verdict, or figure changes.
+
+## 2026-12-04 - NOTE (Spec 096 corpus amendment)
+
+- Kind: NOTE. The Spec 096 corpus's ICS 196 entry was
+  amended on 2026-12-04 under the owner's adjudication
+  of the proposal named in Spec 117's execution outcome
+  record §6: 9 segments, segment-length vector
+  [2, 3, 12, 6, 10, 7, 7, 2, 5], 54 signs unchanged,
+  position 9's *sa* unbracketed; amended corpus pin
+  `130f5d3a…44aff8`, pre-amendment pin `2954283d…d23597`
+  preserved in git history. Spec 101's candidate
+  frequencies, denominator, and floors were derived on
+  the pre-amendment segmentation and stand as filed;
+  the *-i* side of the C-4 consequence touches this
+  package's derivation rule, the *-se* side does not.
+  Full note: records/corpus-amendment-note-2026-12-04.md.
+  No standing, verdict, or figure changes.
