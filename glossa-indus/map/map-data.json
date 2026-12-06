@@ -3,10 +3,10 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl through glossa-indus/matrix/matrix.json and the settling records of record",
  "generated_by": "tools/ledger/generate_map.py (backend/glossa_lab/map_generate.py)",
  "header": {
-  "claims_total": 1175,
+  "claims_total": 1182,
   "claims_by_status": {
    "contradicted": 4,
-   "draft": 1151,
+   "draft": 1158,
    "partially_falsified": 1,
    "partially_supported": 3,
    "strongly_supported": 2,
@@ -55,18 +55,18 @@
    "reason": "the anchors register records no review dates for the pending validations, so they appear as a count, not as dated items (decision Q4)"
   },
   "as_of": {
-   "ledger_sha256": "eeeceefdc9789e5a8d113edbb137bac02035ef53dd9004d49579e15a018eaa9e",
-   "ledger_lines": 1225,
+   "ledger_sha256": "7068f59556c6ab285eae59316db27b2b64ba4bce28b58eb596a829b48a445716",
+   "ledger_lines": 1232,
    "ledger_date": "2026-12-04",
    "ledger_schema": "ledger-schema v1",
    "matrix_defs": "matrix-defs v1",
    "map_defs": "map-defs v1",
    "settle_semantics": "glossa-settle-1",
-   "matrix_sha256": "673f189890105119d66538db787313345a94f4b70e0ea50c5a1f6a08527e57ac",
+   "matrix_sha256": "cabe0b7e4031c769ebb016ae07951413820afdce2dad89607c324f0b28f80c25",
    "anchors_register_sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-   "assignment_sets_sha256": "5ec7f129ec385501b2b10ca89cef50aa93c5eccf26f486d52a465fe6eb0e2dc7",
-   "comparison_sha256": "deb44ce123df20119acb5a68205059e3d0f7dac7d415282f6e1f0c091fe97b9c",
-   "settling_canonical_sha256": "c1ad6cf4fc3ed8695d506495255f67286642b351e763cc0d9fc6dc10348d6a1c"
+   "assignment_sets_sha256": "20006455528484daba7b70eb4ae5a56e6033805d9964b511eb3e50f501719edc",
+   "comparison_sha256": "47aa1521ef2b1c75b386a7af07b2ba3760da38393f39f1f77ac7b2d1cb5d753f",
+   "settling_canonical_sha256": "650e9448c6be1bb3c6e09b7352902aca3038075620f808ae9b4ccb8fe6850b08"
   }
  },
  "elements": [
@@ -9466,6 +9466,62 @@
    "kind": "claim",
    "id": "120-formative-rival-competing-model/C120-4",
    "statement": "The competing-model test is frozen.** The measurement set (the six filed Stage 4.3 forms), the five rivals, the model form (pooled control templates over stratum/position/left-context, add-1 smoothed; R-SEG as the remainder-form model with its 2-nat charge), and the bar (≥ 3 held occurrences; penalized margin ≥ 10 nats; above the permutation null's 99th percentile, B = 999, seed 12001) are fixed in spec.md §4 before any candidate is scored, and the control self-check of §5 precedes any candidate score. The 33 held texts are a known partition (Stage 4.4's), re-used as registered — held-out relative to this test's fitting, not a blind test — and the 54-entry sealed reserve is not designated or consumed. Does not establish: that the test will support any rival for any candidate — UNRESOLVED is a registered outcome for every candidate.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "122-eteocypriot-stratification/C122-6",
+   "statement": "The execution landing adjudicates the Androkles name-bearing question on the record from the intake evidence of section 2, stating which segment, if any, is name-bearing and at what certainty the edition carries it, and what the adjudication does and does not do to floor F-E1b; and it files the one-paragraph correction note in Spec 101's package pointing Spec 101 section 2 at the executed intake record. Does not establish: that floor F-E1b is satisfied for any future design; whether the segment counts as legible for a floor is a future registration's design decision, and Spec 096's frozen verdicts do not move.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "122-eteocypriot-stratification/C122-4",
+   "statement": "The execution classifies all 224 pinned rows, each exactly once, and each filed row carries its institution, its record identifier, the evidence text relied on, the section 4 rule that produced the verdict, and its evidence grade. Does not establish: that the classification of any individual row is correct beyond its cited evidence; each verdict stands or falls with the record it cites.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "122-eteocypriot-stratification/C122-1",
+   "statement": "The objective of spec.md section 1, the objects and pins of section 2, the fields of section 3, the rule table of section 4, the consequence map of section 5, the E-9 and correction-note scope of section 6, the sequencing and closure of section 7, the non-interference of section 8, and the kill criteria of section 9 are the Eteocypriot 224-Record Stratification of this spec, and no work under it runs under any other design. Does not establish: that any row will classify in any particular stratum, or that the study will reach any particular count.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "122-eteocypriot-stratification/C122-2",
+   "statement": "The pass's object is the 224 Tier A rows of the Eteocypriot package as staged (witnesses-dev.jsonl, 78 rows, SHA-256 2cfe5caa...; witnesses-generation.jsonl, 146 rows, SHA-256 028a6fca...; split pins of record as filed in spec.md section 2): 224 distinct record_ids, 137 witness rows and 87 context rows, every row carrying language: eteocypriot and sign_id_sequence: null, transcription not started on any witness row. Does not establish: that the package's rows describe their objects correctly; the pass classifies from the institutions' records as captured.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "122-eteocypriot-stratification/C122-5",
+   "statement": "The counts of strata (a), (b), and (c) are computed from the filed per-row fields under section 4's mechanical stratum rule, with the unit (records) named; and the execution files the honest count statement of section 5 in place of any statement of the form 'we hold N Eteocypriot witnesses' about this package. Does not establish: that stratum (a)'s rows are corpus members; corpus membership remains what the frozen corpus and its registered intakes say it is.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "122-eteocypriot-stratification/C122-3",
+   "statement": "For every row, script and language class are recorded as independent fields, each from the holding institution's own record and the identities of section 4 alone; a Cypriot-syllabic script verdict never by itself produces an Eteocypriot language verdict; and a record whose institution record states neither script nor language is filed UNDETERMINED in both, never guessed in either direction. Does not establish: that the institutions' records are complete; a record that states nothing yields UNDETERMINED however inscribed the object may be in fact.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "122-eteocypriot-stratification/C122-7",
+   "statement": "This registration moves no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program: the frozen corpus file is byte-identical to its pin, Spec 101's C101-1 stands as filed and Spec 101 is not executed, Spec 117's Outcome B filing and the Spec 096 corpus amendment of 2026-12-04 stand as filed, the sealed validation reserve is not touched, the published Hugging Face dataset is not modified, and PROGRAM-STATE.md is not edited by this leg. Does not establish: that the program's other standings are correct; only that this study does not move them.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
@@ -30582,6 +30638,83 @@
    ]
   },
   {
+   "from": "spec.md",
+   "to": "122-eteocypriot-stratification/C122-1",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "122-eteocypriot-stratification/C122-1",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "122-eteocypriot-stratification/C122-2",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "122-eteocypriot-stratification/C122-2",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "122-eteocypriot-stratification/C122-3",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "122-eteocypriot-stratification/C122-3",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "122-eteocypriot-stratification/C122-4",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "122-eteocypriot-stratification/C122-4",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "122-eteocypriot-stratification/C122-5",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "122-eteocypriot-stratification/C122-5",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "122-eteocypriot-stratification/C122-6",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "122-eteocypriot-stratification/C122-6",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "122-eteocypriot-stratification/C122-7",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "122-eteocypriot-stratification/C122-7",
+    "spec.md"
+   ]
+  },
+  {
    "from": "055",
    "to": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "rel": "opposes",
@@ -36619,6 +36752,41 @@
    "constrains": 0
   },
   "120-formative-rival-competing-model/C120-4": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "122-eteocypriot-stratification/C122-6": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "122-eteocypriot-stratification/C122-4": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "122-eteocypriot-stratification/C122-1": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "122-eteocypriot-stratification/C122-2": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "122-eteocypriot-stratification/C122-5": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "122-eteocypriot-stratification/C122-3": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "122-eteocypriot-stratification/C122-7": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
@@ -43672,6 +43840,48 @@
    },
    {
     "id": "120-formative-rival-competing-model/C120-4",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "122-eteocypriot-stratification/C122-6",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "122-eteocypriot-stratification/C122-4",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "122-eteocypriot-stratification/C122-1",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "122-eteocypriot-stratification/C122-2",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "122-eteocypriot-stratification/C122-5",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "122-eteocypriot-stratification/C122-3",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "122-eteocypriot-stratification/C122-7",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
@@ -64790,6 +65000,83 @@
     ]
    },
    {
+    "row": "122-eteocypriot-stratification/C122-1",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "122-eteocypriot-stratification/C122-1",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "122-eteocypriot-stratification/C122-2",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "122-eteocypriot-stratification/C122-2",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "122-eteocypriot-stratification/C122-3",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "122-eteocypriot-stratification/C122-3",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "122-eteocypriot-stratification/C122-4",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "122-eteocypriot-stratification/C122-4",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "122-eteocypriot-stratification/C122-5",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "122-eteocypriot-stratification/C122-5",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "122-eteocypriot-stratification/C122-6",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "122-eteocypriot-stratification/C122-6",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "122-eteocypriot-stratification/C122-7",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "122-eteocypriot-stratification/C122-7",
+     "spec.md"
+    ]
+   },
+   {
     "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
     "column": "055",
     "column_class": "studies",
@@ -64957,8 +65244,8 @@
    }
   ],
   "coverage": {
-   "rows_total": 1175,
-   "rows_with_cells": 1161,
+   "rows_total": 1182,
+   "rows_with_cells": 1168,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -65316,30 +65603,30 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1698,
+   "cells_total": 1705,
    "cells_by_relation": {
-    "supports": 1691,
+    "supports": 1698,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1691,
+    "documents": 1698,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
    },
    "falsifier_coverage": {
-    "covered": 1166,
-    "total": 1175,
+    "covered": 1173,
+    "total": 1182,
     "by_population": {
      "extracted": {
       "covered": 14,
       "total": 23
      },
      "bundle": {
-      "covered": 1152,
-      "total": 1152
+      "covered": 1159,
+      "total": 1159
      }
     }
    },
@@ -70408,8 +70695,8 @@
    }
   },
   "matrix_coverage": {
-   "rows_total": 1175,
-   "rows_with_cells": 1161,
+   "rows_total": 1182,
+   "rows_with_cells": 1168,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -70767,15 +71054,15 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1698,
+   "cells_total": 1705,
    "cells_by_relation": {
-    "supports": 1691,
+    "supports": 1698,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1691,
+    "documents": 1698,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
@@ -70844,7 +71131,7 @@
   "claim_population": {
    "by_status": {
     "contradicted": 4,
-    "draft": 1151,
+    "draft": 1158,
     "partially_falsified": 1,
     "partially_supported": 3,
     "strongly_supported": 2,
@@ -70854,26 +71141,26 @@
    },
    "by_stage": {
     "checked": 3,
-    "created": 1120,
+    "created": 1127,
     "explained": 8
    },
    "no_stage_recorded": 44,
    "by_population": {
-    "bundle": 1152,
+    "bundle": 1159,
     "extracted": 23
    }
   },
   "falsifier_census": {
-   "covered": 1166,
-   "total": 1175,
+   "covered": 1173,
+   "total": 1182,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1152,
-     "total": 1152
+     "covered": 1159,
+     "total": 1159
     }
    },
    "gap_claims": [
@@ -70890,8 +71177,8 @@
   },
   "aee_state_census": {
    "with_state": 0,
-   "without_state": 1175,
-   "total": 1175
+   "without_state": 1182,
+   "total": 1182
   },
   "unresolved": {
    "sign_mentions": [
@@ -72377,7 +72664,7 @@
     "runs": [
      {
       "candidate": "incumbent",
-      "record": "settling-20261205T051827Z-0b47d1",
+      "record": "settling-20261206T022253Z-086161",
       "via_signs": [
        "mahadevan:70"
       ],
@@ -72391,7 +72678,7 @@
      },
      {
       "candidate": "full-register",
-      "record": "settling-20261205T051827Z-3034e2",
+      "record": "settling-20261206T022330Z-eec9c0",
       "via_signs": [
        "mahadevan:72",
        "mahadevan:64",
@@ -183844,6 +184131,601 @@
     },
     "sign_records": []
    }
+  },
+  "122-eteocypriot-stratification/C122-6": {
+   "id": "122-eteocypriot-stratification/C122-6",
+   "statement": "The execution landing adjudicates the Androkles name-bearing question on the record from the intake evidence of section 2, stating which segment, if any, is name-bearing and at what certainty the edition carries it, and what the adjudication does and does not do to floor F-E1b; and it files the one-paragraph correction note in Spec 101's package pointing Spec 101 section 2 at the executed intake record. Does not establish: that floor F-E1b is satisfied for any future design; whether the segment counts as legible for a floor is a future registration's design decision, and Spec 096's frozen verdicts do not move.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "An execution landing without the adjudication or without the correction note; an adjudication resting on evidence other than the intake record and the edition statements it transcribes; a correction note that amends Spec 101's claim, preconditions, or design, or that executes any part of Spec 101."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C122-6",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "122-eteocypriot-stratification/C122-6",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "122-eteocypriot-stratification/C122-6",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C122-6",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    },
+    "sign_records": []
+   }
+  },
+  "122-eteocypriot-stratification/C122-4": {
+   "id": "122-eteocypriot-stratification/C122-4",
+   "statement": "The execution classifies all 224 pinned rows, each exactly once, and each filed row carries its institution, its record identifier, the evidence text relied on, the section 4 rule that produced the verdict, and its evidence grade. Does not establish: that the classification of any individual row is correct beyond its cited evidence; each verdict stands or falls with the record it cites.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "A pinned row absent from the filed table or present twice; a filed row without an institution, a record identifier, or a cited rule; a count in the execution's summary that does not re-derive from the filed rows."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C122-4",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "122-eteocypriot-stratification/C122-4",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "122-eteocypriot-stratification/C122-4",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C122-4",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    },
+    "sign_records": []
+   }
+  },
+  "122-eteocypriot-stratification/C122-1": {
+   "id": "122-eteocypriot-stratification/C122-1",
+   "statement": "The objective of spec.md section 1, the objects and pins of section 2, the fields of section 3, the rule table of section 4, the consequence map of section 5, the E-9 and correction-note scope of section 6, the sequencing and closure of section 7, the non-interference of section 8, and the kill criteria of section 9 are the Eteocypriot 224-Record Stratification of this spec, and no work under it runs under any other design. Does not establish: that any row will classify in any particular stratum, or that the study will reach any particular count.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "Work executed under a design other than its registration; a row classified other than under section 4's rule table; an outcome filed that is not the mechanical consequence of a registered act over its filed pins; Spec 101 or Spec 117 T009 executed under colour of this spec."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C122-1",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "122-eteocypriot-stratification/C122-1",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "122-eteocypriot-stratification/C122-1",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C122-1",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    },
+    "sign_records": []
+   }
+  },
+  "122-eteocypriot-stratification/C122-2": {
+   "id": "122-eteocypriot-stratification/C122-2",
+   "statement": "The pass's object is the 224 Tier A rows of the Eteocypriot package as staged (witnesses-dev.jsonl, 78 rows, SHA-256 2cfe5caa...; witnesses-generation.jsonl, 146 rows, SHA-256 028a6fca...; split pins of record as filed in spec.md section 2): 224 distinct record_ids, 137 witness rows and 87 context rows, every row carrying language: eteocypriot and sign_id_sequence: null, transcription not started on any witness row. Does not establish: that the package's rows describe their objects correctly; the pass classifies from the institutions' records as captured.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "Either file at its pin failing to reproduce the stated row counts, record classes, or field states on re-derivation; a row classified that is not in the pinned files; a pinned row left unclassified by the execution."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C122-2",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "122-eteocypriot-stratification/C122-2",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "122-eteocypriot-stratification/C122-2",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C122-2",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    },
+    "sign_records": []
+   }
+  },
+  "122-eteocypriot-stratification/C122-5": {
+   "id": "122-eteocypriot-stratification/C122-5",
+   "statement": "The counts of strata (a), (b), and (c) are computed from the filed per-row fields under section 4's mechanical stratum rule, with the unit (records) named; and the execution files the honest count statement of section 5 in place of any statement of the form 'we hold N Eteocypriot witnesses' about this package. Does not establish: that stratum (a)'s rows are corpus members; corpus membership remains what the frozen corpus and its registered intakes say it is.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "A stratum count that does not re-derive from the filed table under the registered rule; an execution summary that counts a stratum (a) row as a corpus intake, a transcribed witness, or a sign count; a program statement after this pass that cites the package as N Eteocypriot witnesses in the blanket form."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C122-5",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "122-eteocypriot-stratification/C122-5",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "122-eteocypriot-stratification/C122-5",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C122-5",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    },
+    "sign_records": []
+   }
+  },
+  "122-eteocypriot-stratification/C122-3": {
+   "id": "122-eteocypriot-stratification/C122-3",
+   "statement": "For every row, script and language class are recorded as independent fields, each from the holding institution's own record and the identities of section 4 alone; a Cypriot-syllabic script verdict never by itself produces an Eteocypriot language verdict; and a record whose institution record states neither script nor language is filed UNDETERMINED in both, never guessed in either direction. Does not establish: that the institutions' records are complete; a record that states nothing yields UNDETERMINED however inscribed the object may be in fact.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "A filed row whose language verdict is Eteocypriot resting on script evidence alone; a filed UNDETERMINED row whose institution record in fact states a script or a language the table omits; a verdict resting on the package's blanket language field."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C122-3",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "122-eteocypriot-stratification/C122-3",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "122-eteocypriot-stratification/C122-3",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C122-3",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    },
+    "sign_records": []
+   }
+  },
+  "122-eteocypriot-stratification/C122-7": {
+   "id": "122-eteocypriot-stratification/C122-7",
+   "statement": "This registration moves no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program: the frozen corpus file is byte-identical to its pin, Spec 101's C101-1 stands as filed and Spec 101 is not executed, Spec 117's Outcome B filing and the Spec 096 corpus amendment of 2026-12-04 stand as filed, the sealed validation reserve is not touched, the published Hugging Face dataset is not modified, and PROGRAM-STATE.md is not edited by this leg. Does not establish: that the program's other standings are correct; only that this study does not move them.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-04",
+   "falsifier": [
+    "A diff attributable to this registration in any other spec's standings, records of outcome, or frozen objects, beyond the cascade surfaces the registration record names (the claims ledger, the canonical pin, the settling run store, the generated layers, and the census pins) and, at execution, the Spec 101 section 2 correction note the registration itself specifies."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C122-7",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "122-eteocypriot-stratification/C122-7",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "122-eteocypriot-stratification/C122-7",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C122-7",
+     "document_id": null,
+     "path": "specs/122-eteocypriot-stratification/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "cd382b9dd90a3ebdf715ec79353c62f757c5ce7ec311697e5a264a8833cb76df",
+     "spec": "122-eteocypriot-stratification"
+    },
+    "sign_records": []
+   }
   }
  },
  "settling": {
@@ -183851,7 +184733,7 @@
   "semantics": "glossa-settle-1",
   "assignment_sets": {
    "record": "glossa-indus/ledger/assignment-sets.json",
-   "sha256": "5ec7f129ec385501b2b10ca89cef50aa93c5eccf26f486d52a465fe6eb0e2dc7",
+   "sha256": "20006455528484daba7b70eb4ae5a56e6033805d9964b511eb3e50f501719edc",
    "register": {
     "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
     "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
@@ -183895,15 +184777,15 @@
   },
   "runs": [
    {
-    "record": "settling-20261205T051827Z-0b47d1",
+    "record": "settling-20261206T022253Z-086161",
     "scenario": "incumbent-over-subset",
     "candidate": "incumbent",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "eeeceefdc9789e5a8d113edbb137bac02035ef53dd9004d49579e15a018eaa9e",
-      "lines": 1225
+      "sha256": "7068f59556c6ab285eae59316db27b2b64ba4bce28b58eb596a829b48a445716",
+      "lines": 1232
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -183954,15 +184836,15 @@
     }
    },
    {
-    "record": "settling-20261205T051827Z-3034e2",
+    "record": "settling-20261206T022330Z-eec9c0",
     "scenario": "full-register-over-subset",
     "candidate": "full-register",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "eeeceefdc9789e5a8d113edbb137bac02035ef53dd9004d49579e15a018eaa9e",
-      "lines": 1225
+      "sha256": "7068f59556c6ab285eae59316db27b2b64ba4bce28b58eb596a829b48a445716",
+      "lines": 1232
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -184017,7 +184899,7 @@
   ],
   "comparison": {
    "record": "specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json",
-   "sha256": "deb44ce123df20119acb5a68205059e3d0f7dac7d415282f6e1f0c091fe97b9c",
+   "sha256": "47aa1521ef2b1c75b386a7af07b2ba3760da38393f39f1f77ac7b2d1cb5d753f",
    "result": {
     "claims_compared": [
      {
@@ -184265,7 +185147,7 @@
   },
   "canonicals": {
    "record": "glossa-indus/ledger/settling-canonical.json",
-   "sha256": "c1ad6cf4fc3ed8695d506495255f67286642b351e763cc0d9fc6dc10348d6a1c",
+   "sha256": "650e9448c6be1bb3c6e09b7352902aca3038075620f808ae9b4ccb8fe6850b08",
    "scenarios": [
     {
      "id": "null-over-subset",
@@ -184600,8 +185482,8 @@
   },
   "reach": {
    "claims_with_sign_refs": 1,
-   "claims_total": 1175,
-   "claims_untouched_by_any_run": 1174,
+   "claims_total": 1182,
+   "claims_untouched_by_any_run": 1181,
    "s_r3": {
     "status": "UNMEASURED",
     "class_table": null,
