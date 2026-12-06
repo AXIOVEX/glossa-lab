@@ -3,9 +3,9 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "7a75932e4ff26ba31e3e06902ae1da0d0624696a807a60fe1654cc4c365968ee",
-  "ledger_lines": 1239,
-  "ledger_date": "2026-12-04",
+  "ledger_sha256": "6ba09ea90c731fefa576750550fa8a8e27447a206dbca1725bfd1ff66f9cca29",
+  "ledger_lines": 1246,
+  "ledger_date": "2026-12-06",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
  },
@@ -7140,6 +7140,48 @@
   },
   {
    "id": "119-permutation-native-power-audit/C119-1",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "123-meroitic-gloss-induction-benchmark/C123-5",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "123-meroitic-gloss-induction-benchmark/C123-2",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "123-meroitic-gloss-induction-benchmark/C123-7",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "123-meroitic-gloss-induction-benchmark/C123-1",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "123-meroitic-gloss-induction-benchmark/C123-4",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "123-meroitic-gloss-induction-benchmark/C123-6",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "123-meroitic-gloss-induction-benchmark/C123-3",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
@@ -28412,6 +28454,83 @@
    ]
   },
   {
+   "row": "123-meroitic-gloss-induction-benchmark/C123-1",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "123-meroitic-gloss-induction-benchmark/C123-1",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "123-meroitic-gloss-induction-benchmark/C123-2",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "123-meroitic-gloss-induction-benchmark/C123-2",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "123-meroitic-gloss-induction-benchmark/C123-3",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "123-meroitic-gloss-induction-benchmark/C123-3",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "123-meroitic-gloss-induction-benchmark/C123-4",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "123-meroitic-gloss-induction-benchmark/C123-4",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "123-meroitic-gloss-induction-benchmark/C123-5",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "123-meroitic-gloss-induction-benchmark/C123-5",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "123-meroitic-gloss-induction-benchmark/C123-6",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "123-meroitic-gloss-induction-benchmark/C123-6",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "123-meroitic-gloss-induction-benchmark/C123-7",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "123-meroitic-gloss-induction-benchmark/C123-7",
+    "spec.md"
+   ]
+  },
+  {
    "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "column": "055",
    "column_class": "studies",
@@ -28579,8 +28698,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1189,
-  "rows_with_cells": 1175,
+  "rows_total": 1196,
+  "rows_with_cells": 1182,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -28938,30 +29057,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1712,
+  "cells_total": 1719,
   "cells_by_relation": {
-   "supports": 1705,
+   "supports": 1712,
    "opposes": 7,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1705,
+   "documents": 1712,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1180,
-   "total": 1189,
+   "covered": 1187,
+   "total": 1196,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1166,
-     "total": 1166
+     "covered": 1173,
+     "total": 1173
     }
    }
   },
