@@ -39,7 +39,7 @@ def test_home_census_is_the_records_census(client):
     claims = _ledger_claims()
     assert body["census"]["claims"] == len(claims) == 1182
     assert body["census"]["ledger_lines"] == 1232
-    assert body["census"]["studies"] == 121
+    assert body["census"]["studies"] == 122
     anchors = json.loads(
         (REPO / "backend" / "reports" / "INDUS_FINAL_ANCHORS.json")
         .read_text(encoding="utf-8")
