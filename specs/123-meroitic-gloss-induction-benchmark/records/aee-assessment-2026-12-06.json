@@ -1,0 +1,1341 @@
+{
+  "schema_version": "1.0",
+  "methodology_version": "2.0",
+  "project": "leg-rtm3-successor-2026-12-06",
+  "phase": "after_plan",
+  "outcome": "iterate",
+  "summary": "Assessed 7 claim(s); found 32 failure mode(s); 7 claim(s) below the 0.70 confidence threshold. Shared evidence: 1 supporting source(s) shared across 7 of 7 claim(s); the same evidence set supports multiple claims (FR-2.8, reporting only, no outcome effect in this phase). Draft cap: 7 draft claim(s) capped at gather_evidence/iterate (FR-2.3). Stage cap: 7 claim(s) below stage 'explained'; the outcome cannot be 'pass' (Spec 004 R1.4). Not understood: 14 residual unknown(s) are recorded on this assessment (Spec 004 R5.2). Lane 1 (machine verification): outcome iterate; 0 claim(s) at or above the 0.70 threshold, 7 below. Lane 2 (human acceptance): stages by effective stage: created 7. Lane-2 lag: 7 claim(s) below explained.",
+  "created_at": "2026-12-06T12:07:47.628965Z",
+  "claims": [
+    {
+      "id": "C123-1",
+      "text": "The objective of spec.md section 1, the objects and pins of section 2, Stage A of section 3, Stage B of section 4, the four governing rules of section 5, the exhibit and arms test of section 6, the thresholds of section 7, the sequencing and closure of section 8, the non-interference of section 9, and the kill criteria of section 10 are the Meroitic Gloss-Induction Successor Benchmark of this spec, and no work under it runs under any other design. Does not establish: that any anchor will be recovered, that any channel will pass its bar, or that the arms test will adopt an architecture.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The rolling forward plan Phase 2 item 3 (RT-M3), PROGRAM-STATE of record: the expressibility audit design, then the successor registration, drafted and landed through the spec flow with the two-stage preflight, the source-quarantine rule (any source stating a target's meaning is quarantined from generation for that target), the channel-attribution rule (a recovery counts only toward the claim its channel can support), and the LLM-contamination rule (deterministic extraction/ranking over whitelisted records for the confirmatory benchmark) built in; per-anchor comparandum sourcing and a detection-rate exhibit on known correspondences are registration requirements (M-12/RT-M3); the Part V constraint-based arms test is the candidate architecture, presupposing RT-M4's pools; thresholds are registration decisions, set at drafting from the record, and ChatGPT's proposed numbers are design input, not adopted bars. Spec 121's Stage A expressibility audit of record (specs/121-meroitic-gloss-induction-successor/records/stage-a-expressibility-audit-2026-12-04.md; landed PR #895): measured coverage against the freeze's 87 in-principle marks CL 8 of 10, CT 14 of 21, PR 14 of 17, AR 13 of 13, ST 21 of 26 (70 marks); 35 of 40 anchors with at least one channel present; direct-lookup flags 40 of 40 (the gold lexicon states every anchor's meaning outright and is the adjudication label source of record, never candidate supply); pool ambiguity as filed; its section 6 states Stage B runs later under the successor registration over the eligible population the audit measures, and only for channels whose pools are built and frozen by then; Spec 121's history ledger states the successor registration follows as its own landing. The gold inventory freeze of 2026-12-04: the Spec 118 harness rule (gold-lexicon entries rated certain whose apparatus cites Rilly 2016 or Rilly & de Voogt 2012) yields exactly 40 anchors over the gold lexicon of record (glossa-custody/spec097/meroitic-kovetsky-src/data/gold_lexicon.json, post-audit SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055), the rule re-run mechanically at the RT-M4 pools build reproducing exactly 40; twelve cautions C-1..C-12 carried on the freeze's face. The RT-M4 comparanda pools of record (built 2026-12-06 under the owner's commission of 2026-12-06 04:42 ET; tower custody glossa-custody/comparanda-pools-2026-12-06/; closing record comparanda-pools-record.md): contact-pool.json SHA-256 958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6, comparative-pool.json bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe, coverage.json 06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581, SOURCES.md 64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a; 141 entries in all (50 contact, 91 comparative); CT stated-equation coverage 19 of 21 in-principle anchors, the exceptions apedemk and qore carrying no stated donor form in any custody source (gap G-3) and carried as CT-uncovered-by-form; CL coverage 10 of 10, the ASJP frame covering exactly the 8 basic anchors with kdite and apedemk covered only by proto-form entries; 11 anchors with a TLA-attested donor form; quarantine flags on 55 of 141 entries (all 50 contact and all 5 proto-form entries), the 86 ASJP rows unflagged; Rilly & de Voogt 2012 design source only (OD-14), no text reproduced and no entry sourced from it. The RT-M1 full corpus join of record (executed 2026-12-06 under the same commission; closing record corpus-join-full-record.md): page units accounted 18,612 of 18,612; 651 distinct suffixed REM keys; key classification 137 corpus-development, 13 held-out-class, 67 reserve-class, 434 candidate-new entering the NEWLY ACQUIRED SEALED partition; 1,102 attestation records over 517 distinct texts with no protected page contributing a line; texts-full.csv SHA-256 b731c7dd4c50725a (75,192 bytes; full pin in the join record's artifact-pins.json); genre/stratum for the 434 candidate-new texts is not in the screening data and is named (gap G-C) as adjudication work for the successor registration's Stage A; the join's honest limit carried on its face: new texts do not raise the Stage 4.2 statistic's power (ceiling n = 12 concepts). The Spec 118 null conventions of record (specs/118-meroitic-gloss-induction-validation/spec.md): verdicts read against the label-permutation null's 99th percentile at B = 999 with an absolute floor of delta >= 0.05 over the null, the conventions TH-3 and TH-4 carry unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "Work executed under a design other than its registration; a stage executed other than under sections 3/4; a verdict filed that is not the mechanical consequence of a registered act over its frozen pins and thresholds; Spec 121's Stage A re-executed under colour of this spec as if it were this spec's Stage A."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C123-1-BOUNDARY-CHALLENGE",
+          "claim_id": "C123-1",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-1-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C123-1",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-1-INDEPENDENCE-UNMODELED",
+          "claim_id": "C123-1",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C123-2, C123-3, C123-4, C123-5, C123-6, C123-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-1-DRAFT-CAP",
+          "claim_id": "C123-1",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C123-2",
+      "text": "The benchmark's objects are pinned exactly: the 40-item gold inventory of record (the freeze of 2026-12-04 over the gold lexicon at SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055, the freeze rule re-run on that pin reproducing exactly 40 anchors); Spec 121's Stage A audit of record with its measured baseline (CL 8, CT 14, PR 14, AR 13, ST 21; 35 of 40 anchors with a channel present; direct-lookup flags 40 of 40); the RT-M4 pools of record at their pins (contact-pool 958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6, comparative-pool bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe, coverage 06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581, SOURCES 64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a), carrying CT stated-equation coverage 19 of 21 with apedemk and qore CT-uncovered-by-form, CL coverage 10 of 10, and quarantine flags on 55 of 141 entries; and the RT-M1 joined corpus of record (18,612 of 18,612 page units; 651 REM keys; 434 candidate-new texts in the NEWLY ACQUIRED SEALED partition; texts-full.csv at its pin in the join record). Does not establish: that the pools' equations are correct; the benchmark tests recovery against the adjudication labels of record, and each equation stands or falls with the source its pool entry cites.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The rolling forward plan Phase 2 item 3 (RT-M3), PROGRAM-STATE of record: the expressibility audit design, then the successor registration, drafted and landed through the spec flow with the two-stage preflight, the source-quarantine rule (any source stating a target's meaning is quarantined from generation for that target), the channel-attribution rule (a recovery counts only toward the claim its channel can support), and the LLM-contamination rule (deterministic extraction/ranking over whitelisted records for the confirmatory benchmark) built in; per-anchor comparandum sourcing and a detection-rate exhibit on known correspondences are registration requirements (M-12/RT-M3); the Part V constraint-based arms test is the candidate architecture, presupposing RT-M4's pools; thresholds are registration decisions, set at drafting from the record, and ChatGPT's proposed numbers are design input, not adopted bars. Spec 121's Stage A expressibility audit of record (specs/121-meroitic-gloss-induction-successor/records/stage-a-expressibility-audit-2026-12-04.md; landed PR #895): measured coverage against the freeze's 87 in-principle marks CL 8 of 10, CT 14 of 21, PR 14 of 17, AR 13 of 13, ST 21 of 26 (70 marks); 35 of 40 anchors with at least one channel present; direct-lookup flags 40 of 40 (the gold lexicon states every anchor's meaning outright and is the adjudication label source of record, never candidate supply); pool ambiguity as filed; its section 6 states Stage B runs later under the successor registration over the eligible population the audit measures, and only for channels whose pools are built and frozen by then; Spec 121's history ledger states the successor registration follows as its own landing. The gold inventory freeze of 2026-12-04: the Spec 118 harness rule (gold-lexicon entries rated certain whose apparatus cites Rilly 2016 or Rilly & de Voogt 2012) yields exactly 40 anchors over the gold lexicon of record (glossa-custody/spec097/meroitic-kovetsky-src/data/gold_lexicon.json, post-audit SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055), the rule re-run mechanically at the RT-M4 pools build reproducing exactly 40; twelve cautions C-1..C-12 carried on the freeze's face. The RT-M4 comparanda pools of record (built 2026-12-06 under the owner's commission of 2026-12-06 04:42 ET; tower custody glossa-custody/comparanda-pools-2026-12-06/; closing record comparanda-pools-record.md): contact-pool.json SHA-256 958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6, comparative-pool.json bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe, coverage.json 06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581, SOURCES.md 64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a; 141 entries in all (50 contact, 91 comparative); CT stated-equation coverage 19 of 21 in-principle anchors, the exceptions apedemk and qore carrying no stated donor form in any custody source (gap G-3) and carried as CT-uncovered-by-form; CL coverage 10 of 10, the ASJP frame covering exactly the 8 basic anchors with kdite and apedemk covered only by proto-form entries; 11 anchors with a TLA-attested donor form; quarantine flags on 55 of 141 entries (all 50 contact and all 5 proto-form entries), the 86 ASJP rows unflagged; Rilly & de Voogt 2012 design source only (OD-14), no text reproduced and no entry sourced from it. The RT-M1 full corpus join of record (executed 2026-12-06 under the same commission; closing record corpus-join-full-record.md): page units accounted 18,612 of 18,612; 651 distinct suffixed REM keys; key classification 137 corpus-development, 13 held-out-class, 67 reserve-class, 434 candidate-new entering the NEWLY ACQUIRED SEALED partition; 1,102 attestation records over 517 distinct texts with no protected page contributing a line; texts-full.csv SHA-256 b731c7dd4c50725a (75,192 bytes; full pin in the join record's artifact-pins.json); genre/stratum for the 434 candidate-new texts is not in the screening data and is named (gap G-C) as adjudication work for the successor registration's Stage A; the join's honest limit carried on its face: new texts do not raise the Stage 4.2 statistic's power (ceiling n = 12 concepts). The Spec 118 null conventions of record (specs/118-meroitic-gloss-induction-validation/spec.md): verdicts read against the label-permutation null's 99th percentile at B = 999 with an absolute floor of delta >= 0.05 over the null, the conventions TH-3 and TH-4 carry unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "An object at its pin failing to reproduce the stated counts, coverage figures, or flag counts on re-derivation; a stage consuming an object not pinned in section 2 or at a pin other than the one section 2 states; the freeze rule on the pinned lexicon returning other than exactly 40 anchors."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C123-2-BOUNDARY-CHALLENGE",
+          "claim_id": "C123-2",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-2-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C123-2",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-2-INDEPENDENCE-UNMODELED",
+          "claim_id": "C123-2",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C123-1, C123-3, C123-4, C123-5, C123-6, C123-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-2-DRAFT-CAP",
+          "claim_id": "C123-2",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C123-3",
+      "text": "Generation and scoring under this registration run under the four governing rules of spec.md section 5: rule Q (source quarantine: any source stating a target's meaning is quarantined from generation for that target; 55 of 141 pool entries already flagged; the gold lexicon quarantined for all 40 targets), rule A (channel attribution: a recovery counts only toward the claim its channel can support), rule L (LLM contamination: confirmatory generation is deterministic extraction and ranking over whitelisted records only), and rule D (direct-lookup exclusion: flagged sources are excluded from the induction benchmark's supply for their targets). Does not establish: that the unquarantined supply is sufficient for any recovery; sufficiency is what Stage A measures and Stage B tests.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The rolling forward plan Phase 2 item 3 (RT-M3), PROGRAM-STATE of record: the expressibility audit design, then the successor registration, drafted and landed through the spec flow with the two-stage preflight, the source-quarantine rule (any source stating a target's meaning is quarantined from generation for that target), the channel-attribution rule (a recovery counts only toward the claim its channel can support), and the LLM-contamination rule (deterministic extraction/ranking over whitelisted records for the confirmatory benchmark) built in; per-anchor comparandum sourcing and a detection-rate exhibit on known correspondences are registration requirements (M-12/RT-M3); the Part V constraint-based arms test is the candidate architecture, presupposing RT-M4's pools; thresholds are registration decisions, set at drafting from the record, and ChatGPT's proposed numbers are design input, not adopted bars. Spec 121's Stage A expressibility audit of record (specs/121-meroitic-gloss-induction-successor/records/stage-a-expressibility-audit-2026-12-04.md; landed PR #895): measured coverage against the freeze's 87 in-principle marks CL 8 of 10, CT 14 of 21, PR 14 of 17, AR 13 of 13, ST 21 of 26 (70 marks); 35 of 40 anchors with at least one channel present; direct-lookup flags 40 of 40 (the gold lexicon states every anchor's meaning outright and is the adjudication label source of record, never candidate supply); pool ambiguity as filed; its section 6 states Stage B runs later under the successor registration over the eligible population the audit measures, and only for channels whose pools are built and frozen by then; Spec 121's history ledger states the successor registration follows as its own landing. The gold inventory freeze of 2026-12-04: the Spec 118 harness rule (gold-lexicon entries rated certain whose apparatus cites Rilly 2016 or Rilly & de Voogt 2012) yields exactly 40 anchors over the gold lexicon of record (glossa-custody/spec097/meroitic-kovetsky-src/data/gold_lexicon.json, post-audit SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055), the rule re-run mechanically at the RT-M4 pools build reproducing exactly 40; twelve cautions C-1..C-12 carried on the freeze's face. The RT-M4 comparanda pools of record (built 2026-12-06 under the owner's commission of 2026-12-06 04:42 ET; tower custody glossa-custody/comparanda-pools-2026-12-06/; closing record comparanda-pools-record.md): contact-pool.json SHA-256 958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6, comparative-pool.json bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe, coverage.json 06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581, SOURCES.md 64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a; 141 entries in all (50 contact, 91 comparative); CT stated-equation coverage 19 of 21 in-principle anchors, the exceptions apedemk and qore carrying no stated donor form in any custody source (gap G-3) and carried as CT-uncovered-by-form; CL coverage 10 of 10, the ASJP frame covering exactly the 8 basic anchors with kdite and apedemk covered only by proto-form entries; 11 anchors with a TLA-attested donor form; quarantine flags on 55 of 141 entries (all 50 contact and all 5 proto-form entries), the 86 ASJP rows unflagged; Rilly & de Voogt 2012 design source only (OD-14), no text reproduced and no entry sourced from it. The RT-M1 full corpus join of record (executed 2026-12-06 under the same commission; closing record corpus-join-full-record.md): page units accounted 18,612 of 18,612; 651 distinct suffixed REM keys; key classification 137 corpus-development, 13 held-out-class, 67 reserve-class, 434 candidate-new entering the NEWLY ACQUIRED SEALED partition; 1,102 attestation records over 517 distinct texts with no protected page contributing a line; texts-full.csv SHA-256 b731c7dd4c50725a (75,192 bytes; full pin in the join record's artifact-pins.json); genre/stratum for the 434 candidate-new texts is not in the screening data and is named (gap G-C) as adjudication work for the successor registration's Stage A; the join's honest limit carried on its face: new texts do not raise the Stage 4.2 statistic's power (ceiling n = 12 concepts). The Spec 118 null conventions of record (specs/118-meroitic-gloss-induction-validation/spec.md): verdicts read against the label-permutation null's 99th percentile at B = 999 with an absolute floor of delta >= 0.05 over the null, the conventions TH-3 and TH-4 carry unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A filed recovery resting on a source quarantined for its target; a recovery counted toward a claim its channel cannot support; a confirmatory run containing a non-deterministic or non-whitelisted step; a direct-lookup-flagged source present in a target's generation supply."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C123-3-BOUNDARY-CHALLENGE",
+          "claim_id": "C123-3",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-3-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C123-3",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-3-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C123-3",
+          "challenge": "Counterexample challenge",
+          "breakpoint": "Absolute language is used without a bounded domain",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-3-INDEPENDENCE-UNMODELED",
+          "claim_id": "C123-3",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C123-1, C123-2, C123-4, C123-5, C123-6, C123-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-3-DRAFT-CAP",
+          "claim_id": "C123-3",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C123-4",
+      "text": "Stage A is complete before Stage B opens, and its scope includes the 434-text adjudication: Stage A, executed by an independent adjudicator, re-measures coverage C and pool ambiguity per channel over the frozen supplies of section 2, files direct-lookup flags, adjudicates genre and stratum for all 434 NEWLY ACQUIRED SEALED texts from the join's notices (each a verdict or an UNDETERMINED filing with its cause), and freezes the eligible set per channel; Stage B does not open on an incomplete Stage A (TH-5), and no adjudicated sealed text enters any supply, corpus, or scoring population by virtue of the adjudication. Does not establish: that the 434 texts' genre verdicts are correct beyond the notices they rest on; each verdict stands or falls with its cited notice, and UNDETERMINED is a filed outcome, not a failure of the audit.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The rolling forward plan Phase 2 item 3 (RT-M3), PROGRAM-STATE of record: the expressibility audit design, then the successor registration, drafted and landed through the spec flow with the two-stage preflight, the source-quarantine rule (any source stating a target's meaning is quarantined from generation for that target), the channel-attribution rule (a recovery counts only toward the claim its channel can support), and the LLM-contamination rule (deterministic extraction/ranking over whitelisted records for the confirmatory benchmark) built in; per-anchor comparandum sourcing and a detection-rate exhibit on known correspondences are registration requirements (M-12/RT-M3); the Part V constraint-based arms test is the candidate architecture, presupposing RT-M4's pools; thresholds are registration decisions, set at drafting from the record, and ChatGPT's proposed numbers are design input, not adopted bars. Spec 121's Stage A expressibility audit of record (specs/121-meroitic-gloss-induction-successor/records/stage-a-expressibility-audit-2026-12-04.md; landed PR #895): measured coverage against the freeze's 87 in-principle marks CL 8 of 10, CT 14 of 21, PR 14 of 17, AR 13 of 13, ST 21 of 26 (70 marks); 35 of 40 anchors with at least one channel present; direct-lookup flags 40 of 40 (the gold lexicon states every anchor's meaning outright and is the adjudication label source of record, never candidate supply); pool ambiguity as filed; its section 6 states Stage B runs later under the successor registration over the eligible population the audit measures, and only for channels whose pools are built and frozen by then; Spec 121's history ledger states the successor registration follows as its own landing. The gold inventory freeze of 2026-12-04: the Spec 118 harness rule (gold-lexicon entries rated certain whose apparatus cites Rilly 2016 or Rilly & de Voogt 2012) yields exactly 40 anchors over the gold lexicon of record (glossa-custody/spec097/meroitic-kovetsky-src/data/gold_lexicon.json, post-audit SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055), the rule re-run mechanically at the RT-M4 pools build reproducing exactly 40; twelve cautions C-1..C-12 carried on the freeze's face. The RT-M4 comparanda pools of record (built 2026-12-06 under the owner's commission of 2026-12-06 04:42 ET; tower custody glossa-custody/comparanda-pools-2026-12-06/; closing record comparanda-pools-record.md): contact-pool.json SHA-256 958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6, comparative-pool.json bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe, coverage.json 06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581, SOURCES.md 64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a; 141 entries in all (50 contact, 91 comparative); CT stated-equation coverage 19 of 21 in-principle anchors, the exceptions apedemk and qore carrying no stated donor form in any custody source (gap G-3) and carried as CT-uncovered-by-form; CL coverage 10 of 10, the ASJP frame covering exactly the 8 basic anchors with kdite and apedemk covered only by proto-form entries; 11 anchors with a TLA-attested donor form; quarantine flags on 55 of 141 entries (all 50 contact and all 5 proto-form entries), the 86 ASJP rows unflagged; Rilly & de Voogt 2012 design source only (OD-14), no text reproduced and no entry sourced from it. The RT-M1 full corpus join of record (executed 2026-12-06 under the same commission; closing record corpus-join-full-record.md): page units accounted 18,612 of 18,612; 651 distinct suffixed REM keys; key classification 137 corpus-development, 13 held-out-class, 67 reserve-class, 434 candidate-new entering the NEWLY ACQUIRED SEALED partition; 1,102 attestation records over 517 distinct texts with no protected page contributing a line; texts-full.csv SHA-256 b731c7dd4c50725a (75,192 bytes; full pin in the join record's artifact-pins.json); genre/stratum for the 434 candidate-new texts is not in the screening data and is named (gap G-C) as adjudication work for the successor registration's Stage A; the join's honest limit carried on its face: new texts do not raise the Stage 4.2 statistic's power (ceiling n = 12 concepts). The Spec 118 null conventions of record (specs/118-meroitic-gloss-induction-validation/spec.md): verdicts read against the label-permutation null's 99th percentile at B = 999 with an absolute floor of delta >= 0.05 over the null, the conventions TH-3 and TH-4 carry unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A Stage B run opened before Stage A's record is filed; an anchor unadjudicated for a channel marked in-principle for it; a sealed text without a verdict or an UNDETERMINED filing; a sealed text found in a generation supply or scoring population."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.08875000000000002,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C123-4-BOUNDARY-CHALLENGE",
+          "claim_id": "C123-4",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-4-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C123-4",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-4-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C123-4",
+          "challenge": "Counterexample challenge",
+          "breakpoint": "Absolute language is used without a bounded domain",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-4-INDEPENDENCE-UNMODELED",
+          "claim_id": "C123-4",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C123-1, C123-2, C123-3, C123-5, C123-6, C123-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-4-DRAFT-CAP",
+          "claim_id": "C123-4",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C123-5",
+      "text": "Stage B's verdicts are mechanical consequences of the frozen thresholds: Stage B runs blind over the frozen eligible set, per channel, with generation and scoring separated; each channel's verdict is produced by TH-1 (detection-rate admissibility: exhibit rate at least 0.50 over at least 5 known correspondences), TH-2 (minimum eligible set of 5 anchors), and TH-3 (recovery count above the label-permutation null's 99th percentile at B = 999, with delta >= 0.05 over the null mean), and no threshold is adjusted after Stage A opens (TH-6). Does not establish: that a channel passing its bar establishes a decipherment or a reading; a pass supports only the channel claim rule A permits, stated as a recovery result over the frozen eligible set.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The rolling forward plan Phase 2 item 3 (RT-M3), PROGRAM-STATE of record: the expressibility audit design, then the successor registration, drafted and landed through the spec flow with the two-stage preflight, the source-quarantine rule (any source stating a target's meaning is quarantined from generation for that target), the channel-attribution rule (a recovery counts only toward the claim its channel can support), and the LLM-contamination rule (deterministic extraction/ranking over whitelisted records for the confirmatory benchmark) built in; per-anchor comparandum sourcing and a detection-rate exhibit on known correspondences are registration requirements (M-12/RT-M3); the Part V constraint-based arms test is the candidate architecture, presupposing RT-M4's pools; thresholds are registration decisions, set at drafting from the record, and ChatGPT's proposed numbers are design input, not adopted bars. Spec 121's Stage A expressibility audit of record (specs/121-meroitic-gloss-induction-successor/records/stage-a-expressibility-audit-2026-12-04.md; landed PR #895): measured coverage against the freeze's 87 in-principle marks CL 8 of 10, CT 14 of 21, PR 14 of 17, AR 13 of 13, ST 21 of 26 (70 marks); 35 of 40 anchors with at least one channel present; direct-lookup flags 40 of 40 (the gold lexicon states every anchor's meaning outright and is the adjudication label source of record, never candidate supply); pool ambiguity as filed; its section 6 states Stage B runs later under the successor registration over the eligible population the audit measures, and only for channels whose pools are built and frozen by then; Spec 121's history ledger states the successor registration follows as its own landing. The gold inventory freeze of 2026-12-04: the Spec 118 harness rule (gold-lexicon entries rated certain whose apparatus cites Rilly 2016 or Rilly & de Voogt 2012) yields exactly 40 anchors over the gold lexicon of record (glossa-custody/spec097/meroitic-kovetsky-src/data/gold_lexicon.json, post-audit SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055), the rule re-run mechanically at the RT-M4 pools build reproducing exactly 40; twelve cautions C-1..C-12 carried on the freeze's face. The RT-M4 comparanda pools of record (built 2026-12-06 under the owner's commission of 2026-12-06 04:42 ET; tower custody glossa-custody/comparanda-pools-2026-12-06/; closing record comparanda-pools-record.md): contact-pool.json SHA-256 958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6, comparative-pool.json bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe, coverage.json 06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581, SOURCES.md 64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a; 141 entries in all (50 contact, 91 comparative); CT stated-equation coverage 19 of 21 in-principle anchors, the exceptions apedemk and qore carrying no stated donor form in any custody source (gap G-3) and carried as CT-uncovered-by-form; CL coverage 10 of 10, the ASJP frame covering exactly the 8 basic anchors with kdite and apedemk covered only by proto-form entries; 11 anchors with a TLA-attested donor form; quarantine flags on 55 of 141 entries (all 50 contact and all 5 proto-form entries), the 86 ASJP rows unflagged; Rilly & de Voogt 2012 design source only (OD-14), no text reproduced and no entry sourced from it. The RT-M1 full corpus join of record (executed 2026-12-06 under the same commission; closing record corpus-join-full-record.md): page units accounted 18,612 of 18,612; 651 distinct suffixed REM keys; key classification 137 corpus-development, 13 held-out-class, 67 reserve-class, 434 candidate-new entering the NEWLY ACQUIRED SEALED partition; 1,102 attestation records over 517 distinct texts with no protected page contributing a line; texts-full.csv SHA-256 b731c7dd4c50725a (75,192 bytes; full pin in the join record's artifact-pins.json); genre/stratum for the 434 candidate-new texts is not in the screening data and is named (gap G-C) as adjudication work for the successor registration's Stage A; the join's honest limit carried on its face: new texts do not raise the Stage 4.2 statistic's power (ceiling n = 12 concepts). The Spec 118 null conventions of record (specs/118-meroitic-gloss-induction-validation/spec.md): verdicts read against the label-permutation null's 99th percentile at B = 999 with an absolute floor of delta >= 0.05 over the null, the conventions TH-3 and TH-4 carry unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A channel verdict that does not re-derive from the filed recovery count, null summary, and section 7 thresholds; a Stage B run in a channel its exhibit found inadmissible or below TH-2's floor; a threshold value in an execution record differing from section 7."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C123-5-BOUNDARY-CHALLENGE",
+          "claim_id": "C123-5",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-5-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C123-5",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-5-INDEPENDENCE-UNMODELED",
+          "claim_id": "C123-5",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C123-1, C123-2, C123-3, C123-4, C123-6, C123-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-5-DRAFT-CAP",
+          "claim_id": "C123-5",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C123-6",
+      "text": "The detection-rate exhibit and the arms test run as registered: before any Stage B run in a channel, the execution files that channel's detection-rate exhibit over its known correspondences, with apedemk and qore carried in the CT exhibit as CT-uncovered-by-form; and the Part V constraint-based arms test runs as Stage B's candidate architecture, an arm adopted only under TH-4 (beats its null at the registered bar and beats the best single-channel baseline), otherwise filed as no-adoption. Does not establish: that a high detection rate guarantees Stage B recovery; the exhibit is a conformance preflight over known correspondences, and its floor is an admissibility rule, not a prediction.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The rolling forward plan Phase 2 item 3 (RT-M3), PROGRAM-STATE of record: the expressibility audit design, then the successor registration, drafted and landed through the spec flow with the two-stage preflight, the source-quarantine rule (any source stating a target's meaning is quarantined from generation for that target), the channel-attribution rule (a recovery counts only toward the claim its channel can support), and the LLM-contamination rule (deterministic extraction/ranking over whitelisted records for the confirmatory benchmark) built in; per-anchor comparandum sourcing and a detection-rate exhibit on known correspondences are registration requirements (M-12/RT-M3); the Part V constraint-based arms test is the candidate architecture, presupposing RT-M4's pools; thresholds are registration decisions, set at drafting from the record, and ChatGPT's proposed numbers are design input, not adopted bars. Spec 121's Stage A expressibility audit of record (specs/121-meroitic-gloss-induction-successor/records/stage-a-expressibility-audit-2026-12-04.md; landed PR #895): measured coverage against the freeze's 87 in-principle marks CL 8 of 10, CT 14 of 21, PR 14 of 17, AR 13 of 13, ST 21 of 26 (70 marks); 35 of 40 anchors with at least one channel present; direct-lookup flags 40 of 40 (the gold lexicon states every anchor's meaning outright and is the adjudication label source of record, never candidate supply); pool ambiguity as filed; its section 6 states Stage B runs later under the successor registration over the eligible population the audit measures, and only for channels whose pools are built and frozen by then; Spec 121's history ledger states the successor registration follows as its own landing. The gold inventory freeze of 2026-12-04: the Spec 118 harness rule (gold-lexicon entries rated certain whose apparatus cites Rilly 2016 or Rilly & de Voogt 2012) yields exactly 40 anchors over the gold lexicon of record (glossa-custody/spec097/meroitic-kovetsky-src/data/gold_lexicon.json, post-audit SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055), the rule re-run mechanically at the RT-M4 pools build reproducing exactly 40; twelve cautions C-1..C-12 carried on the freeze's face. The RT-M4 comparanda pools of record (built 2026-12-06 under the owner's commission of 2026-12-06 04:42 ET; tower custody glossa-custody/comparanda-pools-2026-12-06/; closing record comparanda-pools-record.md): contact-pool.json SHA-256 958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6, comparative-pool.json bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe, coverage.json 06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581, SOURCES.md 64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a; 141 entries in all (50 contact, 91 comparative); CT stated-equation coverage 19 of 21 in-principle anchors, the exceptions apedemk and qore carrying no stated donor form in any custody source (gap G-3) and carried as CT-uncovered-by-form; CL coverage 10 of 10, the ASJP frame covering exactly the 8 basic anchors with kdite and apedemk covered only by proto-form entries; 11 anchors with a TLA-attested donor form; quarantine flags on 55 of 141 entries (all 50 contact and all 5 proto-form entries), the 86 ASJP rows unflagged; Rilly & de Voogt 2012 design source only (OD-14), no text reproduced and no entry sourced from it. The RT-M1 full corpus join of record (executed 2026-12-06 under the same commission; closing record corpus-join-full-record.md): page units accounted 18,612 of 18,612; 651 distinct suffixed REM keys; key classification 137 corpus-development, 13 held-out-class, 67 reserve-class, 434 candidate-new entering the NEWLY ACQUIRED SEALED partition; 1,102 attestation records over 517 distinct texts with no protected page contributing a line; texts-full.csv SHA-256 b731c7dd4c50725a (75,192 bytes; full pin in the join record's artifact-pins.json); genre/stratum for the 434 candidate-new texts is not in the screening data and is named (gap G-C) as adjudication work for the successor registration's Stage A; the join's honest limit carried on its face: new texts do not raise the Stage 4.2 statistic's power (ceiling n = 12 concepts). The Spec 118 null conventions of record (specs/118-meroitic-gloss-induction-validation/spec.md): verdicts read against the label-permutation null's 99th percentile at B = 999 with an absolute floor of delta >= 0.05 over the null, the conventions TH-3 and TH-4 carry unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A Stage B run in a channel with no filed exhibit, or whose exhibit omits a known correspondence of record or scores apedemk or qore as a CT detection failure rather than CT-uncovered-by-form; an arm adopted without both TH-4 conditions; cross-channel recovery counts pooled outside the arms test."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C123-6-BOUNDARY-CHALLENGE",
+          "claim_id": "C123-6",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-6-PRECISION-CHALLENGE",
+          "claim_id": "C123-6",
+          "challenge": "Precision challenge",
+          "breakpoint": "Claim contains an undefined or non-measurable term",
+          "severity": "medium",
+          "category": "ambiguous_requirement",
+          "recovery_hint": "Replace vague language with a threshold, observable, or decision rule.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-6-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C123-6",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-6-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C123-6",
+          "challenge": "Counterexample challenge",
+          "breakpoint": "Absolute language is used without a bounded domain",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-6-INDEPENDENCE-UNMODELED",
+          "claim_id": "C123-6",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C123-1, C123-2, C123-3, C123-4, C123-5, C123-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-6-DRAFT-CAP",
+          "claim_id": "C123-6",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C123-7",
+      "text": "This registration moves no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program: Spec 118's filed outcome and Spec 121's Stage A record stand as filed; Spec 097's standings are untouched; the gold inventory freeze is consumed as filed; the pools and the join are consumed at their pins and not modified; the sealed validation reserve is not touched; the 434 newly acquired sealed texts remain sealed beyond section 3's metadata adjudication; no paper is changed, nothing is deposited, and PROGRAM-STATE.md is not edited by this leg. Does not establish: that the program's other standings are correct; only that this study does not move them.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The rolling forward plan Phase 2 item 3 (RT-M3), PROGRAM-STATE of record: the expressibility audit design, then the successor registration, drafted and landed through the spec flow with the two-stage preflight, the source-quarantine rule (any source stating a target's meaning is quarantined from generation for that target), the channel-attribution rule (a recovery counts only toward the claim its channel can support), and the LLM-contamination rule (deterministic extraction/ranking over whitelisted records for the confirmatory benchmark) built in; per-anchor comparandum sourcing and a detection-rate exhibit on known correspondences are registration requirements (M-12/RT-M3); the Part V constraint-based arms test is the candidate architecture, presupposing RT-M4's pools; thresholds are registration decisions, set at drafting from the record, and ChatGPT's proposed numbers are design input, not adopted bars. Spec 121's Stage A expressibility audit of record (specs/121-meroitic-gloss-induction-successor/records/stage-a-expressibility-audit-2026-12-04.md; landed PR #895): measured coverage against the freeze's 87 in-principle marks CL 8 of 10, CT 14 of 21, PR 14 of 17, AR 13 of 13, ST 21 of 26 (70 marks); 35 of 40 anchors with at least one channel present; direct-lookup flags 40 of 40 (the gold lexicon states every anchor's meaning outright and is the adjudication label source of record, never candidate supply); pool ambiguity as filed; its section 6 states Stage B runs later under the successor registration over the eligible population the audit measures, and only for channels whose pools are built and frozen by then; Spec 121's history ledger states the successor registration follows as its own landing. The gold inventory freeze of 2026-12-04: the Spec 118 harness rule (gold-lexicon entries rated certain whose apparatus cites Rilly 2016 or Rilly & de Voogt 2012) yields exactly 40 anchors over the gold lexicon of record (glossa-custody/spec097/meroitic-kovetsky-src/data/gold_lexicon.json, post-audit SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055), the rule re-run mechanically at the RT-M4 pools build reproducing exactly 40; twelve cautions C-1..C-12 carried on the freeze's face. The RT-M4 comparanda pools of record (built 2026-12-06 under the owner's commission of 2026-12-06 04:42 ET; tower custody glossa-custody/comparanda-pools-2026-12-06/; closing record comparanda-pools-record.md): contact-pool.json SHA-256 958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6, comparative-pool.json bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe, coverage.json 06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581, SOURCES.md 64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a; 141 entries in all (50 contact, 91 comparative); CT stated-equation coverage 19 of 21 in-principle anchors, the exceptions apedemk and qore carrying no stated donor form in any custody source (gap G-3) and carried as CT-uncovered-by-form; CL coverage 10 of 10, the ASJP frame covering exactly the 8 basic anchors with kdite and apedemk covered only by proto-form entries; 11 anchors with a TLA-attested donor form; quarantine flags on 55 of 141 entries (all 50 contact and all 5 proto-form entries), the 86 ASJP rows unflagged; Rilly & de Voogt 2012 design source only (OD-14), no text reproduced and no entry sourced from it. The RT-M1 full corpus join of record (executed 2026-12-06 under the same commission; closing record corpus-join-full-record.md): page units accounted 18,612 of 18,612; 651 distinct suffixed REM keys; key classification 137 corpus-development, 13 held-out-class, 67 reserve-class, 434 candidate-new entering the NEWLY ACQUIRED SEALED partition; 1,102 attestation records over 517 distinct texts with no protected page contributing a line; texts-full.csv SHA-256 b731c7dd4c50725a (75,192 bytes; full pin in the join record's artifact-pins.json); genre/stratum for the 434 candidate-new texts is not in the screening data and is named (gap G-C) as adjudication work for the successor registration's Stage A; the join's honest limit carried on its face: new texts do not raise the Stage 4.2 statistic's power (ceiling n = 12 concepts). The Spec 118 null conventions of record (specs/118-meroitic-gloss-induction-validation/spec.md): verdicts read against the label-permutation null's 99th percentile at B = 999 with an absolute floor of delta >= 0.05 over the null, the conventions TH-3 and TH-4 carry unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A diff attributable to this registration in any other spec's standings, records of outcome, or frozen objects, beyond the cascade surfaces the registration record names (the claims ledger, the canonical pin, the settling run store, the generated layers, and the census pins)."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.08875000000000002,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C123-7-BOUNDARY-CHALLENGE",
+          "claim_id": "C123-7",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-7-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C123-7",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-7-INDEPENDENCE-UNMODELED",
+          "claim_id": "C123-7",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C123-1, C123-2, C123-3, C123-4, C123-5, C123-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C123-7-DRAFT-CAP",
+          "claim_id": "C123-7",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    }
+  ],
+  "scores": {
+    "C123-1": {
+      "claim_id": "C123-1",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C123-2": {
+      "claim_id": "C123-2",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C123-3": {
+      "claim_id": "C123-3",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C123-4": {
+      "claim_id": "C123-4",
+      "direct_score": 0.08875000000000002,
+      "propagated_score": 0.08875000000000002,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 0.5,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Falsification test \"A Stage B run opened before Stage A's record is filed; an anchor unadjudicated for a channel marked in-principle for it; a sealed text without a verdict or an UNDETERMINED filing; a sealed text found in a generation supply or scoring population.\" earns partial credit (FR-8.7): failed criteria: no checkable condition (no numeric bound, comparator, or observation/action term)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C123-5": {
+      "claim_id": "C123-5",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C123-6": {
+      "claim_id": "C123-6",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C123-7": {
+      "claim_id": "C123-7",
+      "direct_score": 0.08875000000000002,
+      "propagated_score": 0.08875000000000002,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 0.5,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Falsification test \"A diff attributable to this registration in any other spec's standings, records of outcome, or frozen objects, beyond the cascade surfaces the registration record names (the claims ledger, the canonical pin, the settling run store, the generated layers, and the census pins).\" earns partial credit (FR-8.7): failed criteria: no checkable condition (no numeric bound, comparator, or observation/action term)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    }
+  },
+  "verdicts": {},
+  "recoveries": [
+    {
+      "failure_id": "AEE-C123-1-BOUNDARY-CHALLENGE",
+      "claim_id": "C123-1",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C123-2-BOUNDARY-CHALLENGE",
+      "claim_id": "C123-2",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C123-3-BOUNDARY-CHALLENGE",
+      "claim_id": "C123-3",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C123-3-COUNTEREXAMPLE-CHALLENGE",
+      "claim_id": "C123-3",
+      "strategy": "narrow_boundary",
+      "action": "Narrow the claim or document evidence covering the entire domain.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C123-4-BOUNDARY-CHALLENGE",
+      "claim_id": "C123-4",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C123-4-COUNTEREXAMPLE-CHALLENGE",
+      "claim_id": "C123-4",
+      "strategy": "narrow_boundary",
+      "action": "Narrow the claim or document evidence covering the entire domain.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C123-5-BOUNDARY-CHALLENGE",
+      "claim_id": "C123-5",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C123-6-BOUNDARY-CHALLENGE",
+      "claim_id": "C123-6",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C123-6-COUNTEREXAMPLE-CHALLENGE",
+      "claim_id": "C123-6",
+      "strategy": "narrow_boundary",
+      "action": "Narrow the claim or document evidence covering the entire domain.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C123-7-BOUNDARY-CHALLENGE",
+      "claim_id": "C123-7",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C123-1-INDEPENDENCE-UNMODELED",
+      "claim_id": "C123-1",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C123-1-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C123-1",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C123-2-INDEPENDENCE-UNMODELED",
+      "claim_id": "C123-2",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C123-2-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C123-2",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C123-3-INDEPENDENCE-UNMODELED",
+      "claim_id": "C123-3",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C123-3-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C123-3",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C123-4-INDEPENDENCE-UNMODELED",
+      "claim_id": "C123-4",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C123-4-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C123-4",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C123-5-INDEPENDENCE-UNMODELED",
+      "claim_id": "C123-5",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C123-5-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C123-5",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C123-6-INDEPENDENCE-UNMODELED",
+      "claim_id": "C123-6",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C123-6-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C123-6",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C123-6-PRECISION-CHALLENGE",
+      "claim_id": "C123-6",
+      "strategy": "clarify",
+      "action": "Replace vague language with a threshold, observable, or decision rule.",
+      "priority": 3,
+      "verification": "The revised claim contains a measurable observable or decision rule."
+    },
+    {
+      "failure_id": "AEE-C123-7-INDEPENDENCE-UNMODELED",
+      "claim_id": "C123-7",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C123-7-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C123-7",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C123-1-DRAFT-CAP",
+      "claim_id": "C123-1",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C123-2-DRAFT-CAP",
+      "claim_id": "C123-2",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C123-3-DRAFT-CAP",
+      "claim_id": "C123-3",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C123-4-DRAFT-CAP",
+      "claim_id": "C123-4",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C123-5-DRAFT-CAP",
+      "claim_id": "C123-5",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C123-6-DRAFT-CAP",
+      "claim_id": "C123-6",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C123-7-DRAFT-CAP",
+      "claim_id": "C123-7",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    }
+  ],
+  "metadata": {
+    "threshold": 0.7,
+    "input": "/home/tpierson/.syncyard/worktrees/glossa/leg-rtm3-successor-2026-12-06/specs/123-meroitic-gloss-induction-benchmark/aee-claims.json",
+    "ledger": {
+      "mode": "custom",
+      "path": "/home/tpierson/.syncyard/worktrees/glossa/leg-rtm3-successor-2026-12-06/.specify/extensions/aee/ledger/epistemic-ledger.jsonl"
+    },
+    "engine_version": "1.5.3"
+  },
+  "reported_statuses": {
+    "C123-1": "draft",
+    "C123-2": "draft",
+    "C123-3": "draft",
+    "C123-4": "draft",
+    "C123-5": "draft",
+    "C123-6": "draft",
+    "C123-7": "draft"
+  },
+  "stage_caps": [],
+  "not_understood": [
+    "C123-1: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C123-1: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C123-2: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C123-2: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C123-3: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C123-3: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C123-4: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C123-4: propagated score 0.089 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C123-5: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C123-5: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C123-6: open challenges this assessment does not resolve: ambiguous_requirement, assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C123-6: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C123-7: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C123-7: propagated score 0.089 is below the 0.70 threshold - the claim is not established by its evidence as recorded."
+  ],
+  "lanes": {
+    "lane_1": {
+      "label": "machine verification",
+      "outcome": "iterate",
+      "threshold": 0.7,
+      "claims_at_or_above_threshold": 0,
+      "claims_below_threshold": 7
+    },
+    "lane_2": {
+      "label": "human acceptance",
+      "stage_counts": {
+        "created": 7,
+        "checked": 0,
+        "explained": 0,
+        "accepted": 0,
+        "digested": 0
+      },
+      "claims_below_explained": 7,
+      "exposition_covered_claims": 0,
+      "exposition_missing_claims": 7,
+      "verified_unexplained_claims": 0,
+      "stage_capped_claims": 0,
+      "attribution_contested_claims": 0
+    },
+    "per_claim": {
+      "C123-1": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C123-2": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C123-3": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C123-4": {
+        "lane_1": {
+          "score": 0.08875000000000002,
+          "direct_score": 0.08875000000000002,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C123-5": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C123-6": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C123-7": {
+        "lane_1": {
+          "score": 0.08875000000000002,
+          "direct_score": 0.08875000000000002,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      }
+    }
+  },
+  "digestion": {
+    "C123-1": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C123-2": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C123-3": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C123-4": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C123-5": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C123-6": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C123-7": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    }
+  }
+}

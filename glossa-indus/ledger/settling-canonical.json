@@ -772,14 +772,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261206T040339Z-3bcd54, full-register settling-20261206T040340Z-1a56bd); both result blocks are equal to the superseded generations (settling-20261206T022253Z-086161, settling-20261206T022330Z-eec9c0) in every block except run and pins. Materialization re-run settling-20261206T040340Z-b29819: assignment sets unchanged (incumbent 94 assignments, full-register 286, H003 out of frame). The Stage 4 dual-run comparison was re-filed; its diff is exactly the ledger pin."
+  },
+  {
+   "date": "2026-12-06",
+   "act": "Spec 123 registration landing (branch spec-123-registration; registration commit 19e1bdda0c4feac36034f1129dae972e7d3a390f; record: specs/123-meroitic-gloss-induction-benchmark/records/registration-cascade-2026-12-06.md). Seven claims (C123-1..C123-7) of the Meroitic Gloss-Induction Successor Benchmark (RT-M3) were intaken over the build of record through the sanctioned importer. The registration follows Spec 121 (Stage A design and audit of record, landed as a records-only landing) as its own landing, exactly as the Spec 121 history ledger announced; its inputs are the RT-M4 comparanda pools and the RT-M1 full corpus join, both built under the owner commission of 2026-12-06. Registration only: neither stage was executed, nothing was adjudicated or scored, and no standing moved.",
+   "reason": "The claims ledger grew by append-only intake: seven proposition entries dated 2026-12-06 were appended through tools/ledger/import_bundle.py (specs/123-meroitic-gloss-induction-benchmark), taking the ledger from 1,239 to 1,246 lines. No other ledger entry changed.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "7a75932e4ff26ba31e3e06902ae1da0d0624696a807a60fe1654cc4c365968ee",
+    "lines": 1239
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "6ba09ea90c731fefa576750550fa8a8e27447a206dbca1725bfd1ff66f9cca29",
+    "lines": 1246
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261206T120950Z-e3a3ba, full-register settling-20261206T120950Z-994641); both result blocks are equal to the superseded generations (settling-20261206T040339Z-3bcd54, settling-20261206T040340Z-1a56bd) in every block except run and pins. Materialization re-run settling-20261206T121051Z-fcf398: assignment sets unchanged (incumbent 94 assignments, full-register 286, H003 out of frame). The Stage 4 dual-run comparison was re-filed; its diff is exactly the ledger pin."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "7a75932e4ff26ba31e3e06902ae1da0d0624696a807a60fe1654cc4c365968ee",
-   "lines": 1239
+   "sha256_canonical": "6ba09ea90c731fefa576750550fa8a8e27447a206dbca1725bfd1ff66f9cca29",
+   "lines": 1246
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
