@@ -234,3 +234,35 @@ the benchmark itself; the platform's spec-studies register
 shows this program's outcome once this record lands and the
 serving tree is pulled (the Stage 1 read-back is in the
 adoption record's platform evidence).
+
+---
+
+## Annotation (2026-12-05, program-wide audit 2026-12-05, Phase 2): the closing code claim is unsupported for Legs A/B/C
+
+This record closes by stating that program code (the census
+scripts, the sign-statistics script, the VecMap implementation
+and drivers) "is named in the run indexes". The program-wide
+audit of 2026-12-05 (Phase 1, Meroitic missing-scripts leg)
+establishes that this claim is unsupported for Legs A, B and C:
+Leg A has no run index and no census script is named in any
+surviving record; Leg B has no run index; and Leg C's run indexes
+contain no code name, path, version, or hash in any field. No
+surviving artefact names the code for those legs. The original
+text stands unedited; this annotation is the correction of
+record. No standing or verdict changes.
+
+## Annotation (2026-12-05, program-wide audit 2026-12-05, Phase 2): Leg B positional block inconsistency
+
+The archived Leg B positional block (`positional_full_fold` in
+`records/leg-b-results.json`) sums to 5,025,218 sign tokens
+(initial + medial + final), against the same file's own
+`total_sign_tokens` of 5,011,136; per sign, the positional counts
+mismatch the file's `full_counts` for 19 of the 22 signs. The
+positional block is therefore not the positional distribution of
+the leg's stated 5,011,136-token basis, and criterion (iii)'s
+"administered" status in this record is not supported on the
+stated basis. The frequency block in the same file coheres
+exactly, and the Leg B NOT REPRODUCED verdict, which rests on
+the frequency block, is unaffected. The original text stands
+unedited; this annotation is appended only. No standing or
+verdict changes.

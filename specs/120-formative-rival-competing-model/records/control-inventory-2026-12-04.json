@@ -1,0 +1,2222 @@
+{
+ "basis": {
+  "corpus": "inscriptions.jsonl, exact-text dedup, distinct texts only",
+  "distinct_texts": 368,
+  "dev_texts": 335,
+  "held_texts": 33,
+  "tokenisation": "lowercase, split [\\s.]+ (pipeline-v2 tokens_of)",
+  "matching": "token equals norm_form(headword | any filed variant | filed corpus_form)",
+  "norm_form": "NFD diacritic fold + h->x (pipeline-v2 norm_form; M-15 lossy-h note carried)",
+  "example_phrases": "excluded entirely (not in this corpus file)",
+  "partition": "SHA-256(text) mod 10 == 0 -> held (freeze v2 / Stage 4.4 rule)",
+  "held_by_stratum": {
+   "royal_temple": 10,
+   "graffito": 2,
+   "funerary": 16,
+   "document": 5
+  },
+  "dev_by_stratum": {
+   "royal_temple": 41,
+   "graffito": 22,
+   "funerary": 223,
+   "other": 7,
+   "document": 42
+  }
+ },
+ "lexical_controls": [
+  {
+   "form": "ato",
+   "counting_forms": [
+    "ate",
+    "ato"
+   ],
+   "gloss": "water",
+   "category": "noun",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "pp. 6, 9"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2004,
+     "title": "The Linguistic Position of Meroitic",
+     "pages": "p. 3"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2010,
+     "title": "Le méroïtique et sa famille linguistique",
+     "pages": "pp. 119-120"
+    },
+    {
+     "author": "F. Ll. Griffith",
+     "year": 1911,
+     "title": "Karanog: The Meroitic Inscriptions of Shablul and Karanog",
+     "pages": "p. 23"
+    },
+    {
+     "author": "Wikipedia contributors",
+     "year": 2026,
+     "title": "Meroitic language (Vocabulary section)",
+     "pages": null
+    }
+   ],
+   "evidence_note": "Funerary benediction A (\"ato mẖe ...\", abundant water) on offering tables; Greek Asta- in Nile river names (Astaboras, Astapous).",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 4311,
+   "dev": {
+    "occurrences": 160,
+    "texts_with_form": 152,
+    "by_stratum": {
+     "royal_temple": 4,
+     "funerary": 152,
+     "other": 2,
+     "document": 2
+    },
+    "position": {
+     "initial": 7,
+     "medial": 151,
+     "final": 2
+    },
+    "left_context": {
+     "initial": 7,
+     "other": 153
+    }
+   },
+   "held": {
+    "occurrences": 11,
+    "texts_with_form": 11,
+    "by_stratum": {
+     "funerary": 11
+    },
+    "position": {
+     "medial": 10,
+     "initial": 1
+    },
+    "left_context": {
+     "other": 10,
+     "initial": 1
+    }
+   },
+   "lexicon_corpus_token_count_registered_basis": 171
+  },
+  {
+   "form": "at",
+   "counting_forms": [
+    "at"
+   ],
+   "gloss": "bread",
+   "category": "noun",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 9"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2004,
+     "title": "The Linguistic Position of Meroitic",
+     "pages": "p. 3"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2010,
+     "title": "Le méroïtique et sa famille linguistique",
+     "pages": "pp. 118-119"
+    },
+    {
+     "author": "Wikipedia contributors",
+     "year": 2026,
+     "title": "Meroitic language (Vocabulary section)",
+     "pages": null
+    }
+   ],
+   "evidence_note": "Funerary benediction B (\"at mẖe ...\", abundant bread); Griffith-era translation of the stereotyped epitaph formulas.",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 3129,
+   "dev": {
+    "occurrences": 148,
+    "texts_with_form": 139,
+    "by_stratum": {
+     "royal_temple": 1,
+     "funerary": 146,
+     "other": 1
+    },
+    "position": {
+     "initial": 1,
+     "medial": 147
+    },
+    "left_context": {
+     "initial": 1,
+     "other": 147
+    }
+   },
+   "held": {
+    "occurrences": 7,
+    "texts_with_form": 7,
+    "by_stratum": {
+     "funerary": 7
+    },
+    "position": {
+     "medial": 7
+    },
+    "left_context": {
+     "other": 7
+    }
+   },
+   "lexicon_corpus_token_count_registered_basis": 155
+  },
+  {
+   "form": "mẖe",
+   "counting_forms": [
+    "mxe"
+   ],
+   "gloss": "abundant, plenty",
+   "category": "adjective",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 9"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2004,
+     "title": "The Linguistic Position of Meroitic",
+     "pages": "p. 3"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2010,
+     "title": "Le méroïtique et sa famille linguistique",
+     "pages": "p. 133"
+    }
+   ],
+   "evidence_note": "Funerary benedictions ato mẖe / at mẖe \"abundant water / bread\"; also spelled mḫe (Lipinski 2011: 97).",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 3554,
+   "dev": {
+    "occurrences": 272,
+    "texts_with_form": 147,
+    "by_stratum": {
+     "funerary": 270,
+     "other": 2
+    },
+    "position": {
+     "medial": 271,
+     "final": 1
+    },
+    "left_context": {
+     "other": 272
+    }
+   },
+   "held": {
+    "occurrences": 17,
+    "texts_with_form": 10,
+    "by_stratum": {
+     "funerary": 17
+    },
+    "position": {
+     "medial": 17
+    },
+    "left_context": {
+     "other": 17
+    }
+   },
+   "lexicon_corpus_token_count_registered_basis": 289
+  },
+  {
+   "form": "mlo",
+   "counting_forms": [
+    "mle",
+    "mlo"
+   ],
+   "gloss": "good",
+   "category": "adjective",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 9"
+    },
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System, ch. 1 (publisher excerpt, pp. 1-10)",
+     "pages": "p. 6"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2010,
+     "title": "Le méroïtique et sa famille linguistique",
+     "pages": "pp. 133-134"
+    }
+   ],
+   "evidence_note": "Napatan names write mlo with Egyptian heart-and-trachea (nfr \"good\") ideogram; funerary mlo-l-o \"he/she was good\".",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 32,
+   "dev": {
+    "occurrences": 24,
+    "texts_with_form": 22,
+    "by_stratum": {
+     "royal_temple": 3,
+     "funerary": 21
+    },
+    "position": {
+     "medial": 23,
+     "final": 1
+    },
+    "left_context": {
+     "other": 24
+    }
+   },
+   "held": {
+    "occurrences": 1,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "funerary": 1
+    },
+    "position": {
+     "medial": 1
+    },
+    "left_context": {
+     "other": 1
+    }
+   },
+   "lexicon_corpus_token_count_registered_basis": 25
+  },
+  {
+   "form": "kdi",
+   "counting_forms": [
+    "kadi",
+    "kdi"
+   ],
+   "gloss": "woman",
+   "category": "noun",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "pp. 7, 9"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2004,
+     "title": "The Linguistic Position of Meroitic",
+     "pages": "pp. 3, 5"
+    },
+    {
+     "author": "Wikipedia contributors",
+     "year": 2026,
+     "title": "Meroitic language (Vocabulary section)",
+     "pages": null
+    }
+   ],
+   "evidence_note": "Hesychius glosses kandē as Greek \"woman\"; base of ktke \"Candace\"; paired with abr in captive lists; NES cognates.",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 308,
+   "dev": {
+    "occurrences": 5,
+    "texts_with_form": 5,
+    "by_stratum": {
+     "graffito": 1,
+     "funerary": 4
+    },
+    "position": {
+     "medial": 5
+    },
+    "left_context": {
+     "other": 5
+    }
+   },
+   "held": {
+    "occurrences": 1,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "funerary": 1
+    },
+    "position": {
+     "medial": 1
+    },
+    "left_context": {
+     "other": 1
+    }
+   },
+   "lexicon_corpus_token_count_registered_basis": 6
+  },
+  {
+   "form": "lẖ",
+   "counting_forms": [
+    "lax",
+    "lx"
+   ],
+   "gloss": "great, elder",
+   "category": "adjective",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 9"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2004,
+     "title": "The Linguistic Position of Meroitic",
+     "pages": "p. 3"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2010,
+     "title": "Le méroïtique et sa famille linguistique",
+     "pages": "p. 132"
+    },
+    {
+     "author": "F. Ll. Griffith",
+     "year": 1911,
+     "title": "Karanog: The Meroitic Inscriptions of Shablul and Karanog",
+     "pages": "p. 23"
+    },
+    {
+     "author": "Wikipedia contributors",
+     "year": 2026,
+     "title": "Meroitic language (Vocabulary section)",
+     "pages": null
+    }
+   ],
+   "evidence_note": "Titles and epithets (mk-lẖ \"great god\", pelmos-lẖ \"chief general\"); kdite-lẖ \"elder sister\". Rilly 2016 prints it lx (font).",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 1622,
+   "dev": {
+    "occurrences": 6,
+    "texts_with_form": 6,
+    "by_stratum": {
+     "royal_temple": 4,
+     "other": 1,
+     "document": 1
+    },
+    "position": {
+     "medial": 6
+    },
+    "left_context": {
+     "other": 6
+    }
+   },
+   "held": {
+    "occurrences": 1,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "royal_temple": 1
+    },
+    "position": {
+     "medial": 1
+    },
+    "left_context": {
+     "other": 1
+    }
+   },
+   "lexicon_corpus_token_count_registered_basis": 7
+  },
+  {
+   "form": "mk",
+   "counting_forms": [
+    "mk"
+   ],
+   "gloss": "god, deity",
+   "category": "noun",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 7"
+    },
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System, ch. 1 (publisher excerpt, pp. 1-10)",
+     "pages": "p. 6"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2010,
+     "title": "Le méroïtique et sa famille linguistique",
+     "pages": "p. 153"
+    }
+   ],
+   "evidence_note": "Napatan names write mk with the Egyptian flag sign (ntr \"god\"); mk-leb \"the gods\"; in Apede-mk.",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 402,
+   "dev": {
+    "occurrences": 2,
+    "texts_with_form": 2,
+    "by_stratum": {
+     "royal_temple": 2
+    },
+    "position": {
+     "initial": 1,
+     "final": 1
+    },
+    "left_context": {
+     "initial": 1,
+     "other": 1
+    }
+   },
+   "held": {
+    "occurrences": 1,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "funerary": 1
+    },
+    "position": {
+     "medial": 1
+    },
+    "left_context": {
+     "other": 1
+    }
+   },
+   "lexicon_corpus_token_count_registered_basis": 3
+  },
+  {
+   "form": "wide",
+   "counting_forms": [
+    "wide"
+   ],
+   "gloss": "brother",
+   "category": "kinship",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 9"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2004,
+     "title": "The Linguistic Position of Meroitic",
+     "pages": "p. 3"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2010,
+     "title": "Le méroïtique et sa famille linguistique",
+     "pages": "p. 144"
+    }
+   ],
+   "evidence_note": "Relationship clauses of epitaphs (X wi-lowi \"he was the brother of X\").",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 3,
+   "dev": {
+    "occurrences": 2,
+    "texts_with_form": 2,
+    "by_stratum": {
+     "graffito": 1,
+     "funerary": 1
+    },
+    "position": {
+     "medial": 2
+    },
+    "left_context": {
+     "other": 2
+    }
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   },
+   "lexicon_corpus_token_count_registered_basis": 41
+  },
+  {
+   "form": "mte",
+   "counting_forms": [
+    "mete",
+    "mse",
+    "mte"
+   ],
+   "gloss": "child",
+   "category": "kinship",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 9"
+    },
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System, ch. 1 (publisher excerpt, pp. 1-10)",
+     "pages": "p. 6"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2022,
+     "title": "Meroitic Writing",
+     "pages": "p. 9"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2010,
+     "title": "Le méroïtique et sa famille linguistique",
+     "pages": "p. 134"
+    }
+   ],
+   "evidence_note": "Napatan names write mte with the Egyptian determinative of a child sucking its thumb; later spelling mse.",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 223,
+   "dev": {
+    "occurrences": 8,
+    "texts_with_form": 8,
+    "by_stratum": {
+     "graffito": 3,
+     "funerary": 2,
+     "document": 3
+    },
+    "position": {
+     "medial": 8
+    },
+    "left_context": {
+     "other": 8
+    }
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   },
+   "lexicon_corpus_token_count_registered_basis": 8
+  },
+  {
+   "form": "ste",
+   "counting_forms": [
+    "sete",
+    "ste"
+   ],
+   "gloss": "mother (tutor)",
+   "category": "kinship",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 9"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2004,
+     "title": "The Linguistic Position of Meroitic",
+     "pages": "p. 3"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2010,
+     "title": "Le méroïtique et sa famille linguistique",
+     "pages": "p. 140"
+    }
+   ],
+   "evidence_note": "Relationship clauses of epitaphs (X ste-lowi \"she was the mother of X\"); Rilly refines to \"tutor\".",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 22,
+   "dev": {
+    "occurrences": 1,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "funerary": 1
+    },
+    "position": {
+     "medial": 1
+    },
+    "left_context": {
+     "other": 1
+    }
+   },
+   "held": {
+    "occurrences": 1,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "funerary": 1
+    },
+    "position": {
+     "medial": 1
+    },
+    "left_context": {
+     "other": 1
+    }
+   },
+   "lexicon_corpus_token_count_registered_basis": 2
+  },
+  {
+   "form": "sem",
+   "counting_forms": [
+    "sem",
+    "sm"
+   ],
+   "gloss": "wife",
+   "category": "kinship",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 9"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2004,
+     "title": "The Linguistic Position of Meroitic",
+     "pages": "p. 3"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2010,
+     "title": "Le méroïtique et sa famille linguistique",
+     "pages": "p. 139"
+    }
+   ],
+   "evidence_note": "Relationship clauses of epitaphs (X sem-lowi \"she was the wife of X\"); Griffith-era translation.",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 16,
+   "dev": {
+    "occurrences": 2,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "funerary": 2
+    },
+    "position": {
+     "medial": 2
+    },
+    "left_context": {
+     "other": 2
+    }
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   },
+   "lexicon_corpus_token_count_registered_basis": 2
+  },
+  {
+   "form": "nbr",
+   "counting_forms": [
+    "nbr"
+   ],
+   "gloss": "gold",
+   "category": "noun",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 9"
+    }
+   ],
+   "evidence_note": "Egyptian loan nbw \"gold\".",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 0,
+   "dev": {
+    "occurrences": 1,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "funerary": 1
+    },
+    "position": {
+     "medial": 1
+    },
+    "left_context": {
+     "other": 1
+    }
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   },
+   "lexicon_corpus_token_count_registered_basis": 1
+  }
+ ],
+ "formative_controls": [
+  {
+   "form": "-l",
+   "counting_forms": [
+    "l",
+    "le",
+    "li"
+   ],
+   "function": "singular determiner (article); links the members of a noun phrase and is required before genitive and postpositional suffixes; often best translated \"a\"",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "pp. 7-8"
+    },
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System",
+     "pages": "pp. 138-143 (The Determinant)"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2004,
+     "title": "The Linguistic Position of Meroitic",
+     "pages": "p. 6"
+    },
+    {
+     "author": "F. Ll. Griffith",
+     "year": 1911,
+     "title": "Karanog: The Meroitic Inscriptions of Shablul and Karanog",
+     "pages": "p. 23"
+    }
+   ],
+   "evidence_note": "Identified by Griffith as the suffix of a qualified word; Rilly derives it from Proto-NES *de (Nara demonstrative te).",
+   "dev": {
+    "occurrences": 37,
+    "texts_with_form": 35,
+    "by_stratum": {
+     "royal_temple": 3,
+     "other": 2,
+     "funerary": 15,
+     "document": 17
+    },
+    "position": {
+     "medial": 36,
+     "initial": 1
+    },
+    "left_context": {
+     "other": 36,
+     "initial": 1
+    }
+   },
+   "held": {
+    "occurrences": 13,
+    "texts_with_form": 9,
+    "by_stratum": {
+     "royal_temple": 6,
+     "funerary": 3,
+     "document": 4
+    },
+    "position": {
+     "medial": 13
+    },
+    "left_context": {
+     "other": 13
+    }
+   }
+  },
+  {
+   "form": "-leb",
+   "counting_forms": [
+    "lb",
+    "leb"
+   ],
+   "function": "plural determiner (article)",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 7"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2004,
+     "title": "The Linguistic Position of Meroitic",
+     "pages": "p. 6"
+    },
+    {
+     "author": "F. Ll. Griffith",
+     "year": 1911,
+     "title": "Karanog: The Meroitic Inscriptions of Shablul and Karanog",
+     "pages": "p. 23"
+    }
+   ],
+   "evidence_note": "Plural of -l in all contexts (pqr-leb, mk-leb); the only regular marker of noun plurality.",
+   "dev": {
+    "occurrences": 3,
+    "texts_with_form": 3,
+    "by_stratum": {
+     "royal_temple": 2,
+     "graffito": 1
+    },
+    "position": {
+     "medial": 3
+    },
+    "left_context": {
+     "other": 3
+    }
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   }
+  },
+  {
+   "form": "-b-",
+   "counting_forms": [
+    "b"
+   ],
+   "function": "plural marker inside the determiner and pronouns (/ba/)",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 8"
+    },
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System",
+     "pages": "pp. 153-154"
+    },
+    {
+     "author": "Wikipedia contributors",
+     "year": 2026,
+     "title": "Meroitic language (Vocabulary section)",
+     "pages": null
+    }
+   ],
+   "evidence_note": "Seen in -l/-leb, -ḫ(e)/-bḫ(e) and plural verb forms; Rilly derives it from Proto-NES *-gu.",
+   "dev": {
+    "occurrences": 4,
+    "texts_with_form": 3,
+    "by_stratum": {
+     "funerary": 4
+    },
+    "position": {
+     "medial": 4
+    },
+    "left_context": {
+     "other": 4
+    }
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   }
+  },
+  {
+   "form": "-se",
+   "counting_forms": [
+    "s",
+    "se"
+   ],
+   "function": "genitive \"of\" (analytic genitive for alienable relations), placed after the possessor and its determiner: ant mk-li-se \"priest of the god\"",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 7"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2022,
+     "title": "Meroitic Writing",
+     "pages": "p. 8"
+    },
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System",
+     "pages": "pp. 146-150"
+    },
+    {
+     "author": "F. Ll. Griffith",
+     "year": 1911,
+     "title": "Karanog: The Meroitic Inscriptions of Shablul and Karanog",
+     "pages": "p. 23"
+    }
+   ],
+   "evidence_note": "Griffith from phrases like \"prophet of Isis\" (ant Wos-se); Rilly distinguishes it from the juxtaposed genitive.",
+   "dev": {
+    "occurrences": 23,
+    "texts_with_form": 20,
+    "by_stratum": {
+     "funerary": 14,
+     "royal_temple": 2,
+     "graffito": 1,
+     "other": 1,
+     "document": 5
+    },
+    "position": {
+     "medial": 22,
+     "final": 1
+    },
+    "left_context": {
+     "other": 23
+    }
+   },
+   "held": {
+    "occurrences": 4,
+    "texts_with_form": 4,
+    "by_stratum": {
+     "funerary": 3,
+     "royal_temple": 1
+    },
+    "position": {
+     "medial": 3,
+     "initial": 1
+    },
+    "left_context": {
+     "other": 3,
+     "initial": 1
+    }
+   }
+  },
+  {
+   "form": "-te",
+   "counting_forms": [
+    "te"
+   ],
+   "function": "locative \"in, at\"",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 8"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2022,
+     "title": "Meroitic Writing",
+     "pages": "p. 8"
+    },
+    {
+     "author": "F. Ll. Griffith",
+     "year": 1911,
+     "title": "Karanog: The Meroitic Inscriptions of Shablul and Karanog",
+     "pages": "pp. 23, 34"
+    },
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System",
+     "pages": "p. 152"
+    }
+   ],
+   "evidence_note": "Place names + -te in titles and pilgrims' graffiti (Isis in Philae, priest in Meroe).",
+   "dev": {
+    "occurrences": 30,
+    "texts_with_form": 27,
+    "by_stratum": {
+     "royal_temple": 2,
+     "graffito": 1,
+     "funerary": 24,
+     "document": 3
+    },
+    "position": {
+     "medial": 22,
+     "final": 8
+    },
+    "left_context": {
+     "other": 30
+    }
+   },
+   "held": {
+    "occurrences": 1,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "funerary": 1
+    },
+    "position": {
+     "medial": 1
+    },
+    "left_context": {
+     "other": 1
+    }
+   }
+  },
+  {
+   "form": "-i",
+   "counting_forms": [
+    "i",
+    "yi"
+   ],
+   "function": "vocative \"O ...!\" on divine names (Wos-i \"O Isis!\", Sorey-i \"O Osiris!\")",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 8"
+    },
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System, ch. 1 (publisher excerpt, pp. 1-10)",
+     "pages": "p. 10"
+    },
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System",
+     "pages": "p. 155"
+    },
+    {
+     "author": "F. Ll. Griffith",
+     "year": 1911,
+     "title": "Karanog: The Meroitic Inscriptions of Shablul and Karanog",
+     "pages": "p. 23"
+    }
+   ],
+   "evidence_note": "Invocation opening epitaphs, syntactically independent of the rest of the text; Griffith identified it as vocative.",
+   "dev": {
+    "occurrences": 21,
+    "texts_with_form": 21,
+    "by_stratum": {
+     "funerary": 20,
+     "document": 1
+    },
+    "position": {
+     "initial": 2,
+     "medial": 19
+    },
+    "left_context": {
+     "initial": 2,
+     "other": 19
+    }
+   },
+   "held": {
+    "occurrences": 2,
+    "texts_with_form": 2,
+    "by_stratum": {
+     "royal_temple": 2
+    },
+    "position": {
+     "medial": 2
+    },
+    "left_context": {
+     "other": 2
+    }
+   }
+  },
+  {
+   "form": "-o",
+   "counting_forms": [
+    "e",
+    "o"
+   ],
+   "function": "copula, singular (\"is/was\"), attached to the determiner (-l-o)",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 8"
+    },
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System",
+     "pages": "p. 164"
+    },
+    {
+     "author": "Wikipedia contributors",
+     "year": 2026,
+     "title": "Meroitic language (Vocabulary section)",
+     "pages": null
+    }
+   ],
+   "evidence_note": "Non-verbal predication in epitaphs; Old Nubian -lo continues -l + -o.",
+   "dev": {
+    "occurrences": 14,
+    "texts_with_form": 12,
+    "by_stratum": {
+     "funerary": 7,
+     "royal_temple": 3,
+     "other": 1,
+     "document": 3
+    },
+    "position": {
+     "medial": 12,
+     "final": 1,
+     "initial": 1
+    },
+    "left_context": {
+     "other": 13,
+     "initial": 1
+    }
+   },
+   "held": {
+    "occurrences": 2,
+    "texts_with_form": 2,
+    "by_stratum": {
+     "royal_temple": 1,
+     "funerary": 1
+    },
+    "position": {
+     "initial": 1,
+     "medial": 1
+    },
+    "left_context": {
+     "initial": 1,
+     "other": 1
+    }
+   }
+  },
+  {
+   "form": "-lowi",
+   "counting_forms": [
+    "lewi",
+    "lowi"
+   ],
+   "function": "predicative ending of epitaph clauses: determiner -l + copula -o + emphatic -wi, \"he/she is (was) the ...\" (X tedḫe-lowi \"born of X\")",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 8"
+    },
+    {
+     "author": "F. Ll. Griffith",
+     "year": 1911,
+     "title": "Karanog: The Meroitic Inscriptions of Shablul and Karanog",
+     "pages": "p. 23"
+    }
+   ],
+   "evidence_note": "Ends nearly every descriptive clause of epitaphs; Rilly segments it as -l-o-wi.",
+   "dev": {
+    "occurrences": 9,
+    "texts_with_form": 8,
+    "by_stratum": {
+     "funerary": 9
+    },
+    "position": {
+     "medial": 8,
+     "final": 1
+    },
+    "left_context": {
+     "other": 9
+    }
+   },
+   "held": {
+    "occurrences": 1,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "funerary": 1
+    },
+    "position": {
+     "medial": 1
+    },
+    "left_context": {
+     "other": 1
+    }
+   }
+  },
+  {
+   "form": "-kwi",
+   "counting_forms": [
+    "kwi",
+    "lebkwi"
+   ],
+   "function": "copula, plural (\"they are/were\")",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "pp. 4, 8"
+    },
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System",
+     "pages": "p. 164"
+    },
+    {
+     "author": "F. Ll. Griffith",
+     "year": 1911,
+     "title": "Karanog: The Meroitic Inscriptions of Shablul and Karanog",
+     "pages": "p. 23"
+    }
+   ],
+   "evidence_note": "Plural epitaphs; cognate with Old Nubian -agoue and Proto-Taman *agi.",
+   "dev": {
+    "occurrences": 1,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "funerary": 1
+    },
+    "position": {
+     "medial": 1
+    },
+    "left_context": {
+     "other": 1
+    }
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   }
+  },
+  {
+   "form": "qo-wi",
+   "counting_forms": [
+    "qewi",
+    "qo-wi",
+    "qowi"
+   ],
+   "function": "presentative with personal names: demonstrative qo \"this\" + copula, \"this is N\" (nomination clause of epitaphs)",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "pp. 8-9"
+    },
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System",
+     "pages": "p. 12 (Nomination); pp. 163-166"
+    }
+   ],
+   "evidence_note": "Follows the deceased's name after the invocation; older readings (Griffith, Millet) took qo/qe as \"noble\".",
+   "dev": {
+    "occurrences": 16,
+    "texts_with_form": 16,
+    "by_stratum": {
+     "funerary": 16
+    },
+    "position": {
+     "medial": 15,
+     "initial": 1
+    },
+    "left_context": {
+     "other": 15,
+     "initial": 1
+    }
+   },
+   "held": {
+    "occurrences": 3,
+    "texts_with_form": 3,
+    "by_stratum": {
+     "funerary": 3
+    },
+    "position": {
+     "medial": 3
+    },
+    "left_context": {
+     "other": 3
+    }
+   }
+  }
+ ],
+ "name_template_controls": [
+  {
+   "form": "wos",
+   "counting_forms": [
+    "wes",
+    "wos",
+    "wosi"
+   ],
+   "gloss": "Isis",
+   "category": "deity",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System, ch. 1 (publisher excerpt, pp. 1-10)",
+     "pages": "p. 10"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 8"
+    },
+    {
+     "author": "F. Ll. Griffith",
+     "year": 1911,
+     "title": "Karanog: The Meroitic Inscriptions of Shablul and Karanog",
+     "pages": "pp. 23, 34"
+    }
+   ],
+   "evidence_note": "Invocation opening epitaphs, Wos-i \"O Isis!\", from Egyptian 3st (Coptic Ese).",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 6549,
+   "dev": {
+    "occurrences": 180,
+    "texts_with_form": 160,
+    "by_stratum": {
+     "funerary": 169,
+     "royal_temple": 2,
+     "graffito": 9
+    },
+    "position": {
+     "initial": 143,
+     "medial": 35,
+     "final": 2
+    },
+    "left_context": {
+     "initial": 143,
+     "other": 37
+    }
+   },
+   "held": {
+    "occurrences": 15,
+    "texts_with_form": 13,
+    "by_stratum": {
+     "funerary": 15
+    },
+    "position": {
+     "initial": 12,
+     "medial": 3
+    },
+    "left_context": {
+     "initial": 12,
+     "other": 3
+    }
+   },
+   "lexicon_corpus_token_count_registered_basis": 195
+  },
+  {
+   "form": "sorey",
+   "counting_forms": [
+    "asorey",
+    "asori",
+    "sere",
+    "sorey",
+    "sori"
+   ],
+   "gloss": "Osiris",
+   "category": "deity",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System, ch. 1 (publisher excerpt, pp. 1-10)",
+     "pages": "p. 10"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2022,
+     "title": "Meroitic Writing",
+     "pages": "p. 9"
+    },
+    {
+     "author": "F. Ll. Griffith",
+     "year": 1911,
+     "title": "Karanog: The Meroitic Inscriptions of Shablul and Karanog",
+     "pages": "p. 11"
+    }
+   ],
+   "evidence_note": "Second member of the epitaph invocation (A)sorey-i \"O Osiris!\", from Egyptian Wsir.",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 4231,
+   "dev": {
+    "occurrences": 4,
+    "texts_with_form": 4,
+    "by_stratum": {
+     "funerary": 4
+    },
+    "position": {
+     "medial": 4
+    },
+    "left_context": {
+     "other": 4
+    }
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   },
+   "lexicon_corpus_token_count_registered_basis": 4
+  },
+  {
+   "form": "amni",
+   "counting_forms": [
+    "amn",
+    "amni",
+    "mni"
+   ],
+   "gloss": "Amun",
+   "category": "deity",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 4"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2011,
+     "title": "Recent Research on Meroitic, the Ancient Language of Sudan",
+     "pages": "p. 13"
+    },
+    {
+     "author": "F. Ll. Griffith",
+     "year": 1911,
+     "title": "Karanog: The Meroitic Inscriptions of Shablul and Karanog",
+     "pages": "p. 23"
+    }
+   ],
+   "evidence_note": "Name of the god Amun (Egyptian Jmn), main god of the Meroites; in royal names (Natakamani).",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 6,
+   "dev": {
+    "occurrences": 12,
+    "texts_with_form": 11,
+    "by_stratum": {
+     "royal_temple": 11,
+     "funerary": 1
+    },
+    "position": {
+     "medial": 8,
+     "initial": 4
+    },
+    "left_context": {
+     "other": 8,
+     "initial": 4
+    }
+   },
+   "held": {
+    "occurrences": 2,
+    "texts_with_form": 2,
+    "by_stratum": {
+     "royal_temple": 2
+    },
+    "position": {
+     "initial": 1,
+     "medial": 1
+    },
+    "left_context": {
+     "initial": 1,
+     "other": 1
+    }
+   },
+   "lexicon_corpus_token_count_registered_basis": 14
+  },
+  {
+   "form": "amnpte",
+   "counting_forms": [
+    "amnp",
+    "amnpte",
+    "mnp"
+   ],
+   "gloss": "Amun of Napata",
+   "category": "deity",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 8"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2022,
+     "title": "Meroitic Writing",
+     "pages": "p. 9"
+    }
+   ],
+   "evidence_note": "From Egyptian Jmn-Npt \"Amun of Napata\"; ant Mnp \"priest of Amanap\".",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 15,
+   "dev": {
+    "occurrences": 3,
+    "texts_with_form": 3,
+    "by_stratum": {
+     "funerary": 3
+    },
+    "position": {
+     "medial": 3
+    },
+    "left_context": {
+     "other": 3
+    }
+   },
+   "held": {
+    "occurrences": 1,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "funerary": 1
+    },
+    "position": {
+     "medial": 1
+    },
+    "left_context": {
+     "other": 1
+    }
+   },
+   "lexicon_corpus_token_count_registered_basis": 4
+  },
+  {
+   "form": "apedemk",
+   "counting_forms": [
+    "apdmk",
+    "apedemk",
+    "pdmk"
+   ],
+   "gloss": "Apedemak (lion god)",
+   "category": "deity",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2011,
+     "title": "Recent Research on Meroitic, the Ancient Language of Sudan",
+     "pages": "p. 16"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2004,
+     "title": "The Linguistic Position of Meroitic",
+     "pages": "p. 5"
+    },
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System, ch. 1 (publisher excerpt, pp. 1-10)",
+     "pages": "p. 5"
+    },
+    {
+     "author": "F. Ll. Griffith",
+     "year": 1911,
+     "title": "Karanog: The Meroitic Inscriptions of Shablul and Karanog",
+     "pages": "p. 23"
+    }
+   ],
+   "evidence_note": "Lion god (Griffith 1911: \"the Lion-god\"); Rilly analyses Apede + mk \"god\", with Apede from Proto-NES *Ebede \"Creator God\".",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 0,
+   "dev": {
+    "occurrences": 1,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "royal_temple": 1
+    },
+    "position": {
+     "medial": 1
+    },
+    "left_context": {
+     "other": 1
+    }
+   },
+   "held": {
+    "occurrences": 1,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "graffito": 1
+    },
+    "position": {
+     "initial": 1
+    },
+    "left_context": {
+     "initial": 1
+    }
+   },
+   "lexicon_corpus_token_count_registered_basis": 2
+  },
+  {
+   "form": "bedewe",
+   "counting_forms": [
+    "bedewe",
+    "bedewi",
+    "medewe",
+    "medewi"
+   ],
+   "gloss": "Meroe",
+   "category": "place",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 6"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 8"
+    }
+   ],
+   "evidence_note": "Matches Egyptian Mrw.t and Greek Meroe; intervocalic d heard as r by Egyptians and Greeks.",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 0,
+   "dev": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   },
+   "lexicon_corpus_token_count_registered_basis": 0
+  },
+  {
+   "form": "tolkte",
+   "counting_forms": [
+    "telkte",
+    "tolkte"
+   ],
+   "gloss": "Naga (city)",
+   "category": "place",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 6"
+    }
+   ],
+   "evidence_note": "Meroitic name of the city of Naga, from royal temple inscriptions.",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 0,
+   "dev": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   },
+   "lexicon_corpus_token_count_registered_basis": 0
+  },
+  {
+   "form": "qoreti",
+   "counting_forms": [
+    "qereti",
+    "qoreti"
+   ],
+   "gloss": "Qurta (city)",
+   "category": "place",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 5"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2022,
+     "title": "Meroitic Writing",
+     "pages": "p. 9"
+    }
+   ],
+   "evidence_note": "Rilly cites the Greek transcription of Qurta in Lower Nubia; read /kwurti/.",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 0,
+   "dev": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   },
+   "lexicon_corpus_token_count_registered_basis": 0
+  }
+ ],
+ "formula_template_controls": [
+  {
+   "form": "tedḫe",
+   "counting_forms": [
+    "dxe",
+    "edxe",
+    "tdxe",
+    "tedxe",
+    "yedxe"
+   ],
+   "gloss": "born of (mother)",
+   "category": "kinship",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System",
+     "pages": "p. 14 (Filiation)"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2004,
+     "title": "The Linguistic Position of Meroitic",
+     "pages": "p. 3"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2010,
+     "title": "Le méroïtique et sa famille linguistique",
+     "pages": "p. 120"
+    },
+    {
+     "author": "F. Ll. Griffith",
+     "year": 1911,
+     "title": "Karanog: The Meroitic Inscriptions of Shablul and Karanog",
+     "pages": "p. 23"
+    },
+    {
+     "author": "Wikipedia contributors",
+     "year": 2026,
+     "title": "Meroitic language (Vocabulary section)",
+     "pages": null
+    }
+   ],
+   "evidence_note": "Filiation clause of epitaphs: mother's name + tedḫe-lowi; Griffith 1911 already glossed it \"to bear\".",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 0,
+   "dev": {
+    "occurrences": 1,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "funerary": 1
+    },
+    "position": {
+     "final": 1
+    },
+    "left_context": {
+     "other": 1
+    }
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   },
+   "lexicon_corpus_token_count_registered_basis": 1
+  },
+  {
+   "form": "terike",
+   "counting_forms": [
+    "erike",
+    "terike",
+    "yerike"
+   ],
+   "gloss": "begotten by (father)",
+   "category": "kinship",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System",
+     "pages": "p. 14 (Filiation)"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2004,
+     "title": "The Linguistic Position of Meroitic",
+     "pages": "p. 3"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2010,
+     "title": "Le méroïtique et sa famille linguistique",
+     "pages": "pp. 122-123"
+    },
+    {
+     "author": "F. Ll. Griffith",
+     "year": 1911,
+     "title": "Karanog: The Meroitic Inscriptions of Shablul and Karanog",
+     "pages": "p. 23"
+    },
+    {
+     "author": "Wikipedia contributors",
+     "year": 2026,
+     "title": "Meroitic language (Vocabulary section)",
+     "pages": null
+    }
+   ],
+   "evidence_note": "Filiation clause of epitaphs: father's name + terike-lowi, paired with tedhe for the mother.",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 11,
+   "dev": {
+    "occurrences": 3,
+    "texts_with_form": 3,
+    "by_stratum": {
+     "funerary": 3
+    },
+    "position": {
+     "medial": 3
+    },
+    "left_context": {
+     "other": 3
+    }
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   },
+   "lexicon_corpus_token_count_registered_basis": 3
+  },
+  {
+   "form": "yetmde",
+   "counting_forms": [
+    "yetmde"
+   ],
+   "gloss": "relative (nephew, niece)",
+   "category": "kinship",
+   "confidence": "certain",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 8"
+    },
+    {
+     "author": "Claude Rilly",
+     "year": 2010,
+     "title": "Le méroïtique et sa famille linguistique",
+     "pages": "p. 147"
+    },
+    {
+     "author": "Wikipedia contributors",
+     "year": 2026,
+     "title": "Meroitic language (Vocabulary section)",
+     "pages": null
+    }
+   ],
+   "evidence_note": "Most frequent relationship term in epitaphs; Rilly reads a collateral kinsman, translated \"nephew\"; exact degree debated.",
+   "corpus_note": null,
+   "lexicon_corpus_token_count_as_filed": 7266,
+   "dev": {
+    "occurrences": 2,
+    "texts_with_form": 2,
+    "by_stratum": {
+     "funerary": 2
+    },
+    "position": {
+     "medial": 2
+    },
+    "left_context": {
+     "other": 2
+    }
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   },
+   "lexicon_corpus_token_count_registered_basis": 2
+  },
+  {
+   "form": "-kete",
+   "counting_forms": [
+    "kes",
+    "kese",
+    "kete"
+   ],
+   "function": "plural imperative/optative ending of the funerary benediction verbs, addressed to Isis and Osiris (\"may you (pl.) ...\")",
+   "confidence": "probable",
+   "sources": [
+    {
+     "author": "Claude Rilly",
+     "year": 2016,
+     "title": "Meroitic",
+     "pages": "p. 8"
+    },
+    {
+     "author": "Claude Rilly and Alex de Voogt",
+     "year": 2012,
+     "title": "The Meroitic Language and Writing System",
+     "pages": "pp. 19-30 (Formulas A to X)"
+    }
+   ],
+   "evidence_note": "Benedictions A (ato mẖe ps-...-kete, water) and B (at mẖe ps-...-kete, bread) after the invocation of Isis and Osiris.",
+   "dev": {
+    "occurrences": 8,
+    "texts_with_form": 7,
+    "by_stratum": {
+     "funerary": 5,
+     "graffito": 1,
+     "royal_temple": 2
+    },
+    "position": {
+     "medial": 7,
+     "final": 1
+    },
+    "left_context": {
+     "other": 8
+    }
+   },
+   "held": {
+    "occurrences": 2,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "funerary": 2
+    },
+    "position": {
+     "medial": 2
+    },
+    "left_context": {
+     "other": 2
+    }
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "form": "soreyi",
+   "dev": {
+    "occurrences": 137,
+    "texts_with_form": 124,
+    "by_stratum": {
+     "funerary": 137
+    },
+    "position": {
+     "medial": 130,
+     "final": 6,
+     "initial": 1
+    },
+    "left_context": {
+     "wosi": 118,
+     "other": 18,
+     "initial": 1
+    }
+   },
+   "held": {
+    "occurrences": 10,
+    "texts_with_form": 10,
+    "by_stratum": {
+     "funerary": 10
+    },
+    "position": {
+     "medial": 10
+    },
+    "left_context": {
+     "wosi": 10
+    }
+   }
+  },
+  {
+   "form": "asoreyi",
+   "dev": {
+    "occurrences": 23,
+    "texts_with_form": 19,
+    "by_stratum": {
+     "funerary": 23
+    },
+    "position": {
+     "medial": 20,
+     "final": 2,
+     "initial": 1
+    },
+    "left_context": {
+     "wosi": 20,
+     "other": 2,
+     "initial": 1
+    }
+   },
+   "held": {
+    "occurrences": 2,
+    "texts_with_form": 2,
+    "by_stratum": {
+     "funerary": 2
+    },
+    "position": {
+     "medial": 2
+    },
+    "left_context": {
+     "wosi": 2
+    }
+   }
+  },
+  {
+   "form": "xolkete",
+   "dev": {
+    "occurrences": 23,
+    "texts_with_form": 23,
+    "by_stratum": {
+     "funerary": 23
+    },
+    "position": {
+     "final": 16,
+     "medial": 6,
+     "initial": 1
+    },
+    "left_context": {
+     "other": 22,
+     "initial": 1
+    }
+   },
+   "held": {
+    "occurrences": 1,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "funerary": 1
+    },
+    "position": {
+     "medial": 1
+    },
+    "left_context": {
+     "other": 1
+    }
+   }
+  },
+  {
+   "form": "pxolkete",
+   "dev": {
+    "occurrences": 20,
+    "texts_with_form": 18,
+    "by_stratum": {
+     "funerary": 20
+    },
+    "position": {
+     "final": 8,
+     "medial": 12
+    },
+    "left_context": {
+     "other": 20
+    }
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   }
+  },
+  {
+   "form": "xolkte",
+   "dev": {
+    "occurrences": 16,
+    "texts_with_form": 16,
+    "by_stratum": {
+     "funerary": 16
+    },
+    "position": {
+     "medial": 6,
+     "final": 10
+    },
+    "left_context": {
+     "other": 16
+    }
+   },
+   "held": {
+    "occurrences": 2,
+    "texts_with_form": 1,
+    "by_stratum": {
+     "funerary": 2
+    },
+    "position": {
+     "medial": 1,
+     "final": 1
+    },
+    "left_context": {
+     "other": 2
+    }
+   }
+  },
+  {
+   "form": "wisi",
+   "dev": {
+    "occurrences": 10,
+    "texts_with_form": 10,
+    "by_stratum": {
+     "funerary": 10
+    },
+    "position": {
+     "initial": 9,
+     "medial": 1
+    },
+    "left_context": {
+     "initial": 9,
+     "other": 1
+    }
+   },
+   "held": {
+    "occurrences": 0,
+    "texts_with_form": 0,
+    "by_stratum": {},
+    "position": {},
+    "left_context": {}
+   }
+  }
+ ],
+ "audit_amendment_2026_12_05": "Amendment 2026-12-05 (records/amendment-2026-12-05.md item A-5): lexicon_corpus_token_count_as_filed is retained as filed; lexicon_corpus_token_count_registered_basis carries the corrected registered-basis count from the corrected custody gold lexicon (new SHA-256 pin in records/custody-amendment-2026-12-05.md). No computation consumes either field."
+}
