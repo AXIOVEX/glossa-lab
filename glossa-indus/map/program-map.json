@@ -4,14 +4,14 @@
    "by_class": {
     "closed_other": 2,
     "negative": 7,
-    "open": 1164,
+    "open": 1163,
     "positive": 10
    },
    "by_population": {
-    "bundle": 1160,
+    "bundle": 1159,
     "extracted": 23
    },
-   "total": 1183
+   "total": 1182
   },
   "domains": {
    "Anchors & readings": {
@@ -87,21 +87,21 @@
     }
    },
    "Program infrastructure": {
-    "claims": 395,
+    "claims": 394,
     "claims_by_class": {
      "closed_other": 1,
      "negative": 1,
-     "open": 393,
+     "open": 392,
      "positive": 0
     },
     "restricted_studies": 0,
-    "studies": 41,
+    "studies": 42,
     "studies_by_class": {
      "closed_other": 0,
      "negative": 1,
      "open": 34,
      "positive": 0,
-     "unjudged": 6
+     "unjudged": 7
     }
    },
    "Sign inventory & corpus": {
@@ -135,8 +135,8 @@
     "the_archaeology_and_epigraphy_of_indus_w_27f45a68_sign_val_0002",
     "without_kings_or_conquests_the_indus_scr_ce9d98cc_language_0001"
    ],
-   "present": 1174,
-   "total": 1183
+   "present": 1173,
+   "total": 1182
   },
   "judgment_call_studies": [],
   "multi_spec_claims": [
@@ -191,10 +191,10 @@
     "negative": 1,
     "open": 90,
     "positive": 1,
-    "unjudged": 28
+    "unjudged": 29
    },
    "restricted": 1,
-   "total": 121
+   "total": 122
   },
   "unjudged_studies": [
    "001-glossa-lab-baseline",
@@ -224,7 +224,8 @@
    "024-evidence-integration",
    "025-paper-search-research-check",
    "025-stage2-controlled-followup",
-   "026-core-research-source"
+   "026-core-research-source",
+   "121-meroitic-gloss-induction-successor"
   ]
  },
  "defs_version": "program-map-defs v1",
@@ -16279,13 +16280,13 @@
     "document": null,
     "domain": "Program infrastructure",
     "falsifier_present": true,
-    "id": "119-permutation-native-power-audit/C119-1",
+    "id": "120-formative-rival-competing-model/C120-1",
     "kind": "claim",
     "population": "bundle",
     "stage": "created",
     "standing": "Ledger standing: status draft · stage created · falsifier present",
     "status": "draft",
-    "study": "119-permutation-native-power-audit",
+    "study": "120-formative-rival-competing-model",
     "subdomain": "Governance, lifecycle & generated layers"
    },
    {
@@ -16293,13 +16294,13 @@
     "document": null,
     "domain": "Program infrastructure",
     "falsifier_present": true,
-    "id": "119-permutation-native-power-audit/C119-2",
+    "id": "120-formative-rival-competing-model/C120-2",
     "kind": "claim",
     "population": "bundle",
     "stage": "created",
     "standing": "Ledger standing: status draft · stage created · falsifier present",
     "status": "draft",
-    "study": "119-permutation-native-power-audit",
+    "study": "120-formative-rival-competing-model",
     "subdomain": "Governance, lifecycle & generated layers"
    },
    {
@@ -16307,13 +16308,13 @@
     "document": null,
     "domain": "Program infrastructure",
     "falsifier_present": true,
-    "id": "119-permutation-native-power-audit/C119-3",
+    "id": "120-formative-rival-competing-model/C120-3",
     "kind": "claim",
     "population": "bundle",
     "stage": "created",
     "standing": "Ledger standing: status draft · stage created · falsifier present",
     "status": "draft",
-    "study": "119-permutation-native-power-audit",
+    "study": "120-formative-rival-competing-model",
     "subdomain": "Governance, lifecycle & generated layers"
    },
    {
@@ -16321,13 +16322,13 @@
     "document": null,
     "domain": "Program infrastructure",
     "falsifier_present": true,
-    "id": "119-permutation-native-power-audit/C119-4",
+    "id": "120-formative-rival-competing-model/C120-4",
     "kind": "claim",
     "population": "bundle",
     "stage": "created",
     "standing": "Ledger standing: status draft · stage created · falsifier present",
     "status": "draft",
-    "study": "119-permutation-native-power-audit",
+    "study": "120-formative-rival-competing-model",
     "subdomain": "Governance, lifecycle & generated layers"
    },
    {
@@ -16335,13 +16336,13 @@
     "document": null,
     "domain": "Program infrastructure",
     "falsifier_present": true,
-    "id": "119-permutation-native-power-audit/C119-5",
+    "id": "120-formative-rival-competing-model/C120-5",
     "kind": "claim",
     "population": "bundle",
     "stage": "created",
     "standing": "Ledger standing: status draft · stage created · falsifier present",
     "status": "draft",
-    "study": "119-permutation-native-power-audit",
+    "study": "120-formative-rival-competing-model",
     "subdomain": "Governance, lifecycle & generated layers"
    },
    {
@@ -16349,27 +16350,13 @@
     "document": null,
     "domain": "Program infrastructure",
     "falsifier_present": true,
-    "id": "119-permutation-native-power-audit/C119-6",
+    "id": "120-formative-rival-competing-model/C120-6",
     "kind": "claim",
     "population": "bundle",
     "stage": "created",
     "standing": "Ledger standing: status draft · stage created · falsifier present",
     "status": "draft",
-    "study": "119-permutation-native-power-audit",
-    "subdomain": "Governance, lifecycle & generated layers"
-   },
-   {
-    "class": "open",
-    "document": null,
-    "domain": "Program infrastructure",
-    "falsifier_present": true,
-    "id": "119-permutation-native-power-audit/C119-7",
-    "kind": "claim",
-    "population": "bundle",
-    "stage": "created",
-    "standing": "Ledger standing: status draft · stage created · falsifier present",
-    "status": "draft",
-    "study": "119-permutation-native-power-audit",
+    "study": "120-formative-rival-competing-model",
     "subdomain": "Governance, lifecycle & generated layers"
    },
    {
@@ -18694,15 +18681,31 @@
    {
     "class": "open",
     "domain": "Program infrastructure",
-    "id": "119-permutation-native-power-audit",
+    "id": "120-formative-rival-competing-model",
     "judgment_call": false,
     "kind": "study",
     "member_counts": {
      "closed_other": 0,
      "negative": 0,
-     "open": 7,
+     "open": 6,
      "positive": 0,
-     "total": 7
+     "total": 6
+    },
+    "restricted": false,
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "unjudged",
+    "domain": "Program infrastructure",
+    "id": "121-meroitic-gloss-induction-successor",
+    "judgment_call": false,
+    "kind": "study",
+    "member_counts": {
+     "closed_other": 0,
+     "negative": 0,
+     "open": 0,
+     "positive": 0,
+     "total": 0
     },
     "restricted": false,
     "subdomain": "Governance, lifecycle & generated layers"
@@ -18727,9 +18730,9 @@
  },
  "stamp": {
   "ledger_latest_entry_date": "2026-12-04",
-  "ledger_lines": 1233,
+  "ledger_lines": 1232,
   "ledger_schema": "ledger-schema v1",
-  "ledger_sha256": "260d53bcf38de48b8495f1efefe66be15e1ee8953a1882d11d036ab5b6d5f493",
+  "ledger_sha256": "7068f59556c6ab285eae59316db27b2b64ba4bce28b58eb596a829b48a445716",
   "program_map_defs": "program-map-defs v1",
   "program_map_taxonomy": "program-map-taxonomy v2"
  },

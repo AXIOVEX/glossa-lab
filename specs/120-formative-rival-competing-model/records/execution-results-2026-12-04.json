@@ -1,0 +1,164 @@
+{
+ "basis": "spec.md sec.3",
+ "seed": 12001,
+ "B": 999,
+ "selfcheck": {
+  "R-LEX": {
+   "held_occ": 40,
+   "best_under": "R-LEX",
+   "pass": true,
+   "scores": {
+    "R-LEX": -15.933071981058951,
+    "R-FORM": -30.450119009660934,
+    "R-NAME": -113.51596143817518,
+    "R-FORMULA": -40.77767227676866
+   }
+  },
+  "R-FORM": {
+   "held_occ": 26,
+   "best_under": "R-FORM",
+   "pass": true,
+   "scores": {
+    "R-LEX": -73.81924665405344,
+    "R-FORM": -53.73971522207881,
+    "R-NAME": -114.86875029469113,
+    "R-FORMULA": -56.52551525958367
+   }
+  },
+  "R-NAME": {
+   "held_occ": 19,
+   "best_under": "R-NAME",
+   "pass": true,
+   "scores": {
+    "R-LEX": -129.46369666302212,
+    "R-FORM": -107.83769208594455,
+    "R-NAME": -32.788712016222114,
+    "R-FORMULA": -94.59257173097568
+   }
+  },
+  "R-FORMULA": {
+   "held_occ": 2,
+   "pass": null,
+   "note": "below 10 pooled held occurrences; self-check not applicable under sec.5"
+  }
+ },
+ "results": [
+  {
+   "form": "soreyi",
+   "held_occurrences": 10,
+   "scores": {
+    "R-LEX": -65.34213080221676,
+    "R-FORM": -55.84184099203447,
+    "R-NAME": -68.1639466834847,
+    "R-FORMULA": -35.61009660029336,
+    "R-SEG": -40.0666248977032
+   },
+   "best_rival": "R-FORMULA",
+   "second_rival": "R-SEG",
+   "penalized_margin": 4.4565282974098395,
+   "null_p99": 8.505747907563833,
+   "seg_remainder": null,
+   "outcome": "UNRESOLVED",
+   "insufficient_held_data": false
+  },
+  {
+   "form": "asoreyi",
+   "held_occurrences": 2,
+   "scores": {
+    "R-LEX": -13.068426160443352,
+    "R-FORM": -11.168368198406894,
+    "R-NAME": -13.63278933669694,
+    "R-FORMULA": -7.122019320058672,
+    "R-SEG": -2.515074802699967
+   },
+   "best_rival": "R-SEG",
+   "second_rival": "R-FORMULA",
+   "penalized_margin": 4.606944517358705,
+   "null_p99": 10.70549035617841,
+   "seg_remainder": "soreyi",
+   "outcome": "UNRESOLVED",
+   "insufficient_held_data": true
+  },
+  {
+   "form": "xolkete",
+   "held_occurrences": 1,
+   "scores": {
+    "R-LEX": -0.0996665614342225,
+    "R-FORM": -0.5472314967898178,
+    "R-NAME": -2.8274106217841957,
+    "R-FORMULA": -0.8529594589271257,
+    "R-SEG": -5.80666248977032
+   },
+   "best_rival": "R-LEX",
+   "second_rival": "R-FORM",
+   "penalized_margin": 0.4475649353555953,
+   "null_p99": 5.033448650368652,
+   "seg_remainder": null,
+   "outcome": "UNRESOLVED",
+   "insufficient_held_data": true
+  },
+  {
+   "form": "pxolkete",
+   "held_occurrences": 0,
+   "scores": {
+    "R-LEX": 0,
+    "R-FORM": 0,
+    "R-NAME": 0,
+    "R-FORMULA": 0,
+    "R-SEG": -2.0
+   },
+   "best_rival": "R-LEX",
+   "second_rival": "R-FORM",
+   "penalized_margin": 0.0,
+   "null_p99": 0,
+   "seg_remainder": "xolkete",
+   "outcome": "UNRESOLVED",
+   "insufficient_held_data": true
+  },
+  {
+   "form": "xolkte",
+   "held_occurrences": 2,
+   "scores": {
+    "R-LEX": -4.834062111098081,
+    "R-FORM": -3.5724009740515426,
+    "R-NAME": -8.50745267348171,
+    "R-FORMULA": -3.172255986647678,
+    "R-SEG": -9.61332497954064
+   },
+   "best_rival": "R-FORMULA",
+   "second_rival": "R-FORM",
+   "penalized_margin": 0.4001449874038645,
+   "null_p99": 8.066897300737304,
+   "seg_remainder": null,
+   "outcome": "UNRESOLVED",
+   "insufficient_held_data": true
+  },
+  {
+   "form": "wisi",
+   "held_occurrences": 0,
+   "scores": {
+    "R-LEX": 0,
+    "R-FORM": 0,
+    "R-NAME": 0,
+    "R-FORMULA": 0,
+    "R-SEG": -2.0
+   },
+   "best_rival": "R-LEX",
+   "second_rival": "R-FORM",
+   "penalized_margin": 0.0,
+   "null_p99": 0,
+   "seg_remainder": null,
+   "outcome": "UNRESOLVED",
+   "insufficient_held_data": true
+  }
+ ],
+ "audit_amendment_2026_12_05": {
+  "note": "Amendment 2026-12-05 (records/amendment-2026-12-05.md). No filed value in this artefact is changed.",
+  "p99_correction_B2_C2": {
+   "filed_soreyi_null_p99": 8.505747907563833,
+   "corrected_soreyi_null_p99_nearest_rank": 8.5148,
+   "reason": "filed code took sorted index int(0.99*999)-1 (989th of 999, ~98.9th percentile); nearest-rank 99th percentile is the 990th. Bar was slightly easier as filed; soreyi outcome UNRESOLVED under both."
+  },
+  "best_rival_tiebreak_F7": "For pxolkete and wisi (zero held occurrences) the filed best_rival/second_rival fields are a dictionary-order tie-break over empty scores (all template scores 0, R-SEG -2.0 charge on nothing); no best rival exists. The outcome record corrects this to a dash on its face."
+ }
+}

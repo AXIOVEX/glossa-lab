@@ -308,3 +308,23 @@ no prediction is registered and no held-out text is scored.
 
 **AI disclosure:** executed by an AI agent (Muse, via Muse) at
 the direction of Tristen Pierson, per constitution sec. VI.
+
+---
+
+## Completion of the corpus succession pins (2026-12-05, program-wide audit 2026-12-05, Phase 2)
+
+The succession note at the head of this record truncates the early
+corpus pins. The full pins, recovered from git history and verified
+blob-for-blob by the program-wide audit of 2026-12-05 (Phase 1,
+Eteocypriot and framework legs), are:
+
+- Corpus v1.0.0, as executed at this freeze:
+  `5077285e8eac4b21785ca29cb151d47407f780998d85fa1eea27ef9d7e04f2dd`
+- Corpus v1.0.0 with the Round 1 custody correction (2026-11-21):
+  `60125fcf42f5091febd7b74b5fb530b93aba8d07e8ed869efa683eb17a609f19`
+- Corpus v1.1.0 (Round 2 correction):
+  `32b96f67eb7415d519f6c77e80fac6ea3fa9f1b3229da713fefabe841dc6ad60`
+
+This completion is appended only; the original text of this record,
+including the truncated forms in its head note, stands unedited.
+No standing or verdict changes.

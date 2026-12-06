@@ -3,8 +3,8 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "260d53bcf38de48b8495f1efefe66be15e1ee8953a1882d11d036ab5b6d5f493",
-  "ledger_lines": 1233,
+  "ledger_sha256": "7068f59556c6ab285eae59316db27b2b64ba4bce28b58eb596a829b48a445716",
+  "ledger_lines": 1232,
   "ledger_date": "2026-12-04",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
@@ -7025,43 +7025,37 @@
    "stage": "created"
   },
   {
-   "id": "119-permutation-native-power-audit/C119-4",
+   "id": "120-formative-rival-competing-model/C120-6",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
   },
   {
-   "id": "119-permutation-native-power-audit/C119-2",
+   "id": "120-formative-rival-competing-model/C120-1",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
   },
   {
-   "id": "119-permutation-native-power-audit/C119-5",
+   "id": "120-formative-rival-competing-model/C120-2",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
   },
   {
-   "id": "119-permutation-native-power-audit/C119-3",
+   "id": "120-formative-rival-competing-model/C120-5",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
   },
   {
-   "id": "119-permutation-native-power-audit/C119-6",
+   "id": "120-formative-rival-competing-model/C120-3",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
   },
   {
-   "id": "119-permutation-native-power-audit/C119-7",
-   "population": "bundle",
-   "status": "draft",
-   "stage": "created"
-  },
-  {
-   "id": "119-permutation-native-power-audit/C119-1",
+   "id": "120-formative-rival-competing-model/C120-4",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
@@ -28156,79 +28150,68 @@
    ]
   },
   {
-   "row": "119-permutation-native-power-audit/C119-1",
+   "row": "120-formative-rival-competing-model/C120-1",
    "column": "spec.md",
    "column_class": "documents",
    "relation": "supports",
    "rule": "R2",
    "citations": [
-    "119-permutation-native-power-audit/C119-1",
+    "120-formative-rival-competing-model/C120-1",
     "spec.md"
    ]
   },
   {
-   "row": "119-permutation-native-power-audit/C119-2",
+   "row": "120-formative-rival-competing-model/C120-2",
    "column": "spec.md",
    "column_class": "documents",
    "relation": "supports",
    "rule": "R2",
    "citations": [
-    "119-permutation-native-power-audit/C119-2",
+    "120-formative-rival-competing-model/C120-2",
     "spec.md"
    ]
   },
   {
-   "row": "119-permutation-native-power-audit/C119-3",
+   "row": "120-formative-rival-competing-model/C120-3",
    "column": "spec.md",
    "column_class": "documents",
    "relation": "supports",
    "rule": "R2",
    "citations": [
-    "119-permutation-native-power-audit/C119-3",
+    "120-formative-rival-competing-model/C120-3",
     "spec.md"
    ]
   },
   {
-   "row": "119-permutation-native-power-audit/C119-4",
+   "row": "120-formative-rival-competing-model/C120-4",
    "column": "spec.md",
    "column_class": "documents",
    "relation": "supports",
    "rule": "R2",
    "citations": [
-    "119-permutation-native-power-audit/C119-4",
+    "120-formative-rival-competing-model/C120-4",
     "spec.md"
    ]
   },
   {
-   "row": "119-permutation-native-power-audit/C119-5",
+   "row": "120-formative-rival-competing-model/C120-5",
    "column": "spec.md",
    "column_class": "documents",
    "relation": "supports",
    "rule": "R2",
    "citations": [
-    "119-permutation-native-power-audit/C119-5",
+    "120-formative-rival-competing-model/C120-5",
     "spec.md"
    ]
   },
   {
-   "row": "119-permutation-native-power-audit/C119-6",
+   "row": "120-formative-rival-competing-model/C120-6",
    "column": "spec.md",
    "column_class": "documents",
    "relation": "supports",
    "rule": "R2",
    "citations": [
-    "119-permutation-native-power-audit/C119-6",
-    "spec.md"
-   ]
-  },
-  {
-   "row": "119-permutation-native-power-audit/C119-7",
-   "column": "spec.md",
-   "column_class": "documents",
-   "relation": "supports",
-   "rule": "R2",
-   "citations": [
-    "119-permutation-native-power-audit/C119-7",
+    "120-formative-rival-competing-model/C120-6",
     "spec.md"
    ]
   },
@@ -28477,8 +28460,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1183,
-  "rows_with_cells": 1169,
+  "rows_total": 1182,
+  "rows_with_cells": 1168,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -28836,30 +28819,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1706,
+  "cells_total": 1705,
   "cells_by_relation": {
-   "supports": 1699,
+   "supports": 1698,
    "opposes": 7,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1699,
+   "documents": 1698,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1174,
-   "total": 1183,
+   "covered": 1173,
+   "total": 1182,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1160,
-     "total": 1160
+     "covered": 1159,
+     "total": 1159
     }
    }
   },

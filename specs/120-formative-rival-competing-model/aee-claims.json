@@ -1,0 +1,148 @@
+{
+ "claims": [
+  {
+   "id": "C120-1",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "uncertainty": "insufficient_evidence",
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Owner commission 2026-12-04 23:42 ET (Leg 3, red-team commissions); red-team finding M-1 (Stage 4.3 screen never tests the grammatical-formative rival) and M-6/M-7 (basis divergences: filed -l 438 vs registered-basis 249, substring-search NES flag, example phrases in the formative basis); the frozen 40-anchor gold inventory of 2026-12-04 (cautions C-6, C-8, C-9 binding); Spec 097 Stage 4.3 candidates and Stage 4.4 results as filed; Spec 118 sec.6 (the sealed reserve, not designated by this spec); the program's frozen decide() margin convention (10 nats) as consumed by Specs 098/109/113/118.",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "spec.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "work executed under a design other than its registration; a count taken on a basis other than §3's; a candidate scored other than under §4."
+   ],
+   "text": "The program as filed is the program the registration specifies.** spec.md §§1–8 (objective, inventory, corrected basis, competing-model test, self-check, kill criteria, sequencing and consequence path, non-interference) are the X2 study of this spec, answering red-team finding M-1, and no work under it runs under any other design. Does not establish: that any candidate belongs to any rival category, or that the test will discriminate."
+  },
+  {
+   "id": "C120-2",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "uncertainty": "insufficient_evidence",
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Owner commission 2026-12-04 23:42 ET (Leg 3, red-team commissions); red-team finding M-1 (Stage 4.3 screen never tests the grammatical-formative rival) and M-6/M-7 (basis divergences: filed -l 438 vs registered-basis 249, substring-search NES flag, example phrases in the formative basis); the frozen 40-anchor gold inventory of 2026-12-04 (cautions C-6, C-8, C-9 binding); Spec 097 Stage 4.3 candidates and Stage 4.4 results as filed; Spec 118 sec.6 (the sealed reserve, not designated by this spec); the program's frozen decide() margin convention (10 nats) as consumed by Specs 098/109/113/118.",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "spec.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "a control without a sourced entry; a category assignment with no Pass B derivation; a disagreement between the passes absent from the inventory's register."
+   ],
+   "text": "The control inventory is anchored and two-pass reviewed.** At least 10 independent lexical controls and at least 10 independent formative controls, each sourced from the gold lexicon or gold morphology of record with its apparatus, its category assigned in Pass A from the source and re-derived in Pass B under the registered rule, with every disagreement registered in the inventory (D-1…D-10), not averaged away; the gold inventory's C-6, C-8 and C-9 cautions observed on the face of the inventory. Does not establish: that the source's categories are correct — only that they are carried and reviewed as filed."
+  },
+  {
+   "id": "C120-3",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "uncertainty": "insufficient_evidence",
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Owner commission 2026-12-04 23:42 ET (Leg 3, red-team commissions); red-team finding M-1 (Stage 4.3 screen never tests the grammatical-formative rival) and M-6/M-7 (basis divergences: filed -l 438 vs registered-basis 249, substring-search NES flag, example phrases in the formative basis); the frozen 40-anchor gold inventory of 2026-12-04 (cautions C-6, C-8, C-9 binding); Spec 097 Stage 4.3 candidates and Stage 4.4 results as filed; Spec 118 sec.6 (the sealed reserve, not designated by this spec); the program's frozen decide() margin convention (10 nats) as consumed by Specs 098/109/113/118.",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "spec.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "any count in a Spec 120 record taken over the example phrases, by substring or endswith matching, or on the un-deduplicated 652 rows; any Spec 120 record citing the Stage 4.3 screen as a two-rival screen."
+   ],
+   "text": "The measurement basis is the corrected one.** All counting under this spec uses spec.md §3: 368 distinct texts, example phrases excluded entirely, exact-token matching under norm_form, the frozen Stage 4.4 partition (335 development / 33 held), no substring or endswith matching anywhere; the -l figures are stated on their three bases (filed 438; registered-basis recount 249; this study's 37) and the Stage 4.3 screen is cited only as a min-count + name-rival screen until this study's execution lands. Does not establish: that the Stage 4.2 formative leg changes — it passes on the registered basis (249) as the red team found; this study's stricter basis governs this study only."
+  },
+  {
+   "id": "C120-4",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "uncertainty": "insufficient_evidence",
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Owner commission 2026-12-04 23:42 ET (Leg 3, red-team commissions); red-team finding M-1 (Stage 4.3 screen never tests the grammatical-formative rival) and M-6/M-7 (basis divergences: filed -l 438 vs registered-basis 249, substring-search NES flag, example phrases in the formative basis); the frozen 40-anchor gold inventory of 2026-12-04 (cautions C-6, C-8, C-9 binding); Spec 097 Stage 4.3 candidates and Stage 4.4 results as filed; Spec 118 sec.6 (the sealed reserve, not designated by this spec); the program's frozen decide() margin convention (10 nats) as consumed by Specs 098/109/113/118.",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "spec.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "a candidate scored before the self-check passes; a bar, seed, or model form other than §4's at execution; a reserve text touched under colour of this spec."
+   ],
+   "text": "The competing-model test is frozen.** The measurement set (the six filed Stage 4.3 forms), the five rivals, the model form (pooled control templates over stratum/position/left-context, add-1 smoothed; R-SEG as the remainder-form model with its 2-nat charge), and the bar (≥ 3 held occurrences; penalized margin ≥ 10 nats; above the permutation null's 99th percentile, B = 999, seed 12001) are fixed in spec.md §4 before any candidate is scored, and the control self-check of §5 precedes any candidate score. The 33 held texts are a known partition (Stage 4.4's), re-used as registered — held-out relative to this test's fitting, not a blind test — and the 54-entry sealed reserve is not designated or consumed. Does not establish: that the test will support any rival for any candidate — UNRESOLVED is a registered outcome for every candidate."
+  },
+  {
+   "id": "C120-5",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "uncertainty": "insufficient_evidence",
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Owner commission 2026-12-04 23:42 ET (Leg 3, red-team commissions); red-team finding M-1 (Stage 4.3 screen never tests the grammatical-formative rival) and M-6/M-7 (basis divergences: filed -l 438 vs registered-basis 249, substring-search NES flag, example phrases in the formative basis); the frozen 40-anchor gold inventory of 2026-12-04 (cautions C-6, C-8, C-9 binding); Spec 097 Stage 4.3 candidates and Stage 4.4 results as filed; Spec 118 sec.6 (the sealed reserve, not designated by this spec); the program's frozen decide() margin convention (10 nats) as consumed by Specs 098/109/113/118.",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "spec.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "a candidate outcome filed after a KC-1 or KC-2 stop; a run continued after a KC-3 leakage; a bar changed under colour of this study."
+   ],
+   "text": "Kill discipline.** KC-1…KC-4 of spec.md §6 bind the execution: inventory or template failure stops the study with no candidate outcome filed; leakage voids a run in full; no bar is lowered, waived, or re-derived from candidate outcomes; a negative or unresolved result revises the search design, never the bar. Does not establish: that the program's other bars are correct — only that this study does not move its own."
+  },
+  {
+   "id": "C120-6",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "uncertainty": "insufficient_evidence",
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Owner commission 2026-12-04 23:42 ET (Leg 3, red-team commissions); red-team finding M-1 (Stage 4.3 screen never tests the grammatical-formative rival) and M-6/M-7 (basis divergences: filed -l 438 vs registered-basis 249, substring-search NES flag, example phrases in the formative basis); the frozen 40-anchor gold inventory of 2026-12-04 (cautions C-6, C-8, C-9 binding); Spec 097 Stage 4.3 candidates and Stage 4.4 results as filed; Spec 118 sec.6 (the sealed reserve, not designated by this spec); the program's frozen decide() margin convention (10 nats) as consumed by Specs 098/109/113/118.",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "spec.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "a standing, verdict, anchor, tally, or paper text changed under colour of this registration; an execution outcome record asserting a consequence beyond §7's."
+   ],
+   "text": "Consequence path and non-interference.** Spec 120 outcomes are Spec 120 findings: they change no standing in Spec 097 (the Stage 4.3 screen's filed standing, Stage 4.4's standings, and soreyi's OD-20 bounded standing all stand exactly as filed), and the execution outcome record's only consequence is the dated per-candidate rival statement of spec.md §7, which future citations of the screen's rivals must accompany. This registration executes no part of the test and consumes no reserve or held material. Does not establish: that Spec 097's standings are correct — only that this study does not move them."
+  }
+ ]
+}

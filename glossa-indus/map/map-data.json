@@ -3,10 +3,10 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl through glossa-indus/matrix/matrix.json and the settling records of record",
  "generated_by": "tools/ledger/generate_map.py (backend/glossa_lab/map_generate.py)",
  "header": {
-  "claims_total": 1183,
+  "claims_total": 1182,
   "claims_by_status": {
    "contradicted": 4,
-   "draft": 1159,
+   "draft": 1158,
    "partially_falsified": 1,
    "partially_supported": 3,
    "strongly_supported": 2,
@@ -55,18 +55,18 @@
    "reason": "the anchors register records no review dates for the pending validations, so they appear as a count, not as dated items (decision Q4)"
   },
   "as_of": {
-   "ledger_sha256": "260d53bcf38de48b8495f1efefe66be15e1ee8953a1882d11d036ab5b6d5f493",
-   "ledger_lines": 1233,
+   "ledger_sha256": "7068f59556c6ab285eae59316db27b2b64ba4bce28b58eb596a829b48a445716",
+   "ledger_lines": 1232,
    "ledger_date": "2026-12-04",
    "ledger_schema": "ledger-schema v1",
    "matrix_defs": "matrix-defs v1",
    "map_defs": "map-defs v1",
    "settle_semantics": "glossa-settle-1",
-   "matrix_sha256": "d927cda6d1dcbb21c652ec56c16a84395e9d88f93727b9e92ffad88500994bd3",
+   "matrix_sha256": "cabe0b7e4031c769ebb016ae07951413820afdce2dad89607c324f0b28f80c25",
    "anchors_register_sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-   "assignment_sets_sha256": "e71ee28414f911de4008f1ddbba8138bc535dd86f2e40506a53d7c794d410895",
-   "comparison_sha256": "d6b34ee46d8fbde8f003d424225e9df8c35b32d02557e8f4c0bfcc5282fe4bf4",
-   "settling_canonical_sha256": "2b9007bcc8f36fcaeb773db857d632164933f8523fc69aa1f6156bff11d6e7cd"
+   "assignment_sets_sha256": "20006455528484daba7b70eb4ae5a56e6033805d9964b511eb3e50f501719edc",
+   "comparison_sha256": "47aa1521ef2b1c75b386a7af07b2ba3760da38393f39f1f77ac7b2d1cb5d753f",
+   "settling_canonical_sha256": "650e9448c6be1bb3c6e09b7352902aca3038075620f808ae9b4ccb8fe6850b08"
   }
  },
  "elements": [
@@ -9424,56 +9424,48 @@
   },
   {
    "kind": "claim",
-   "id": "119-permutation-native-power-audit/C119-4",
-   "statement": "The grid is 2 pools x k in {0, 3, 6, 9, 12} x r in {0.50, 0.75, 1.00} = 30 cells, 500 replicates per cell, with per-replicate seeds derived by §5's formula (injection seed 119000000 + pi*1000000 + c*1000 + j; perm seed 219000000 + pi*1000000 + c*1000 + j) and the frozen B = 10,000 in every perm_p call. Does not establish: that 500 replicates settle a proportion beyond its stated Monte Carlo error (at most approx. 0.022), which the outcome record carries beside every estimate.",
+   "id": "120-formative-rival-competing-model/C120-6",
+   "statement": "Consequence path and non-interference.** Spec 120 outcomes are Spec 120 findings: they change no standing in Spec 097 (the Stage 4.3 screen's filed standing, Stage 4.4's standings, and soreyi's OD-20 bounded standing all stand exactly as filed), and the execution outcome record's only consequence is the dated per-candidate rival statement of spec.md §7, which future citations of the screen's rivals must accompany. This registration executes no part of the test and consumes no reserve or held material. Does not establish: that Spec 097's standings are correct — only that this study does not move them.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
   },
   {
    "kind": "claim",
-   "id": "119-permutation-native-power-audit/C119-2",
-   "statement": "The audit runs Spec 097's Stage 4.2 vocabulary test exactly as frozen in freeze v2 §4: the 182-form vocabulary from the gold lexicon at SHA-256 a7d0b0a9ea0ce0a0bdc6648025bf3661126073df252750cb72109b09b87fbb99, the 12 scored concepts (12, 15, 16, 17, 21, 46, 55, 62, 70, 72, 75, 97), the ASJP comparator pools from custody forms.csv at SHA-256 4ee30b771a2cba59e7e904587f7f60dc3d823824a7b9aae9dd6f73a960139321 (R1 NES 374 forms, R2 Afroasiatic 496 forms, each over 100 concepts), the skeleton match rule, the statistic S, and perm_p at B = 10,000 shuffling across all 100 pool concepts, imported unchanged from the published pipeline of record (SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb); the bar is p < 0.01 AND S >= 5, unmoved. Does not establish: that the frozen test is a good test — measuring what it can detect is the audit's whole object.",
+   "id": "120-formative-rival-competing-model/C120-1",
+   "statement": "The program as filed is the program the registration specifies.** spec.md §§1–8 (objective, inventory, corrected basis, competing-model test, self-check, kill criteria, sequencing and consequence path, non-interference) are the X2 study of this spec, answering red-team finding M-1, and no work under it runs under any other design. Does not establish: that any candidate belongs to any rival category, or that the test will discriminate.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
   },
   {
    "kind": "claim",
-   "id": "119-permutation-native-power-audit/C119-5",
-   "statement": "Per cell, the filed outputs are P(pass) and P(S <= S_obs) as fractions of the cell's own 500 replicates (pass under the frozen bar; S_rep against the pool's filed S_obs, 4 for R1 and 1 for R2), with the mean and the full histogram of S_rep and every replicate's (S_rep, p_rep, pass_rep) filed machine-readably. No fitted law — binomial or other — enters any filed figure. Does not establish: the operating characteristics of any test other than the frozen one, or of this test off the registered grid.",
+   "id": "120-formative-rival-competing-model/C120-2",
+   "statement": "The control inventory is anchored and two-pass reviewed.** At least 10 independent lexical controls and at least 10 independent formative controls, each sourced from the gold lexicon or gold morphology of record with its apparatus, its category assigned in Pass A from the source and re-derived in Pass B under the registered rule, with every disagreement registered in the inventory (D-1…D-10), not averaged away; the gold inventory's C-6, C-8 and C-9 cautions observed on the face of the inventory. Does not establish: that the source's categories are correct — only that they are carried and reviewed as filed.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
   },
   {
    "kind": "claim",
-   "id": "119-permutation-native-power-audit/C119-3",
-   "statement": "Every synthetic world is built by adding exactly one synthetic comparator form per designated concept to an in-memory copy of the real pool (a realised correspondence's form constructed so the frozen match() scores it against that concept's Meroitic form; an unrealised correspondence's form verified non-matching against every Meroitic form of that concept), and S and p are then whatever the frozen gloss_score() and perm_p() return over the injected pool. No code path sets, offsets, or adjusts S. Does not establish: that the constructed forms are plausible historical forms — they are instruments for measuring the test, not linguistic proposals.",
+   "id": "120-formative-rival-competing-model/C120-5",
+   "statement": "Kill discipline.** KC-1…KC-4 of spec.md §6 bind the execution: inventory or template failure stops the study with no candidate outcome filed; leakage voids a run in full; no bar is lowered, waived, or re-derived from candidate outcomes; a negative or unresolved result revises the search design, never the bar. Does not establish: that the program's other bars are correct — only that this study does not move its own.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
   },
   {
    "kind": "claim",
-   "id": "119-permutation-native-power-audit/C119-6",
-   "statement": "Question A asks whether the specified strong Afroasiatic model (R2, k = 9, r = 1.00) is excluded, exclusion iff P(S <= 1) < 0.05 in that cell, a statement about the specified model only. Question B asks whether the specified moderate NES model (R1, k = 6, r = 0.75) is compatible, compatibility iff P(S <= 4) >= 0.05 in that cell, and compatibility is non-exclusion, never affiliation. Until the execution lands, the binomial theta bounds of OD-15 are cited only as model-conditional. Does not establish: any affiliation verdict — Spec 097's Stage 4.2 UNDECIDABLE AT THIS POWER stands as filed whatever the answers are.",
+   "id": "120-formative-rival-competing-model/C120-3",
+   "statement": "The measurement basis is the corrected one.** All counting under this spec uses spec.md §3: 368 distinct texts, example phrases excluded entirely, exact-token matching under norm_form, the frozen Stage 4.4 partition (335 development / 33 held), no substring or endswith matching anywhere; the -l figures are stated on their three bases (filed 438; registered-basis recount 249; this study's 37) and the Stage 4.3 screen is cited only as a min-count + name-rival screen until this study's execution lands. Does not establish: that the Stage 4.2 formative leg changes — it passes on the registered basis (249) as the red team found; this study's stricter basis governs this study only.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
   },
   {
    "kind": "claim",
-   "id": "119-permutation-native-power-audit/C119-7",
-   "statement": "This registration moves no standing, verdict, anchor, tally, or bar anywhere in the program: Stage 4.2's verdict stands as filed, OD-15's record is unaltered, no paper text changes, the sealed validation reserve is not touched, and no corpus file is modified (the injection operates on in-memory pool copies only). Does not establish: that the program's other standings are correct — only that this registration does not move them.",
-   "status": "draft",
-   "stage": "created",
-   "population": "bundle"
-  },
-  {
-   "kind": "claim",
-   "id": "119-permutation-native-power-audit/C119-1",
-   "statement": "The objective of spec.md §1, the frozen machinery and pins of §2, the (k, r) injection parameterisation of §3, the grid of §4, the replicate protocol of §5, the reproduction gate and decision frame of §6, the claim discipline of §7, the kill criteria of §8, the sequencing of §9, and the non-interference of §10 are the Permutation-Native Power Audit of this spec, and no work under it runs under any other design. Does not establish: that any cell will return any particular value, or that either question will be answered either way.",
+   "id": "120-formative-rival-competing-model/C120-4",
+   "statement": "The competing-model test is frozen.** The measurement set (the six filed Stage 4.3 forms), the five rivals, the model form (pooled control templates over stratum/position/left-context, add-1 smoothed; R-SEG as the remainder-form model with its 2-nat charge), and the bar (≥ 3 held occurrences; penalized margin ≥ 10 nats; above the permutation null's 99th percentile, B = 999, seed 12001) are fixed in spec.md §4 before any candidate is scored, and the control self-check of §5 precedes any candidate score. The 33 held texts are a known partition (Stage 4.4's), re-used as registered — held-out relative to this test's fitting, not a blind test — and the 54-entry sealed reserve is not designated or consumed. Does not establish: that the test will support any rival for any candidate — UNRESOLVED is a registered outcome for every candidate.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
@@ -30581,78 +30573,67 @@
   },
   {
    "from": "spec.md",
-   "to": "119-permutation-native-power-audit/C119-1",
+   "to": "120-formative-rival-competing-model/C120-1",
    "rel": "supports",
    "rule": "R2",
    "column_class": "documents",
    "citations": [
-    "119-permutation-native-power-audit/C119-1",
+    "120-formative-rival-competing-model/C120-1",
     "spec.md"
    ]
   },
   {
    "from": "spec.md",
-   "to": "119-permutation-native-power-audit/C119-2",
+   "to": "120-formative-rival-competing-model/C120-2",
    "rel": "supports",
    "rule": "R2",
    "column_class": "documents",
    "citations": [
-    "119-permutation-native-power-audit/C119-2",
+    "120-formative-rival-competing-model/C120-2",
     "spec.md"
    ]
   },
   {
    "from": "spec.md",
-   "to": "119-permutation-native-power-audit/C119-3",
+   "to": "120-formative-rival-competing-model/C120-3",
    "rel": "supports",
    "rule": "R2",
    "column_class": "documents",
    "citations": [
-    "119-permutation-native-power-audit/C119-3",
+    "120-formative-rival-competing-model/C120-3",
     "spec.md"
    ]
   },
   {
    "from": "spec.md",
-   "to": "119-permutation-native-power-audit/C119-4",
+   "to": "120-formative-rival-competing-model/C120-4",
    "rel": "supports",
    "rule": "R2",
    "column_class": "documents",
    "citations": [
-    "119-permutation-native-power-audit/C119-4",
+    "120-formative-rival-competing-model/C120-4",
     "spec.md"
    ]
   },
   {
    "from": "spec.md",
-   "to": "119-permutation-native-power-audit/C119-5",
+   "to": "120-formative-rival-competing-model/C120-5",
    "rel": "supports",
    "rule": "R2",
    "column_class": "documents",
    "citations": [
-    "119-permutation-native-power-audit/C119-5",
+    "120-formative-rival-competing-model/C120-5",
     "spec.md"
    ]
   },
   {
    "from": "spec.md",
-   "to": "119-permutation-native-power-audit/C119-6",
+   "to": "120-formative-rival-competing-model/C120-6",
    "rel": "supports",
    "rule": "R2",
    "column_class": "documents",
    "citations": [
-    "119-permutation-native-power-audit/C119-6",
-    "spec.md"
-   ]
-  },
-  {
-   "from": "spec.md",
-   "to": "119-permutation-native-power-audit/C119-7",
-   "rel": "supports",
-   "rule": "R2",
-   "column_class": "documents",
-   "citations": [
-    "119-permutation-native-power-audit/C119-7",
+    "120-formative-rival-competing-model/C120-6",
     "spec.md"
    ]
   },
@@ -36745,37 +36726,32 @@
    "opposes": 0,
    "constrains": 0
   },
-  "119-permutation-native-power-audit/C119-4": {
+  "120-formative-rival-competing-model/C120-6": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
   },
-  "119-permutation-native-power-audit/C119-2": {
+  "120-formative-rival-competing-model/C120-1": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
   },
-  "119-permutation-native-power-audit/C119-5": {
+  "120-formative-rival-competing-model/C120-2": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
   },
-  "119-permutation-native-power-audit/C119-3": {
+  "120-formative-rival-competing-model/C120-5": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
   },
-  "119-permutation-native-power-audit/C119-6": {
+  "120-formative-rival-competing-model/C120-3": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
   },
-  "119-permutation-native-power-audit/C119-7": {
-   "supports": 1,
-   "opposes": 0,
-   "constrains": 0
-  },
-  "119-permutation-native-power-audit/C119-1": {
+  "120-formative-rival-competing-model/C120-4": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
@@ -43833,43 +43809,37 @@
     "stage": "created"
    },
    {
-    "id": "119-permutation-native-power-audit/C119-4",
+    "id": "120-formative-rival-competing-model/C120-6",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
    },
    {
-    "id": "119-permutation-native-power-audit/C119-2",
+    "id": "120-formative-rival-competing-model/C120-1",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
    },
    {
-    "id": "119-permutation-native-power-audit/C119-5",
+    "id": "120-formative-rival-competing-model/C120-2",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
    },
    {
-    "id": "119-permutation-native-power-audit/C119-3",
+    "id": "120-formative-rival-competing-model/C120-5",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
    },
    {
-    "id": "119-permutation-native-power-audit/C119-6",
+    "id": "120-formative-rival-competing-model/C120-3",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
    },
    {
-    "id": "119-permutation-native-power-audit/C119-7",
-    "population": "bundle",
-    "status": "draft",
-    "stage": "created"
-   },
-   {
-    "id": "119-permutation-native-power-audit/C119-1",
+    "id": "120-formative-rival-competing-model/C120-4",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
@@ -64964,79 +64934,68 @@
     ]
    },
    {
-    "row": "119-permutation-native-power-audit/C119-1",
+    "row": "120-formative-rival-competing-model/C120-1",
     "column": "spec.md",
     "column_class": "documents",
     "relation": "supports",
     "rule": "R2",
     "citations": [
-     "119-permutation-native-power-audit/C119-1",
+     "120-formative-rival-competing-model/C120-1",
      "spec.md"
     ]
    },
    {
-    "row": "119-permutation-native-power-audit/C119-2",
+    "row": "120-formative-rival-competing-model/C120-2",
     "column": "spec.md",
     "column_class": "documents",
     "relation": "supports",
     "rule": "R2",
     "citations": [
-     "119-permutation-native-power-audit/C119-2",
+     "120-formative-rival-competing-model/C120-2",
      "spec.md"
     ]
    },
    {
-    "row": "119-permutation-native-power-audit/C119-3",
+    "row": "120-formative-rival-competing-model/C120-3",
     "column": "spec.md",
     "column_class": "documents",
     "relation": "supports",
     "rule": "R2",
     "citations": [
-     "119-permutation-native-power-audit/C119-3",
+     "120-formative-rival-competing-model/C120-3",
      "spec.md"
     ]
    },
    {
-    "row": "119-permutation-native-power-audit/C119-4",
+    "row": "120-formative-rival-competing-model/C120-4",
     "column": "spec.md",
     "column_class": "documents",
     "relation": "supports",
     "rule": "R2",
     "citations": [
-     "119-permutation-native-power-audit/C119-4",
+     "120-formative-rival-competing-model/C120-4",
      "spec.md"
     ]
    },
    {
-    "row": "119-permutation-native-power-audit/C119-5",
+    "row": "120-formative-rival-competing-model/C120-5",
     "column": "spec.md",
     "column_class": "documents",
     "relation": "supports",
     "rule": "R2",
     "citations": [
-     "119-permutation-native-power-audit/C119-5",
+     "120-formative-rival-competing-model/C120-5",
      "spec.md"
     ]
    },
    {
-    "row": "119-permutation-native-power-audit/C119-6",
+    "row": "120-formative-rival-competing-model/C120-6",
     "column": "spec.md",
     "column_class": "documents",
     "relation": "supports",
     "rule": "R2",
     "citations": [
-     "119-permutation-native-power-audit/C119-6",
-     "spec.md"
-    ]
-   },
-   {
-    "row": "119-permutation-native-power-audit/C119-7",
-    "column": "spec.md",
-    "column_class": "documents",
-    "relation": "supports",
-    "rule": "R2",
-    "citations": [
-     "119-permutation-native-power-audit/C119-7",
+     "120-formative-rival-competing-model/C120-6",
      "spec.md"
     ]
    },
@@ -65285,8 +65244,8 @@
    }
   ],
   "coverage": {
-   "rows_total": 1183,
-   "rows_with_cells": 1169,
+   "rows_total": 1182,
+   "rows_with_cells": 1168,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -65644,30 +65603,30 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1706,
+   "cells_total": 1705,
    "cells_by_relation": {
-    "supports": 1699,
+    "supports": 1698,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1699,
+    "documents": 1698,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
    },
    "falsifier_coverage": {
-    "covered": 1174,
-    "total": 1183,
+    "covered": 1173,
+    "total": 1182,
     "by_population": {
      "extracted": {
       "covered": 14,
       "total": 23
      },
      "bundle": {
-      "covered": 1160,
-      "total": 1160
+      "covered": 1159,
+      "total": 1159
      }
     }
    },
@@ -70736,8 +70695,8 @@
    }
   },
   "matrix_coverage": {
-   "rows_total": 1183,
-   "rows_with_cells": 1169,
+   "rows_total": 1182,
+   "rows_with_cells": 1168,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -71095,15 +71054,15 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1706,
+   "cells_total": 1705,
    "cells_by_relation": {
-    "supports": 1699,
+    "supports": 1698,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1699,
+    "documents": 1698,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
@@ -71172,7 +71131,7 @@
   "claim_population": {
    "by_status": {
     "contradicted": 4,
-    "draft": 1159,
+    "draft": 1158,
     "partially_falsified": 1,
     "partially_supported": 3,
     "strongly_supported": 2,
@@ -71182,26 +71141,26 @@
    },
    "by_stage": {
     "checked": 3,
-    "created": 1128,
+    "created": 1127,
     "explained": 8
    },
    "no_stage_recorded": 44,
    "by_population": {
-    "bundle": 1160,
+    "bundle": 1159,
     "extracted": 23
    }
   },
   "falsifier_census": {
-   "covered": 1174,
-   "total": 1183,
+   "covered": 1173,
+   "total": 1182,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1160,
-     "total": 1160
+     "covered": 1159,
+     "total": 1159
     }
    },
    "gap_claims": [
@@ -71218,8 +71177,8 @@
   },
   "aee_state_census": {
    "with_state": 0,
-   "without_state": 1183,
-   "total": 1183
+   "without_state": 1182,
+   "total": 1182
   },
   "unresolved": {
    "sign_mentions": [
@@ -72705,7 +72664,7 @@
     "runs": [
      {
       "candidate": "incumbent",
-      "record": "settling-20261205T045810Z-58fe69",
+      "record": "settling-20261206T022253Z-086161",
       "via_signs": [
        "mahadevan:70"
       ],
@@ -72719,7 +72678,7 @@
      },
      {
       "candidate": "full-register",
-      "record": "settling-20261205T045336Z-9a3709",
+      "record": "settling-20261206T022330Z-eec9c0",
       "via_signs": [
        "mahadevan:72",
        "mahadevan:64",
@@ -183663,9 +183622,9 @@
     "sign_records": []
    }
   },
-  "119-permutation-native-power-audit/C119-4": {
-   "id": "119-permutation-native-power-audit/C119-4",
-   "statement": "The grid is 2 pools x k in {0, 3, 6, 9, 12} x r in {0.50, 0.75, 1.00} = 30 cells, 500 replicates per cell, with per-replicate seeds derived by §5's formula (injection seed 119000000 + pi*1000000 + c*1000 + j; perm seed 219000000 + pi*1000000 + c*1000 + j) and the frozen B = 10,000 in every perm_p call. Does not establish: that 500 replicates settle a proportion beyond its stated Monte Carlo error (at most approx. 0.022), which the outcome record carries beside every estimate.",
+  "120-formative-rival-competing-model/C120-6": {
+   "id": "120-formative-rival-competing-model/C120-6",
+   "statement": "Consequence path and non-interference.** Spec 120 outcomes are Spec 120 findings: they change no standing in Spec 097 (the Stage 4.3 screen's filed standing, Stage 4.4's standings, and soreyi's OD-20 bounded standing all stand exactly as filed), and the execution outcome record's only consequence is the dated per-candidate rival statement of spec.md §7, which future citations of the screen's rivals must accompany. This registration executes no part of the test and consumes no reserve or held material. Does not establish: that Spec 097's standings are correct — only that this study does not move them.",
    "status": "draft",
    "stage": "created",
    "population": "bundle",
@@ -183674,7 +183633,7 @@
    "as_of": null,
    "date": "2026-12-04",
    "falsifier": [
-    "A cell run at any other (k, r), a cell filed on fewer than 500 replicates without the KC-4 not-run filing, a seed used that §5's formula does not produce, or a perm_p call at any other B."
+    "a standing, verdict, anchor, tally, or paper text changed under colour of this registration; an execution outcome record asserting a consequence beyond §7's."
    ],
    "falsifier_counts": {
     "present": 1,
@@ -183688,24 +183647,24 @@
    "sign_refs": [],
    "sources": [
     {
-     "claim_id": "C119-4",
+     "claim_id": "C120-6",
      "document_id": null,
-     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
      "role": "source_of_record",
-     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
-     "spec": "119-permutation-native-power-audit"
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
     }
    ],
    "matrix_row": {
     "cells": [
      {
-      "row": "119-permutation-native-power-audit/C119-4",
+      "row": "120-formative-rival-competing-model/C120-6",
       "column": "spec.md",
       "column_class": "documents",
       "relation": "supports",
       "rule": "R2",
       "citations": [
-       "119-permutation-native-power-audit/C119-4",
+       "120-formative-rival-competing-model/C120-6",
        "spec.md"
       ]
      }
@@ -183738,19 +183697,19 @@
      }
     },
     "source_document": {
-     "claim_id": "C119-4",
+     "claim_id": "C120-6",
      "document_id": null,
-     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
      "role": "source_of_record",
-     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
-     "spec": "119-permutation-native-power-audit"
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
     },
     "sign_records": []
    }
   },
-  "119-permutation-native-power-audit/C119-2": {
-   "id": "119-permutation-native-power-audit/C119-2",
-   "statement": "The audit runs Spec 097's Stage 4.2 vocabulary test exactly as frozen in freeze v2 §4: the 182-form vocabulary from the gold lexicon at SHA-256 a7d0b0a9ea0ce0a0bdc6648025bf3661126073df252750cb72109b09b87fbb99, the 12 scored concepts (12, 15, 16, 17, 21, 46, 55, 62, 70, 72, 75, 97), the ASJP comparator pools from custody forms.csv at SHA-256 4ee30b771a2cba59e7e904587f7f60dc3d823824a7b9aae9dd6f73a960139321 (R1 NES 374 forms, R2 Afroasiatic 496 forms, each over 100 concepts), the skeleton match rule, the statistic S, and perm_p at B = 10,000 shuffling across all 100 pool concepts, imported unchanged from the published pipeline of record (SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb); the bar is p < 0.01 AND S >= 5, unmoved. Does not establish: that the frozen test is a good test — measuring what it can detect is the audit's whole object.",
+  "120-formative-rival-competing-model/C120-1": {
+   "id": "120-formative-rival-competing-model/C120-1",
+   "statement": "The program as filed is the program the registration specifies.** spec.md §§1–8 (objective, inventory, corrected basis, competing-model test, self-check, kill criteria, sequencing and consequence path, non-interference) are the X2 study of this spec, answering red-team finding M-1, and no work under it runs under any other design. Does not establish: that any candidate belongs to any rival category, or that the test will discriminate.",
    "status": "draft",
    "stage": "created",
    "population": "bundle",
@@ -183759,7 +183718,7 @@
    "as_of": null,
    "date": "2026-12-04",
    "falsifier": [
-    "The execution importing any other implementation of the vocabulary builder, the pool extractor, the statistic, or the permutation test; a pin failing to verify at execution; a bar other than p < 0.01 AND S >= 5 applied to any replicate."
+    "work executed under a design other than its registration; a count taken on a basis other than §3's; a candidate scored other than under §4."
    ],
    "falsifier_counts": {
     "present": 1,
@@ -183773,24 +183732,24 @@
    "sign_refs": [],
    "sources": [
     {
-     "claim_id": "C119-2",
+     "claim_id": "C120-1",
      "document_id": null,
-     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
      "role": "source_of_record",
-     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
-     "spec": "119-permutation-native-power-audit"
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
     }
    ],
    "matrix_row": {
     "cells": [
      {
-      "row": "119-permutation-native-power-audit/C119-2",
+      "row": "120-formative-rival-competing-model/C120-1",
       "column": "spec.md",
       "column_class": "documents",
       "relation": "supports",
       "rule": "R2",
       "citations": [
-       "119-permutation-native-power-audit/C119-2",
+       "120-formative-rival-competing-model/C120-1",
        "spec.md"
       ]
      }
@@ -183823,19 +183782,19 @@
      }
     },
     "source_document": {
-     "claim_id": "C119-2",
+     "claim_id": "C120-1",
      "document_id": null,
-     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
      "role": "source_of_record",
-     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
-     "spec": "119-permutation-native-power-audit"
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
     },
     "sign_records": []
    }
   },
-  "119-permutation-native-power-audit/C119-5": {
-   "id": "119-permutation-native-power-audit/C119-5",
-   "statement": "Per cell, the filed outputs are P(pass) and P(S <= S_obs) as fractions of the cell's own 500 replicates (pass under the frozen bar; S_rep against the pool's filed S_obs, 4 for R1 and 1 for R2), with the mean and the full histogram of S_rep and every replicate's (S_rep, p_rep, pass_rep) filed machine-readably. No fitted law — binomial or other — enters any filed figure. Does not establish: the operating characteristics of any test other than the frozen one, or of this test off the registered grid.",
+  "120-formative-rival-competing-model/C120-2": {
+   "id": "120-formative-rival-competing-model/C120-2",
+   "statement": "The control inventory is anchored and two-pass reviewed.** At least 10 independent lexical controls and at least 10 independent formative controls, each sourced from the gold lexicon or gold morphology of record with its apparatus, its category assigned in Pass A from the source and re-derived in Pass B under the registered rule, with every disagreement registered in the inventory (D-1…D-10), not averaged away; the gold inventory's C-6, C-8 and C-9 cautions observed on the face of the inventory. Does not establish: that the source's categories are correct — only that they are carried and reviewed as filed.",
    "status": "draft",
    "stage": "created",
    "population": "bundle",
@@ -183844,7 +183803,7 @@
    "as_of": null,
    "date": "2026-12-04",
    "falsifier": [
-    "A filed cell figure that does not recompute from the filed replicates; a figure derived from a binomial or other surrogate law presented as a cell result."
+    "a control without a sourced entry; a category assignment with no Pass B derivation; a disagreement between the passes absent from the inventory's register."
    ],
    "falsifier_counts": {
     "present": 1,
@@ -183858,24 +183817,24 @@
    "sign_refs": [],
    "sources": [
     {
-     "claim_id": "C119-5",
+     "claim_id": "C120-2",
      "document_id": null,
-     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
      "role": "source_of_record",
-     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
-     "spec": "119-permutation-native-power-audit"
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
     }
    ],
    "matrix_row": {
     "cells": [
      {
-      "row": "119-permutation-native-power-audit/C119-5",
+      "row": "120-formative-rival-competing-model/C120-2",
       "column": "spec.md",
       "column_class": "documents",
       "relation": "supports",
       "rule": "R2",
       "citations": [
-       "119-permutation-native-power-audit/C119-5",
+       "120-formative-rival-competing-model/C120-2",
        "spec.md"
       ]
      }
@@ -183908,19 +183867,19 @@
      }
     },
     "source_document": {
-     "claim_id": "C119-5",
+     "claim_id": "C120-2",
      "document_id": null,
-     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
      "role": "source_of_record",
-     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
-     "spec": "119-permutation-native-power-audit"
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
     },
     "sign_records": []
    }
   },
-  "119-permutation-native-power-audit/C119-3": {
-   "id": "119-permutation-native-power-audit/C119-3",
-   "statement": "Every synthetic world is built by adding exactly one synthetic comparator form per designated concept to an in-memory copy of the real pool (a realised correspondence's form constructed so the frozen match() scores it against that concept's Meroitic form; an unrealised correspondence's form verified non-matching against every Meroitic form of that concept), and S and p are then whatever the frozen gloss_score() and perm_p() return over the injected pool. No code path sets, offsets, or adjusts S. Does not establish: that the constructed forms are plausible historical forms — they are instruments for measuring the test, not linguistic proposals.",
+  "120-formative-rival-competing-model/C120-5": {
+   "id": "120-formative-rival-competing-model/C120-5",
+   "statement": "Kill discipline.** KC-1…KC-4 of spec.md §6 bind the execution: inventory or template failure stops the study with no candidate outcome filed; leakage voids a run in full; no bar is lowered, waived, or re-derived from candidate outcomes; a negative or unresolved result revises the search design, never the bar. Does not establish: that the program's other bars are correct — only that this study does not move its own.",
    "status": "draft",
    "stage": "created",
    "population": "bundle",
@@ -183929,7 +183888,7 @@
    "as_of": null,
    "date": "2026-12-04",
    "falsifier": [
-    "An injected pool differing from the real pool by anything other than the k added forms; a realised form the frozen match() does not score; an unrealised form it does; any execution code that writes to S other than through gloss_score()."
+    "a candidate outcome filed after a KC-1 or KC-2 stop; a run continued after a KC-3 leakage; a bar changed under colour of this study."
    ],
    "falsifier_counts": {
     "present": 1,
@@ -183943,24 +183902,24 @@
    "sign_refs": [],
    "sources": [
     {
-     "claim_id": "C119-3",
+     "claim_id": "C120-5",
      "document_id": null,
-     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
      "role": "source_of_record",
-     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
-     "spec": "119-permutation-native-power-audit"
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
     }
    ],
    "matrix_row": {
     "cells": [
      {
-      "row": "119-permutation-native-power-audit/C119-3",
+      "row": "120-formative-rival-competing-model/C120-5",
       "column": "spec.md",
       "column_class": "documents",
       "relation": "supports",
       "rule": "R2",
       "citations": [
-       "119-permutation-native-power-audit/C119-3",
+       "120-formative-rival-competing-model/C120-5",
        "spec.md"
       ]
      }
@@ -183993,19 +183952,19 @@
      }
     },
     "source_document": {
-     "claim_id": "C119-3",
+     "claim_id": "C120-5",
      "document_id": null,
-     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
      "role": "source_of_record",
-     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
-     "spec": "119-permutation-native-power-audit"
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
     },
     "sign_records": []
    }
   },
-  "119-permutation-native-power-audit/C119-6": {
-   "id": "119-permutation-native-power-audit/C119-6",
-   "statement": "Question A asks whether the specified strong Afroasiatic model (R2, k = 9, r = 1.00) is excluded, exclusion iff P(S <= 1) < 0.05 in that cell, a statement about the specified model only. Question B asks whether the specified moderate NES model (R1, k = 6, r = 0.75) is compatible, compatibility iff P(S <= 4) >= 0.05 in that cell, and compatibility is non-exclusion, never affiliation. Until the execution lands, the binomial theta bounds of OD-15 are cited only as model-conditional. Does not establish: any affiliation verdict — Spec 097's Stage 4.2 UNDECIDABLE AT THIS POWER stands as filed whatever the answers are.",
+  "120-formative-rival-competing-model/C120-3": {
+   "id": "120-formative-rival-competing-model/C120-3",
+   "statement": "The measurement basis is the corrected one.** All counting under this spec uses spec.md §3: 368 distinct texts, example phrases excluded entirely, exact-token matching under norm_form, the frozen Stage 4.4 partition (335 development / 33 held), no substring or endswith matching anywhere; the -l figures are stated on their three bases (filed 438; registered-basis recount 249; this study's 37) and the Stage 4.3 screen is cited only as a min-count + name-rival screen until this study's execution lands. Does not establish: that the Stage 4.2 formative leg changes — it passes on the registered basis (249) as the red team found; this study's stricter basis governs this study only.",
    "status": "draft",
    "stage": "created",
    "population": "bundle",
@@ -184014,7 +183973,7 @@
    "as_of": null,
    "date": "2026-12-04",
    "falsifier": [
-    "An outcome record answering either question from any other cell, at any other level, or in any other terms; a compatibility answer stated as evidence for affiliation; a binomial theta bound cited without its model condition while this audit is unlanded."
+    "any count in a Spec 120 record taken over the example phrases, by substring or endswith matching, or on the un-deduplicated 652 rows; any Spec 120 record citing the Stage 4.3 screen as a two-rival screen."
    ],
    "falsifier_counts": {
     "present": 1,
@@ -184028,24 +183987,24 @@
    "sign_refs": [],
    "sources": [
     {
-     "claim_id": "C119-6",
+     "claim_id": "C120-3",
      "document_id": null,
-     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
      "role": "source_of_record",
-     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
-     "spec": "119-permutation-native-power-audit"
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
     }
    ],
    "matrix_row": {
     "cells": [
      {
-      "row": "119-permutation-native-power-audit/C119-6",
+      "row": "120-formative-rival-competing-model/C120-3",
       "column": "spec.md",
       "column_class": "documents",
       "relation": "supports",
       "rule": "R2",
       "citations": [
-       "119-permutation-native-power-audit/C119-6",
+       "120-formative-rival-competing-model/C120-3",
        "spec.md"
       ]
      }
@@ -184078,19 +184037,19 @@
      }
     },
     "source_document": {
-     "claim_id": "C119-6",
+     "claim_id": "C120-3",
      "document_id": null,
-     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
      "role": "source_of_record",
-     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
-     "spec": "119-permutation-native-power-audit"
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
     },
     "sign_records": []
    }
   },
-  "119-permutation-native-power-audit/C119-7": {
-   "id": "119-permutation-native-power-audit/C119-7",
-   "statement": "This registration moves no standing, verdict, anchor, tally, or bar anywhere in the program: Stage 4.2's verdict stands as filed, OD-15's record is unaltered, no paper text changes, the sealed validation reserve is not touched, and no corpus file is modified (the injection operates on in-memory pool copies only). Does not establish: that the program's other standings are correct — only that this registration does not move them.",
+  "120-formative-rival-competing-model/C120-4": {
+   "id": "120-formative-rival-competing-model/C120-4",
+   "statement": "The competing-model test is frozen.** The measurement set (the six filed Stage 4.3 forms), the five rivals, the model form (pooled control templates over stratum/position/left-context, add-1 smoothed; R-SEG as the remainder-form model with its 2-nat charge), and the bar (≥ 3 held occurrences; penalized margin ≥ 10 nats; above the permutation null's 99th percentile, B = 999, seed 12001) are fixed in spec.md §4 before any candidate is scored, and the control self-check of §5 precedes any candidate score. The 33 held texts are a known partition (Stage 4.4's), re-used as registered — held-out relative to this test's fitting, not a blind test — and the 54-entry sealed reserve is not designated or consumed. Does not establish: that the test will support any rival for any candidate — UNRESOLVED is a registered outcome for every candidate.",
    "status": "draft",
    "stage": "created",
    "population": "bundle",
@@ -184099,7 +184058,7 @@
    "as_of": null,
    "date": "2026-12-04",
    "falsifier": [
-    "A diff attributable to this registration in any other spec's standings, records of outcome, or frozen objects, beyond the cascade surfaces the registration record names (the claims ledger, the canonical pin, the settling run store, the generated layers, and the census pins); a corpus or pool file whose bytes change under colour of this study."
+    "a candidate scored before the self-check passes; a bar, seed, or model form other than §4's at execution; a reserve text touched under colour of this spec."
    ],
    "falsifier_counts": {
     "present": 1,
@@ -184113,24 +184072,24 @@
    "sign_refs": [],
    "sources": [
     {
-     "claim_id": "C119-7",
+     "claim_id": "C120-4",
      "document_id": null,
-     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
      "role": "source_of_record",
-     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
-     "spec": "119-permutation-native-power-audit"
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
     }
    ],
    "matrix_row": {
     "cells": [
      {
-      "row": "119-permutation-native-power-audit/C119-7",
+      "row": "120-formative-rival-competing-model/C120-4",
       "column": "spec.md",
       "column_class": "documents",
       "relation": "supports",
       "rule": "R2",
       "citations": [
-       "119-permutation-native-power-audit/C119-7",
+       "120-formative-rival-competing-model/C120-4",
        "spec.md"
       ]
      }
@@ -184163,97 +184122,12 @@
      }
     },
     "source_document": {
-     "claim_id": "C119-7",
+     "claim_id": "C120-4",
      "document_id": null,
-     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
+     "path": "specs/120-formative-rival-competing-model/aee-claims.json",
      "role": "source_of_record",
-     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
-     "spec": "119-permutation-native-power-audit"
-    },
-    "sign_records": []
-   }
-  },
-  "119-permutation-native-power-audit/C119-1": {
-   "id": "119-permutation-native-power-audit/C119-1",
-   "statement": "The objective of spec.md §1, the frozen machinery and pins of §2, the (k, r) injection parameterisation of §3, the grid of §4, the replicate protocol of §5, the reproduction gate and decision frame of §6, the claim discipline of §7, the kill criteria of §8, the sequencing of §9, and the non-interference of §10 are the Permutation-Native Power Audit of this spec, and no work under it runs under any other design. Does not establish: that any cell will return any particular value, or that either question will be answered either way.",
-   "status": "draft",
-   "stage": "created",
-   "population": "bundle",
-   "author": null,
-   "author_kind": null,
-   "as_of": null,
-   "date": "2026-12-04",
-   "falsifier": [
-    "Work executed under a design other than its registration; a replicate run off the registered grid, seeds, or protocol; an outcome filed that is not the mechanical consequence of a registered act over its filed pins."
-   ],
-   "falsifier_counts": {
-    "present": 1,
-    "evaluable": null
-   },
-   "does_not_establish": null,
-   "aee_state": null,
-   "displayed_score": {
-    "state": "empty"
-   },
-   "sign_refs": [],
-   "sources": [
-    {
-     "claim_id": "C119-1",
-     "document_id": null,
-     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
-     "role": "source_of_record",
-     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
-     "spec": "119-permutation-native-power-audit"
-    }
-   ],
-   "matrix_row": {
-    "cells": [
-     {
-      "row": "119-permutation-native-power-audit/C119-1",
-      "column": "spec.md",
-      "column_class": "documents",
-      "relation": "supports",
-      "rule": "R2",
-      "citations": [
-       "119-permutation-native-power-audit/C119-1",
-       "spec.md"
-      ]
-     }
-    ],
-    "empty": false
-   },
-   "settling_bearing": null,
-   "annotations": [],
-   "evidence": {
-    "column_summary": {
-     "studies": {
-      "columns": 10,
-      "cells": 0
-     },
-     "documents": {
-      "columns": 321,
-      "cells": 1
-     },
-     "research_checks": {
-      "columns": 31,
-      "cells": 0
-     },
-     "anchors": {
-      "columns": 287,
-      "cells": 0
-     },
-     "corpus_texts": {
-      "columns": 0,
-      "cells": 0
-     }
-    },
-    "source_document": {
-     "claim_id": "C119-1",
-     "document_id": null,
-     "path": "specs/119-permutation-native-power-audit/aee-claims.json",
-     "role": "source_of_record",
-     "sha256": "a0bcd49155a9b71ce4ed2559fbaf7db6184c545b21a788606a93b68a146d3b91",
-     "spec": "119-permutation-native-power-audit"
+     "sha256": "a8546437e56efcb6701af556bbc67f6e6802f90fe49cfb0ebed9a01983612d44",
+     "spec": "120-formative-rival-competing-model"
     },
     "sign_records": []
    }
@@ -184859,7 +184733,7 @@
   "semantics": "glossa-settle-1",
   "assignment_sets": {
    "record": "glossa-indus/ledger/assignment-sets.json",
-   "sha256": "e71ee28414f911de4008f1ddbba8138bc535dd86f2e40506a53d7c794d410895",
+   "sha256": "20006455528484daba7b70eb4ae5a56e6033805d9964b511eb3e50f501719edc",
    "register": {
     "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
     "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
@@ -184903,15 +184777,15 @@
   },
   "runs": [
    {
-    "record": "settling-20261205T045810Z-58fe69",
+    "record": "settling-20261206T022253Z-086161",
     "scenario": "incumbent-over-subset",
     "candidate": "incumbent",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "260d53bcf38de48b8495f1efefe66be15e1ee8953a1882d11d036ab5b6d5f493",
-      "lines": 1233
+      "sha256": "7068f59556c6ab285eae59316db27b2b64ba4bce28b58eb596a829b48a445716",
+      "lines": 1232
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -184962,15 +184836,15 @@
     }
    },
    {
-    "record": "settling-20261205T045336Z-9a3709",
+    "record": "settling-20261206T022330Z-eec9c0",
     "scenario": "full-register-over-subset",
     "candidate": "full-register",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "260d53bcf38de48b8495f1efefe66be15e1ee8953a1882d11d036ab5b6d5f493",
-      "lines": 1233
+      "sha256": "7068f59556c6ab285eae59316db27b2b64ba4bce28b58eb596a829b48a445716",
+      "lines": 1232
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -185025,7 +184899,7 @@
   ],
   "comparison": {
    "record": "specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json",
-   "sha256": "d6b34ee46d8fbde8f003d424225e9df8c35b32d02557e8f4c0bfcc5282fe4bf4",
+   "sha256": "47aa1521ef2b1c75b386a7af07b2ba3760da38393f39f1f77ac7b2d1cb5d753f",
    "result": {
     "claims_compared": [
      {
@@ -185273,7 +185147,7 @@
   },
   "canonicals": {
    "record": "glossa-indus/ledger/settling-canonical.json",
-   "sha256": "2b9007bcc8f36fcaeb773db857d632164933f8523fc69aa1f6156bff11d6e7cd",
+   "sha256": "650e9448c6be1bb3c6e09b7352902aca3038075620f808ae9b4ccb8fe6850b08",
    "scenarios": [
     {
      "id": "null-over-subset",
@@ -185608,8 +185482,8 @@
   },
   "reach": {
    "claims_with_sign_refs": 1,
-   "claims_total": 1183,
-   "claims_untouched_by_any_run": 1182,
+   "claims_total": 1182,
+   "claims_untouched_by_any_run": 1181,
    "s_r3": {
     "status": "UNMEASURED",
     "class_table": null,
