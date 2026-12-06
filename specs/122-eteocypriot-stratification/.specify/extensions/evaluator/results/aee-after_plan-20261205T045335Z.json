@@ -1,0 +1,1754 @@
+{
+  "schema_version": "1.0",
+  "evaluator": {
+    "id": "aee",
+    "version": "1.0.0",
+    "name": "Applied Epistemic Engineering",
+    "url": "https://github.com/electrohire/spec-kit-aee"
+  },
+  "phase": "after_plan",
+  "outcome": "iterate",
+  "summary": "Assessed 7 claim(s); found 30 failure mode(s); 7 claim(s) below the 0.70 confidence threshold. Shared evidence: 1 supporting source(s) shared across 7 of 7 claim(s); the same evidence set supports multiple claims (FR-2.8, reporting only, no outcome effect in this phase). Draft cap: 7 draft claim(s) capped at gather_evidence/iterate (FR-2.3). Stage cap: 7 claim(s) below stage 'explained'; the outcome cannot be 'pass' (Spec 004 R1.4). Not understood: 14 residual unknown(s) are recorded on this ass",
+  "findings": [
+    {
+      "id": "AEE-C122-1-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C122-1-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "spec.md",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C122-1-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C122-2, C122-3, C122-4, C122-5, C122-6, C122-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C122-1-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    },
+    {
+      "id": "AEE-C122-2-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C122-2-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "spec.md",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C122-2-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C122-1, C122-3, C122-4, C122-5, C122-6, C122-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C122-2-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    },
+    {
+      "id": "AEE-C122-3-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C122-3-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "spec.md",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C122-3-COUNTEREXAMPLE-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Absolute language is used without a bounded domain",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Counterexample challenge"
+    },
+    {
+      "id": "AEE-C122-3-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C122-1, C122-2, C122-4, C122-5, C122-6, C122-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C122-3-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    },
+    {
+      "id": "AEE-C122-4-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C122-4-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "spec.md",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C122-4-COUNTEREXAMPLE-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Absolute language is used without a bounded domain",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Counterexample challenge"
+    },
+    {
+      "id": "AEE-C122-4-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C122-1, C122-2, C122-3, C122-5, C122-6, C122-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C122-4-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    },
+    {
+      "id": "AEE-C122-5-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C122-5-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "spec.md",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C122-5-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C122-1, C122-2, C122-3, C122-4, C122-6, C122-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C122-5-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    },
+    {
+      "id": "AEE-C122-6-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C122-6-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "spec.md",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C122-6-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C122-1, C122-2, C122-3, C122-4, C122-5, C122-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C122-6-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    },
+    {
+      "id": "AEE-C122-7-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C122-7-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "spec.md",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C122-7-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C122-1, C122-2, C122-3, C122-4, C122-5, C122-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C122-7-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hi"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    }
+  ],
+  "next_action": {
+    "kind": "iterate",
+    "target_phase": "plan",
+    "message": "Revise the current phase to address 30 finding(s)."
+  },
+  "metadata": {
+    "timestamp": "2026-12-05T04:53:35.430159Z",
+    "artifacts_evaluated": [
+      "specs/122-eteocypriot-stratification/aee-claims.json"
+    ],
+    "model": null,
+    "deterministic": true,
+    "engine_version": "1.6.0",
+    "aee_methodology_version": "2.1",
+    "lanes": {
+      "lane_1": {
+        "label": "machine verification",
+        "outcome": "iterate",
+        "threshold": 0.7,
+        "claims_at_or_above_threshold": 0,
+        "claims_below_threshold": 7
+      },
+      "lane_2": {
+        "label": "human acceptance",
+        "stage_counts": {
+          "created": 7,
+          "checked": 0,
+          "explained": 0,
+          "accepted": 0,
+          "digested": 0
+        },
+        "claims_below_explained": 7,
+        "exposition_covered_claims": 0,
+        "exposition_missing_claims": 7,
+        "verified_unexplained_claims": 0,
+        "stage_capped_claims": 0,
+        "attribution_contested_claims": 0
+      }
+    },
+    "lane_1_outcome": "iterate",
+    "headline_outcome": "iterate",
+    "not_understood": [
+      "C122-1: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C122-1: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+      "C122-2: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C122-2: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+      "C122-3: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C122-3: propagated score 0.089 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+      "C122-4: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C122-4: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+      "C122-5: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C122-5: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+      "C122-6: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C122-6: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+      "C122-7: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C122-7: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded."
+    ],
+    "reported_statuses": {
+      "C122-1": "draft",
+      "C122-2": "draft",
+      "C122-3": "draft",
+      "C122-4": "draft",
+      "C122-5": "draft",
+      "C122-6": "draft",
+      "C122-7": "draft"
+    },
+    "evidence_kind_translations": []
+  },
+  "state": {
+    "aee": {
+      "project": "round-s-tooling-fix-20261129",
+      "claims": [
+        {
+          "id": "C122-1",
+          "text": "The objective of spec.md section 1, the objects and pins of section 2, the fields of section 3, the rule table of section 4, the consequence map of section 5, the E-9 and correction-note scope of section 6, the sequencing and closure of section 7, the non-interference of section 8, and the kill criteria of section 9 are the Eteocypriot 224-Record Stratification of this spec, and no work under it runs under any other design. Does not establish: that any row will classify in any particular stratum, or that the study will reach any particular count.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "spec.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hidden record leg-eteocypriot.md, 2026-12-04: the package's 224 rows decompose 137 witness / 87 context, every row sign_id_sequence null, transcription not started on any witness row, every row carrying the blanket language field eteocypriot against the package README's own concession; no stratification pass exists over the witness rows; Spec 101 section 2 contradicts the executed Androkles intake of the same date); the package as staged at hf-stage-2026-12-04/eteocypriot (data/witnesses-dev.jsonl, 78 rows, file SHA-256 2cfe5caa97ede56d9c67573e4d92f4c4d4a56d58e514f9c27aecc692f206b9bb, split pin 9a4988e15f10b530600897a0af1144aedf273555de5c104aec59e36e675f2c31; data/witnesses-generation.jsonl, 146 rows, file SHA-256 028a6fca55b9f8b1c2fdfe58b02dee3164561670250850c11d5571601a3315a9, split pin c31fde53426fdc96945cdc2f4f6ca5c2dfc28a7a20b9868916278c6d850fe560; published to axiovex/glossa-eteocypriot, head 777fe33d); the per-row custody dossiers (tower glossa-custody/context-sweep-2026-12/eteocypriot/dossiers/, 224 files, the institutions' own records as captured 2026-12-03); the delimitation of record (Perna 2015, as carried on the frozen corpus's face: the Eteocypriot-defining inscriptions of Amathus; Egetmeyer's Woerterbuch as counted by Duhoux 2009, 23 records, 585 syllabograms); and the executed Androkles intake record of 2026-11-22 (dedication A transcribed from Hermary & Masson 1982 pp. 238-239 at 15 signs in 3 segments; corpus state corpus-androkles-intake-2026-11-22.json, SHA-256 8ca9b23c2f455e1e2cd0dbfecebf844f3d904fe95c33a346b2edb38ded139e5a; dedication B's side null on the ground that the edition contains no sign-level transcription of it).",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "Work executed under a design other than its registration; a row classified other than under section 4's rule table; an outcome filed that is not the mechanical consequence of a registered act over its filed pins; Spec 101 or Spec 117 T009 executed under colour of this spec."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "spec.md",
+          "domain": "",
+          "confidence": 0.16375000000000003,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C122-1-BOUNDARY-CHALLENGE",
+              "claim_id": "C122-1",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-1-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C122-1",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-1-INDEPENDENCE-UNMODELED",
+              "claim_id": "C122-1",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C122-2, C122-3, C122-4, C122-5, C122-6, C122-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-1-DRAFT-CAP",
+              "claim_id": "C122-1",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        },
+        {
+          "id": "C122-2",
+          "text": "The pass's object is the 224 Tier A rows of the Eteocypriot package as staged (witnesses-dev.jsonl, 78 rows, SHA-256 2cfe5caa...; witnesses-generation.jsonl, 146 rows, SHA-256 028a6fca...; split pins of record as filed in spec.md section 2): 224 distinct record_ids, 137 witness rows and 87 context rows, every row carrying language: eteocypriot and sign_id_sequence: null, transcription not started on any witness row. Does not establish: that the package's rows describe their objects correctly; the pass classifies from the institutions' records as captured.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "spec.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hidden record leg-eteocypriot.md, 2026-12-04: the package's 224 rows decompose 137 witness / 87 context, every row sign_id_sequence null, transcription not started on any witness row, every row carrying the blanket language field eteocypriot against the package README's own concession; no stratification pass exists over the witness rows; Spec 101 section 2 contradicts the executed Androkles intake of the same date); the package as staged at hf-stage-2026-12-04/eteocypriot (data/witnesses-dev.jsonl, 78 rows, file SHA-256 2cfe5caa97ede56d9c67573e4d92f4c4d4a56d58e514f9c27aecc692f206b9bb, split pin 9a4988e15f10b530600897a0af1144aedf273555de5c104aec59e36e675f2c31; data/witnesses-generation.jsonl, 146 rows, file SHA-256 028a6fca55b9f8b1c2fdfe58b02dee3164561670250850c11d5571601a3315a9, split pin c31fde53426fdc96945cdc2f4f6ca5c2dfc28a7a20b9868916278c6d850fe560; published to axiovex/glossa-eteocypriot, head 777fe33d); the per-row custody dossiers (tower glossa-custody/context-sweep-2026-12/eteocypriot/dossiers/, 224 files, the institutions' own records as captured 2026-12-03); the delimitation of record (Perna 2015, as carried on the frozen corpus's face: the Eteocypriot-defining inscriptions of Amathus; Egetmeyer's Woerterbuch as counted by Duhoux 2009, 23 records, 585 syllabograms); and the executed Androkles intake record of 2026-11-22 (dedication A transcribed from Hermary & Masson 1982 pp. 238-239 at 15 signs in 3 segments; corpus state corpus-androkles-intake-2026-11-22.json, SHA-256 8ca9b23c2f455e1e2cd0dbfecebf844f3d904fe95c33a346b2edb38ded139e5a; dedication B's side null on the ground that the edition contains no sign-level transcription of it).",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "Either file at its pin failing to reproduce the stated row counts, record classes, or field states on re-derivation; a row classified that is not in the pinned files; a pinned row left unclassified by the execution."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "spec.md",
+          "domain": "",
+          "confidence": 0.16375000000000003,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C122-2-BOUNDARY-CHALLENGE",
+              "claim_id": "C122-2",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-2-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C122-2",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-2-INDEPENDENCE-UNMODELED",
+              "claim_id": "C122-2",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C122-1, C122-3, C122-4, C122-5, C122-6, C122-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-2-DRAFT-CAP",
+              "claim_id": "C122-2",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        },
+        {
+          "id": "C122-3",
+          "text": "For every row, script and language class are recorded as independent fields, each from the holding institution's own record and the identities of section 4 alone; a Cypriot-syllabic script verdict never by itself produces an Eteocypriot language verdict; and a record whose institution record states neither script nor language is filed UNDETERMINED in both, never guessed in either direction. Does not establish: that the institutions' records are complete; a record that states nothing yields UNDETERMINED however inscribed the object may be in fact.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "spec.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hidden record leg-eteocypriot.md, 2026-12-04: the package's 224 rows decompose 137 witness / 87 context, every row sign_id_sequence null, transcription not started on any witness row, every row carrying the blanket language field eteocypriot against the package README's own concession; no stratification pass exists over the witness rows; Spec 101 section 2 contradicts the executed Androkles intake of the same date); the package as staged at hf-stage-2026-12-04/eteocypriot (data/witnesses-dev.jsonl, 78 rows, file SHA-256 2cfe5caa97ede56d9c67573e4d92f4c4d4a56d58e514f9c27aecc692f206b9bb, split pin 9a4988e15f10b530600897a0af1144aedf273555de5c104aec59e36e675f2c31; data/witnesses-generation.jsonl, 146 rows, file SHA-256 028a6fca55b9f8b1c2fdfe58b02dee3164561670250850c11d5571601a3315a9, split pin c31fde53426fdc96945cdc2f4f6ca5c2dfc28a7a20b9868916278c6d850fe560; published to axiovex/glossa-eteocypriot, head 777fe33d); the per-row custody dossiers (tower glossa-custody/context-sweep-2026-12/eteocypriot/dossiers/, 224 files, the institutions' own records as captured 2026-12-03); the delimitation of record (Perna 2015, as carried on the frozen corpus's face: the Eteocypriot-defining inscriptions of Amathus; Egetmeyer's Woerterbuch as counted by Duhoux 2009, 23 records, 585 syllabograms); and the executed Androkles intake record of 2026-11-22 (dedication A transcribed from Hermary & Masson 1982 pp. 238-239 at 15 signs in 3 segments; corpus state corpus-androkles-intake-2026-11-22.json, SHA-256 8ca9b23c2f455e1e2cd0dbfecebf844f3d904fe95c33a346b2edb38ded139e5a; dedication B's side null on the ground that the edition contains no sign-level transcription of it).",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "A filed row whose language verdict is Eteocypriot resting on script evidence alone; a filed UNDETERMINED row whose institution record in fact states a script or a language the table omits; a verdict resting on the package's blanket language field."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "spec.md",
+          "domain": "",
+          "confidence": 0.08875000000000002,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C122-3-BOUNDARY-CHALLENGE",
+              "claim_id": "C122-3",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-3-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C122-3",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-3-COUNTEREXAMPLE-CHALLENGE",
+              "claim_id": "C122-3",
+              "challenge": "Counterexample challenge",
+              "breakpoint": "Absolute language is used without a bounded domain",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-3-INDEPENDENCE-UNMODELED",
+              "claim_id": "C122-3",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C122-1, C122-2, C122-4, C122-5, C122-6, C122-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-3-DRAFT-CAP",
+              "claim_id": "C122-3",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        },
+        {
+          "id": "C122-4",
+          "text": "The execution classifies all 224 pinned rows, each exactly once, and each filed row carries its institution, its record identifier, the evidence text relied on, the section 4 rule that produced the verdict, and its evidence grade. Does not establish: that the classification of any individual row is correct beyond its cited evidence; each verdict stands or falls with the record it cites.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "spec.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hidden record leg-eteocypriot.md, 2026-12-04: the package's 224 rows decompose 137 witness / 87 context, every row sign_id_sequence null, transcription not started on any witness row, every row carrying the blanket language field eteocypriot against the package README's own concession; no stratification pass exists over the witness rows; Spec 101 section 2 contradicts the executed Androkles intake of the same date); the package as staged at hf-stage-2026-12-04/eteocypriot (data/witnesses-dev.jsonl, 78 rows, file SHA-256 2cfe5caa97ede56d9c67573e4d92f4c4d4a56d58e514f9c27aecc692f206b9bb, split pin 9a4988e15f10b530600897a0af1144aedf273555de5c104aec59e36e675f2c31; data/witnesses-generation.jsonl, 146 rows, file SHA-256 028a6fca55b9f8b1c2fdfe58b02dee3164561670250850c11d5571601a3315a9, split pin c31fde53426fdc96945cdc2f4f6ca5c2dfc28a7a20b9868916278c6d850fe560; published to axiovex/glossa-eteocypriot, head 777fe33d); the per-row custody dossiers (tower glossa-custody/context-sweep-2026-12/eteocypriot/dossiers/, 224 files, the institutions' own records as captured 2026-12-03); the delimitation of record (Perna 2015, as carried on the frozen corpus's face: the Eteocypriot-defining inscriptions of Amathus; Egetmeyer's Woerterbuch as counted by Duhoux 2009, 23 records, 585 syllabograms); and the executed Androkles intake record of 2026-11-22 (dedication A transcribed from Hermary & Masson 1982 pp. 238-239 at 15 signs in 3 segments; corpus state corpus-androkles-intake-2026-11-22.json, SHA-256 8ca9b23c2f455e1e2cd0dbfecebf844f3d904fe95c33a346b2edb38ded139e5a; dedication B's side null on the ground that the edition contains no sign-level transcription of it).",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "A pinned row absent from the filed table or present twice; a filed row without an institution, a record identifier, or a cited rule; a count in the execution's summary that does not re-derive from the filed rows."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "spec.md",
+          "domain": "",
+          "confidence": 0.16375000000000003,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C122-4-BOUNDARY-CHALLENGE",
+              "claim_id": "C122-4",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-4-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C122-4",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-4-COUNTEREXAMPLE-CHALLENGE",
+              "claim_id": "C122-4",
+              "challenge": "Counterexample challenge",
+              "breakpoint": "Absolute language is used without a bounded domain",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-4-INDEPENDENCE-UNMODELED",
+              "claim_id": "C122-4",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C122-1, C122-2, C122-3, C122-5, C122-6, C122-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-4-DRAFT-CAP",
+              "claim_id": "C122-4",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        },
+        {
+          "id": "C122-5",
+          "text": "The counts of strata (a), (b), and (c) are computed from the filed per-row fields under section 4's mechanical stratum rule, with the unit (records) named; and the execution files the honest count statement of section 5 in place of any statement of the form 'we hold N Eteocypriot witnesses' about this package. Does not establish: that stratum (a)'s rows are corpus members; corpus membership remains what the frozen corpus and its registered intakes say it is.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "spec.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hidden record leg-eteocypriot.md, 2026-12-04: the package's 224 rows decompose 137 witness / 87 context, every row sign_id_sequence null, transcription not started on any witness row, every row carrying the blanket language field eteocypriot against the package README's own concession; no stratification pass exists over the witness rows; Spec 101 section 2 contradicts the executed Androkles intake of the same date); the package as staged at hf-stage-2026-12-04/eteocypriot (data/witnesses-dev.jsonl, 78 rows, file SHA-256 2cfe5caa97ede56d9c67573e4d92f4c4d4a56d58e514f9c27aecc692f206b9bb, split pin 9a4988e15f10b530600897a0af1144aedf273555de5c104aec59e36e675f2c31; data/witnesses-generation.jsonl, 146 rows, file SHA-256 028a6fca55b9f8b1c2fdfe58b02dee3164561670250850c11d5571601a3315a9, split pin c31fde53426fdc96945cdc2f4f6ca5c2dfc28a7a20b9868916278c6d850fe560; published to axiovex/glossa-eteocypriot, head 777fe33d); the per-row custody dossiers (tower glossa-custody/context-sweep-2026-12/eteocypriot/dossiers/, 224 files, the institutions' own records as captured 2026-12-03); the delimitation of record (Perna 2015, as carried on the frozen corpus's face: the Eteocypriot-defining inscriptions of Amathus; Egetmeyer's Woerterbuch as counted by Duhoux 2009, 23 records, 585 syllabograms); and the executed Androkles intake record of 2026-11-22 (dedication A transcribed from Hermary & Masson 1982 pp. 238-239 at 15 signs in 3 segments; corpus state corpus-androkles-intake-2026-11-22.json, SHA-256 8ca9b23c2f455e1e2cd0dbfecebf844f3d904fe95c33a346b2edb38ded139e5a; dedication B's side null on the ground that the edition contains no sign-level transcription of it).",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "A stratum count that does not re-derive from the filed table under the registered rule; an execution summary that counts a stratum (a) row as a corpus intake, a transcribed witness, or a sign count; a program statement after this pass that cites the package as N Eteocypriot witnesses in the blanket form."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "spec.md",
+          "domain": "",
+          "confidence": 0.16375000000000003,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C122-5-BOUNDARY-CHALLENGE",
+              "claim_id": "C122-5",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-5-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C122-5",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-5-INDEPENDENCE-UNMODELED",
+              "claim_id": "C122-5",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C122-1, C122-2, C122-3, C122-4, C122-6, C122-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-5-DRAFT-CAP",
+              "claim_id": "C122-5",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        },
+        {
+          "id": "C122-6",
+          "text": "The execution landing adjudicates the Androkles name-bearing question on the record from the intake evidence of section 2, stating which segment, if any, is name-bearing and at what certainty the edition carries it, and what the adjudication does and does not do to floor F-E1b; and it files the one-paragraph correction note in Spec 101's package pointing Spec 101 section 2 at the executed intake record. Does not establish: that floor F-E1b is satisfied for any future design; whether the segment counts as legible for a floor is a future registration's design decision, and Spec 096's frozen verdicts do not move.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "spec.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hidden record leg-eteocypriot.md, 2026-12-04: the package's 224 rows decompose 137 witness / 87 context, every row sign_id_sequence null, transcription not started on any witness row, every row carrying the blanket language field eteocypriot against the package README's own concession; no stratification pass exists over the witness rows; Spec 101 section 2 contradicts the executed Androkles intake of the same date); the package as staged at hf-stage-2026-12-04/eteocypriot (data/witnesses-dev.jsonl, 78 rows, file SHA-256 2cfe5caa97ede56d9c67573e4d92f4c4d4a56d58e514f9c27aecc692f206b9bb, split pin 9a4988e15f10b530600897a0af1144aedf273555de5c104aec59e36e675f2c31; data/witnesses-generation.jsonl, 146 rows, file SHA-256 028a6fca55b9f8b1c2fdfe58b02dee3164561670250850c11d5571601a3315a9, split pin c31fde53426fdc96945cdc2f4f6ca5c2dfc28a7a20b9868916278c6d850fe560; published to axiovex/glossa-eteocypriot, head 777fe33d); the per-row custody dossiers (tower glossa-custody/context-sweep-2026-12/eteocypriot/dossiers/, 224 files, the institutions' own records as captured 2026-12-03); the delimitation of record (Perna 2015, as carried on the frozen corpus's face: the Eteocypriot-defining inscriptions of Amathus; Egetmeyer's Woerterbuch as counted by Duhoux 2009, 23 records, 585 syllabograms); and the executed Androkles intake record of 2026-11-22 (dedication A transcribed from Hermary & Masson 1982 pp. 238-239 at 15 signs in 3 segments; corpus state corpus-androkles-intake-2026-11-22.json, SHA-256 8ca9b23c2f455e1e2cd0dbfecebf844f3d904fe95c33a346b2edb38ded139e5a; dedication B's side null on the ground that the edition contains no sign-level transcription of it).",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "An execution landing without the adjudication or without the correction note; an adjudication resting on evidence other than the intake record and the edition statements it transcribes; a correction note that amends Spec 101's claim, preconditions, or design, or that executes any part of Spec 101."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "spec.md",
+          "domain": "",
+          "confidence": 0.16375000000000003,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C122-6-BOUNDARY-CHALLENGE",
+              "claim_id": "C122-6",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-6-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C122-6",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-6-INDEPENDENCE-UNMODELED",
+              "claim_id": "C122-6",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C122-1, C122-2, C122-3, C122-4, C122-5, C122-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-6-DRAFT-CAP",
+              "claim_id": "C122-6",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        },
+        {
+          "id": "C122-7",
+          "text": "This registration moves no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program: the frozen corpus file is byte-identical to its pin, Spec 101's C101-1 stands as filed and Spec 101 is not executed, Spec 117's Outcome B filing and the Spec 096 corpus amendment of 2026-12-04 stand as filed, the sealed validation reserve is not touched, the published Hugging Face dataset is not modified, and PROGRAM-STATE.md is not edited by this leg. Does not establish: that the program's other standings are correct; only that this study does not move them.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "spec.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "The owner's commission of 2026-12-04 23:42 ET (Glossa-Lab commission leg 5, RT-E2: the stratification pass over the 224 package records, the Androkles name-bearing adjudication (E-9) on the record in the same pass, and the correction note for Spec 101 section 2; Spec 101's successor execution (RT-E7) expressly excluded as owner-gated; the published HF dataset not to be modified; PROGRAM-STATE not to be edited by this leg); census section 12 entry RT-E2 and red team findings E-4, E-9 and E-11 (hidden record leg-eteocypriot.md, 2026-12-04: the package's 224 rows decompose 137 witness / 87 context, every row sign_id_sequence null, transcription not started on any witness row, every row carrying the blanket language field eteocypriot against the package README's own concession; no stratification pass exists over the witness rows; Spec 101 section 2 contradicts the executed Androkles intake of the same date); the package as staged at hf-stage-2026-12-04/eteocypriot (data/witnesses-dev.jsonl, 78 rows, file SHA-256 2cfe5caa97ede56d9c67573e4d92f4c4d4a56d58e514f9c27aecc692f206b9bb, split pin 9a4988e15f10b530600897a0af1144aedf273555de5c104aec59e36e675f2c31; data/witnesses-generation.jsonl, 146 rows, file SHA-256 028a6fca55b9f8b1c2fdfe58b02dee3164561670250850c11d5571601a3315a9, split pin c31fde53426fdc96945cdc2f4f6ca5c2dfc28a7a20b9868916278c6d850fe560; published to axiovex/glossa-eteocypriot, head 777fe33d); the per-row custody dossiers (tower glossa-custody/context-sweep-2026-12/eteocypriot/dossiers/, 224 files, the institutions' own records as captured 2026-12-03); the delimitation of record (Perna 2015, as carried on the frozen corpus's face: the Eteocypriot-defining inscriptions of Amathus; Egetmeyer's Woerterbuch as counted by Duhoux 2009, 23 records, 585 syllabograms); and the executed Androkles intake record of 2026-11-22 (dedication A transcribed from Hermary & Masson 1982 pp. 238-239 at 15 signs in 3 segments; corpus state corpus-androkles-intake-2026-11-22.json, SHA-256 8ca9b23c2f455e1e2cd0dbfecebf844f3d904fe95c33a346b2edb38ded139e5a; dedication B's side null on the ground that the edition contains no sign-level transcription of it).",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "A diff attributable to this registration in any other spec's standings, records of outcome, or frozen objects, beyond the cascade surfaces the registration record names (the claims ledger, the canonical pin, the settling run store, the generated layers, and the census pins) and, at execution, the Spec 101 section 2 correction note the registration itself specifies."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "spec.md",
+          "domain": "",
+          "confidence": 0.16375000000000003,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C122-7-BOUNDARY-CHALLENGE",
+              "claim_id": "C122-7",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-7-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C122-7",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-7-INDEPENDENCE-UNMODELED",
+              "claim_id": "C122-7",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C122-1, C122-2, C122-3, C122-4, C122-5, C122-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C122-7-DRAFT-CAP",
+              "claim_id": "C122-7",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        }
+      ],
+      "scores": {
+        "C122-1": {
+          "claim_id": "C122-1",
+          "direct_score": 0.16375000000000003,
+          "propagated_score": 0.16375000000000003,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 1.0,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        },
+        "C122-2": {
+          "claim_id": "C122-2",
+          "direct_score": 0.16375000000000003,
+          "propagated_score": 0.16375000000000003,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 1.0,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        },
+        "C122-3": {
+          "claim_id": "C122-3",
+          "direct_score": 0.08875000000000002,
+          "propagated_score": 0.08875000000000002,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 0.5,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Falsification test \"A filed row whose language verdict is Eteocypriot resting on script evidence alone; a filed UNDETERMINED row whose institution record in fact states a script or a language the table omits; a verdict resting on the package's blanket language field.\" earns partial credit (FR-8.7): failed criteria: no checkable condition (no numeric bound, comparator, or observation/action term)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        },
+        "C122-4": {
+          "claim_id": "C122-4",
+          "direct_score": 0.16375000000000003,
+          "propagated_score": 0.16375000000000003,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 1.0,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        },
+        "C122-5": {
+          "claim_id": "C122-5",
+          "direct_score": 0.16375000000000003,
+          "propagated_score": 0.16375000000000003,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 1.0,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        },
+        "C122-6": {
+          "claim_id": "C122-6",
+          "direct_score": 0.16375000000000003,
+          "propagated_score": 0.16375000000000003,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 1.0,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        },
+        "C122-7": {
+          "claim_id": "C122-7",
+          "direct_score": 0.16375000000000003,
+          "propagated_score": 0.16375000000000003,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 1.0,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        }
+      },
+      "recoveries": [
+        {
+          "failure_id": "AEE-C122-1-BOUNDARY-CHALLENGE",
+          "claim_id": "C122-1",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C122-2-BOUNDARY-CHALLENGE",
+          "claim_id": "C122-2",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C122-3-BOUNDARY-CHALLENGE",
+          "claim_id": "C122-3",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C122-3-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C122-3",
+          "strategy": "narrow_boundary",
+          "action": "Narrow the claim or document evidence covering the entire domain.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C122-4-BOUNDARY-CHALLENGE",
+          "claim_id": "C122-4",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C122-4-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C122-4",
+          "strategy": "narrow_boundary",
+          "action": "Narrow the claim or document evidence covering the entire domain.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C122-5-BOUNDARY-CHALLENGE",
+          "claim_id": "C122-5",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C122-6-BOUNDARY-CHALLENGE",
+          "claim_id": "C122-6",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C122-7-BOUNDARY-CHALLENGE",
+          "claim_id": "C122-7",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C122-1-INDEPENDENCE-UNMODELED",
+          "claim_id": "C122-1",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C122-1-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C122-1",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C122-2-INDEPENDENCE-UNMODELED",
+          "claim_id": "C122-2",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C122-2-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C122-2",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C122-3-INDEPENDENCE-UNMODELED",
+          "claim_id": "C122-3",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C122-3-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C122-3",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C122-4-INDEPENDENCE-UNMODELED",
+          "claim_id": "C122-4",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C122-4-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C122-4",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C122-5-INDEPENDENCE-UNMODELED",
+          "claim_id": "C122-5",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C122-5-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C122-5",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C122-6-INDEPENDENCE-UNMODELED",
+          "claim_id": "C122-6",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C122-6-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C122-6",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C122-7-INDEPENDENCE-UNMODELED",
+          "claim_id": "C122-7",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C122-7-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C122-7",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C122-1-DRAFT-CAP",
+          "claim_id": "C122-1",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        },
+        {
+          "failure_id": "AEE-C122-2-DRAFT-CAP",
+          "claim_id": "C122-2",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        },
+        {
+          "failure_id": "AEE-C122-3-DRAFT-CAP",
+          "claim_id": "C122-3",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        },
+        {
+          "failure_id": "AEE-C122-4-DRAFT-CAP",
+          "claim_id": "C122-4",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        },
+        {
+          "failure_id": "AEE-C122-5-DRAFT-CAP",
+          "claim_id": "C122-5",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        },
+        {
+          "failure_id": "AEE-C122-6-DRAFT-CAP",
+          "claim_id": "C122-6",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        },
+        {
+          "failure_id": "AEE-C122-7-DRAFT-CAP",
+          "claim_id": "C122-7",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        }
+      ]
+    }
+  }
+}
