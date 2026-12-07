@@ -47,3 +47,43 @@ failed; full backend suite (CI invocation) 3,114 passed / 0 failed /
 30 skipped / 1 deselected; closing ledger gate as recorded in the
 cascade record. Execution follows as T009 under a follow-up branch
 off the merged registration.
+
+## 2026-12-07 — Execution (T009): preflight PASS, Outcome B
+
+Executed exactly as registered (spec.md §§3, 5, 6, 7) in the
+follow-up worktree off the merged registration; harness
+`harness/s128.py` (SHA-256
+`7fc3ed9e20b8520560100a3b07895f4c5abf3508a2526666cd8145e5b0ec3338`).
+Raw outputs: `records/execution-2026-12-07/`
+(`preflight-replicates.json`, `preflight-verdict.json`,
+`ranked-candidates.json`); outcome record:
+`records/execution-outcome-2026-12-07.md`.
+
+Gates before search: corpus pin verified (KC-1); the §3 derivation
+under the sealed-field guard yields exactly the 9 segments / 54
+signs with no sealed-field read (KC-3 silent); the §5.1 sign
+inventory measures 38 types. Harness conformance: the per-restart
+annealer reproduces Spec 116's `search_f1` exactly on two corpora at
+their registered seeds (fits identical to full precision, boundaries
+identical).
+
+Preflight (Part B): **PASS**. Median morpheme-boundary F1 over the
+20 true replicates **0.9210** (bar 0.80; per-replicate range 0.6286
+to 1.0000); minimum true fit **−21.4107** strictly exceeds the
+maximum false-positive fit **−33.0247** (separation margin +11.6140
+nats). Admission line filed: **−21.4107**.
+
+Ranking run (Part C): 10 runs × 8 restarts; the 80 restart-best
+slots collapse to **2 distinct candidates** — rank 1 at fit
+−43.0469 (79 of 80 provenances; margin to next 1.2176; margin to the
+admission line −21.6362) and rank 2 at −44.2645 (1 provenance;
+margin to the line −22.8538). Anchor diagnostic (reported, never
+scored): both candidates split segments 4 and 5 after the initial
+*a*, leaving the remainder of each anchored segment whole.
+
+**Outcome B — NO ADMITTED CANDIDATE AT THIS FREEZE.** The frozen
+study's "Too Thin to Test" verdict stands; gaps G-1 (Androkles sign
+streams) and G-2 (unsealing / new material) named on the outcome
+record. Kill criteria: KC-1, KC-3, KC-4 silent; KC-2 not engaged;
+KC-5 observed. The study is CLOSED under §8. No standing, verdict,
+anchor, or tally in any program moved.

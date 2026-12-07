@@ -1,0 +1,1149 @@
+{
+ "admission_line": -21.410691801311714,
+ "admitted_count": 0,
+ "candidates": [
+  {
+   "anchor_diagnostic": [
+    {
+     "pieces": [
+      [
+       "a"
+      ],
+      [
+       "ri",
+       "si",
+       "to",
+       "no",
+       "se"
+      ]
+     ],
+     "segment": 4,
+     "whole": false
+    },
+    {
+     "pieces": [
+      [
+       "a"
+      ],
+      [
+       "ra",
+       "to",
+       "wa",
+       "na",
+       "ka",
+       "so",
+       "ko",
+       "o",
+       "se"
+      ]
+     ],
+     "segment": 5,
+     "whole": false
+    }
+   ],
+   "at_or_above_line": false,
+   "cut_set": [
+    [
+     1
+    ],
+    [],
+    [
+     11
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [],
+    [],
+    [
+     1
+    ],
+    []
+   ],
+   "data_pins": {
+    "corpus": "specs/096-eteocypriot-program/corpus/corpus.json",
+    "corpus_id": "eteocypriot-pilot-corpus",
+    "corpus_sha256": "130f5d3a7a3a0ca1b4f6e52be4730f1aee27f5b830b83e1461583e334a44aff8",
+    "corpus_version": "1.2.0",
+    "length_vector": [
+     2,
+     3,
+     12,
+     6,
+     10,
+     7,
+     7,
+     2,
+     5
+    ],
+    "n_tokens": 54,
+    "sign_inventory": [
+     "?",
+     "a",
+     "e",
+     "i",
+     "ja",
+     "ka",
+     "ke",
+     "ki",
+     "ko",
+     "ku",
+     "la",
+     "li",
+     "lo",
+     "ma",
+     "me",
+     "mi",
+     "mu",
+     "na",
+     "ne",
+     "ni",
+     "no",
+     "o",
+     "po",
+     "ra",
+     "re",
+     "ri",
+     "ro",
+     "sa",
+     "se",
+     "si",
+     "so",
+     "ta",
+     "te",
+     "ti",
+     "to",
+     "tu",
+     "u",
+     "wa"
+    ],
+    "sign_inventory_size": 38
+   },
+   "ending_inventory": [
+    [
+     "ka",
+     "i",
+     "li",
+     "po",
+     "ti"
+    ],
+    [
+     "ke",
+     "ra",
+     "ke",
+     "re",
+     "tu",
+     "lo",
+     "se"
+    ],
+    [
+     "lo"
+    ],
+    [
+     "ma",
+     "to",
+     "ri"
+    ],
+    [
+     "na"
+    ],
+    [
+     "ra",
+     "to",
+     "wa",
+     "na",
+     "ka",
+     "so",
+     "ko",
+     "o",
+     "se"
+    ],
+    [
+     "ri",
+     "si",
+     "to",
+     "no",
+     "se"
+    ],
+    [
+     "ta",
+     "ka",
+     "na",
+     "?",
+     "?",
+     "so",
+     "ti"
+    ]
+   ],
+   "fit": -43.046892926781055,
+   "margin_to_admission_line": -21.63620112546934,
+   "margin_to_next": 1.217594183707007,
+   "provenance": [
+    {
+     "proposals": 20000,
+     "restart": 0,
+     "run": 0,
+     "run_seed": 128901,
+     "search_seed": 828901
+    },
+    {
+     "proposals": 20000,
+     "restart": 1,
+     "run": 0,
+     "run_seed": 128901,
+     "search_seed": 828901
+    },
+    {
+     "proposals": 20000,
+     "restart": 2,
+     "run": 0,
+     "run_seed": 128901,
+     "search_seed": 828901
+    },
+    {
+     "proposals": 20000,
+     "restart": 3,
+     "run": 0,
+     "run_seed": 128901,
+     "search_seed": 828901
+    },
+    {
+     "proposals": 20000,
+     "restart": 4,
+     "run": 0,
+     "run_seed": 128901,
+     "search_seed": 828901
+    },
+    {
+     "proposals": 20000,
+     "restart": 5,
+     "run": 0,
+     "run_seed": 128901,
+     "search_seed": 828901
+    },
+    {
+     "proposals": 20000,
+     "restart": 6,
+     "run": 0,
+     "run_seed": 128901,
+     "search_seed": 828901
+    },
+    {
+     "proposals": 20000,
+     "restart": 7,
+     "run": 0,
+     "run_seed": 128901,
+     "search_seed": 828901
+    },
+    {
+     "proposals": 20000,
+     "restart": 0,
+     "run": 1,
+     "run_seed": 128902,
+     "search_seed": 828902
+    },
+    {
+     "proposals": 20000,
+     "restart": 1,
+     "run": 1,
+     "run_seed": 128902,
+     "search_seed": 828902
+    },
+    {
+     "proposals": 20000,
+     "restart": 2,
+     "run": 1,
+     "run_seed": 128902,
+     "search_seed": 828902
+    },
+    {
+     "proposals": 20000,
+     "restart": 3,
+     "run": 1,
+     "run_seed": 128902,
+     "search_seed": 828902
+    },
+    {
+     "proposals": 20000,
+     "restart": 4,
+     "run": 1,
+     "run_seed": 128902,
+     "search_seed": 828902
+    },
+    {
+     "proposals": 20000,
+     "restart": 5,
+     "run": 1,
+     "run_seed": 128902,
+     "search_seed": 828902
+    },
+    {
+     "proposals": 20000,
+     "restart": 6,
+     "run": 1,
+     "run_seed": 128902,
+     "search_seed": 828902
+    },
+    {
+     "proposals": 20000,
+     "restart": 7,
+     "run": 1,
+     "run_seed": 128902,
+     "search_seed": 828902
+    },
+    {
+     "proposals": 20000,
+     "restart": 0,
+     "run": 2,
+     "run_seed": 128903,
+     "search_seed": 828903
+    },
+    {
+     "proposals": 20000,
+     "restart": 1,
+     "run": 2,
+     "run_seed": 128903,
+     "search_seed": 828903
+    },
+    {
+     "proposals": 20000,
+     "restart": 2,
+     "run": 2,
+     "run_seed": 128903,
+     "search_seed": 828903
+    },
+    {
+     "proposals": 20000,
+     "restart": 3,
+     "run": 2,
+     "run_seed": 128903,
+     "search_seed": 828903
+    },
+    {
+     "proposals": 20000,
+     "restart": 4,
+     "run": 2,
+     "run_seed": 128903,
+     "search_seed": 828903
+    },
+    {
+     "proposals": 20000,
+     "restart": 5,
+     "run": 2,
+     "run_seed": 128903,
+     "search_seed": 828903
+    },
+    {
+     "proposals": 20000,
+     "restart": 6,
+     "run": 2,
+     "run_seed": 128903,
+     "search_seed": 828903
+    },
+    {
+     "proposals": 20000,
+     "restart": 7,
+     "run": 2,
+     "run_seed": 128903,
+     "search_seed": 828903
+    },
+    {
+     "proposals": 20000,
+     "restart": 0,
+     "run": 3,
+     "run_seed": 128904,
+     "search_seed": 828904
+    },
+    {
+     "proposals": 20000,
+     "restart": 1,
+     "run": 3,
+     "run_seed": 128904,
+     "search_seed": 828904
+    },
+    {
+     "proposals": 20000,
+     "restart": 2,
+     "run": 3,
+     "run_seed": 128904,
+     "search_seed": 828904
+    },
+    {
+     "proposals": 20000,
+     "restart": 3,
+     "run": 3,
+     "run_seed": 128904,
+     "search_seed": 828904
+    },
+    {
+     "proposals": 20000,
+     "restart": 4,
+     "run": 3,
+     "run_seed": 128904,
+     "search_seed": 828904
+    },
+    {
+     "proposals": 20000,
+     "restart": 5,
+     "run": 3,
+     "run_seed": 128904,
+     "search_seed": 828904
+    },
+    {
+     "proposals": 20000,
+     "restart": 6,
+     "run": 3,
+     "run_seed": 128904,
+     "search_seed": 828904
+    },
+    {
+     "proposals": 20000,
+     "restart": 7,
+     "run": 3,
+     "run_seed": 128904,
+     "search_seed": 828904
+    },
+    {
+     "proposals": 20000,
+     "restart": 0,
+     "run": 4,
+     "run_seed": 128905,
+     "search_seed": 828905
+    },
+    {
+     "proposals": 20000,
+     "restart": 1,
+     "run": 4,
+     "run_seed": 128905,
+     "search_seed": 828905
+    },
+    {
+     "proposals": 20000,
+     "restart": 2,
+     "run": 4,
+     "run_seed": 128905,
+     "search_seed": 828905
+    },
+    {
+     "proposals": 20000,
+     "restart": 3,
+     "run": 4,
+     "run_seed": 128905,
+     "search_seed": 828905
+    },
+    {
+     "proposals": 20000,
+     "restart": 4,
+     "run": 4,
+     "run_seed": 128905,
+     "search_seed": 828905
+    },
+    {
+     "proposals": 20000,
+     "restart": 5,
+     "run": 4,
+     "run_seed": 128905,
+     "search_seed": 828905
+    },
+    {
+     "proposals": 20000,
+     "restart": 6,
+     "run": 4,
+     "run_seed": 128905,
+     "search_seed": 828905
+    },
+    {
+     "proposals": 20000,
+     "restart": 7,
+     "run": 4,
+     "run_seed": 128905,
+     "search_seed": 828905
+    },
+    {
+     "proposals": 20000,
+     "restart": 0,
+     "run": 5,
+     "run_seed": 128906,
+     "search_seed": 828906
+    },
+    {
+     "proposals": 20000,
+     "restart": 1,
+     "run": 5,
+     "run_seed": 128906,
+     "search_seed": 828906
+    },
+    {
+     "proposals": 20000,
+     "restart": 2,
+     "run": 5,
+     "run_seed": 128906,
+     "search_seed": 828906
+    },
+    {
+     "proposals": 20000,
+     "restart": 4,
+     "run": 5,
+     "run_seed": 128906,
+     "search_seed": 828906
+    },
+    {
+     "proposals": 20000,
+     "restart": 5,
+     "run": 5,
+     "run_seed": 128906,
+     "search_seed": 828906
+    },
+    {
+     "proposals": 20000,
+     "restart": 6,
+     "run": 5,
+     "run_seed": 128906,
+     "search_seed": 828906
+    },
+    {
+     "proposals": 20000,
+     "restart": 7,
+     "run": 5,
+     "run_seed": 128906,
+     "search_seed": 828906
+    },
+    {
+     "proposals": 20000,
+     "restart": 0,
+     "run": 6,
+     "run_seed": 128907,
+     "search_seed": 828907
+    },
+    {
+     "proposals": 20000,
+     "restart": 1,
+     "run": 6,
+     "run_seed": 128907,
+     "search_seed": 828907
+    },
+    {
+     "proposals": 20000,
+     "restart": 2,
+     "run": 6,
+     "run_seed": 128907,
+     "search_seed": 828907
+    },
+    {
+     "proposals": 20000,
+     "restart": 3,
+     "run": 6,
+     "run_seed": 128907,
+     "search_seed": 828907
+    },
+    {
+     "proposals": 20000,
+     "restart": 4,
+     "run": 6,
+     "run_seed": 128907,
+     "search_seed": 828907
+    },
+    {
+     "proposals": 20000,
+     "restart": 5,
+     "run": 6,
+     "run_seed": 128907,
+     "search_seed": 828907
+    },
+    {
+     "proposals": 20000,
+     "restart": 6,
+     "run": 6,
+     "run_seed": 128907,
+     "search_seed": 828907
+    },
+    {
+     "proposals": 20000,
+     "restart": 7,
+     "run": 6,
+     "run_seed": 128907,
+     "search_seed": 828907
+    },
+    {
+     "proposals": 20000,
+     "restart": 0,
+     "run": 7,
+     "run_seed": 128908,
+     "search_seed": 828908
+    },
+    {
+     "proposals": 20000,
+     "restart": 1,
+     "run": 7,
+     "run_seed": 128908,
+     "search_seed": 828908
+    },
+    {
+     "proposals": 20000,
+     "restart": 2,
+     "run": 7,
+     "run_seed": 128908,
+     "search_seed": 828908
+    },
+    {
+     "proposals": 20000,
+     "restart": 3,
+     "run": 7,
+     "run_seed": 128908,
+     "search_seed": 828908
+    },
+    {
+     "proposals": 20000,
+     "restart": 4,
+     "run": 7,
+     "run_seed": 128908,
+     "search_seed": 828908
+    },
+    {
+     "proposals": 20000,
+     "restart": 5,
+     "run": 7,
+     "run_seed": 128908,
+     "search_seed": 828908
+    },
+    {
+     "proposals": 20000,
+     "restart": 6,
+     "run": 7,
+     "run_seed": 128908,
+     "search_seed": 828908
+    },
+    {
+     "proposals": 20000,
+     "restart": 7,
+     "run": 7,
+     "run_seed": 128908,
+     "search_seed": 828908
+    },
+    {
+     "proposals": 20000,
+     "restart": 0,
+     "run": 8,
+     "run_seed": 128909,
+     "search_seed": 828909
+    },
+    {
+     "proposals": 20000,
+     "restart": 1,
+     "run": 8,
+     "run_seed": 128909,
+     "search_seed": 828909
+    },
+    {
+     "proposals": 20000,
+     "restart": 2,
+     "run": 8,
+     "run_seed": 128909,
+     "search_seed": 828909
+    },
+    {
+     "proposals": 20000,
+     "restart": 3,
+     "run": 8,
+     "run_seed": 128909,
+     "search_seed": 828909
+    },
+    {
+     "proposals": 20000,
+     "restart": 4,
+     "run": 8,
+     "run_seed": 128909,
+     "search_seed": 828909
+    },
+    {
+     "proposals": 20000,
+     "restart": 5,
+     "run": 8,
+     "run_seed": 128909,
+     "search_seed": 828909
+    },
+    {
+     "proposals": 20000,
+     "restart": 6,
+     "run": 8,
+     "run_seed": 128909,
+     "search_seed": 828909
+    },
+    {
+     "proposals": 20000,
+     "restart": 7,
+     "run": 8,
+     "run_seed": 128909,
+     "search_seed": 828909
+    },
+    {
+     "proposals": 20000,
+     "restart": 0,
+     "run": 9,
+     "run_seed": 128910,
+     "search_seed": 828910
+    },
+    {
+     "proposals": 20000,
+     "restart": 1,
+     "run": 9,
+     "run_seed": 128910,
+     "search_seed": 828910
+    },
+    {
+     "proposals": 20000,
+     "restart": 2,
+     "run": 9,
+     "run_seed": 128910,
+     "search_seed": 828910
+    },
+    {
+     "proposals": 20000,
+     "restart": 3,
+     "run": 9,
+     "run_seed": 128910,
+     "search_seed": 828910
+    },
+    {
+     "proposals": 20000,
+     "restart": 4,
+     "run": 9,
+     "run_seed": 128910,
+     "search_seed": 828910
+    },
+    {
+     "proposals": 20000,
+     "restart": 5,
+     "run": 9,
+     "run_seed": 128910,
+     "search_seed": 828910
+    },
+    {
+     "proposals": 20000,
+     "restart": 6,
+     "run": 9,
+     "run_seed": 128910,
+     "search_seed": 828910
+    },
+    {
+     "proposals": 20000,
+     "restart": 7,
+     "run": 9,
+     "run_seed": 128910,
+     "search_seed": 828910
+    }
+   ],
+   "rank": 1,
+   "segmentation": [
+    [
+     [
+      "a"
+     ],
+     [
+      "na"
+     ]
+    ],
+    [
+     [
+      "ma",
+      "to",
+      "ri"
+     ]
+    ],
+    [
+     [
+      "u",
+      "mi",
+      "e",
+      "sa",
+      "i",
+      "mu",
+      "ku",
+      "la",
+      "i",
+      "la",
+      "sa"
+     ],
+     [
+      "na"
+     ]
+    ],
+    [
+     [
+      "a"
+     ],
+     [
+      "ri",
+      "si",
+      "to",
+      "no",
+      "se"
+     ]
+    ],
+    [
+     [
+      "a"
+     ],
+     [
+      "ra",
+      "to",
+      "wa",
+      "na",
+      "ka",
+      "so",
+      "ko",
+      "o",
+      "se"
+     ]
+    ],
+    [
+     [
+      "ke",
+      "ra",
+      "ke",
+      "re",
+      "tu",
+      "lo",
+      "se"
+     ]
+    ],
+    [
+     [
+      "ta",
+      "ka",
+      "na",
+      "?",
+      "?",
+      "so",
+      "ti"
+     ]
+    ],
+    [
+     [
+      "a"
+     ],
+     [
+      "lo"
+     ]
+    ],
+    [
+     [
+      "ka",
+      "i",
+      "li",
+      "po",
+      "ti"
+     ]
+    ]
+   ]
+  },
+  {
+   "anchor_diagnostic": [
+    {
+     "pieces": [
+      [
+       "a"
+      ],
+      [
+       "ri",
+       "si",
+       "to",
+       "no",
+       "se"
+      ]
+     ],
+     "segment": 4,
+     "whole": false
+    },
+    {
+     "pieces": [
+      [
+       "a"
+      ],
+      [
+       "ra",
+       "to",
+       "wa",
+       "na",
+       "ka",
+       "so",
+       "ko",
+       "o",
+       "se"
+      ]
+     ],
+     "segment": 5,
+     "whole": false
+    }
+   ],
+   "at_or_above_line": false,
+   "cut_set": [
+    [
+     1
+    ],
+    [],
+    [],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [],
+    [],
+    [
+     1
+    ],
+    []
+   ],
+   "data_pins": {
+    "corpus": "specs/096-eteocypriot-program/corpus/corpus.json",
+    "corpus_id": "eteocypriot-pilot-corpus",
+    "corpus_sha256": "130f5d3a7a3a0ca1b4f6e52be4730f1aee27f5b830b83e1461583e334a44aff8",
+    "corpus_version": "1.2.0",
+    "length_vector": [
+     2,
+     3,
+     12,
+     6,
+     10,
+     7,
+     7,
+     2,
+     5
+    ],
+    "n_tokens": 54,
+    "sign_inventory": [
+     "?",
+     "a",
+     "e",
+     "i",
+     "ja",
+     "ka",
+     "ke",
+     "ki",
+     "ko",
+     "ku",
+     "la",
+     "li",
+     "lo",
+     "ma",
+     "me",
+     "mi",
+     "mu",
+     "na",
+     "ne",
+     "ni",
+     "no",
+     "o",
+     "po",
+     "ra",
+     "re",
+     "ri",
+     "ro",
+     "sa",
+     "se",
+     "si",
+     "so",
+     "ta",
+     "te",
+     "ti",
+     "to",
+     "tu",
+     "u",
+     "wa"
+    ],
+    "sign_inventory_size": 38
+   },
+   "ending_inventory": [
+    [
+     "ka",
+     "i",
+     "li",
+     "po",
+     "ti"
+    ],
+    [
+     "ke",
+     "ra",
+     "ke",
+     "re",
+     "tu",
+     "lo",
+     "se"
+    ],
+    [
+     "lo"
+    ],
+    [
+     "ma",
+     "to",
+     "ri"
+    ],
+    [
+     "na"
+    ],
+    [
+     "ra",
+     "to",
+     "wa",
+     "na",
+     "ka",
+     "so",
+     "ko",
+     "o",
+     "se"
+    ],
+    [
+     "ri",
+     "si",
+     "to",
+     "no",
+     "se"
+    ],
+    [
+     "ta",
+     "ka",
+     "na",
+     "?",
+     "?",
+     "so",
+     "ti"
+    ],
+    [
+     "u",
+     "mi",
+     "e",
+     "sa",
+     "i",
+     "mu",
+     "ku",
+     "la",
+     "i",
+     "la",
+     "sa",
+     "na"
+    ]
+   ],
+   "fit": -44.26448711048806,
+   "margin_to_admission_line": -22.85379530917635,
+   "margin_to_next": null,
+   "provenance": [
+    {
+     "proposals": 20000,
+     "restart": 3,
+     "run": 5,
+     "run_seed": 128906,
+     "search_seed": 828906
+    }
+   ],
+   "rank": 2,
+   "segmentation": [
+    [
+     [
+      "a"
+     ],
+     [
+      "na"
+     ]
+    ],
+    [
+     [
+      "ma",
+      "to",
+      "ri"
+     ]
+    ],
+    [
+     [
+      "u",
+      "mi",
+      "e",
+      "sa",
+      "i",
+      "mu",
+      "ku",
+      "la",
+      "i",
+      "la",
+      "sa",
+      "na"
+     ]
+    ],
+    [
+     [
+      "a"
+     ],
+     [
+      "ri",
+      "si",
+      "to",
+      "no",
+      "se"
+     ]
+    ],
+    [
+     [
+      "a"
+     ],
+     [
+      "ra",
+      "to",
+      "wa",
+      "na",
+      "ka",
+      "so",
+      "ko",
+      "o",
+      "se"
+     ]
+    ],
+    [
+     [
+      "ke",
+      "ra",
+      "ke",
+      "re",
+      "tu",
+      "lo",
+      "se"
+     ]
+    ],
+    [
+     [
+      "ta",
+      "ka",
+      "na",
+      "?",
+      "?",
+      "so",
+      "ti"
+     ]
+    ],
+    [
+     [
+      "a"
+     ],
+     [
+      "lo"
+     ]
+    ],
+    [
+     [
+      "ka",
+      "i",
+      "li",
+      "po",
+      "ti"
+     ]
+    ]
+   ]
+  }
+ ],
+ "distinct_candidates": 2,
+ "outcome": "B",
+ "slots": 80
+}
