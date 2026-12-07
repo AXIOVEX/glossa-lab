@@ -167,12 +167,16 @@ design at any corpus of this shape).
 **C126-6 — The measures are read under the Q-M-1
 calibration.** Every figure this study files is
 read as spec.md §3.7 states: the reference labels
-are rule-constructed (of 1,719 provenances:
+are rule-constructed (over the filed 1,719:
 suffix-alone 1,703, suffix+filiation 12,
-suffix+theonym 3, filiation-alone 1), per-form
-independent warrant is absent and marked absent,
-and P-3 precision is membership in the reference
-suffix inventory, not demonstrated morphemes. The
+suffix+theonym 3, filiation-alone 1; over the
+re-extracted 1,917 of spec.md §2: suffix-alone
+1,901, suffix+filiation 10, suffix+theonym 3,
+filiation-alone 2, and 1 double-filiation),
+per-form independent warrant is absent and marked
+absent, and P-3 precision is membership in the
+reference suffix inventory, not demonstrated
+morphemes. The
 study's verdicts are verdicts about the specified
 design against the operational reference on the
 pinned inputs. The P-0 control's labels are

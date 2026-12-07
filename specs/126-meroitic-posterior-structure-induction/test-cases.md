@@ -28,9 +28,14 @@ extracted by the harness's `extract` subcommand at
 the execution freeze are compared against Spec
 112's filed sets (1,719 forms, file SHA-256
 `a9e30b54a6f477683e9ac9dc352b7c51390803b536fbbb91a3b2620f67a0149a`):
-byte-identity is the expected result, and any delta
-is stated in the freeze record with its cause
-before the preflight runs.
+the delta is computed form by form and stated in
+the freeze record with its cause before the
+preflight runs (the delta of record, measured at
+drafting: 1,917 forms, 465 added, 267 removed, 141
+changed, caused by the post-audit corpus_form
+corrections of spec.md §2; the re-extracted set is
+the preflight's reference, and the floors are
+unchanged).
 
 **TC-126-03 (design and gate form).** spec.md and
 the registration together state, with no gap an

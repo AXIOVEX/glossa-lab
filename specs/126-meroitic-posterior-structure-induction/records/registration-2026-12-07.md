@@ -66,12 +66,39 @@ Spec 123 landings").
   byte-identical to the Spec 107/109 control of record).
 - `records/aee-assessment-2026-12-07.json` — the AEE after-plan
   assessment, filed byte-identical to the generated assessment
-  (`aee-after_plan-20261207T234424Z.json`, SHA-256 prefix
-  `58a05a33…`).
+  (`aee-after_plan-20261207T234944Z.json`, SHA-256 prefix
+  `4ebbc5dc…`).
+
+## Drafting corrections from development measurement
+
+Two corrections were made to the package after its first commit,
+from measurements taken during harness development (fixtures and
+custody objects only; no ground truth was scored), and are filed
+here so the registration's history is complete:
+
+1. **Ground-truth re-extraction delta.** Re-extracting the ground
+   truth by Spec 112's filed construction over the post-audit gold
+   morphology pin of record (`644a148d…`) yields 1,917 forms, not
+   the filed 1,719: the audit of 2026-12-05 corrected corpus_form
+   values the extraction consumes (the -o, -le, and -lewi entries,
+   lowercase e for the pre-audit file's capital E), collapsing the
+   E/o stream duplicates (suffix union 24 → 20 strings; 465 forms
+   added, 267 removed, 141 changed against Spec 114's filed
+   extract). spec.md §2, §3.7, and §5 and TC-126-02 were corrected
+   to state the delta and its cause on their faces; the floors are
+   unchanged, and the freeze record will restate the delta before
+   the preflight runs. The first drafting of §2 said the audit
+   corrected only fields the extraction does not consume; the
+   measurement disproved that sentence and it was replaced.
+2. **Control seed registry.** spec.md §5 leg (ii) now names all
+   four control shuffle/sampler seeds (20261213–20261216) as the
+   frozen harness implements them.
 
 ## AEE
 
-`run_aee.py assess --phase after_plan` over the seven claims: outcome
+`run_aee.py assess --phase after_plan` over the seven claims (run
+over the corrected bundle of the drafting-corrections note above):
+outcome
 **iterate** — 7 claims assessed, 32 failure modes found, all seven
 claims below the 0.70 confidence threshold and draft-capped at
 gather_evidence/iterate (FR-2.3), 14 residual unknowns recorded. The

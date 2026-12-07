@@ -88,7 +88,8 @@ def tc03():
     for floor in ["0.80", "0.90", "0.20"]:
         check("TC-126-03 floor value %s present" % floor, floor in spec)
     for seed in ["20261208", "20261209", "20261210", "20261211",
-                 "20261212", "20261213", "20261214"]:
+                 "20261212", "20261213", "20261214", "20261215",
+                 "20261216"]:
         check("TC-126-03 seed %s registered" % seed, seed in spec)
     tc = read("test-cases.md")
     for i in range(1, 7):

@@ -110,10 +110,24 @@ study assigns a meaning to any Meroitic form.
   re-extracted at the execution freeze by Spec 112's
   filed construction and re-pinned there (the
   Spec 112 filed set: 1,719 forms, SHA-256
-  `a9e30b54…`; the audit of 2026-12-05 corrected
-  fields the extraction does not consume, and the
-  freeze record states the re-extraction's result
-  against the filed pin either way).
+  `a9e30b54…`, extracted over the pre-audit pin
+  `c5dc8f34…`). The audit of 2026-12-05 corrected
+  corpus_form values in this file — among them the
+  -o, -le, and -lewi entries, written with
+  lowercase e where the pre-audit file wrote
+  capital E — and the extraction consumes
+  corpus_form, so the re-extracted set differs from
+  the filed set: 1,917 forms, the suffix union 20
+  strings against the filed 24 (the E/o stream
+  duplicates collapse), with 465 forms added, 267
+  removed, and 141 changed against Spec 114's filed
+  extract. The freeze record states this delta in
+  full before the preflight runs (TC-126-02). The
+  floors of §5 are unchanged; what changed is the
+  reference data, corrected by the program's own
+  audit before this registration existed, and the
+  predecessors' verdicts stand as filed against
+  the extraction of their day.
 - **The deciphered control corpus (§5, P-0):** the
   Latin text of Caesar, *De Bello Gallico* I–IV
   (Project Gutenberg eBook #218), SHA-256
@@ -290,11 +304,14 @@ code with the harness beyond the corpus pins
 
 This design's dependence on Q-M-1 is stated on its
 face. The preflight's reference labels are
-rule-constructed (Spec 112's calibration account:
-of 1,719 provenances, suffix-alone 1,703,
+rule-constructed (Spec 112's calibration account,
+over the filed 1,719: suffix-alone 1,703,
 suffix+filiation 12, suffix+theonym 3,
-filiation-alone 1; per-form independent warrant is
-absent and marked absent). P-3 "precision" is
+filiation-alone 1; over the re-extracted 1,917 of
+§2: suffix-alone 1,901, suffix+filiation 10,
+suffix+theonym 3, filiation-alone 2, and 1 form
+carrying two filiation rules; per-form independent
+warrant is absent and marked absent). P-3 "precision" is
 membership in the reference suffix inventory, not
 demonstrated morphemes. This study's verdicts are
 therefore verdicts about the specified design
@@ -391,10 +408,10 @@ unlabeled. Legs:
 - **(ii) Partial validity.** Precision at least
   **0.80** against the registered ending inventory
   (the endings of length at least 2 in the list
-  above) under the §3.2 construction (control null
-  seed 20261213, control ratio seed 20261214), AND
-  the character-shuffle proposal ratio at most
-  **0.20**.
+  above) under the §3.2 construction (control seeds:
+  τ corpus 20261213, τ sampler 20261214, ratio
+  corpus 20261215, ratio sampler 20261216), AND the
+  character-shuffle proposal ratio at most **0.20**.
 - **(iii) Numeral-class measurement (filed, not
   gated).** The §3.3 machinery's classes over the
   pseudo-texts, read against the registered Latin
@@ -424,11 +441,13 @@ under are this design's, as registered in §3.
 
 - **P-1, segmentation recovery.** Median boundary
   F1 at least **0.80** over the ground-truth set
-  (1,719 forms as filed under Spec 112, re-extracted
-  and re-pinned at the freeze, TC-126-02), scored
-  on the filed (median-probability) segmentation's
-  boundaries under the carried scoring rule (exact
-  rational arithmetic).
+  (1,719 forms as filed under Spec 112; 1,917 forms
+  as re-extracted at the freeze over the post-audit
+  pin of §2, the delta stated there and in the
+  freeze record, TC-126-02), scored on the filed
+  (median-probability) segmentation's boundaries
+  under the carried scoring rule (exact rational
+  arithmetic).
 - **P-2, formula-slot recovery.** The positional-
   class sequence statistic's induced sequence
   matches the label (the template order restricted
@@ -439,7 +458,9 @@ under are this design's, as registered in §3.
   filler entropy).
 - **P-3, partial validity and the shuffle
   controls.** Precision at least **0.80** against
-  the gold suffix union (24 strings), AND the
+  the gold suffix union (24 strings as filed under
+  Spec 112; 20 strings as re-extracted at the
+  freeze over the post-audit pin, §2), AND the
   character-shuffle proposal ratio at most
   **0.20**, AND the slot-yield ratio at most
   **0.20** — the carried conjunction.
