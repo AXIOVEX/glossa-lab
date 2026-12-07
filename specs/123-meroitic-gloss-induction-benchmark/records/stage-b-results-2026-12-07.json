@@ -1,0 +1,177 @@
+{
+ "arms_test": {
+  "disposition": "the Part V constraint-based arms test is filed as no-adoption for want of an admissible population and a single-channel baseline; the benchmark reports the per-channel design findings above and no composite result (rule A: no cross-channel pooling outside the arms test, TH-6)",
+  "held_out_set": [],
+  "outcome": "NO ADOPTION",
+  "population": [],
+  "propagation_set": [],
+  "th4_condition_1": "unmet: no arm could be generated or scored, because no channel is admissible to Stage B and the arms population over admissible channels is empty",
+  "th4_condition_2": "unmet: no single-channel baseline exists, because no channel ran Stage B"
+ },
+ "channels": {
+  "AR": {
+   "claim_supported": null,
+   "disposition": "design finding (KC-5): the channel's detection-rate exhibit does not meet TH-1, so the channel does not enter Stage B; TH-3 is not reached; no recovery count, no null, and no claim is filed for this channel",
+   "eligible_n": 13,
+   "eligible_set": [
+    "ato",
+    "st",
+    "wos",
+    "amni",
+    "amnpte",
+    "apedemk",
+    "bedewe",
+    "tolkte",
+    "qoreti",
+    "at",
+    "asr",
+    "nbr",
+    "tewiseti"
+   ],
+   "exhibit": {
+    "constituted": false,
+    "reason": "the channel's frozen supply is attestation context material and carries no candidate-gloss supply; no deterministic recovery procedure over context material is registered, so no detection-rate exhibit can be constituted under rule L; the channel's evidence enters Stage B only through the Part V arms test"
+   },
+   "null_summary": null,
+   "recovery_count": null,
+   "th1_admissible": false,
+   "th2_floor_met": true,
+   "verdict": "NOT ADMISSIBLE"
+  },
+  "CL": {
+   "claim_supported": null,
+   "disposition": "design finding (KC-5): the channel's detection-rate exhibit does not meet TH-1, so the channel does not enter Stage B; TH-3 is not reached; no recovery count, no null, and no claim is filed for this channel",
+   "eligible_n": 8,
+   "eligible_set": [
+    "abr",
+    "kdi",
+    "ato",
+    "ked",
+    "l-",
+    "mlo",
+    "st",
+    "qo"
+   ],
+   "exhibit": {
+    "constituted": true,
+    "n": 10,
+    "rate": 0.1,
+    "recovered": 1
+   },
+   "null_summary": null,
+   "recovery_count": null,
+   "th1_admissible": false,
+   "th2_floor_met": true,
+   "verdict": "NOT ADMISSIBLE"
+  },
+  "CT": {
+   "claim_supported": null,
+   "disposition": "design finding (KC-5): the channel's detection-rate exhibit does not meet TH-1, so the channel does not enter Stage B; TH-3 is not reached; no recovery count, no null, and no claim is filed for this channel",
+   "eligible_n": 11,
+   "eligible_set": [
+    "mlo",
+    "wos",
+    "sorey",
+    "amni",
+    "ant",
+    "apote",
+    "pelmos",
+    "ssor",
+    "bedewe",
+    "nbr",
+    "mk"
+   ],
+   "exhibit": {
+    "constituted": true,
+    "n": 17,
+    "rate": 0.058823529411764705,
+    "recovered": 1
+   },
+   "null_summary": null,
+   "recovery_count": null,
+   "th1_admissible": false,
+   "th2_floor_met": true,
+   "verdict": "NOT ADMISSIBLE"
+  },
+  "PR": {
+   "claim_supported": null,
+   "disposition": "design finding (KC-5): the channel's detection-rate exhibit does not meet TH-1, so the channel does not enter Stage B; TH-3 is not reached; no recovery count, no null, and no claim is filed for this channel",
+   "eligible_n": 15,
+   "eligible_set": [
+    "amni",
+    "qore",
+    "ktke",
+    "pqr",
+    "ant",
+    "apote",
+    "pelmos",
+    "ssor",
+    "kdite",
+    "ste",
+    "wide",
+    "sem",
+    "mte",
+    "yetmde",
+    "terike"
+   ],
+   "exhibit": {
+    "constituted": false,
+    "reason": "the channel's frozen supply is attestation context material and carries no candidate-gloss supply; no deterministic recovery procedure over context material is registered, so no detection-rate exhibit can be constituted under rule L; the channel's evidence enters Stage B only through the Part V arms test"
+   },
+   "null_summary": null,
+   "recovery_count": null,
+   "th1_admissible": false,
+   "th2_floor_met": true,
+   "verdict": "NOT ADMISSIBLE"
+  },
+  "ST": {
+   "claim_supported": null,
+   "disposition": "design finding (KC-5): the channel's detection-rate exhibit does not meet TH-1, so the channel does not enter Stage B; TH-3 is not reached; no recovery count, no null, and no claim is filed for this channel",
+   "eligible_n": 22,
+   "eligible_set": [
+    "abr",
+    "kdi",
+    "ato",
+    "ked",
+    "mlo",
+    "st",
+    "qo",
+    "wos",
+    "sorey",
+    "qore",
+    "pqr",
+    "kdite",
+    "ste",
+    "wide",
+    "sem",
+    "mte",
+    "yetmde",
+    "at",
+    "mk",
+    "terike",
+    "tewiseti",
+    "lẖ"
+   ],
+   "exhibit": {
+    "constituted": false,
+    "reason": "the channel's frozen supply is attestation context material and carries no candidate-gloss supply; no deterministic recovery procedure over context material is registered, so no detection-rate exhibit can be constituted under rule L; the channel's evidence enters Stage B only through the Part V arms test"
+   },
+   "null_summary": null,
+   "recovery_count": null,
+   "th1_admissible": false,
+   "th2_floor_met": true,
+   "verdict": "NOT ADMISSIBLE"
+  }
+ },
+ "closure": "both execution landings filed; the study closes on this record under spec.md s8, with no standing, verdict, anchor, or tally moved anywhere in the program",
+ "execution": "stage-b-execution-2026-12-07.py",
+ "input": {
+  "kc2_pins_all_match": true,
+  "stage_a_execution": "stage-a-execution-v2-2026-12-07.py",
+  "stage_a_results": "stage-a-results-2026-12-07.json"
+ },
+ "kc5_statement": "every channel's outcome is filed as a finding about the search and the information available; no threshold in spec.md s7 was adjusted (TH-6); a revised search design is a new registration, never a moved bar",
+ "kc6_statement": "Stage B consumed only the filed Stage A results; no validation-reserve, held-out, or newly acquired sealed text was read, profiled, or scored",
+ "spec": "123",
+ "stage": "B"
+}

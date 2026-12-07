@@ -1,0 +1,7954 @@
+{
+ "adjudication": [
+  {
+   "channels": {
+    "CL": {
+     "basis": "non-quarantined ASJP rows carry the true concept in the comparative pool",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "gross_entries": 23,
+     "present": true,
+     "quarantined_entries": 0,
+     "true_concept_forms_in_supply": 23
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 12,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "br",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "br"
+      },
+      {
+       "prefix": "br",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "br"
+      },
+      {
+       "prefix": "br",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "br"
+      },
+      {
+       "prefix": "abr",
+       "remainder": "yeqowi",
+       "text": "REM 0136",
+       "token": "abryeqowi"
+      },
+      {
+       "prefix": "br",
+       "remainder": "trl",
+       "text": "REM 0219",
+       "token": "brtrl"
+      },
+      {
+       "prefix": "br",
+       "remainder": "",
+       "text": "REM 0229",
+       "token": "br"
+      },
+      {
+       "prefix": "br",
+       "remainder": "xetlowi",
+       "text": "REM 0241",
+       "token": "brxetlowi"
+      },
+      {
+       "prefix": "br",
+       "remainder": "trlowi",
+       "text": "REM 0242",
+       "token": "brtrlowi"
+      },
+      {
+       "prefix": "br",
+       "remainder": "toye",
+       "text": "REM 0251",
+       "token": "brtoye"
+      },
+      {
+       "prefix": "br",
+       "remainder": "",
+       "text": "REM 0252",
+       "token": "br"
+      },
+      {
+       "prefix": "br",
+       "remainder": "tre",
+       "text": "REM 0289",
+       "token": "brtre"
+      },
+      {
+       "prefix": "br",
+       "remainder": "toye",
+       "text": "REM 0544",
+       "token": "brtoye"
+      },
+      {
+       "prefix": "abr",
+       "remainder": "sl",
+       "text": "REM 1003",
+       "token": "abrsl"
+      },
+      {
+       "prefix": "abr",
+       "remainder": "",
+       "text": "REM 1003",
+       "token": "abr"
+      },
+      {
+       "prefix": "abr",
+       "remainder": "sl",
+       "text": "REM 1003",
+       "token": "abrsl"
+      },
+      {
+       "prefix": "abr",
+       "remainder": "",
+       "text": "REM 1003",
+       "token": "abr"
+      },
+      {
+       "prefix": "abr",
+       "remainder": "sl",
+       "text": "REM 1003",
+       "token": "abrsl"
+      },
+      {
+       "prefix": "abr",
+       "remainder": "",
+       "text": "REM 1003",
+       "token": "abr"
+      },
+      {
+       "prefix": "abr",
+       "remainder": "sl",
+       "text": "REM 1003",
+       "token": "abrsl"
+      },
+      {
+       "prefix": "abr",
+       "remainder": "slw",
+       "text": "REM 1003",
+       "token": "abrslw"
+      },
+      {
+       "prefix": "abr",
+       "remainder": "ike",
+       "text": "REM 1003",
+       "token": "abrike"
+      },
+      {
+       "prefix": "abr",
+       "remainder": "slw",
+       "text": "REM 1003",
+       "token": "abrslw"
+      },
+      {
+       "prefix": "abr",
+       "remainder": "tnli",
+       "text": "F.O. 19",
+       "token": "abrtnli"
+      }
+     ],
+     "probe_seg_texts": 12,
+     "probe_seg_tokens": 23,
+     "probe_strict_texts": 4,
+     "probe_strict_tokens": 8
+    }
+   },
+   "form": "abr",
+   "gloss": "man"
+  },
+  {
+   "channels": {
+    "CL": {
+     "basis": "non-quarantined ASJP rows carry the true concept in the comparative pool",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "gross_entries": 5,
+     "present": true,
+     "quarantined_entries": 0,
+     "true_concept_forms_in_supply": 5
+    },
+    "CT": {
+     "basis": "stated equation is Greek/Latin only; no Greek corpus is in custody",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Greek"
+     ],
+     "present": false,
+     "stated_equations": 1,
+     "tla_attestation_hits": 0,
+     "tla_attested_equations": 0
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 36,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "kdi",
+       "remainder": "qo",
+       "text": "REM 0087",
+       "token": "kdiqo"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "lowi",
+       "text": "REM 0087",
+       "token": "kdilowi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "",
+       "text": "REM 0088",
+       "token": "kdi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "mloye",
+       "text": "REM 0094",
+       "token": "kdimloye"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "leb",
+       "text": "REM 0094",
+       "token": "kdileb"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "kdi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "ke",
+       "text": "REM 0094",
+       "token": "kdike"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "toyeqowi",
+       "text": "REM 0206",
+       "token": "kditoyeqowi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "towi",
+       "text": "REM 0208",
+       "token": "kditowi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "towi",
+       "text": "REM 0208",
+       "token": "kditowi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "tonyeqowi",
+       "text": "REM 0209",
+       "token": "kditonyeqowi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "toyeqowi",
+       "text": "REM 0223",
+       "token": "kditoyeqowi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "mnle",
+       "text": "REM 0230",
+       "token": "kdimNle"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "lqo",
+       "text": "REM 0235",
+       "token": "kdilqo"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "towi",
+       "text": "REM 0236",
+       "token": "kditowi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "",
+       "text": "REM 0247",
+       "token": "kdi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "towi",
+       "text": "REM 0254",
+       "token": "kditowi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "towi",
+       "text": "REM 0254",
+       "token": "kditowi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "towi",
+       "text": "REM 0259",
+       "token": "kditowi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "towi",
+       "text": "REM 0259",
+       "token": "kditowi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "qo",
+       "text": "REM 0261",
+       "token": "kdiqo"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "mnli",
+       "text": "REM 0269",
+       "token": "kdimnli"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "towi",
+       "text": "REM 0279",
+       "token": "kditowi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "towi",
+       "text": "REM 0279",
+       "token": "kditowi"
+      },
+      {
+       "prefix": "kdi",
+       "remainder": "lowi",
+       "text": "REM 0279",
+       "token": "kdilowi"
+      }
+     ],
+     "probe_seg_texts": 36,
+     "probe_seg_tokens": 61,
+     "probe_strict_texts": 7,
+     "probe_strict_tokens": 9
+    }
+   },
+   "form": "kdi",
+   "gloss": "woman"
+  },
+  {
+   "channels": {
+    "AR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 173,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0026",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0028",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0030",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0032",
+       "token": "ato"
+      },
+      {
+       "prefix": "ate",
+       "remainder": "re",
+       "text": "REM 0075",
+       "token": "atere"
+      },
+      {
+       "prefix": "ate",
+       "remainder": "repe",
+       "text": "REM 0075",
+       "token": "aterepe"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0085",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "mxe",
+       "text": "REM 0087",
+       "token": "atomXe"
+      },
+      {
+       "prefix": "ate",
+       "remainder": "tx",
+       "text": "REM 0087",
+       "token": "atetx"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "lis",
+       "text": "REM 0088",
+       "token": "atolis"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "lis",
+       "text": "REM 0097",
+       "token": "atolis"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "lis",
+       "text": "REM 0105",
+       "token": "atolis"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "lit",
+       "text": "REM 0112",
+       "token": "atolit"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "lit",
+       "text": "REM 0122",
+       "token": "atolit"
+      },
+      {
+       "prefix": "ate",
+       "remainder": "qi",
+       "text": "REM 0129",
+       "token": "ateqi"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0129",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0131",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "mxe",
+       "text": "REM 0133",
+       "token": "atomXe"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "mxe",
+       "text": "REM 0134",
+       "token": "atomXe"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0136",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0137",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0201",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0202",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0202",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0203",
+       "token": "ato"
+      }
+     ],
+     "probe_seg_texts": 173,
+     "probe_seg_tokens": 194,
+     "probe_strict_texts": 156,
+     "probe_strict_tokens": 164
+    },
+    "CL": {
+     "basis": "non-quarantined ASJP rows carry the true concept in the comparative pool",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "proto-form source (comparative pool)"
+     ],
+     "gross_entries": 25,
+     "present": true,
+     "quarantined_entries": 1,
+     "true_concept_forms_in_supply": 24
+    },
+    "CT": {
+     "basis": "stated equation is Greek/Latin only; no Greek corpus is in custody",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Greek"
+     ],
+     "present": false,
+     "stated_equations": 1,
+     "tla_attestation_hits": 0,
+     "tla_attested_equations": 0
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 173,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0026",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0028",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0030",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0032",
+       "token": "ato"
+      },
+      {
+       "prefix": "ate",
+       "remainder": "re",
+       "text": "REM 0075",
+       "token": "atere"
+      },
+      {
+       "prefix": "ate",
+       "remainder": "repe",
+       "text": "REM 0075",
+       "token": "aterepe"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0085",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "mxe",
+       "text": "REM 0087",
+       "token": "atomXe"
+      },
+      {
+       "prefix": "ate",
+       "remainder": "tx",
+       "text": "REM 0087",
+       "token": "atetx"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "lis",
+       "text": "REM 0088",
+       "token": "atolis"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "lis",
+       "text": "REM 0097",
+       "token": "atolis"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "lis",
+       "text": "REM 0105",
+       "token": "atolis"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "lit",
+       "text": "REM 0112",
+       "token": "atolit"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "lit",
+       "text": "REM 0122",
+       "token": "atolit"
+      },
+      {
+       "prefix": "ate",
+       "remainder": "qi",
+       "text": "REM 0129",
+       "token": "ateqi"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0129",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0131",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "mxe",
+       "text": "REM 0133",
+       "token": "atomXe"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "mxe",
+       "text": "REM 0134",
+       "token": "atomXe"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0136",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0137",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0201",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0202",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0202",
+       "token": "ato"
+      },
+      {
+       "prefix": "ato",
+       "remainder": "",
+       "text": "REM 0203",
+       "token": "ato"
+      }
+     ],
+     "probe_seg_texts": 173,
+     "probe_seg_tokens": 194,
+     "probe_strict_texts": 156,
+     "probe_strict_tokens": 164
+    }
+   },
+   "form": "ato",
+   "gloss": "water"
+  },
+  {
+   "channels": {
+    "CL": {
+     "basis": "non-quarantined ASJP rows carry the true concept in the comparative pool",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "proto-form source (comparative pool)"
+     ],
+     "gross_entries": 7,
+     "present": true,
+     "quarantined_entries": 1,
+     "true_concept_forms_in_supply": 6
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 3,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "kede",
+       "remainder": "bxeky",
+       "text": "REM 0094",
+       "token": "kedebxeky"
+      },
+      {
+       "prefix": "kede",
+       "remainder": "bx",
+       "text": "REM 0094",
+       "token": "kedebx"
+      },
+      {
+       "prefix": "kede",
+       "remainder": "kdili",
+       "text": "REM 0521",
+       "token": "kedekdili"
+      },
+      {
+       "prefix": "ked",
+       "remainder": "otl",
+       "text": "Sh. 19",
+       "token": "kedotl"
+      }
+     ],
+     "probe_seg_texts": 3,
+     "probe_seg_tokens": 4,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    }
+   },
+   "form": "ked",
+   "gloss": "kill, slay"
+  },
+  {
+   "channels": {
+    "CL": {
+     "basis": "non-quarantined ASJP rows carry the true concept in the comparative pool",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "gross_entries": 7,
+     "present": true,
+     "quarantined_entries": 0,
+     "true_concept_forms_in_supply": 7
+    },
+    "ST": {
+     "baseline_2026_12_04_present": false,
+     "basis": "absent on a registered non-separability cause (freeze caution): the form is not separable in the corpus, which no probe can cure; the cell is not probe-decidable",
+     "delta_reason": "unchanged absence; registered cause, not a measurement",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": false,
+     "probe_attested_texts": 0,
+     "probe_decidable": false,
+     "probe_matches_sample": [],
+     "probe_seg_texts": 0,
+     "probe_seg_tokens": 0,
+     "probe_strict_texts": 12,
+     "probe_strict_tokens": 14
+    }
+   },
+   "form": "l-",
+   "gloss": "give"
+  },
+  {
+   "channels": {
+    "CL": {
+     "basis": "non-quarantined ASJP rows carry the true concept in the comparative pool",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "gross_entries": 6,
+     "present": true,
+     "quarantined_entries": 0,
+     "true_concept_forms_in_supply": 6
+    },
+    "CT": {
+     "basis": "stated donor form attested in the TLA lemma inventories in custody (lawful supply side)",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Egyptian"
+     ],
+     "present": true,
+     "stated_equations": 1,
+     "tla_attestation_hits": 15,
+     "tla_attested_equations": 1
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 80,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "mlo",
+       "remainder": "",
+       "text": "REM 0006",
+       "token": "mlo"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "",
+       "text": "REM 0007",
+       "token": "mlo"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "wi",
+       "text": "REM 0007",
+       "token": "mlowi"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "wi",
+       "text": "REM 0008",
+       "token": "mlowi"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "lxte",
+       "text": "REM 0045",
+       "token": "mlolxte"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "",
+       "text": "REM 0073",
+       "token": "mlo"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "wi",
+       "text": "REM 0087",
+       "token": "mlowi"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "me",
+       "text": "REM 0089",
+       "token": "mlome"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "le",
+       "text": "REM 0089",
+       "token": "mlole"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "stoxelo",
+       "text": "REM 0097",
+       "token": "mloStoXelo"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "qorebr",
+       "text": "REM 0101",
+       "token": "mloqorebr"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "witrqowi",
+       "text": "REM 0129",
+       "token": "mlowitrqowi"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "lowi",
+       "text": "REM 0130",
+       "token": "mlolowi"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "lo",
+       "text": "REM 0132",
+       "token": "mlolo"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "li",
+       "text": "REM 0137",
+       "token": "mloli"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "mrsnlotelo",
+       "text": "REM 0203",
+       "token": "mlomrsnlotelo"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "lowi",
+       "text": "REM 0211",
+       "token": "mlolowi"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "ye",
+       "text": "REM 0213",
+       "token": "mloye"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "l",
+       "text": "REM 0214",
+       "token": "mlol"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "mrs",
+       "text": "REM 0217",
+       "token": "mlomrs"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "teylowi",
+       "text": "REM 0222",
+       "token": "mloteylowi"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "mrtowi",
+       "text": "REM 0227",
+       "token": "mlomrtowi"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "lowi",
+       "text": "REM 0227",
+       "token": "mlolowi"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "mrs",
+       "text": "REM 0229",
+       "token": "mlomrs"
+      },
+      {
+       "prefix": "mlo",
+       "remainder": "yos",
+       "text": "REM 0241",
+       "token": "mloyos"
+      }
+     ],
+     "probe_seg_texts": 80,
+     "probe_seg_tokens": 103,
+     "probe_strict_texts": 23,
+     "probe_strict_tokens": 25
+    }
+   },
+   "form": "mlo",
+   "gloss": "good"
+  },
+  {
+   "channels": {
+    "AR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 21,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "st",
+       "remainder": "oxepteke",
+       "text": "REM 0031",
+       "token": "StoXepteke"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdeslo",
+       "text": "REM 0078",
+       "token": "Stmdeslo"
+      },
+      {
+       "prefix": "st",
+       "remainder": "qo",
+       "text": "REM 0112",
+       "token": "Stqo"
+      },
+      {
+       "prefix": "st",
+       "remainder": "qoleb",
+       "text": "REM 0113",
+       "token": "Stqoleb"
+      },
+      {
+       "prefix": "st",
+       "remainder": "qo",
+       "text": "REM 0114",
+       "token": "Stqo"
+      },
+      {
+       "prefix": "st",
+       "remainder": "qo",
+       "text": "REM 0116",
+       "token": "Stqo"
+      },
+      {
+       "prefix": "st",
+       "remainder": "q",
+       "text": "REM 0117",
+       "token": "Stq"
+      },
+      {
+       "prefix": "st",
+       "remainder": "xemolowi",
+       "text": "REM 0207",
+       "token": "Stxemolowi"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdes",
+       "text": "REM 0217",
+       "token": "Stmdes"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdes",
+       "text": "REM 0227",
+       "token": "Stmdes"
+      },
+      {
+       "prefix": "st",
+       "remainder": "idolowi",
+       "text": "REM 0231",
+       "token": "stidolowi"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdet",
+       "text": "REM 0254",
+       "token": "Stmdet"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdes",
+       "text": "REM 0268",
+       "token": "Stmdes"
+      },
+      {
+       "prefix": "st",
+       "remainder": "kinye",
+       "text": "REM 0288",
+       "token": "StkiNye"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdetowi",
+       "text": "REM 0288",
+       "token": "Stmdetowi"
+      },
+      {
+       "prefix": "st",
+       "remainder": "kinyi",
+       "text": "REM 0319",
+       "token": "StkiNyi"
+      },
+      {
+       "prefix": "st",
+       "remainder": "ol",
+       "text": "REM 0329",
+       "token": "stol"
+      },
+      {
+       "prefix": "st",
+       "remainder": "btl",
+       "text": "REM 0513",
+       "token": "stbtl"
+      },
+      {
+       "prefix": "st",
+       "remainder": "ni",
+       "text": "REM 0521",
+       "token": "stni"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdes",
+       "text": "REM 0534",
+       "token": "Stmdes"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdes",
+       "text": "REM 0538",
+       "token": "Stmdes"
+      },
+      {
+       "prefix": "st",
+       "remainder": "md",
+       "text": "REM 0544",
+       "token": "Stmd"
+      },
+      {
+       "prefix": "st",
+       "remainder": "o",
+       "text": "REM 0544",
+       "token": "sto"
+      }
+     ],
+     "probe_seg_texts": 21,
+     "probe_seg_tokens": 23,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    },
+    "CL": {
+     "basis": "non-quarantined ASJP rows carry the true concept in the comparative pool",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "gross_entries": 5,
+     "present": true,
+     "quarantined_entries": 0,
+     "true_concept_forms_in_supply": 5
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 21,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "st",
+       "remainder": "oxepteke",
+       "text": "REM 0031",
+       "token": "StoXepteke"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdeslo",
+       "text": "REM 0078",
+       "token": "Stmdeslo"
+      },
+      {
+       "prefix": "st",
+       "remainder": "qo",
+       "text": "REM 0112",
+       "token": "Stqo"
+      },
+      {
+       "prefix": "st",
+       "remainder": "qoleb",
+       "text": "REM 0113",
+       "token": "Stqoleb"
+      },
+      {
+       "prefix": "st",
+       "remainder": "qo",
+       "text": "REM 0114",
+       "token": "Stqo"
+      },
+      {
+       "prefix": "st",
+       "remainder": "qo",
+       "text": "REM 0116",
+       "token": "Stqo"
+      },
+      {
+       "prefix": "st",
+       "remainder": "q",
+       "text": "REM 0117",
+       "token": "Stq"
+      },
+      {
+       "prefix": "st",
+       "remainder": "xemolowi",
+       "text": "REM 0207",
+       "token": "Stxemolowi"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdes",
+       "text": "REM 0217",
+       "token": "Stmdes"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdes",
+       "text": "REM 0227",
+       "token": "Stmdes"
+      },
+      {
+       "prefix": "st",
+       "remainder": "idolowi",
+       "text": "REM 0231",
+       "token": "stidolowi"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdet",
+       "text": "REM 0254",
+       "token": "Stmdet"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdes",
+       "text": "REM 0268",
+       "token": "Stmdes"
+      },
+      {
+       "prefix": "st",
+       "remainder": "kinye",
+       "text": "REM 0288",
+       "token": "StkiNye"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdetowi",
+       "text": "REM 0288",
+       "token": "Stmdetowi"
+      },
+      {
+       "prefix": "st",
+       "remainder": "kinyi",
+       "text": "REM 0319",
+       "token": "StkiNyi"
+      },
+      {
+       "prefix": "st",
+       "remainder": "ol",
+       "text": "REM 0329",
+       "token": "stol"
+      },
+      {
+       "prefix": "st",
+       "remainder": "btl",
+       "text": "REM 0513",
+       "token": "stbtl"
+      },
+      {
+       "prefix": "st",
+       "remainder": "ni",
+       "text": "REM 0521",
+       "token": "stni"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdes",
+       "text": "REM 0534",
+       "token": "Stmdes"
+      },
+      {
+       "prefix": "st",
+       "remainder": "mdes",
+       "text": "REM 0538",
+       "token": "Stmdes"
+      },
+      {
+       "prefix": "st",
+       "remainder": "md",
+       "text": "REM 0544",
+       "token": "Stmd"
+      },
+      {
+       "prefix": "st",
+       "remainder": "o",
+       "text": "REM 0544",
+       "token": "sto"
+      }
+     ],
+     "probe_seg_texts": 21,
+     "probe_seg_tokens": 23,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    }
+   },
+   "form": "st",
+   "gloss": "foot, feet"
+  },
+  {
+   "channels": {
+    "CL": {
+     "basis": "non-quarantined ASJP rows carry the true concept in the comparative pool",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "gross_entries": 4,
+     "present": true,
+     "quarantined_entries": 0,
+     "true_concept_forms_in_supply": 4
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 90,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "qo",
+       "remainder": "mlis",
+       "text": "REM 0023",
+       "token": "qomlis"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "mlis",
+       "text": "REM 0036",
+       "token": "qomlis"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "mlis",
+       "text": "REM 0037",
+       "token": "qomlis"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0051",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0053",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0065",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "li",
+       "text": "REM 0076",
+       "token": "qoli"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "qye",
+       "text": "REM 0085",
+       "token": "qoqye"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0089",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0097",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0098",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0099",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0100",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0102",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0103",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0103",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0104",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0105",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0106",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0107",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0109",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0110",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "",
+       "text": "REM 0111",
+       "token": "qo"
+      },
+      {
+       "prefix": "qo",
+       "remainder": "leb",
+       "text": "REM 0111",
+       "token": "qoleb"
+      }
+     ],
+     "probe_seg_texts": 90,
+     "probe_seg_tokens": 107,
+     "probe_strict_texts": 57,
+     "probe_strict_tokens": 61
+    }
+   },
+   "form": "qo",
+   "gloss": "this (demonstrative)"
+  },
+  {
+   "channels": {
+    "AR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 178,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "wosi",
+       "remainder": "",
+       "text": "REM 0049",
+       "token": "woSi"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "te",
+       "text": "REM 0073",
+       "token": "woSte"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0075",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0075",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "p",
+       "text": "REM 0075",
+       "token": "woSp"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "qol",
+       "text": "REM 0075",
+       "token": "woSqol"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0085",
+       "token": "woS"
+      },
+      {
+       "prefix": "wosi",
+       "remainder": "",
+       "text": "REM 0087",
+       "token": "woSi"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0088",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "s",
+       "text": "REM 0088",
+       "token": "woSs"
+      },
+      {
+       "prefix": "wosi",
+       "remainder": "",
+       "text": "REM 0089",
+       "token": "woSi"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "slw",
+       "text": "REM 0094",
+       "token": "woSslw"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0095",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "to",
+       "text": "REM 0099",
+       "token": "woSto"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "qer",
+       "text": "REM 0102",
+       "token": "woSqer"
+      },
+      {
+       "prefix": "wosi",
+       "remainder": "",
+       "text": "REM 0102",
+       "token": "woSi"
+      },
+      {
+       "prefix": "wosi",
+       "remainder": "",
+       "text": "REM 0103",
+       "token": "woSi"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "qerlo",
+       "text": "REM 0109",
+       "token": "woSqerlo"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "s",
+       "text": "REM 0111",
+       "token": "woSs"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "s",
+       "text": "REM 0111",
+       "token": "woSs"
+      }
+     ],
+     "probe_seg_texts": 178,
+     "probe_seg_tokens": 224,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    },
+    "CT": {
+     "basis": "stated donor form attested in the TLA lemma inventories in custody (lawful supply side)",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Egyptian"
+     ],
+     "present": true,
+     "stated_equations": 1,
+     "tla_attestation_hits": 7,
+     "tla_attested_equations": 1
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 178,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "wosi",
+       "remainder": "",
+       "text": "REM 0049",
+       "token": "woSi"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "te",
+       "text": "REM 0073",
+       "token": "woSte"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0075",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0075",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "p",
+       "text": "REM 0075",
+       "token": "woSp"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "qol",
+       "text": "REM 0075",
+       "token": "woSqol"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0085",
+       "token": "woS"
+      },
+      {
+       "prefix": "wosi",
+       "remainder": "",
+       "text": "REM 0087",
+       "token": "woSi"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0088",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "s",
+       "text": "REM 0088",
+       "token": "woSs"
+      },
+      {
+       "prefix": "wosi",
+       "remainder": "",
+       "text": "REM 0089",
+       "token": "woSi"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "slw",
+       "text": "REM 0094",
+       "token": "woSslw"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0095",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "to",
+       "text": "REM 0099",
+       "token": "woSto"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "woS"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "qer",
+       "text": "REM 0102",
+       "token": "woSqer"
+      },
+      {
+       "prefix": "wosi",
+       "remainder": "",
+       "text": "REM 0102",
+       "token": "woSi"
+      },
+      {
+       "prefix": "wosi",
+       "remainder": "",
+       "text": "REM 0103",
+       "token": "woSi"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "qerlo",
+       "text": "REM 0109",
+       "token": "woSqerlo"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "s",
+       "text": "REM 0111",
+       "token": "woSs"
+      },
+      {
+       "prefix": "wos",
+       "remainder": "s",
+       "text": "REM 0111",
+       "token": "woSs"
+      }
+     ],
+     "probe_seg_texts": 178,
+     "probe_seg_tokens": 224,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    }
+   },
+   "form": "wos",
+   "gloss": "Isis"
+  },
+  {
+   "channels": {
+    "CT": {
+     "basis": "stated donor form attested in the TLA lemma inventories in custody (lawful supply side)",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Egyptian"
+     ],
+     "present": true,
+     "stated_equations": 1,
+     "tla_attestation_hits": 2,
+     "tla_attested_equations": 1
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 158,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "asorey",
+       "remainder": "i",
+       "text": "REM 0049",
+       "token": "aSoreyi"
+      },
+      {
+       "prefix": "asorey",
+       "remainder": "i",
+       "text": "REM 0049",
+       "token": "aSoreyi"
+      },
+      {
+       "prefix": "sori",
+       "remainder": "",
+       "text": "REM 0085",
+       "token": "Sori"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0087",
+       "token": "Soreyi"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0089",
+       "token": "Soreyi"
+      },
+      {
+       "prefix": "asori",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "aSori"
+      },
+      {
+       "prefix": "asori",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "aSori"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0129",
+       "token": "Soreyi"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0130",
+       "token": "Soreyi"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0131",
+       "token": "Soreyi"
+      },
+      {
+       "prefix": "asorey",
+       "remainder": "i",
+       "text": "REM 0132",
+       "token": "aSoreyi"
+      },
+      {
+       "prefix": "sori",
+       "remainder": "",
+       "text": "REM 0133",
+       "token": "Sori"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0134",
+       "token": "Soreyi"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0136",
+       "token": "Soreyi"
+      },
+      {
+       "prefix": "asorey",
+       "remainder": "i",
+       "text": "REM 0137",
+       "token": "aSoreyi"
+      },
+      {
+       "prefix": "asorey",
+       "remainder": "i",
+       "text": "REM 0137",
+       "token": "aSoreyi"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0202",
+       "token": "Soreyi"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0202",
+       "token": "Soreyi"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0203",
+       "token": "Soreyi"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0204",
+       "token": "Soreyi"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0205",
+       "token": "Soreyi"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0206",
+       "token": "Soreyi"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0207",
+       "token": "Soreyi"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0208",
+       "token": "Soreyi"
+      },
+      {
+       "prefix": "sorey",
+       "remainder": "i",
+       "text": "REM 0209",
+       "token": "Soreyi"
+      }
+     ],
+     "probe_seg_texts": 158,
+     "probe_seg_tokens": 178,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    }
+   },
+   "form": "sorey",
+   "gloss": "Osiris"
+  },
+  {
+   "channels": {
+    "AR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 45,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "mni",
+       "remainder": "tkel",
+       "text": "REM 0001",
+       "token": "mnitkel"
+      },
+      {
+       "prefix": "amn",
+       "remainder": "",
+       "text": "REM 0001",
+       "token": "amn"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tore",
+       "text": "REM 0005",
+       "token": "mnitore"
+      },
+      {
+       "prefix": "amn",
+       "remainder": "bsi",
+       "text": "REM 0010",
+       "token": "amnbSi"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "",
+       "text": "REM 0016",
+       "token": "mni"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tore",
+       "text": "REM 0017",
+       "token": "mnitore"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tore",
+       "text": "REM 0020",
+       "token": "mnitore"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0023",
+       "token": "amni"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0029",
+       "token": "amni"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0034",
+       "token": "amni"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "m",
+       "text": "REM 0034",
+       "token": "amnim"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tore",
+       "text": "REM 0034",
+       "token": "mnitore"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0035",
+       "token": "amni"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0036",
+       "token": "amni"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0037",
+       "token": "amni"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0037",
+       "token": "amni"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tore",
+       "text": "REM 0041",
+       "token": "mnitore"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0049",
+       "token": "amni"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "sxetoqo",
+       "text": "REM 0055",
+       "token": "amniSxetoqo"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "molwi",
+       "text": "REM 0059",
+       "token": "amnimolwi"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tenmomide",
+       "text": "REM 0067",
+       "token": "mnitenmomide"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0084",
+       "token": "amni"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tore",
+       "text": "REM 0084",
+       "token": "mnitore"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tme",
+       "text": "REM 0085",
+       "token": "mnitme"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "towi",
+       "text": "REM 0085",
+       "token": "mnitowi"
+      }
+     ],
+     "probe_seg_texts": 45,
+     "probe_seg_tokens": 56,
+     "probe_strict_texts": 14,
+     "probe_strict_tokens": 17
+    },
+    "CT": {
+     "basis": "stated donor form attested in the TLA lemma inventories in custody (lawful supply side)",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Egyptian"
+     ],
+     "present": true,
+     "stated_equations": 1,
+     "tla_attestation_hits": 5,
+     "tla_attested_equations": 1
+    },
+    "PR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 45,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "mni",
+       "remainder": "tkel",
+       "text": "REM 0001",
+       "token": "mnitkel"
+      },
+      {
+       "prefix": "amn",
+       "remainder": "",
+       "text": "REM 0001",
+       "token": "amn"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tore",
+       "text": "REM 0005",
+       "token": "mnitore"
+      },
+      {
+       "prefix": "amn",
+       "remainder": "bsi",
+       "text": "REM 0010",
+       "token": "amnbSi"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "",
+       "text": "REM 0016",
+       "token": "mni"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tore",
+       "text": "REM 0017",
+       "token": "mnitore"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tore",
+       "text": "REM 0020",
+       "token": "mnitore"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0023",
+       "token": "amni"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0029",
+       "token": "amni"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0034",
+       "token": "amni"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "m",
+       "text": "REM 0034",
+       "token": "amnim"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tore",
+       "text": "REM 0034",
+       "token": "mnitore"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0035",
+       "token": "amni"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0036",
+       "token": "amni"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0037",
+       "token": "amni"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0037",
+       "token": "amni"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tore",
+       "text": "REM 0041",
+       "token": "mnitore"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0049",
+       "token": "amni"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "sxetoqo",
+       "text": "REM 0055",
+       "token": "amniSxetoqo"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "molwi",
+       "text": "REM 0059",
+       "token": "amnimolwi"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tenmomide",
+       "text": "REM 0067",
+       "token": "mnitenmomide"
+      },
+      {
+       "prefix": "amni",
+       "remainder": "",
+       "text": "REM 0084",
+       "token": "amni"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tore",
+       "text": "REM 0084",
+       "token": "mnitore"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "tme",
+       "text": "REM 0085",
+       "token": "mnitme"
+      },
+      {
+       "prefix": "mni",
+       "remainder": "towi",
+       "text": "REM 0085",
+       "token": "mnitowi"
+      }
+     ],
+     "probe_seg_texts": 45,
+     "probe_seg_tokens": 56,
+     "probe_strict_texts": 14,
+     "probe_strict_tokens": 17
+    }
+   },
+   "form": "amni",
+   "gloss": "Amun"
+  },
+  {
+   "channels": {
+    "AR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 27,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "mnp",
+       "remainder": "tes",
+       "text": "REM 0094",
+       "token": "mnptes"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "te",
+       "text": "REM 0094",
+       "token": "mnpte"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "tme",
+       "text": "REM 0131",
+       "token": "mnptme"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "s",
+       "text": "REM 0201",
+       "token": "mnps"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "slowi",
+       "text": "REM 0203",
+       "token": "mnpslowi"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "s",
+       "text": "REM 0206",
+       "token": "mnps"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "towi",
+       "text": "REM 0213",
+       "token": "mnptowi"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "towi",
+       "text": "REM 0213",
+       "token": "mnptowi"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "s",
+       "text": "REM 0219",
+       "token": "mnps"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "s",
+       "text": "REM 0219",
+       "token": "mnps"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "s",
+       "text": "REM 0219",
+       "token": "mnps"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "s",
+       "text": "REM 0223",
+       "token": "mnps"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "teb",
+       "text": "REM 0223",
+       "token": "mnpteb"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "t",
+       "text": "REM 0230",
+       "token": "mnpt"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "",
+       "text": "REM 0241",
+       "token": "mNp"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "t",
+       "text": "REM 0261",
+       "token": "mnpt"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "t",
+       "text": "REM 0261",
+       "token": "mnpt"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "s",
+       "text": "REM 0289",
+       "token": "mnps"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "s",
+       "text": "REM 0289",
+       "token": "mnps"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "s",
+       "text": "REM 0289",
+       "token": "mnps"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "s",
+       "text": "REM 0289",
+       "token": "mnps"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "s",
+       "text": "REM 0289",
+       "token": "mnps"
+      },
+      {
+       "prefix": "amnp",
+       "remainder": "to",
+       "text": "REM 0302",
+       "token": "amnpto"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "towi",
+       "text": "REM 0303",
+       "token": "mnptowi"
+      },
+      {
+       "prefix": "mnp",
+       "remainder": "towi",
+       "text": "REM 0305",
+       "token": "mnptowi"
+      }
+     ],
+     "probe_seg_texts": 27,
+     "probe_seg_tokens": 44,
+     "probe_strict_texts": 3,
+     "probe_strict_tokens": 7
+    },
+    "CT": {
+     "basis": "stated Egyptian/Demotic donor form not attested in the TLA Late Egyptian v19 / Demotic v18 lemma inventories in custody; the Earlier Egyptian v18 export is absent from custody (gap G-2)",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Egyptian"
+     ],
+     "present": false,
+     "stated_equations": 1,
+     "tla_attestation_hits": 0,
+     "tla_attested_equations": 0
+    }
+   },
+   "form": "amnpte",
+   "gloss": "Amun of Napata"
+  },
+  {
+   "channels": {
+    "AR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 2,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "apedemk",
+       "remainder": "i",
+       "text": "REM 0018",
+       "token": "apedemki"
+      },
+      {
+       "prefix": "apedemk",
+       "remainder": "",
+       "text": "REM 0405",
+       "token": "apedemk"
+      },
+      {
+       "prefix": "apedemk",
+       "remainder": "i",
+       "text": "REM 0405",
+       "token": "apedemki"
+      },
+      {
+       "prefix": "apedemk",
+       "remainder": "i",
+       "text": "REM 0405",
+       "token": "apedemki"
+      }
+     ],
+     "probe_seg_texts": 2,
+     "probe_seg_tokens": 4,
+     "probe_strict_texts": 1,
+     "probe_strict_tokens": 1
+    },
+    "CL": {
+     "basis": "covered only by quarantined proto-form entries; excluded from supply under rules Q/D",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "proto-form source (comparative pool)"
+     ],
+     "gross_entries": 1,
+     "present": false,
+     "quarantined_entries": 1,
+     "true_concept_forms_in_supply": 0
+    },
+    "CT": {
+     "basis": "no stated donor form in any custody source (pools record gap G-3)",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "donor_languages": [],
+     "present": false,
+     "stated_equations": 0,
+     "tla_attestation_hits": 0,
+     "tla_attested_equations": 0
+    }
+   },
+   "form": "apedemk",
+   "gloss": "Apedemak (lion god)"
+  },
+  {
+   "channels": {
+    "CT": {
+     "basis": "no stated donor form in any custody source (pools record gap G-3)",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "donor_languages": [],
+     "present": false,
+     "stated_equations": 0,
+     "tla_attestation_hits": 0,
+     "tla_attested_equations": 0
+    },
+    "PR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 48,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "qor",
+       "remainder": "",
+       "text": "REM 0046",
+       "token": "qor"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "smle",
+       "text": "REM 0057",
+       "token": "qoresmle"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0073",
+       "token": "qore"
+      },
+      {
+       "prefix": "qor",
+       "remainder": "pslo",
+       "text": "REM 0078",
+       "token": "qorpslo"
+      },
+      {
+       "prefix": "qor",
+       "remainder": "ps",
+       "text": "REM 0088",
+       "token": "qorps"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "n",
+       "text": "REM 0088",
+       "token": "qoreN"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0088",
+       "token": "qore"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "sm",
+       "text": "REM 0089",
+       "token": "qoresm"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0089",
+       "token": "qore"
+      },
+      {
+       "prefix": "qor",
+       "remainder": "odeli",
+       "text": "REM 0089",
+       "token": "qorodeli"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "qore"
+      },
+      {
+       "prefix": "qr",
+       "remainder": "leb",
+       "text": "REM 0094",
+       "token": "qrleb"
+      },
+      {
+       "prefix": "qr",
+       "remainder": "ke",
+       "text": "REM 0094",
+       "token": "qrke"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "qore"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "yi",
+       "text": "REM 0094",
+       "token": "qoreyi"
+      },
+      {
+       "prefix": "qr",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "qr"
+      },
+      {
+       "prefix": "qr",
+       "remainder": "nyi",
+       "text": "REM 0094",
+       "token": "qrNyi"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "lx",
+       "text": "REM 0094",
+       "token": "qorelX"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "lik",
+       "text": "REM 0094",
+       "token": "qorelik"
+      },
+      {
+       "prefix": "qor",
+       "remainder": "x",
+       "text": "REM 0094",
+       "token": "qorX"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "qore"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "qore"
+      },
+      {
+       "prefix": "qor",
+       "remainder": "ito",
+       "text": "REM 0097",
+       "token": "qorito"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0097",
+       "token": "qore"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "n",
+       "text": "REM 0100",
+       "token": "qoreN"
+      }
+     ],
+     "probe_seg_texts": 48,
+     "probe_seg_tokens": 84,
+     "probe_strict_texts": 13,
+     "probe_strict_tokens": 22
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 48,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "qor",
+       "remainder": "",
+       "text": "REM 0046",
+       "token": "qor"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "smle",
+       "text": "REM 0057",
+       "token": "qoresmle"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0073",
+       "token": "qore"
+      },
+      {
+       "prefix": "qor",
+       "remainder": "pslo",
+       "text": "REM 0078",
+       "token": "qorpslo"
+      },
+      {
+       "prefix": "qor",
+       "remainder": "ps",
+       "text": "REM 0088",
+       "token": "qorps"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "n",
+       "text": "REM 0088",
+       "token": "qoreN"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0088",
+       "token": "qore"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "sm",
+       "text": "REM 0089",
+       "token": "qoresm"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0089",
+       "token": "qore"
+      },
+      {
+       "prefix": "qor",
+       "remainder": "odeli",
+       "text": "REM 0089",
+       "token": "qorodeli"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "qore"
+      },
+      {
+       "prefix": "qr",
+       "remainder": "leb",
+       "text": "REM 0094",
+       "token": "qrleb"
+      },
+      {
+       "prefix": "qr",
+       "remainder": "ke",
+       "text": "REM 0094",
+       "token": "qrke"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "qore"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "yi",
+       "text": "REM 0094",
+       "token": "qoreyi"
+      },
+      {
+       "prefix": "qr",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "qr"
+      },
+      {
+       "prefix": "qr",
+       "remainder": "nyi",
+       "text": "REM 0094",
+       "token": "qrNyi"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "lx",
+       "text": "REM 0094",
+       "token": "qorelX"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "lik",
+       "text": "REM 0094",
+       "token": "qorelik"
+      },
+      {
+       "prefix": "qor",
+       "remainder": "x",
+       "text": "REM 0094",
+       "token": "qorX"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "qore"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "qore"
+      },
+      {
+       "prefix": "qor",
+       "remainder": "ito",
+       "text": "REM 0097",
+       "token": "qorito"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "",
+       "text": "REM 0097",
+       "token": "qore"
+      },
+      {
+       "prefix": "qore",
+       "remainder": "n",
+       "text": "REM 0100",
+       "token": "qoreN"
+      }
+     ],
+     "probe_seg_texts": 48,
+     "probe_seg_tokens": 84,
+     "probe_strict_texts": 13,
+     "probe_strict_tokens": 22
+    }
+   },
+   "form": "qore",
+   "gloss": "ruler, king"
+  },
+  {
+   "channels": {
+    "CT": {
+     "basis": "stated Egyptian/Demotic donor form not attested in the TLA Late Egyptian v19 / Demotic v18 lemma inventories in custody; the Earlier Egyptian v18 export is absent from custody (gap G-2)",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Egyptian",
+      "Greek",
+      "Latin"
+     ],
+     "present": false,
+     "stated_equations": 3,
+     "tla_attestation_hits": 0,
+     "tla_attested_equations": 0
+    },
+    "PR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 2,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "ktke",
+       "remainder": "l",
+       "text": "REM 0004",
+       "token": "ktkel"
+      },
+      {
+       "prefix": "kdke",
+       "remainder": "x",
+       "text": "REM 0412",
+       "token": "kdkex"
+      }
+     ],
+     "probe_seg_texts": 2,
+     "probe_seg_tokens": 2,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    }
+   },
+   "form": "ktke",
+   "gloss": "queen-mother (Candace)"
+  },
+  {
+   "channels": {
+    "PR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 19,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "pqr",
+       "remainder": "trlo",
+       "text": "REM 0005",
+       "token": "pqrtrlo"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "trlo",
+       "text": "REM 0017",
+       "token": "pqrtrlo"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "trlo",
+       "text": "REM 0020",
+       "token": "pqrtrlo"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "leb",
+       "text": "REM 0203",
+       "token": "pqrleb"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "",
+       "text": "REM 0217",
+       "token": "pqr"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "leb",
+       "text": "REM 0223",
+       "token": "pqrleb"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "",
+       "text": "REM 0247",
+       "token": "pqr"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "leb",
+       "text": "REM 0253",
+       "token": "pqrleb"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "leb",
+       "text": "REM 0254",
+       "token": "pqrleb"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "leb",
+       "text": "REM 0272",
+       "token": "pqrleb"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "leb",
+       "text": "REM 0273",
+       "token": "pqrleb"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "le",
+       "text": "REM 0275",
+       "token": "pqrle"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "y",
+       "text": "REM 0297",
+       "token": "pqry"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "leb",
+       "text": "REM 0298",
+       "token": "pqrleb"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "l",
+       "text": "REM 0300",
+       "token": "pqrl"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "li",
+       "text": "REM 0325",
+       "token": "pqrli"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "",
+       "text": "REM 0534",
+       "token": "pqr"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "",
+       "text": "REM 0544",
+       "token": "pqr"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "",
+       "text": "REM 0544",
+       "token": "pqr"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "nyi",
+       "text": "REM 1003",
+       "token": "pqrNyi"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "",
+       "text": "REM 1003",
+       "token": "pqr"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "li",
+       "text": "REM 1003",
+       "token": "pqrli"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "lo",
+       "text": "REM 1003",
+       "token": "pqrlo"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "ilke",
+       "text": "REM 1003",
+       "token": "pqrilke"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "ili",
+       "text": "REM 1003",
+       "token": "pqrili"
+      }
+     ],
+     "probe_seg_texts": 19,
+     "probe_seg_tokens": 25,
+     "probe_strict_texts": 5,
+     "probe_strict_tokens": 6
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 19,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "pqr",
+       "remainder": "trlo",
+       "text": "REM 0005",
+       "token": "pqrtrlo"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "trlo",
+       "text": "REM 0017",
+       "token": "pqrtrlo"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "trlo",
+       "text": "REM 0020",
+       "token": "pqrtrlo"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "leb",
+       "text": "REM 0203",
+       "token": "pqrleb"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "",
+       "text": "REM 0217",
+       "token": "pqr"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "leb",
+       "text": "REM 0223",
+       "token": "pqrleb"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "",
+       "text": "REM 0247",
+       "token": "pqr"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "leb",
+       "text": "REM 0253",
+       "token": "pqrleb"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "leb",
+       "text": "REM 0254",
+       "token": "pqrleb"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "leb",
+       "text": "REM 0272",
+       "token": "pqrleb"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "leb",
+       "text": "REM 0273",
+       "token": "pqrleb"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "le",
+       "text": "REM 0275",
+       "token": "pqrle"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "y",
+       "text": "REM 0297",
+       "token": "pqry"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "leb",
+       "text": "REM 0298",
+       "token": "pqrleb"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "l",
+       "text": "REM 0300",
+       "token": "pqrl"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "li",
+       "text": "REM 0325",
+       "token": "pqrli"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "",
+       "text": "REM 0534",
+       "token": "pqr"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "",
+       "text": "REM 0544",
+       "token": "pqr"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "",
+       "text": "REM 0544",
+       "token": "pqr"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "nyi",
+       "text": "REM 1003",
+       "token": "pqrNyi"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "",
+       "text": "REM 1003",
+       "token": "pqr"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "li",
+       "text": "REM 1003",
+       "token": "pqrli"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "lo",
+       "text": "REM 1003",
+       "token": "pqrlo"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "ilke",
+       "text": "REM 1003",
+       "token": "pqrilke"
+      },
+      {
+       "prefix": "pqr",
+       "remainder": "ili",
+       "text": "REM 1003",
+       "token": "pqrili"
+      }
+     ],
+     "probe_seg_texts": 19,
+     "probe_seg_tokens": 25,
+     "probe_strict_texts": 5,
+     "probe_strict_tokens": 6
+    }
+   },
+   "form": "pqr",
+   "gloss": "prince, crown prince"
+  },
+  {
+   "channels": {
+    "CT": {
+     "basis": "stated donor form attested in the TLA lemma inventories in custody (lawful supply side)",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Egyptian"
+     ],
+     "present": true,
+     "stated_equations": 1,
+     "tla_attestation_hits": 3,
+     "tla_attested_equations": 1
+    },
+    "PR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 179,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0015",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mlo",
+       "text": "REM 0049",
+       "token": "atmlo"
+      },
+      {
+       "prefix": "at",
+       "remainder": "xemexlw",
+       "text": "REM 0059",
+       "token": "atXemeXlw"
+      },
+      {
+       "prefix": "at",
+       "remainder": "xemxelw",
+       "text": "REM 0060",
+       "token": "atXemXelw"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0073",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "re",
+       "text": "REM 0075",
+       "token": "atre"
+      },
+      {
+       "prefix": "at",
+       "remainder": "iy",
+       "text": "REM 0081",
+       "token": "atiy"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0085",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "tx",
+       "text": "REM 0089",
+       "token": "attx"
+      },
+      {
+       "prefix": "ant",
+       "remainder": "",
+       "text": "REM 0097",
+       "token": "ant"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mi",
+       "text": "REM 0101",
+       "token": "atmi"
+      },
+      {
+       "prefix": "ant",
+       "remainder": "",
+       "text": "REM 0117",
+       "token": "ant"
+      },
+      {
+       "prefix": "at",
+       "remainder": "pete",
+       "text": "REM 0129",
+       "token": "atpete"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mxe",
+       "text": "REM 0129",
+       "token": "atmXe"
+      },
+      {
+       "prefix": "ant",
+       "remainder": "lx",
+       "text": "REM 0130",
+       "token": "antlX"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0131",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mxe",
+       "text": "REM 0133",
+       "token": "atmXe"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mxo",
+       "text": "REM 0134",
+       "token": "atmXo"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0136",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "tx",
+       "text": "REM 0137",
+       "token": "attx"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0201",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0202",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0203",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0204",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mxseyix",
+       "text": "REM 0205",
+       "token": "atmXSeyix"
+      }
+     ],
+     "probe_seg_texts": 179,
+     "probe_seg_tokens": 218,
+     "probe_strict_texts": 148,
+     "probe_strict_tokens": 169
+    }
+   },
+   "form": "ant",
+   "gloss": "priest, prophet"
+  },
+  {
+   "channels": {
+    "CT": {
+     "basis": "stated donor form attested in the TLA lemma inventories in custody (lawful supply side)",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Egyptian"
+     ],
+     "present": true,
+     "stated_equations": 1,
+     "tla_attestation_hits": 1,
+     "tla_attested_equations": 1
+    },
+    "PR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 12,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "apote",
+       "remainder": "",
+       "text": "REM 0095",
+       "token": "apote"
+      },
+      {
+       "prefix": "apote",
+       "remainder": "",
+       "text": "REM 0096",
+       "token": "apote"
+      },
+      {
+       "prefix": "apote",
+       "remainder": "",
+       "text": "REM 0121",
+       "token": "apote"
+      },
+      {
+       "prefix": "apote",
+       "remainder": "",
+       "text": "REM 0123",
+       "token": "apote"
+      },
+      {
+       "prefix": "apote",
+       "remainder": "lx",
+       "text": "REM 0129",
+       "token": "apotelX"
+      },
+      {
+       "prefix": "apote",
+       "remainder": "",
+       "text": "REM 0129",
+       "token": "apote"
+      },
+      {
+       "prefix": "apote",
+       "remainder": "lw",
+       "text": "REM 0129",
+       "token": "apotelw"
+      },
+      {
+       "prefix": "apote",
+       "remainder": "",
+       "text": "REM 0129",
+       "token": "apote"
+      },
+      {
+       "prefix": "apote",
+       "remainder": "oleb",
+       "text": "REM 0130",
+       "token": "apoteoleb"
+      },
+      {
+       "prefix": "apote",
+       "remainder": "bes",
+       "text": "REM 1003",
+       "token": "apotebes"
+      },
+      {
+       "prefix": "apote",
+       "remainder": "",
+       "text": "REM 1003",
+       "token": "apote"
+      },
+      {
+       "prefix": "apote",
+       "remainder": "",
+       "text": "Sh. 19",
+       "token": "apote"
+      },
+      {
+       "prefix": "apote",
+       "remainder": "lx",
+       "text": "Sh. 3",
+       "token": "apotelX"
+      },
+      {
+       "prefix": "apote",
+       "remainder": "",
+       "text": "Sh. 4",
+       "token": "apote"
+      },
+      {
+       "prefix": "apote",
+       "remainder": "",
+       "text": "Sh. 6",
+       "token": "apote"
+      },
+      {
+       "prefix": "apote",
+       "remainder": "l",
+       "text": "Sh. 8",
+       "token": "apotel"
+      }
+     ],
+     "probe_seg_texts": 12,
+     "probe_seg_tokens": 16,
+     "probe_strict_texts": 9,
+     "probe_strict_tokens": 10
+    }
+   },
+   "form": "apote",
+   "gloss": "envoy"
+  },
+  {
+   "channels": {
+    "CT": {
+     "basis": "stated donor form attested in the TLA lemma inventories in custody (lawful supply side)",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Egyptian",
+      "Greek"
+     ],
+     "present": true,
+     "stated_equations": 2,
+     "tla_attestation_hits": 2,
+     "tla_attested_equations": 1
+    },
+    "PR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 13,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "pelmos",
+       "remainder": "",
+       "text": "REM 0088",
+       "token": "pelmoS"
+      },
+      {
+       "prefix": "pelmos",
+       "remainder": "",
+       "text": "REM 0088",
+       "token": "pelmoS"
+      },
+      {
+       "prefix": "pelmos",
+       "remainder": "",
+       "text": "REM 0089",
+       "token": "pelmoS"
+      },
+      {
+       "prefix": "pelmos",
+       "remainder": "",
+       "text": "REM 0089",
+       "token": "pelmoS"
+      },
+      {
+       "prefix": "plmos",
+       "remainder": "",
+       "text": "REM 0089",
+       "token": "plmoS"
+      },
+      {
+       "prefix": "pelmos",
+       "remainder": "",
+       "text": "REM 0097",
+       "token": "pelmoS"
+      },
+      {
+       "prefix": "pelmos",
+       "remainder": "",
+       "text": "REM 0098",
+       "token": "pelmoS"
+      },
+      {
+       "prefix": "pelmos",
+       "remainder": "",
+       "text": "REM 0098",
+       "token": "pelmoS"
+      },
+      {
+       "prefix": "pelmos",
+       "remainder": "",
+       "text": "REM 0104",
+       "token": "pelmoS"
+      },
+      {
+       "prefix": "pelmos",
+       "remainder": "",
+       "text": "REM 0105",
+       "token": "pelmoS"
+      },
+      {
+       "prefix": "pelmos",
+       "remainder": "",
+       "text": "REM 0107",
+       "token": "pelmoS"
+      },
+      {
+       "prefix": "plmos",
+       "remainder": "",
+       "text": "REM 0112",
+       "token": "plmoS"
+      },
+      {
+       "prefix": "pelmos",
+       "remainder": "",
+       "text": "REM 0122",
+       "token": "pelmoS"
+      },
+      {
+       "prefix": "pelmos",
+       "remainder": "l",
+       "text": "REM 0123",
+       "token": "pelmoSl"
+      },
+      {
+       "prefix": "pelmos",
+       "remainder": "leb",
+       "text": "REM 0130",
+       "token": "pelmoSleb"
+      },
+      {
+       "prefix": "pelmos",
+       "remainder": "",
+       "text": "REM 0132",
+       "token": "pelmoS"
+      },
+      {
+       "prefix": "pelmos",
+       "remainder": "",
+       "text": "Sh. 19",
+       "token": "pelmoS"
+      },
+      {
+       "prefix": "pelmos",
+       "remainder": "",
+       "text": "Sh. 19",
+       "token": "pelmoS"
+      }
+     ],
+     "probe_seg_texts": 13,
+     "probe_seg_tokens": 18,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    }
+   },
+   "form": "pelmos",
+   "gloss": "general (strategos)"
+  },
+  {
+   "channels": {
+    "CT": {
+     "basis": "stated donor form attested in the TLA lemma inventories in custody (lawful supply side)",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Egyptian"
+     ],
+     "present": true,
+     "stated_equations": 1,
+     "tla_attestation_hits": 6,
+     "tla_attested_equations": 1
+    },
+    "PR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 13,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "ssor",
+       "remainder": "l",
+       "text": "REM 0208",
+       "token": "SSorl"
+      },
+      {
+       "prefix": "ssor",
+       "remainder": "leb",
+       "text": "REM 0211",
+       "token": "SSorleb"
+      },
+      {
+       "prefix": "ssor",
+       "remainder": "",
+       "text": "REM 0219",
+       "token": "SSor"
+      },
+      {
+       "prefix": "ssor",
+       "remainder": "li",
+       "text": "REM 0270",
+       "token": "SSorli"
+      },
+      {
+       "prefix": "ssor",
+       "remainder": "",
+       "text": "REM 0289",
+       "token": "SSor"
+      },
+      {
+       "prefix": "ssor",
+       "remainder": "li",
+       "text": "REM 0301",
+       "token": "SSorli"
+      },
+      {
+       "prefix": "ssor",
+       "remainder": "lito",
+       "text": "REM 0311",
+       "token": "SSorlito"
+      },
+      {
+       "prefix": "ssor",
+       "remainder": "lx",
+       "text": "REM 0503",
+       "token": "SSorlX"
+      },
+      {
+       "prefix": "ssor",
+       "remainder": "",
+       "text": "REM 0507",
+       "token": "SSor"
+      },
+      {
+       "prefix": "ssor",
+       "remainder": "",
+       "text": "REM 0516",
+       "token": "SSor"
+      },
+      {
+       "prefix": "ssor",
+       "remainder": "",
+       "text": "REM 0518",
+       "token": "SSor"
+      },
+      {
+       "prefix": "ssor",
+       "remainder": "",
+       "text": "REM 0531",
+       "token": "SSor"
+      },
+      {
+       "prefix": "ssor",
+       "remainder": "",
+       "text": "REM 0544",
+       "token": "SSor"
+      }
+     ],
+     "probe_seg_texts": 13,
+     "probe_seg_tokens": 13,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    }
+   },
+   "form": "ssor",
+   "gloss": "scribe"
+  },
+  {
+   "channels": {
+    "AR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 5,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "bedewe",
+       "remainder": "tel",
+       "text": "REM 0089",
+       "token": "bedewetel"
+      },
+      {
+       "prefix": "bedewi",
+       "remainder": "",
+       "text": "REM 0103",
+       "token": "bedewi"
+      },
+      {
+       "prefix": "bedewi",
+       "remainder": "telislo",
+       "text": "REM 0521",
+       "token": "bedewitelislo"
+      },
+      {
+       "prefix": "medewi",
+       "remainder": "tel",
+       "text": "REM 1003",
+       "token": "medewitel"
+      },
+      {
+       "prefix": "medewi",
+       "remainder": "teli",
+       "text": "REM 1003",
+       "token": "medewiteli"
+      },
+      {
+       "prefix": "bedewe",
+       "remainder": "te",
+       "text": "Sh. 3",
+       "token": "bedewete"
+      }
+     ],
+     "probe_seg_texts": 5,
+     "probe_seg_tokens": 6,
+     "probe_strict_texts": 1,
+     "probe_strict_tokens": 1
+    },
+    "CT": {
+     "basis": "stated donor form attested in the TLA lemma inventories in custody (lawful supply side)",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Egyptian",
+      "Greek"
+     ],
+     "present": true,
+     "stated_equations": 2,
+     "tla_attestation_hits": 6,
+     "tla_attested_equations": 1
+    }
+   },
+   "form": "bedewe",
+   "gloss": "Meroe"
+  },
+  {
+   "channels": {
+    "AR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 3,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "tolkte",
+       "remainder": "tel",
+       "text": "REM 0034",
+       "token": "tolktetel"
+      },
+      {
+       "prefix": "tolkte",
+       "remainder": "te",
+       "text": "REM 0035",
+       "token": "tolktete"
+      },
+      {
+       "prefix": "tolkte",
+       "remainder": "te",
+       "text": "REM 0037",
+       "token": "tolktete"
+      }
+     ],
+     "probe_seg_texts": 3,
+     "probe_seg_tokens": 3,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    }
+   },
+   "form": "tolkte",
+   "gloss": "Naga (city)"
+  },
+  {
+   "channels": {
+    "AR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 1,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "qoreti",
+       "remainder": "te",
+       "text": "REM 0130",
+       "token": "qoretite"
+      }
+     ],
+     "probe_seg_texts": 1,
+     "probe_seg_tokens": 1,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    },
+    "CT": {
+     "basis": "no stated donor form in any custody source (pools record gap G-3)",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "donor_languages": [],
+     "present": false,
+     "stated_equations": 0,
+     "tla_attestation_hits": 0,
+     "tla_attested_equations": 0
+    }
+   },
+   "form": "qoreti",
+   "gloss": "Qurta (city)"
+  },
+  {
+   "channels": {
+    "CL": {
+     "basis": "covered only by quarantined proto-form entries; excluded from supply under rules Q/D",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "proto-form source (comparative pool)"
+     ],
+     "gross_entries": 2,
+     "present": false,
+     "quarantined_entries": 2,
+     "true_concept_forms_in_supply": 0
+    },
+    "PR": {
+     "baseline_2026_12_04_present": false,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "gain against the 2026-12-04 baseline: the form is attested inside joined/suffixed tokens the baseline probe (and the v1 probe) could not see",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 1,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "kdite",
+       "remainder": "bkwi",
+       "text": "REM 0267",
+       "token": "kditebkwi"
+      }
+     ],
+     "probe_seg_texts": 1,
+     "probe_seg_tokens": 1,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    },
+    "ST": {
+     "baseline_2026_12_04_present": false,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "gain against the 2026-12-04 baseline: the form is attested inside joined/suffixed tokens the baseline probe (and the v1 probe) could not see",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 1,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "kdite",
+       "remainder": "bkwi",
+       "text": "REM 0267",
+       "token": "kditebkwi"
+      }
+     ],
+     "probe_seg_texts": 1,
+     "probe_seg_tokens": 1,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    }
+   },
+   "form": "kdite",
+   "gloss": "sister"
+  },
+  {
+   "channels": {
+    "PR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 16,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "ste",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "Ste"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "",
+       "text": "REM 0097",
+       "token": "ste"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "li",
+       "text": "REM 0097",
+       "token": "Steli"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0209",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0219",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0219",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0279",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0289",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0289",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0289",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0309",
+       "token": "stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "penyiqowi",
+       "text": "REM 0320",
+       "token": "StepeNyiqowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "sw",
+       "text": "REM 0321+1088",
+       "token": "steSw"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0325",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "betowi",
+       "text": "REM 0325",
+       "token": "Stebetowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "",
+       "text": "REM 0326",
+       "token": "Ste"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lo",
+       "text": "REM 0327",
+       "token": "Stelo"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lo",
+       "text": "REM 0327",
+       "token": "Stelo"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lo",
+       "text": "REM 0327",
+       "token": "Stelo"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "li",
+       "text": "REM 0528",
+       "token": "steli"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "debte",
+       "text": "REM 1003",
+       "token": "Stedebte"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "moenkelqoli",
+       "text": "Sh. 13",
+       "token": "StemoeNkelqoli"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lo",
+       "text": "Sh. 8",
+       "token": "Stelo"
+      }
+     ],
+     "probe_seg_texts": 16,
+     "probe_seg_tokens": 23,
+     "probe_strict_texts": 1,
+     "probe_strict_tokens": 1
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 16,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "ste",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "Ste"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "",
+       "text": "REM 0097",
+       "token": "ste"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "li",
+       "text": "REM 0097",
+       "token": "Steli"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0209",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0219",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0219",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0279",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0289",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0289",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0289",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0309",
+       "token": "stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "penyiqowi",
+       "text": "REM 0320",
+       "token": "StepeNyiqowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "sw",
+       "text": "REM 0321+1088",
+       "token": "steSw"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lowi",
+       "text": "REM 0325",
+       "token": "Stelowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "betowi",
+       "text": "REM 0325",
+       "token": "Stebetowi"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "",
+       "text": "REM 0326",
+       "token": "Ste"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lo",
+       "text": "REM 0327",
+       "token": "Stelo"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lo",
+       "text": "REM 0327",
+       "token": "Stelo"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lo",
+       "text": "REM 0327",
+       "token": "Stelo"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "li",
+       "text": "REM 0528",
+       "token": "steli"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "debte",
+       "text": "REM 1003",
+       "token": "Stedebte"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "moenkelqoli",
+       "text": "Sh. 13",
+       "token": "StemoeNkelqoli"
+      },
+      {
+       "prefix": "ste",
+       "remainder": "lo",
+       "text": "Sh. 8",
+       "token": "Stelo"
+      }
+     ],
+     "probe_seg_texts": 16,
+     "probe_seg_tokens": 23,
+     "probe_strict_texts": 1,
+     "probe_strict_tokens": 1
+    }
+   },
+   "form": "ste",
+   "gloss": "mother (tutor)"
+  },
+  {
+   "channels": {
+    "PR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 58,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0004",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0061",
+       "token": "wi"
+      },
+      {
+       "prefix": "wide",
+       "remainder": "lo",
+       "text": "REM 0078",
+       "token": "widelo"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "do",
+       "text": "REM 0094",
+       "token": "wido"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "do",
+       "text": "REM 0094",
+       "token": "wido"
+      },
+      {
+       "prefix": "wide",
+       "remainder": "",
+       "text": "REM 0096",
+       "token": "wide"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "l",
+       "text": "REM 0101",
+       "token": "wil"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "yleb",
+       "text": "REM 0103",
+       "token": "wiyleb"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "si",
+       "text": "REM 0205",
+       "token": "wiSi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "si",
+       "text": "REM 0208",
+       "token": "wiSi"
+      },
+      {
+       "prefix": "wide",
+       "remainder": "lowi",
+       "text": "REM 0210",
+       "token": "widelowi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "lowi",
+       "text": "REM 0210",
+       "token": "wilowi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "si",
+       "text": "REM 0213",
+       "token": "wiSi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "retelitoqowi",
+       "text": "REM 0219",
+       "token": "wiretelitoqowi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0225",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "si",
+       "text": "REM 0227",
+       "token": "wiSi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0241",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0253",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "si",
+       "text": "REM 0258",
+       "token": "wiSi"
+      },
+      {
+       "prefix": "wide",
+       "remainder": "",
+       "text": "REM 0267",
+       "token": "wide"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0269",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0270",
+       "token": "wi"
+      }
+     ],
+     "probe_seg_texts": 58,
+     "probe_seg_tokens": 82,
+     "probe_strict_texts": 35,
+     "probe_strict_tokens": 45
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 58,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0004",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0061",
+       "token": "wi"
+      },
+      {
+       "prefix": "wide",
+       "remainder": "lo",
+       "text": "REM 0078",
+       "token": "widelo"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "do",
+       "text": "REM 0094",
+       "token": "wido"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "do",
+       "text": "REM 0094",
+       "token": "wido"
+      },
+      {
+       "prefix": "wide",
+       "remainder": "",
+       "text": "REM 0096",
+       "token": "wide"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "l",
+       "text": "REM 0101",
+       "token": "wil"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "yleb",
+       "text": "REM 0103",
+       "token": "wiyleb"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "si",
+       "text": "REM 0205",
+       "token": "wiSi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "si",
+       "text": "REM 0208",
+       "token": "wiSi"
+      },
+      {
+       "prefix": "wide",
+       "remainder": "lowi",
+       "text": "REM 0210",
+       "token": "widelowi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "lowi",
+       "text": "REM 0210",
+       "token": "wilowi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "si",
+       "text": "REM 0213",
+       "token": "wiSi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "retelitoqowi",
+       "text": "REM 0219",
+       "token": "wiretelitoqowi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0225",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "si",
+       "text": "REM 0227",
+       "token": "wiSi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0241",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0253",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "si",
+       "text": "REM 0258",
+       "token": "wiSi"
+      },
+      {
+       "prefix": "wide",
+       "remainder": "",
+       "text": "REM 0267",
+       "token": "wide"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0269",
+       "token": "wi"
+      },
+      {
+       "prefix": "wi",
+       "remainder": "",
+       "text": "REM 0270",
+       "token": "wi"
+      }
+     ],
+     "probe_seg_texts": 58,
+     "probe_seg_tokens": 82,
+     "probe_strict_texts": 35,
+     "probe_strict_tokens": 45
+    }
+   },
+   "form": "wide",
+   "gloss": "brother"
+  },
+  {
+   "channels": {
+    "PR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 29,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "sm",
+       "remainder": "lo",
+       "text": "REM 0051",
+       "token": "smlo"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "le",
+       "text": "REM 0094",
+       "token": "smle"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lo",
+       "text": "REM 0097",
+       "token": "smlo"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "sti",
+       "text": "REM 0114",
+       "token": "smSti"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "eti",
+       "text": "REM 0116",
+       "token": "smeti"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "eti",
+       "text": "REM 0117",
+       "token": "smeti"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "tlx",
+       "text": "REM 0131",
+       "token": "SmtlX"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0229",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0230",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "tlx",
+       "text": "REM 0252",
+       "token": "SmtlX"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0254",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0261",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0264",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lbeqowi",
+       "text": "REM 0266",
+       "token": "Smlbeqowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "edeli",
+       "text": "REM 0277",
+       "token": "Smedeli"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "rso",
+       "text": "REM 0278",
+       "token": "SmrSo"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0289",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0290",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "",
+       "text": "REM 0301",
+       "token": "sm"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "",
+       "text": "REM 0301",
+       "token": "sm"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "ldolx",
+       "text": "REM 0313",
+       "token": "smldolX"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "ks",
+       "text": "REM 0320",
+       "token": "Smks"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0324",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "le",
+       "text": "REM 0324",
+       "token": "Smle"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lo",
+       "text": "REM 0324",
+       "token": "Smlo"
+      }
+     ],
+     "probe_seg_texts": 29,
+     "probe_seg_tokens": 33,
+     "probe_strict_texts": 1,
+     "probe_strict_tokens": 2
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 29,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "sm",
+       "remainder": "lo",
+       "text": "REM 0051",
+       "token": "smlo"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "le",
+       "text": "REM 0094",
+       "token": "smle"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lo",
+       "text": "REM 0097",
+       "token": "smlo"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "sti",
+       "text": "REM 0114",
+       "token": "smSti"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "eti",
+       "text": "REM 0116",
+       "token": "smeti"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "eti",
+       "text": "REM 0117",
+       "token": "smeti"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "tlx",
+       "text": "REM 0131",
+       "token": "SmtlX"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0229",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0230",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "tlx",
+       "text": "REM 0252",
+       "token": "SmtlX"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0254",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0261",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0264",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lbeqowi",
+       "text": "REM 0266",
+       "token": "Smlbeqowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "edeli",
+       "text": "REM 0277",
+       "token": "Smedeli"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "rso",
+       "text": "REM 0278",
+       "token": "SmrSo"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0289",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0290",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "",
+       "text": "REM 0301",
+       "token": "sm"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "",
+       "text": "REM 0301",
+       "token": "sm"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "ldolx",
+       "text": "REM 0313",
+       "token": "smldolX"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "ks",
+       "text": "REM 0320",
+       "token": "Smks"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lowi",
+       "text": "REM 0324",
+       "token": "smlowi"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "le",
+       "text": "REM 0324",
+       "token": "Smle"
+      },
+      {
+       "prefix": "sm",
+       "remainder": "lo",
+       "text": "REM 0324",
+       "token": "Smlo"
+      }
+     ],
+     "probe_seg_texts": 29,
+     "probe_seg_tokens": 33,
+     "probe_strict_texts": 1,
+     "probe_strict_tokens": 2
+    }
+   },
+   "form": "sem",
+   "gloss": "wife"
+  },
+  {
+   "channels": {
+    "CT": {
+     "basis": "no stated donor form in any custody source (pools record gap G-3)",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "donor_languages": [],
+     "present": false,
+     "stated_equations": 0,
+     "tla_attestation_hits": 0,
+     "tla_attested_equations": 0
+    },
+    "PR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 29,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "mte",
+       "remainder": "teli",
+       "text": "REM 0004",
+       "token": "mteteli"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "wwi",
+       "text": "REM 0089",
+       "token": "mtewwi"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "l",
+       "text": "REM 0094",
+       "token": "mtel"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "mte"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "",
+       "text": "REM 0098",
+       "token": "mte"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "lo",
+       "text": "REM 0098",
+       "token": "mtelo"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "mte"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "",
+       "text": "REM 0116",
+       "token": "mete"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "",
+       "text": "REM 0117",
+       "token": "mte"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "",
+       "text": "REM 0119",
+       "token": "mete"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "",
+       "text": "REM 0129",
+       "token": "mete"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "yeqowi",
+       "text": "REM 0202",
+       "token": "meteyeqowi"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "wiqbe",
+       "text": "REM 0211",
+       "token": "metewiqbe"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "lxs",
+       "text": "REM 0211",
+       "token": "metelXs"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "lyetmdelowi",
+       "text": "REM 0217",
+       "token": "metelyetmdelowi"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "lowi",
+       "text": "REM 0217",
+       "token": "mtelowi"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "",
+       "text": "REM 0223",
+       "token": "mte"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "kdilowi",
+       "text": "REM 0242",
+       "token": "metekdilowi"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "to",
+       "text": "REM 0247",
+       "token": "mteto"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "to",
+       "text": "REM 0247",
+       "token": "mteto"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "to",
+       "text": "REM 0247",
+       "token": "mteto"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "qoetkeni",
+       "text": "REM 0258",
+       "token": "mteqoetkeni"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "lowi",
+       "text": "REM 0267",
+       "token": "metelowi"
+      },
+      {
+       "prefix": "mse",
+       "remainder": "nkelowi",
+       "text": "REM 0272",
+       "token": "mSenkelowi"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "mnisli",
+       "text": "REM 0301",
+       "token": "metemnisli"
+      }
+     ],
+     "probe_seg_texts": 29,
+     "probe_seg_tokens": 36,
+     "probe_strict_texts": 12,
+     "probe_strict_tokens": 12
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 29,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "mte",
+       "remainder": "teli",
+       "text": "REM 0004",
+       "token": "mteteli"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "wwi",
+       "text": "REM 0089",
+       "token": "mtewwi"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "l",
+       "text": "REM 0094",
+       "token": "mtel"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "",
+       "text": "REM 0094",
+       "token": "mte"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "",
+       "text": "REM 0098",
+       "token": "mte"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "lo",
+       "text": "REM 0098",
+       "token": "mtelo"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "",
+       "text": "REM 0101",
+       "token": "mte"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "",
+       "text": "REM 0116",
+       "token": "mete"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "",
+       "text": "REM 0117",
+       "token": "mte"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "",
+       "text": "REM 0119",
+       "token": "mete"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "",
+       "text": "REM 0129",
+       "token": "mete"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "yeqowi",
+       "text": "REM 0202",
+       "token": "meteyeqowi"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "wiqbe",
+       "text": "REM 0211",
+       "token": "metewiqbe"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "lxs",
+       "text": "REM 0211",
+       "token": "metelXs"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "lyetmdelowi",
+       "text": "REM 0217",
+       "token": "metelyetmdelowi"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "lowi",
+       "text": "REM 0217",
+       "token": "mtelowi"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "",
+       "text": "REM 0223",
+       "token": "mte"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "kdilowi",
+       "text": "REM 0242",
+       "token": "metekdilowi"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "to",
+       "text": "REM 0247",
+       "token": "mteto"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "to",
+       "text": "REM 0247",
+       "token": "mteto"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "to",
+       "text": "REM 0247",
+       "token": "mteto"
+      },
+      {
+       "prefix": "mte",
+       "remainder": "qoetkeni",
+       "text": "REM 0258",
+       "token": "mteqoetkeni"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "lowi",
+       "text": "REM 0267",
+       "token": "metelowi"
+      },
+      {
+       "prefix": "mse",
+       "remainder": "nkelowi",
+       "text": "REM 0272",
+       "token": "mSenkelowi"
+      },
+      {
+       "prefix": "mete",
+       "remainder": "mnisli",
+       "text": "REM 0301",
+       "token": "metemnisli"
+      }
+     ],
+     "probe_seg_texts": 29,
+     "probe_seg_tokens": 36,
+     "probe_strict_texts": 12,
+     "probe_strict_tokens": 12
+    }
+   },
+   "form": "mte",
+   "gloss": "child"
+  },
+  {
+   "channels": {
+    "PR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 58,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0087",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0088",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0088",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0088",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0088",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0089",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0089",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0089",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0089",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0089",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0089",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0122",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0122",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "",
+       "text": "REM 0123",
+       "token": "yetmde"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0129",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0129",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0129",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0129",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0129",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0129",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0130",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lebkwi",
+       "text": "REM 0131",
+       "token": "yetmdelebkwi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lebkwi",
+       "text": "REM 0131",
+       "token": "yetmdelebkwi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0203",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0203",
+       "token": "yetmdelo"
+      }
+     ],
+     "probe_seg_texts": 58,
+     "probe_seg_tokens": 107,
+     "probe_strict_texts": 3,
+     "probe_strict_tokens": 3
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 58,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0087",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0088",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0088",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0088",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0088",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0089",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0089",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0089",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0089",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0089",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0089",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0122",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0122",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "",
+       "text": "REM 0123",
+       "token": "yetmde"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0129",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0129",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0129",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0129",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0129",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lowi",
+       "text": "REM 0129",
+       "token": "yetmdelowi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0130",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lebkwi",
+       "text": "REM 0131",
+       "token": "yetmdelebkwi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lebkwi",
+       "text": "REM 0131",
+       "token": "yetmdelebkwi"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0203",
+       "token": "yetmdelo"
+      },
+      {
+       "prefix": "yetmde",
+       "remainder": "lo",
+       "text": "REM 0203",
+       "token": "yetmdelo"
+      }
+     ],
+     "probe_seg_texts": 58,
+     "probe_seg_tokens": 107,
+     "probe_strict_texts": 3,
+     "probe_strict_tokens": 3
+    }
+   },
+   "form": "yetmde",
+   "gloss": "relative (nephew, niece)"
+  },
+  {
+   "channels": {
+    "AR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 170,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0015",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mlo",
+       "text": "REM 0049",
+       "token": "atmlo"
+      },
+      {
+       "prefix": "at",
+       "remainder": "xemexlw",
+       "text": "REM 0059",
+       "token": "atXemeXlw"
+      },
+      {
+       "prefix": "at",
+       "remainder": "xemxelw",
+       "text": "REM 0060",
+       "token": "atXemXelw"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0073",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "re",
+       "text": "REM 0075",
+       "token": "atre"
+      },
+      {
+       "prefix": "at",
+       "remainder": "iy",
+       "text": "REM 0081",
+       "token": "atiy"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0085",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "tx",
+       "text": "REM 0089",
+       "token": "attx"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mi",
+       "text": "REM 0101",
+       "token": "atmi"
+      },
+      {
+       "prefix": "at",
+       "remainder": "pete",
+       "text": "REM 0129",
+       "token": "atpete"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mxe",
+       "text": "REM 0129",
+       "token": "atmXe"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0131",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mxe",
+       "text": "REM 0133",
+       "token": "atmXe"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mxo",
+       "text": "REM 0134",
+       "token": "atmXo"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0136",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "tx",
+       "text": "REM 0137",
+       "token": "attx"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0201",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0202",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0203",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0204",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mxseyix",
+       "text": "REM 0205",
+       "token": "atmXSeyix"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0206",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mepexrkete",
+       "text": "REM 0207",
+       "token": "atmepexrkete"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0208",
+       "token": "at"
+      }
+     ],
+     "probe_seg_texts": 170,
+     "probe_seg_tokens": 190,
+     "probe_strict_texts": 140,
+     "probe_strict_tokens": 149
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 170,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0015",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mlo",
+       "text": "REM 0049",
+       "token": "atmlo"
+      },
+      {
+       "prefix": "at",
+       "remainder": "xemexlw",
+       "text": "REM 0059",
+       "token": "atXemeXlw"
+      },
+      {
+       "prefix": "at",
+       "remainder": "xemxelw",
+       "text": "REM 0060",
+       "token": "atXemXelw"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0073",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "re",
+       "text": "REM 0075",
+       "token": "atre"
+      },
+      {
+       "prefix": "at",
+       "remainder": "iy",
+       "text": "REM 0081",
+       "token": "atiy"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0085",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "tx",
+       "text": "REM 0089",
+       "token": "attx"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mi",
+       "text": "REM 0101",
+       "token": "atmi"
+      },
+      {
+       "prefix": "at",
+       "remainder": "pete",
+       "text": "REM 0129",
+       "token": "atpete"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mxe",
+       "text": "REM 0129",
+       "token": "atmXe"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0131",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mxe",
+       "text": "REM 0133",
+       "token": "atmXe"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mxo",
+       "text": "REM 0134",
+       "token": "atmXo"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0136",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "tx",
+       "text": "REM 0137",
+       "token": "attx"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0201",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0202",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0203",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0204",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mxseyix",
+       "text": "REM 0205",
+       "token": "atmXSeyix"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0206",
+       "token": "at"
+      },
+      {
+       "prefix": "at",
+       "remainder": "mepexrkete",
+       "text": "REM 0207",
+       "token": "atmepexrkete"
+      },
+      {
+       "prefix": "at",
+       "remainder": "",
+       "text": "REM 0208",
+       "token": "at"
+      }
+     ],
+     "probe_seg_texts": 170,
+     "probe_seg_tokens": 190,
+     "probe_strict_texts": 140,
+     "probe_strict_tokens": 149
+    }
+   },
+   "form": "at",
+   "gloss": "bread"
+  },
+  {
+   "channels": {
+    "AR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 15,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "sr",
+       "remainder": "be",
+       "text": "REM 0075",
+       "token": "Srbe"
+      },
+      {
+       "prefix": "sr",
+       "remainder": "",
+       "text": "REM 0083",
+       "token": "Sr"
+      },
+      {
+       "prefix": "sr",
+       "remainder": "biye",
+       "text": "REM 0201",
+       "token": "Srbiye"
+      },
+      {
+       "prefix": "sr",
+       "remainder": "betnideqowi",
+       "text": "REM 0224",
+       "token": "Srbetnideqowi"
+      },
+      {
+       "prefix": "sr",
+       "remainder": "bikde",
+       "text": "REM 0251",
+       "token": "Srbikde"
+      },
+      {
+       "prefix": "sr",
+       "remainder": "qlowi",
+       "text": "REM 0270",
+       "token": "Srqlowi"
+      },
+      {
+       "prefix": "asr",
+       "remainder": "iyi",
+       "text": "REM 0274",
+       "token": "asriyi"
+      },
+      {
+       "prefix": "sr",
+       "remainder": "x",
+       "text": "REM 0311",
+       "token": "SrX"
+      },
+      {
+       "prefix": "sr",
+       "remainder": "",
+       "text": "REM 0326",
+       "token": "Sr"
+      },
+      {
+       "prefix": "asr",
+       "remainder": "",
+       "text": "REM 1003",
+       "token": "aSr"
+      },
+      {
+       "prefix": "asr",
+       "remainder": "",
+       "text": "REM 1003",
+       "token": "aSr"
+      },
+      {
+       "prefix": "sr",
+       "remainder": "bex",
+       "text": "F.O. 35",
+       "token": "Srbex"
+      },
+      {
+       "prefix": "sr",
+       "remainder": "",
+       "text": "F.O. 40",
+       "token": "Sr"
+      },
+      {
+       "prefix": "sr",
+       "remainder": "",
+       "text": "F.O. 40",
+       "token": "Sr"
+      },
+      {
+       "prefix": "sr",
+       "remainder": "xi",
+       "text": "F.O. 8",
+       "token": "Srxi"
+      },
+      {
+       "prefix": "sr",
+       "remainder": "w",
+       "text": "Meroe 41",
+       "token": "Srw"
+      },
+      {
+       "prefix": "asr",
+       "remainder": "o",
+       "text": "Meroe 6",
+       "token": "asro"
+      }
+     ],
+     "probe_seg_texts": 15,
+     "probe_seg_tokens": 17,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    }
+   },
+   "form": "asr",
+   "gloss": "meat, animal"
+  },
+  {
+   "channels": {
+    "AR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 1,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "nbr",
+       "remainder": "",
+       "text": "REM 0278",
+       "token": "nbr"
+      }
+     ],
+     "probe_seg_texts": 1,
+     "probe_seg_tokens": 1,
+     "probe_strict_texts": 1,
+     "probe_strict_tokens": 1
+    },
+    "CT": {
+     "basis": "stated donor form attested in the TLA lemma inventories in custody (lawful supply side)",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Egyptian"
+     ],
+     "present": true,
+     "stated_equations": 1,
+     "tla_attestation_hits": 3,
+     "tla_attested_equations": 1
+    }
+   },
+   "form": "nbr",
+   "gloss": "gold"
+  },
+  {
+   "channels": {
+    "CT": {
+     "basis": "stated donor form attested in the TLA lemma inventories in custody (lawful supply side)",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Egyptian"
+     ],
+     "present": true,
+     "stated_equations": 1,
+     "tla_attestation_hits": 3,
+     "tla_attested_equations": 1
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 24,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "mk",
+       "remainder": "",
+       "text": "REM 0006",
+       "token": "mk"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "edkel",
+       "text": "REM 0034",
+       "token": "mkedkel"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "ilw",
+       "text": "REM 0045",
+       "token": "mkilw"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "",
+       "text": "REM 0077",
+       "token": "mk"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "edekel",
+       "text": "REM 0084",
+       "token": "mkedekel"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "leb",
+       "text": "REM 0094",
+       "token": "mkleb"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "edokelislw",
+       "text": "REM 0094",
+       "token": "mkedokelislw"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "l",
+       "text": "REM 0094",
+       "token": "mkl"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "li",
+       "text": "REM 0126",
+       "token": "mkli"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "lx",
+       "text": "REM 0129",
+       "token": "mklX"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "lxli",
+       "text": "REM 0130",
+       "token": "mklXli"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "lxli",
+       "text": "REM 0131",
+       "token": "mklXli"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "li",
+       "text": "REM 0236",
+       "token": "mkli"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "sormloli",
+       "text": "REM 0236",
+       "token": "mkSormloli"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "lxli",
+       "text": "REM 0236",
+       "token": "mklXli"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "esxe",
+       "text": "REM 0241",
+       "token": "mkeSxe"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "esxe",
+       "text": "REM 0244",
+       "token": "mkeSxe"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "lxli",
+       "text": "REM 0255",
+       "token": "mklXli"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "esxe",
+       "text": "REM 0269",
+       "token": "mkeSxe"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "stme",
+       "text": "REM 0291",
+       "token": "mkstme"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "e",
+       "text": "REM 0299",
+       "token": "mke"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "edeqoli",
+       "text": "REM 0299",
+       "token": "mkedeqoli"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "lw",
+       "text": "REM 0327",
+       "token": "mklw"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "lx",
+       "text": "REM 0504",
+       "token": "mklX"
+      },
+      {
+       "prefix": "mk",
+       "remainder": "l",
+       "text": "REM 0521",
+       "token": "mkl"
+      }
+     ],
+     "probe_seg_texts": 24,
+     "probe_seg_tokens": 35,
+     "probe_strict_texts": 3,
+     "probe_strict_tokens": 3
+    }
+   },
+   "form": "mk",
+   "gloss": "god, deity"
+  },
+  {
+   "channels": {
+    "ST": {
+     "baseline_2026_12_04_present": false,
+     "basis": "absent on a registered non-separability cause (freeze caution): the form is not separable in the corpus, which no probe can cure; the cell is not probe-decidable",
+     "delta_reason": "unchanged absence; registered cause, not a measurement",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": false,
+     "probe_attested_texts": 1,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "mkdi",
+       "remainder": "lx",
+       "text": "REM 0123",
+       "token": "mkdilX"
+      }
+     ],
+     "probe_seg_texts": 1,
+     "probe_seg_tokens": 1,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    }
+   },
+   "form": "mkdi",
+   "gloss": "goddess"
+  },
+  {
+   "channels": {
+    "PR": {
+     "baseline_2026_12_04_present": false,
+     "basis": "no attestation in the development partition under the corrected segmentation-aware probe (held-out texts are not supply)",
+     "delta_reason": "unchanged absence under the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": false,
+     "probe_attested_texts": 0,
+     "probe_decidable": true,
+     "probe_matches_sample": [],
+     "probe_seg_texts": 0,
+     "probe_seg_tokens": 0,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    },
+    "ST": {
+     "baseline_2026_12_04_present": false,
+     "basis": "no attestation in the development partition under the corrected segmentation-aware probe (held-out texts are not supply)",
+     "delta_reason": "unchanged absence under the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": false,
+     "probe_attested_texts": 0,
+     "probe_decidable": true,
+     "probe_matches_sample": [],
+     "probe_seg_texts": 0,
+     "probe_seg_tokens": 0,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    }
+   },
+   "form": "tedḫe",
+   "gloss": "born of (mother)"
+  },
+  {
+   "channels": {
+    "PR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 116,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "erike",
+       "remainder": "lowi",
+       "text": "REM 0085",
+       "token": "erikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0088",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "yerike",
+       "remainder": "lo",
+       "text": "REM 0098",
+       "token": "yerikelo"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "li",
+       "text": "REM 0130",
+       "token": "terikeli"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0130",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "li",
+       "text": "REM 0131",
+       "token": "terikeli"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lebkwi",
+       "text": "REM 0131",
+       "token": "terikelebkwi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lo",
+       "text": "REM 0132",
+       "token": "terikelo"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "li",
+       "text": "REM 0133",
+       "token": "terikeli"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0133",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0201",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0204",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0206",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0206",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0208",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "oliwi",
+       "text": "REM 0209",
+       "token": "terikeoliwi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0210",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "yerike",
+       "remainder": "li",
+       "text": "REM 0211",
+       "token": "yerikeli"
+      },
+      {
+       "prefix": "yerike",
+       "remainder": "lowi",
+       "text": "REM 0211",
+       "token": "yerikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0213",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0214",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0216",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0217",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0218",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0220",
+       "token": "terikelowi"
+      }
+     ],
+     "probe_seg_texts": 116,
+     "probe_seg_tokens": 136,
+     "probe_strict_texts": 3,
+     "probe_strict_tokens": 3
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 116,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "erike",
+       "remainder": "lowi",
+       "text": "REM 0085",
+       "token": "erikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0088",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "yerike",
+       "remainder": "lo",
+       "text": "REM 0098",
+       "token": "yerikelo"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "li",
+       "text": "REM 0130",
+       "token": "terikeli"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0130",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "li",
+       "text": "REM 0131",
+       "token": "terikeli"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lebkwi",
+       "text": "REM 0131",
+       "token": "terikelebkwi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lo",
+       "text": "REM 0132",
+       "token": "terikelo"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "li",
+       "text": "REM 0133",
+       "token": "terikeli"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0133",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0201",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0204",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0206",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0206",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0208",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "oliwi",
+       "text": "REM 0209",
+       "token": "terikeoliwi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0210",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "yerike",
+       "remainder": "li",
+       "text": "REM 0211",
+       "token": "yerikeli"
+      },
+      {
+       "prefix": "yerike",
+       "remainder": "lowi",
+       "text": "REM 0211",
+       "token": "yerikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0213",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0214",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0216",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0217",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0218",
+       "token": "terikelowi"
+      },
+      {
+       "prefix": "terike",
+       "remainder": "lowi",
+       "text": "REM 0220",
+       "token": "terikelowi"
+      }
+     ],
+     "probe_seg_texts": 116,
+     "probe_seg_tokens": 136,
+     "probe_strict_texts": 3,
+     "probe_strict_tokens": 3
+    }
+   },
+   "form": "terike",
+   "gloss": "begotten by (father)"
+  },
+  {
+   "channels": {
+    "AR": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 7,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "tewisti",
+       "remainder": "",
+       "text": "REM 0095",
+       "token": "tewisti"
+      },
+      {
+       "prefix": "tewisti",
+       "remainder": "",
+       "text": "REM 0096",
+       "token": "tewisti"
+      },
+      {
+       "prefix": "tewisti",
+       "remainder": "",
+       "text": "REM 0121",
+       "token": "tewisti"
+      },
+      {
+       "prefix": "tewisti",
+       "remainder": "",
+       "text": "REM 0122",
+       "token": "tewisti"
+      },
+      {
+       "prefix": "tewisti",
+       "remainder": "",
+       "text": "REM 0123",
+       "token": "tewisti"
+      },
+      {
+       "prefix": "tewisti",
+       "remainder": "",
+       "text": "REM 0124",
+       "token": "tewisti"
+      },
+      {
+       "prefix": "tewisti",
+       "remainder": "",
+       "text": "REM 0125",
+       "token": "tewisti"
+      }
+     ],
+     "probe_seg_texts": 7,
+     "probe_seg_tokens": 7,
+     "probe_strict_texts": 7,
+     "probe_strict_tokens": 7
+    },
+    "CT": {
+     "basis": "stated Egyptian/Demotic donor form not attested in the TLA Late Egyptian v19 / Demotic v18 lemma inventories in custody; the Earlier Egyptian v18 export is absent from custody (gap G-2)",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Demotic"
+     ],
+     "present": false,
+     "stated_equations": 1,
+     "tla_attestation_hits": 0,
+     "tla_attested_equations": 0
+    },
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 7,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "tewisti",
+       "remainder": "",
+       "text": "REM 0095",
+       "token": "tewisti"
+      },
+      {
+       "prefix": "tewisti",
+       "remainder": "",
+       "text": "REM 0096",
+       "token": "tewisti"
+      },
+      {
+       "prefix": "tewisti",
+       "remainder": "",
+       "text": "REM 0121",
+       "token": "tewisti"
+      },
+      {
+       "prefix": "tewisti",
+       "remainder": "",
+       "text": "REM 0122",
+       "token": "tewisti"
+      },
+      {
+       "prefix": "tewisti",
+       "remainder": "",
+       "text": "REM 0123",
+       "token": "tewisti"
+      },
+      {
+       "prefix": "tewisti",
+       "remainder": "",
+       "text": "REM 0124",
+       "token": "tewisti"
+      },
+      {
+       "prefix": "tewisti",
+       "remainder": "",
+       "text": "REM 0125",
+       "token": "tewisti"
+      }
+     ],
+     "probe_seg_texts": 7,
+     "probe_seg_tokens": 7,
+     "probe_strict_texts": 7,
+     "probe_strict_tokens": 7
+    }
+   },
+   "form": "tewiseti",
+   "gloss": "adoration"
+  },
+  {
+   "channels": {
+    "ST": {
+     "baseline_2026_12_04_present": true,
+     "basis": "attested in the development partition of the corpus of record under the corrected segmentation-aware probe (longest-prefix attribution over the gold lexicon's form inventory); matches filed with tokens and remainders",
+     "delta_reason": "confirmed against the 2026-12-04 baseline by the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": true,
+     "probe_attested_texts": 18,
+     "probe_decidable": true,
+     "probe_matches_sample": [
+      {
+       "prefix": "lx",
+       "remainder": "",
+       "text": "REM 0001",
+       "token": "lx"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "",
+       "text": "REM 0035",
+       "token": "lX"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "",
+       "text": "REM 0037",
+       "token": "lX"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "te",
+       "text": "REM 0045",
+       "token": "lxte"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "",
+       "text": "REM 0065",
+       "token": "lX"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "leb",
+       "text": "REM 0081",
+       "token": "lXleb"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "",
+       "text": "REM 0083",
+       "token": "lX"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "l",
+       "text": "REM 0087",
+       "token": "lXl"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "l",
+       "text": "REM 0089",
+       "token": "lXl"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "leb",
+       "text": "REM 0094",
+       "token": "lXleb"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "idmni",
+       "text": "REM 0101",
+       "token": "lXidmni"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "smlowoto",
+       "text": "REM 0247",
+       "token": "lXSmlowoto"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "",
+       "text": "REM 0410",
+       "token": "lx"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "eketes",
+       "text": "REM 0410",
+       "token": "lxeketes"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "lowi",
+       "text": "REM 0507",
+       "token": "lxlowi"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "loye",
+       "text": "REM 0530",
+       "token": "lXloye"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "rpxe",
+       "text": "REM 1003",
+       "token": "lxrpxe"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "",
+       "text": "D.O. 1",
+       "token": "lx"
+      },
+      {
+       "prefix": "lx",
+       "remainder": "lik",
+       "text": "F.O. 1",
+       "token": "lXlik"
+      }
+     ],
+     "probe_seg_texts": 18,
+     "probe_seg_tokens": 19,
+     "probe_strict_texts": 3,
+     "probe_strict_tokens": 3
+    }
+   },
+   "form": "lẖ",
+   "gloss": "great, elder"
+  },
+  {
+   "channels": {
+    "ST": {
+     "baseline_2026_12_04_present": false,
+     "basis": "no attestation in the development partition under the corrected segmentation-aware probe (held-out texts are not supply)",
+     "delta_reason": "unchanged absence under the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": false,
+     "probe_attested_texts": 0,
+     "probe_decidable": true,
+     "probe_matches_sample": [],
+     "probe_seg_texts": 0,
+     "probe_seg_tokens": 0,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    }
+   },
+   "form": "mẖe",
+   "gloss": "abundant, plenty"
+  },
+  {
+   "channels": {
+    "CT": {
+     "basis": "stated equation is Greek/Latin only; no Greek corpus is in custody",
+     "dl_flag_sources": [
+      "gold lexicon of record",
+      "contact-pool pairing source"
+     ],
+     "donor_languages": [
+      "Greek"
+     ],
+     "present": false,
+     "stated_equations": 1,
+     "tla_attestation_hits": 0,
+     "tla_attested_equations": 0
+    },
+    "PR": {
+     "baseline_2026_12_04_present": false,
+     "basis": "no attestation in the development partition under the corrected segmentation-aware probe (held-out texts are not supply)",
+     "delta_reason": "unchanged absence under the corrected probe",
+     "dl_flag_sources": [
+      "gold lexicon of record"
+     ],
+     "present": false,
+     "probe_attested_texts": 0,
+     "probe_decidable": true,
+     "probe_matches_sample": [],
+     "probe_seg_texts": 0,
+     "probe_seg_tokens": 0,
+     "probe_strict_texts": 0,
+     "probe_strict_tokens": 0
+    }
+   },
+   "form": "kisri",
+   "gloss": "Caesar (Roman emperor)"
+  }
+ ],
+ "adjudication_434_summary": {
+  "adjudicated": 103,
+  "genre_counts": {
+   "AMULET_OR_SEAL": 1,
+   "FUNERARY": 5,
+   "GRAFFITO": 19,
+   "OFFERING_TABLE": 14,
+   "OSTRACON": 34,
+   "STELA": 30
+  },
+  "total": 434,
+  "undetermined": 331
+ },
+ "arms_split": {
+  "held_out_set": [],
+  "population": [],
+  "propagation_set": [],
+  "rule": "population sorted alphabetically; even indices (0-based) form the propagation set, odd indices the held-out scoring set; frozen at Stage A before any Stage B run"
+ },
+ "baseline_discrepancy": "Spec 121 audit summary files CT coverage as 14; its per-anchor table parses to 15 (the s3 delta text counts pqr as a CT-absent in-principle mark, but pqr carries no CT mark in the freeze map). Baseline used here: the per-anchor table.",
+ "baseline_probe_finding": "the 2026-12-04 audit's probe counts are not reproducible from the pinned inscriptions.jsonl by its stated method (worked example re-derived by this script: the audit files abr at 7 tokens / 5 texts; exact-token matching over all rows of the pinned file yields 3 tokens / 1 text). The 2026-12-04 baseline is therefore filed as measured under an unreproducible probe; it is the delta baseline of record, and no v2 presence determination rests on it.",
+ "baseline_repro_check": {
+  "anchor": "abr",
+  "filed_2026_12_04": {
+   "texts": 5,
+   "tokens": 7
+  },
+  "rederived_exact_token_all_rows": {
+   "texts": 1,
+   "tokens": 3
+  },
+  "rows_in_pinned_file": 652
+ },
+ "cl_rival_concepts": [
+  "FLESH",
+  "FOOT",
+  "GIVE",
+  "GOOD",
+  "KILL",
+  "MAN",
+  "PERSON",
+  "THIS",
+  "WATER",
+  "WOMAN"
+ ],
+ "coverage": {
+  "AR": {
+   "absent_anchors": [],
+   "baseline_2026_12_04": 13,
+   "in_principle": 13,
+   "present": 13,
+   "present_anchors": [
+    "ato",
+    "st",
+    "wos",
+    "amni",
+    "amnpte",
+    "apedemk",
+    "bedewe",
+    "tolkte",
+    "qoreti",
+    "at",
+    "asr",
+    "nbr",
+    "tewiseti"
+   ]
+  },
+  "CL": {
+   "absent_anchors": [
+    "apedemk",
+    "kdite"
+   ],
+   "baseline_2026_12_04": 8,
+   "in_principle": 10,
+   "present": 8,
+   "present_anchors": [
+    "abr",
+    "kdi",
+    "ato",
+    "ked",
+    "l-",
+    "mlo",
+    "st",
+    "qo"
+   ]
+  },
+  "CT": {
+   "absent_anchors": [
+    "kdi",
+    "ato",
+    "amnpte",
+    "apedemk",
+    "qore",
+    "ktke",
+    "qoreti",
+    "mte",
+    "tewiseti",
+    "kisri"
+   ],
+   "baseline_2026_12_04": 15,
+   "in_principle": 21,
+   "present": 11,
+   "present_anchors": [
+    "mlo",
+    "wos",
+    "sorey",
+    "amni",
+    "ant",
+    "apote",
+    "pelmos",
+    "ssor",
+    "bedewe",
+    "nbr",
+    "mk"
+   ]
+  },
+  "PR": {
+   "absent_anchors": [
+    "tedḫe",
+    "kisri"
+   ],
+   "baseline_2026_12_04": 14,
+   "in_principle": 17,
+   "present": 15,
+   "present_anchors": [
+    "amni",
+    "qore",
+    "ktke",
+    "pqr",
+    "ant",
+    "apote",
+    "pelmos",
+    "ssor",
+    "kdite",
+    "ste",
+    "wide",
+    "sem",
+    "mte",
+    "yetmde",
+    "terike"
+   ]
+  },
+  "ST": {
+   "absent_anchors": [
+    "l-",
+    "mkdi",
+    "tedḫe",
+    "mẖe"
+   ],
+   "baseline_2026_12_04": 21,
+   "in_principle": 26,
+   "present": 22,
+   "present_anchors": [
+    "abr",
+    "kdi",
+    "ato",
+    "ked",
+    "mlo",
+    "st",
+    "qo",
+    "wos",
+    "sorey",
+    "qore",
+    "pqr",
+    "kdite",
+    "ste",
+    "wide",
+    "sem",
+    "mte",
+    "yetmde",
+    "at",
+    "mk",
+    "terike",
+    "tewiseti",
+    "lẖ"
+   ]
+  }
+ },
+ "execution": "stage-a-execution-v2-2026-12-07.py",
+ "exhibits": {
+  "AR": {
+   "constituted": false,
+   "reason": "the channel's frozen supply is attestation context material and carries no candidate-gloss supply; no deterministic recovery procedure over context material is registered, so no detection-rate exhibit can be constituted under rule L; the channel's evidence enters Stage B only through the Part V arms test",
+   "th1_admissible": false
+  },
+  "CL": {
+   "items": [
+    {
+     "anchor": "abr",
+     "leg": "ASJP concept ranking",
+     "recovered": false,
+     "top_ranked": "KILL",
+     "true_concept": [
+      "MAN",
+      "PERSON"
+     ]
+    },
+    {
+     "anchor": "kdi",
+     "leg": "ASJP concept ranking",
+     "recovered": false,
+     "top_ranked": "PERSON",
+     "true_concept": [
+      "WOMAN"
+     ]
+    },
+    {
+     "anchor": "ato",
+     "leg": "ASJP concept ranking",
+     "recovered": false,
+     "top_ranked": "PERSON",
+     "true_concept": [
+      "WATER",
+      "water"
+     ]
+    },
+    {
+     "anchor": "ked",
+     "leg": "ASJP concept ranking",
+     "recovered": false,
+     "top_ranked": "PERSON",
+     "true_concept": [
+      "KILL",
+      "kill, slay"
+     ]
+    },
+    {
+     "anchor": "l-",
+     "leg": "ASJP concept ranking",
+     "recovered": false,
+     "top_ranked": "PERSON",
+     "true_concept": [
+      "GIVE"
+     ]
+    },
+    {
+     "anchor": "mlo",
+     "leg": "ASJP concept ranking",
+     "recovered": false,
+     "top_ranked": "PERSON",
+     "true_concept": [
+      "GOOD"
+     ]
+    },
+    {
+     "anchor": "st",
+     "leg": "ASJP concept ranking",
+     "recovered": false,
+     "top_ranked": "WATER",
+     "true_concept": [
+      "FOOT"
+     ]
+    },
+    {
+     "anchor": "qo",
+     "leg": "ASJP concept ranking",
+     "recovered": false,
+     "top_ranked": "PERSON",
+     "true_concept": [
+      "THIS"
+     ]
+    },
+    {
+     "anchor": "apedemk",
+     "leg": "proto-form ranking",
+     "recovered": false,
+     "top_ranked": "proto form of kdite",
+     "true_concept": [
+      "Apedemak (lion god)"
+     ]
+    },
+    {
+     "anchor": "kdite",
+     "leg": "proto-form ranking",
+     "recovered": true,
+     "top_ranked": "proto form of kdite",
+     "true_concept": [
+      "sister"
+     ]
+    }
+   ],
+   "n": 10,
+   "rate": 0.1,
+   "recovered": 1,
+   "th1_admissible": false
+  },
+  "CT": {
+   "items": [
+    {
+     "anchor": "amni",
+     "donor_forms": [
+      "Jmn"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "Mn"
+    },
+    {
+     "anchor": "amnpte",
+     "donor_forms": [
+      "Jmn-Npt"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "Mn-kꜣ-Rꜥ"
+    },
+    {
+     "anchor": "ant",
+     "donor_forms": [
+      "hm-ntr"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "Nʾ.t"
+    },
+    {
+     "anchor": "apote",
+     "donor_forms": [
+      "wpwtj"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "Pa-tꜣ"
+    },
+    {
+     "anchor": "ato",
+     "donor_forms": [
+      "Asta-"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "-ṱ="
+    },
+    {
+     "anchor": "bedewe",
+     "donor_forms": [
+      "Meroe",
+      "Mrw.t"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "bd.t"
+    },
+    {
+     "anchor": "kdi",
+     "donor_forms": [
+      "kandē"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "Qdꞽ"
+    },
+    {
+     "anchor": "kisri",
+     "donor_forms": [
+      "Kaisar"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "ks.t"
+    },
+    {
+     "anchor": "ktke",
+     "donor_forms": [
+      "Candace",
+      "kandakē",
+      "kntky"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "k.t.ṱ"
+    },
+    {
+     "anchor": "mk",
+     "donor_forms": [
+      "ntr"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "m-ꜥq"
+    },
+    {
+     "anchor": "mlo",
+     "donor_forms": [
+      "nfr"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "Mls"
+    },
+    {
+     "anchor": "nbr",
+     "donor_forms": [
+      "nbw"
+     ],
+     "recovered": true,
+     "top_ranked_lemma": "n-ꜣb.w"
+    },
+    {
+     "anchor": "pelmos",
+     "donor_forms": [
+      "p3-mr-msa",
+      "strategos"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "Pa-lhw"
+    },
+    {
+     "anchor": "sorey",
+     "donor_forms": [
+      "Wsir"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "sr.t"
+    },
+    {
+     "anchor": "ssor",
+     "donor_forms": [
+      "ss"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "Ssn"
+    },
+    {
+     "anchor": "tewiseti",
+     "donor_forms": [
+      "tꜣ-wšte"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "Ta-wrꜣ(.t)"
+    },
+    {
+     "anchor": "wos",
+     "donor_forms": [
+      "3st"
+     ],
+     "recovered": false,
+     "top_ranked_lemma": "ws"
+    }
+   ],
+   "n": 17,
+   "rate": 0.058823529411764705,
+   "recovered": 1,
+   "th1_admissible": false,
+   "uncovered_by_form": [
+    "apedemk",
+    "qore"
+   ]
+  },
+  "PR": {
+   "constituted": false,
+   "reason": "the channel's frozen supply is attestation context material and carries no candidate-gloss supply; no deterministic recovery procedure over context material is registered, so no detection-rate exhibit can be constituted under rule L; the channel's evidence enters Stage B only through the Part V arms test",
+   "th1_admissible": false
+  },
+  "ST": {
+   "constituted": false,
+   "reason": "the channel's frozen supply is attestation context material and carries no candidate-gloss supply; no deterministic recovery procedure over context material is registered, so no detection-rate exhibit can be constituted under rule L; the channel's evidence enters Stage B only through the Part V arms test",
+   "th1_admissible": false
+  }
+ },
+ "extra_input_hashes": {
+  "attestations-full.jsonl": "3de92a48003f59906306620c834a8583820f54276d190423ec04a26132ce5ebe",
+  "heldout-33.json": "579318f6669a7780affc06564183294ff14296b59fa2f4aafed7df8c20a99120",
+  "tla-demotic-v18/train.jsonl": "787e9ce8b5005a056f4579723ccffeaa5db1ed0bd7f42b7e5d5ec34d6867a63f",
+  "tla-late-egyptian-v19/train.jsonl": "dfded75c7d34bc1f2f12e18af6936394dc0c5cadacd1229dc28d46751d6389df"
+ },
+ "freeze": {
+  "AR": {
+   "admissible_to_stage_b": false,
+   "eligible": [
+    "ato",
+    "st",
+    "wos",
+    "amni",
+    "amnpte",
+    "apedemk",
+    "bedewe",
+    "tolkte",
+    "qoreti",
+    "at",
+    "asr",
+    "nbr",
+    "tewiseti"
+   ],
+   "exhibit_admissible": false,
+   "n": 13,
+   "th2_floor_met": true
+  },
+  "CL": {
+   "admissible_to_stage_b": false,
+   "eligible": [
+    "abr",
+    "kdi",
+    "ato",
+    "ked",
+    "l-",
+    "mlo",
+    "st",
+    "qo"
+   ],
+   "exhibit_admissible": false,
+   "n": 8,
+   "th2_floor_met": true
+  },
+  "CT": {
+   "admissible_to_stage_b": false,
+   "eligible": [
+    "mlo",
+    "wos",
+    "sorey",
+    "amni",
+    "ant",
+    "apote",
+    "pelmos",
+    "ssor",
+    "bedewe",
+    "nbr",
+    "mk"
+   ],
+   "exhibit_admissible": false,
+   "n": 11,
+   "th2_floor_met": true
+  },
+  "PR": {
+   "admissible_to_stage_b": false,
+   "eligible": [
+    "amni",
+    "qore",
+    "ktke",
+    "pqr",
+    "ant",
+    "apote",
+    "pelmos",
+    "ssor",
+    "kdite",
+    "ste",
+    "wide",
+    "sem",
+    "mte",
+    "yetmde",
+    "terike"
+   ],
+   "exhibit_admissible": false,
+   "n": 15,
+   "th2_floor_met": true
+  },
+  "ST": {
+   "admissible_to_stage_b": false,
+   "eligible": [
+    "abr",
+    "kdi",
+    "ato",
+    "ked",
+    "mlo",
+    "st",
+    "qo",
+    "wos",
+    "sorey",
+    "qore",
+    "pqr",
+    "kdite",
+    "ste",
+    "wide",
+    "sem",
+    "mte",
+    "yetmde",
+    "at",
+    "mk",
+    "terike",
+    "tewiseti",
+    "lẖ"
+   ],
+   "exhibit_admissible": false,
+   "n": 22,
+   "th2_floor_met": true
+  }
+ },
+ "pins": {
+  "SOURCES.md": {
+   "got": "64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a",
+   "match": true,
+   "want": "64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a"
+  },
+  "comparative-pool.json": {
+   "got": "bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe",
+   "match": true,
+   "want": "bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe"
+  },
+  "contact-pool.json": {
+   "got": "958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6",
+   "match": true,
+   "want": "958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6"
+  },
+  "coverage.json": {
+   "got": "06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581",
+   "match": true,
+   "want": "06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581"
+  },
+  "gold_lexicon.json": {
+   "got": "1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055",
+   "match": true,
+   "want": "1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055"
+  },
+  "inscriptions.jsonl": {
+   "got": "1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4",
+   "match": true,
+   "want": "1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4"
+  },
+  "texts-full.csv": {
+   "got": "b731c7dd4c50725a40f349f356c33505c318dd5dbca66d0f335018aa41577389",
+   "match": true,
+   "want": "b731c7dd4c50725a40f349f356c33505c318dd5dbca66d0f335018aa41577389"
+  }
+ },
+ "probe_rule": "segmentation-aware attestation over the development partition: tokens folded and attributed by longest-prefix match against the folded forms and registered variants of every entry of the gold lexicon of record; a token attests an anchor iff the longest prefixing lexicon form is that anchor's form or variant; the remainder is recorded with each match; presence for PR/AR/ST is attestation in at least one development text, except the freeze's non-separability cells (mkdi ST, l- ST), which stay absent on their registered cause; folded forms shorter than two letters are not probe-decidable",
+ "spec": "123",
+ "stage": "A",
+ "supersedes_first_pass": "stage-a-execution-2026-12-07.py (v1; its PR/AR/ST coverage was not filed: whole-token probe defect, disclosed on the face of the Stage A record)"
+}
