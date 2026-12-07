@@ -44,3 +44,48 @@
   ledger and store; this registration lands first
   under the coordinator's sequencing order of
   2026-12-04, carrying the combined state).
+
+- **2026-12-07 — Execution (T009), study closed.**
+  Executed exactly as registered, nothing redesigned
+  mid-flight, on tower-compute under the owner's
+  clearance of 2026-12-07 (the delegated worker
+  stopped at an execution-risk hold on its clone;
+  the main session executed, the Leg B pattern).
+  The §6 reproduction gate passed exactly before any
+  replicate (pins verified; R1 S = 4,
+  p = 0.032596740325967405; R2 S = 1,
+  p = 0.824017598240176, at the frozen seed); the
+  TC-119-03 construction preflight verified for all
+  12 concepts in both pools; no kill criterion
+  engaged (KC-1..KC-4 all silent). The 30-cell grid
+  completed: 500 replicates per cell, 15,000 in
+  total, every replicate filed in
+  records/execution-2026-12-07/ with its derived
+  seeds, and the per-cell figures (P(pass),
+  P(S ≤ S_obs), mean and histogram of S_rep, MCSE
+  beside every proportion) filed in the outcome
+  record and cell-summary.json. **Question A: the
+  specified strong Afroasiatic model (R2, k = 9,
+  r = 1.00) is EXCLUDED** — P(S ≤ 1) = 0.000
+  (0 of 500); the neighbouring registered cells
+  (k = 9 at r = 0.75; k = 12 at r = 1.00 and 0.75)
+  all return 0.000, and the exclusion reaches to
+  k = 3 at r = 0.75 (0.022), stopping at k = 3,
+  r = 0.50 (0.128). **Question B: the specified
+  moderate NES model (R1, k = 6, r = 0.75) is NOT
+  COMPATIBLE** — P(S ≤ 4) = 0.012 (6 of 500), below
+  the registered 0.05 level; compatibility survives
+  only at the weaker neighbouring settings (k = 6 at
+  r = 0.50: 0.078; k = 3 at r = 0.75: 0.106), where
+  it is non-exclusion, never affiliation. Neither
+  answer is an affiliation verdict; Stage 4.2's
+  UNDECIDABLE AT THIS POWER stands exactly as
+  filed. Under §6's citation rule the audit's native
+  figures are now the operating characteristics of
+  record for the frozen test, and OD-15's binomial
+  θ bounds remain model-conditional calculations
+  under the homogeneous-binomial model. The
+  execution intakes no claims and changes no ledger
+  row; C119-1..C119-7 stand as intaken. Outcome
+  record: records/execution-outcome-2026-12-07.md.
+  The study closes under §9 on that filing.
