@@ -4,14 +4,14 @@
    "by_class": {
     "closed_other": 2,
     "negative": 7,
-    "open": 1177,
+    "open": 1184,
     "positive": 10
    },
    "by_population": {
-    "bundle": 1173,
+    "bundle": 1180,
     "extracted": 23
    },
-   "total": 1196
+   "total": 1203
   },
   "domains": {
    "Anchors & readings": {
@@ -87,19 +87,19 @@
     }
    },
    "Program infrastructure": {
-    "claims": 408,
+    "claims": 415,
     "claims_by_class": {
      "closed_other": 1,
      "negative": 1,
-     "open": 406,
+     "open": 413,
      "positive": 0
     },
     "restricted_studies": 0,
-    "studies": 44,
+    "studies": 45,
     "studies_by_class": {
      "closed_other": 0,
      "negative": 1,
-     "open": 36,
+     "open": 37,
      "positive": 0,
      "unjudged": 7
     }
@@ -135,8 +135,8 @@
     "the_archaeology_and_epigraphy_of_indus_w_27f45a68_sign_val_0002",
     "without_kings_or_conquests_the_indus_scr_ce9d98cc_language_0001"
    ],
-   "present": 1187,
-   "total": 1196
+   "present": 1194,
+   "total": 1203
   },
   "judgment_call_studies": [],
   "multi_spec_claims": [
@@ -189,12 +189,12 @@
    "by_class": {
     "closed_other": 0,
     "negative": 1,
-    "open": 92,
+    "open": 93,
     "positive": 1,
     "unjudged": 29
    },
    "restricted": 1,
-   "total": 124
+   "total": 125
   },
   "unjudged_studies": [
    "001-glossa-lab-baseline",
@@ -16655,6 +16655,104 @@
    },
    {
     "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "128-eteocypriot-candidate-ranking/C128-1",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "128-eteocypriot-candidate-ranking",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "128-eteocypriot-candidate-ranking/C128-2",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "128-eteocypriot-candidate-ranking",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "128-eteocypriot-candidate-ranking/C128-3",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "128-eteocypriot-candidate-ranking",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "128-eteocypriot-candidate-ranking/C128-4",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "128-eteocypriot-candidate-ranking",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "128-eteocypriot-candidate-ranking/C128-5",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "128-eteocypriot-candidate-ranking",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "128-eteocypriot-candidate-ranking/C128-6",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "128-eteocypriot-candidate-ranking",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "128-eteocypriot-candidate-ranking/C128-7",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "128-eteocypriot-candidate-ranking",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
     "document": "ancient_writing_and_modern_technologies_51831ac9",
     "domain": "Claim families by study line",
     "falsifier_present": false,
@@ -18953,14 +19051,30 @@
     },
     "restricted": false,
     "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "domain": "Program infrastructure",
+    "id": "128-eteocypriot-candidate-ranking",
+    "judgment_call": false,
+    "kind": "study",
+    "member_counts": {
+     "closed_other": 0,
+     "negative": 0,
+     "open": 7,
+     "positive": 0,
+     "total": 7
+    },
+    "restricted": false,
+    "subdomain": "Governance, lifecycle & generated layers"
    }
   ]
  },
  "stamp": {
-  "ledger_latest_entry_date": "2026-12-06",
-  "ledger_lines": 1246,
+  "ledger_latest_entry_date": "2026-12-07",
+  "ledger_lines": 1253,
   "ledger_schema": "ledger-schema v1",
-  "ledger_sha256": "6ba09ea90c731fefa576750550fa8a8e27447a206dbca1725bfd1ff66f9cca29",
+  "ledger_sha256": "128ad99dff277e9cc70e6e59ad927a4fcef8bcca544a990dce1a11e154b8a882",
   "program_map_defs": "program-map-defs v1",
   "program_map_taxonomy": "program-map-taxonomy v2"
  },

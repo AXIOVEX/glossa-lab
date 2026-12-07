@@ -1,0 +1,1321 @@
+{
+  "schema_version": "1.0",
+  "methodology_version": "2.0",
+  "project": "clone",
+  "phase": "after_plan",
+  "outcome": "iterate",
+  "summary": "Assessed 7 claim(s); found 31 failure mode(s); 7 claim(s) below the 0.70 confidence threshold. Shared evidence: 1 supporting source(s) shared across 7 of 7 claim(s); the same evidence set supports multiple claims (FR-2.8, reporting only, no outcome effect in this phase). Draft cap: 7 draft claim(s) capped at gather_evidence/iterate (FR-2.3). Stage cap: 7 claim(s) below stage 'explained'; the outcome cannot be 'pass' (Spec 004 R1.4). Not understood: 14 residual unknown(s) are recorded on this assessment (Spec 004 R5.2). Lane 1 (machine verification): outcome iterate; 0 claim(s) at or above the 0.70 threshold, 7 below. Lane 2 (human acceptance): stages by effective stage: created 7. Lane-2 lag: 7 claim(s) below explained.",
+  "created_at": "2026-12-07T18:38:13.758060Z",
+  "claims": [
+    {
+      "id": "C128-1",
+      "text": "The objective of spec.md \u00a71, the objects and pins of \u00a72, the derivation of \u00a73, the relation to prior studies of \u00a74, the generator of \u00a75, the preflight of \u00a76, the ranking run and consequence map of \u00a77, the sequencing and closure of \u00a78, the non-interference of \u00a79, and the kill criteria of \u00a710 are the Eteocypriot Candidate Ranking of this spec, and no work under it runs under any other design. Does not establish: that the preflight will pass, that any candidate will be admitted, or that the study will reach any particular outcome.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 (13:27 ET) in the Glossa-Lab chat (\"Do all of these. And also cross language and context checks under similar families\"), answering the analysis menu presented the same day, and workstream WS-6 of the commission of 2026-12-07 (afternoon); discovery part (5) as registered in PROGRAM-STATE (Eteocypriot candidate ranking: corpus-level generation and ranking of candidate readings for the ICS texts; generation and adjudication separate; conformance preflight before scoreable output; full generation provenance); the frozen Eteocypriot corpus (specs/096-eteocypriot-program/corpus/corpus.json, corpus_id eteocypriot-pilot-corpus, version 1.2.0, SHA-256 130f5d3a7a3a0ca1b4f6e52be4730f1aee27f5b830b83e1461583e334a44aff8) and the corpus amendment that produced v1.2.0 after Spec 117's edition check (the edition of record's segmentation of ICS 196 positions 6-17 adopted as one segment; position 9's sa unbracketed); Spec 116's registration and execution records (the F1 PLAIN-UNKNOWN family licensed at the superseded 11-segment profile, identification 20/20, median recovery 0.9394, separation margin +22.1405 nats; F2, F3, F4 unlicensed, F3 and F4 also failing the cross-family guard; the Part E candidate filed below its admission line); Spec 109 Stage 4's RANKING NULL; Spec 101's C101-1; Spec 110's NOT TESTABLE AT THIS POWER verdict; the frozen-study verdict \"Too Thin to Test\"; the BBAW reply of 2026-12-07 (Prof. Dr. Daniela Summa: no IG squeeze of ICS 196 exists; Karnava squeeze images for surviving Amathus texts orderable through Dr. Prignitz's request form); and the Steele second-reader letter of 2026-11-23, unanswered.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "Work executed under a design other than its registration; a control generated, a search run, or a candidate filed other than under \u00a7\u00a73, 5, 6, and 7; an outcome filed that is not the mechanical consequence of a registered act over its filed pins."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C128-1-BOUNDARY-CHALLENGE",
+          "claim_id": "C128-1",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-1-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C128-1",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-1-INDEPENDENCE-UNMODELED",
+          "claim_id": "C128-1",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C128-2, C128-3, C128-4, C128-5, C128-6, C128-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-1-DRAFT-CAP",
+          "claim_id": "C128-1",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C128-2",
+      "text": "The frozen Eteocypriot corpus stands in specs/096-eteocypriot-program/corpus/corpus.json (corpus_id eteocypriot-pilot-corpus, version 1.2.0, SHA-256 130f5d3a7a3a0ca1b4f6e52be4730f1aee27f5b830b83e1461583e334a44aff8), carrying six records; ICS 196's eteocypriot_lines carry 9 segments of lengths [2, 3, 12, 6, 10, 7, 7, 2, 5] and 54 signs, with the ground-truth correspondences at segments 4 and 5 as the corpus record states them. This is the object the study derives from, and it is not edited by this study under any outcome. Does not establish: that the frozen transcription is correct \u2014 its correctness is other studies' object, and the ICS 196 entry's standing is as Spec 117 and the corpus amendment left it.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 (13:27 ET) in the Glossa-Lab chat (\"Do all of these. And also cross language and context checks under similar families\"), answering the analysis menu presented the same day, and workstream WS-6 of the commission of 2026-12-07 (afternoon); discovery part (5) as registered in PROGRAM-STATE (Eteocypriot candidate ranking: corpus-level generation and ranking of candidate readings for the ICS texts; generation and adjudication separate; conformance preflight before scoreable output; full generation provenance); the frozen Eteocypriot corpus (specs/096-eteocypriot-program/corpus/corpus.json, corpus_id eteocypriot-pilot-corpus, version 1.2.0, SHA-256 130f5d3a7a3a0ca1b4f6e52be4730f1aee27f5b830b83e1461583e334a44aff8) and the corpus amendment that produced v1.2.0 after Spec 117's edition check (the edition of record's segmentation of ICS 196 positions 6-17 adopted as one segment; position 9's sa unbracketed); Spec 116's registration and execution records (the F1 PLAIN-UNKNOWN family licensed at the superseded 11-segment profile, identification 20/20, median recovery 0.9394, separation margin +22.1405 nats; F2, F3, F4 unlicensed, F3 and F4 also failing the cross-family guard; the Part E candidate filed below its admission line); Spec 109 Stage 4's RANKING NULL; Spec 101's C101-1; Spec 110's NOT TESTABLE AT THIS POWER verdict; the frozen-study verdict \"Too Thin to Test\"; the BBAW reply of 2026-12-07 (Prof. Dr. Daniela Summa: no IG squeeze of ICS 196 exists; Karnava squeeze images for surviving Amathus texts orderable through Dr. Prignitz's request form); and the Steele second-reader letter of 2026-11-23, unanswered.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "The corpus file at its pin failing to reproduce the stated version, record count, segment lengths, or sign count on re-derivation; any edit of the frozen corpus under colour of this study."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C128-2-BOUNDARY-CHALLENGE",
+          "claim_id": "C128-2",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-2-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C128-2",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-2-INDEPENDENCE-UNMODELED",
+          "claim_id": "C128-2",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C128-1, C128-3, C128-4, C128-5, C128-6, C128-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-2-DRAFT-CAP",
+          "claim_id": "C128-2",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C128-3",
+      "text": "The derivation of spec.md \u00a73 is stated over all six records of the frozen corpus and determines each on its face: ICS 196 scoreable; ANDROKLES-A and ANDROKLES-B not scoreable at this freeze (no Eteocypriot sign stream held); ICS 217 control only; ICS 193 and ICS 194-195 sealed and untouched. The derivation never reads any record's attested_forms_only field, and no control or candidate is drawn from, or scored against, the sealed records. Does not establish: that the scoreable stream is large enough to support scoring \u2014 \u00a76's preflight and \u00a77's outcomes decide that, and Outcome B files the opposite.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 (13:27 ET) in the Glossa-Lab chat (\"Do all of these. And also cross language and context checks under similar families\"), answering the analysis menu presented the same day, and workstream WS-6 of the commission of 2026-12-07 (afternoon); discovery part (5) as registered in PROGRAM-STATE (Eteocypriot candidate ranking: corpus-level generation and ranking of candidate readings for the ICS texts; generation and adjudication separate; conformance preflight before scoreable output; full generation provenance); the frozen Eteocypriot corpus (specs/096-eteocypriot-program/corpus/corpus.json, corpus_id eteocypriot-pilot-corpus, version 1.2.0, SHA-256 130f5d3a7a3a0ca1b4f6e52be4730f1aee27f5b830b83e1461583e334a44aff8) and the corpus amendment that produced v1.2.0 after Spec 117's edition check (the edition of record's segmentation of ICS 196 positions 6-17 adopted as one segment; position 9's sa unbracketed); Spec 116's registration and execution records (the F1 PLAIN-UNKNOWN family licensed at the superseded 11-segment profile, identification 20/20, median recovery 0.9394, separation margin +22.1405 nats; F2, F3, F4 unlicensed, F3 and F4 also failing the cross-family guard; the Part E candidate filed below its admission line); Spec 109 Stage 4's RANKING NULL; Spec 101's C101-1; Spec 110's NOT TESTABLE AT THIS POWER verdict; the frozen-study verdict \"Too Thin to Test\"; the BBAW reply of 2026-12-07 (Prof. Dr. Daniela Summa: no IG squeeze of ICS 196 exists; Karnava squeeze images for surviving Amathus texts orderable through Dr. Prignitz's request form); and the Steele second-reader letter of 2026-11-23, unanswered.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A derivation, control, or candidate shown to have read, drawn from, or scored against a sealed record's forms; a record whose disposition in the execution differs from \u00a72's determination without an amendment."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C128-3-BOUNDARY-CHALLENGE",
+          "claim_id": "C128-3",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-3-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C128-3",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-3-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C128-3",
+          "challenge": "Counterexample challenge",
+          "breakpoint": "Absolute language is used without a bounded domain",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-3-INDEPENDENCE-UNMODELED",
+          "claim_id": "C128-3",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C128-1, C128-2, C128-4, C128-5, C128-6, C128-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-3-DRAFT-CAP",
+          "claim_id": "C128-3",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C128-4",
+      "text": "No real-corpus output of the generator is scoreable unless the generator first passes both frozen bars of spec.md \u00a76.3 at the frozen profile (median morpheme-boundary F1 \u2265 0.80 over the 20 true controls; the minimum true-replicate penalized fit strictly above the maximum false-positive fit), and the admission line against which Part C candidates are filed is the preflight's minimum true-replicate penalized fit, filed at execution. Does not establish: that the preflight will pass \u2014 Spec 116's preflight at the superseded profile licensed its F1 cell, and this study's re-derivation at the amended profile is a new measurement, not an inherited license.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 (13:27 ET) in the Glossa-Lab chat (\"Do all of these. And also cross language and context checks under similar families\"), answering the analysis menu presented the same day, and workstream WS-6 of the commission of 2026-12-07 (afternoon); discovery part (5) as registered in PROGRAM-STATE (Eteocypriot candidate ranking: corpus-level generation and ranking of candidate readings for the ICS texts; generation and adjudication separate; conformance preflight before scoreable output; full generation provenance); the frozen Eteocypriot corpus (specs/096-eteocypriot-program/corpus/corpus.json, corpus_id eteocypriot-pilot-corpus, version 1.2.0, SHA-256 130f5d3a7a3a0ca1b4f6e52be4730f1aee27f5b830b83e1461583e334a44aff8) and the corpus amendment that produced v1.2.0 after Spec 117's edition check (the edition of record's segmentation of ICS 196 positions 6-17 adopted as one segment; position 9's sa unbracketed); Spec 116's registration and execution records (the F1 PLAIN-UNKNOWN family licensed at the superseded 11-segment profile, identification 20/20, median recovery 0.9394, separation margin +22.1405 nats; F2, F3, F4 unlicensed, F3 and F4 also failing the cross-family guard; the Part E candidate filed below its admission line); Spec 109 Stage 4's RANKING NULL; Spec 101's C101-1; Spec 110's NOT TESTABLE AT THIS POWER verdict; the frozen-study verdict \"Too Thin to Test\"; the BBAW reply of 2026-12-07 (Prof. Dr. Daniela Summa: no IG squeeze of ICS 196 exists; Karnava squeeze images for surviving Amathus texts orderable through Dr. Prignitz's request form); and the Steele second-reader letter of 2026-11-23, unanswered.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A Part C run made, or a candidate filed as admitted, without a passed preflight on file; an admission line other than the filed minimum true-replicate fit; a bar of \u00a76.3 applied in any form other than its registered form."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C128-4-BOUNDARY-CHALLENGE",
+          "claim_id": "C128-4",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-4-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C128-4",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-4-INDEPENDENCE-UNMODELED",
+          "claim_id": "C128-4",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C128-1, C128-2, C128-3, C128-5, C128-6, C128-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-4-DRAFT-CAP",
+          "claim_id": "C128-4",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C128-5",
+      "text": "Every candidate the execution files carries its rank, its penalized fit, its margins to the next rank and to the admission line, and its full generation provenance (run seed, restart, proposals consumed, cut set, segmentation, ending inventory, data pins), with the \u00a77 anchor diagnostic reported and never scored. No candidate is a reading of any text, no candidate moves any standing, and adjudication of any candidate belongs to the frozen gates of Specs 091, 096, and 101 under a new freeze, not to this study. Does not establish: that an admitted candidate is a correct analysis of any text \u2014 admission is a statement about the generator and the line.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 (13:27 ET) in the Glossa-Lab chat (\"Do all of these. And also cross language and context checks under similar families\"), answering the analysis menu presented the same day, and workstream WS-6 of the commission of 2026-12-07 (afternoon); discovery part (5) as registered in PROGRAM-STATE (Eteocypriot candidate ranking: corpus-level generation and ranking of candidate readings for the ICS texts; generation and adjudication separate; conformance preflight before scoreable output; full generation provenance); the frozen Eteocypriot corpus (specs/096-eteocypriot-program/corpus/corpus.json, corpus_id eteocypriot-pilot-corpus, version 1.2.0, SHA-256 130f5d3a7a3a0ca1b4f6e52be4730f1aee27f5b830b83e1461583e334a44aff8) and the corpus amendment that produced v1.2.0 after Spec 117's edition check (the edition of record's segmentation of ICS 196 positions 6-17 adopted as one segment; position 9's sa unbracketed); Spec 116's registration and execution records (the F1 PLAIN-UNKNOWN family licensed at the superseded 11-segment profile, identification 20/20, median recovery 0.9394, separation margin +22.1405 nats; F2, F3, F4 unlicensed, F3 and F4 also failing the cross-family guard; the Part E candidate filed below its admission line); Spec 109 Stage 4's RANKING NULL; Spec 101's C101-1; Spec 110's NOT TESTABLE AT THIS POWER verdict; the frozen-study verdict \"Too Thin to Test\"; the BBAW reply of 2026-12-07 (Prof. Dr. Daniela Summa: no IG squeeze of ICS 196 exists; Karnava squeeze images for surviving Amathus texts orderable through Dr. Prignitz's request form); and the Steele second-reader letter of 2026-11-23, unanswered.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A candidate filed without its provenance or margins; a candidate presented in any record of this study as a reading, a decipherment, or a standing; a standing, verdict, or tally moved under colour of a candidate's admission."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C128-5-BOUNDARY-CHALLENGE",
+          "claim_id": "C128-5",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-5-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C128-5",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-5-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C128-5",
+          "challenge": "Counterexample challenge",
+          "breakpoint": "Absolute language is used without a bounded domain",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-5-INDEPENDENCE-UNMODELED",
+          "claim_id": "C128-5",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C128-1, C128-2, C128-3, C128-4, C128-6, C128-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-5-DRAFT-CAP",
+          "claim_id": "C128-5",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C128-6",
+      "text": "The statistic of \u00a75.1, the budgets and seeds of \u00a7\u00a75.2 and 6.2, and the bars of \u00a76.3 are frozen at registration; the only revisions against Spec 116 are the three stated in \u00a75.3 (the amended corpus object, the ranking protocol, the control generator's third-stem composition), none of which touches a bar. Spec 116's F2, F3, and F4 families are not re-run under this spec. Does not establish: that the frozen bars are the right bars for a larger corpus \u2014 they are this corpus's bars, and a grown corpus would be a new registration's question.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 (13:27 ET) in the Glossa-Lab chat (\"Do all of these. And also cross language and context checks under similar families\"), answering the analysis menu presented the same day, and workstream WS-6 of the commission of 2026-12-07 (afternoon); discovery part (5) as registered in PROGRAM-STATE (Eteocypriot candidate ranking: corpus-level generation and ranking of candidate readings for the ICS texts; generation and adjudication separate; conformance preflight before scoreable output; full generation provenance); the frozen Eteocypriot corpus (specs/096-eteocypriot-program/corpus/corpus.json, corpus_id eteocypriot-pilot-corpus, version 1.2.0, SHA-256 130f5d3a7a3a0ca1b4f6e52be4730f1aee27f5b830b83e1461583e334a44aff8) and the corpus amendment that produced v1.2.0 after Spec 117's edition check (the edition of record's segmentation of ICS 196 positions 6-17 adopted as one segment; position 9's sa unbracketed); Spec 116's registration and execution records (the F1 PLAIN-UNKNOWN family licensed at the superseded 11-segment profile, identification 20/20, median recovery 0.9394, separation margin +22.1405 nats; F2, F3, F4 unlicensed, F3 and F4 also failing the cross-family guard; the Part E candidate filed below its admission line); Spec 109 Stage 4's RANKING NULL; Spec 101's C101-1; Spec 110's NOT TESTABLE AT THIS POWER verdict; the frozen-study verdict \"Too Thin to Test\"; the BBAW reply of 2026-12-07 (Prof. Dr. Daniela Summa: no IG squeeze of ICS 196 exists; Karnava squeeze images for surviving Amathus texts orderable through Dr. Prignitz's request form); and the Steele second-reader letter of 2026-11-23, unanswered.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A bar, statistic, budget, seed, or control construction applied in any form other than its registered form; an F2, F3, or F4 search executed under colour of this spec; a design revision beyond \u00a75.3's three presented as registered."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C128-6-BOUNDARY-CHALLENGE",
+          "claim_id": "C128-6",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-6-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C128-6",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-6-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C128-6",
+          "challenge": "Counterexample challenge",
+          "breakpoint": "Absolute language is used without a bounded domain",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-6-INDEPENDENCE-UNMODELED",
+          "claim_id": "C128-6",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C128-1, C128-2, C128-3, C128-4, C128-5, C128-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-6-DRAFT-CAP",
+          "claim_id": "C128-6",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C128-7",
+      "text": "This registration moves no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program: Spec 109 Stage 4's RANKING NULL stands as filed, Spec 116's closure and its Part E filing stand as filed, Spec 101's C101-1 stands as filed, Spec 110's NOT TESTABLE AT THIS POWER stands as filed, the frozen-study verdict \"Too Thin to Test\" stands until \u00a77's criteria say otherwise, and the sealed validation reserve is not touched. Does not establish: that the program's other standings are correct \u2014 only that this registration does not move them.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 (13:27 ET) in the Glossa-Lab chat (\"Do all of these. And also cross language and context checks under similar families\"), answering the analysis menu presented the same day, and workstream WS-6 of the commission of 2026-12-07 (afternoon); discovery part (5) as registered in PROGRAM-STATE (Eteocypriot candidate ranking: corpus-level generation and ranking of candidate readings for the ICS texts; generation and adjudication separate; conformance preflight before scoreable output; full generation provenance); the frozen Eteocypriot corpus (specs/096-eteocypriot-program/corpus/corpus.json, corpus_id eteocypriot-pilot-corpus, version 1.2.0, SHA-256 130f5d3a7a3a0ca1b4f6e52be4730f1aee27f5b830b83e1461583e334a44aff8) and the corpus amendment that produced v1.2.0 after Spec 117's edition check (the edition of record's segmentation of ICS 196 positions 6-17 adopted as one segment; position 9's sa unbracketed); Spec 116's registration and execution records (the F1 PLAIN-UNKNOWN family licensed at the superseded 11-segment profile, identification 20/20, median recovery 0.9394, separation margin +22.1405 nats; F2, F3, F4 unlicensed, F3 and F4 also failing the cross-family guard; the Part E candidate filed below its admission line); Spec 109 Stage 4's RANKING NULL; Spec 101's C101-1; Spec 110's NOT TESTABLE AT THIS POWER verdict; the frozen-study verdict \"Too Thin to Test\"; the BBAW reply of 2026-12-07 (Prof. Dr. Daniela Summa: no IG squeeze of ICS 196 exists; Karnava squeeze images for surviving Amathus texts orderable through Dr. Prignitz's request form); and the Steele second-reader letter of 2026-11-23, unanswered.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A diff attributable to this registration in any other spec's standings, records of outcome, or frozen objects, beyond the cascade surfaces the registration record names (the claims ledger, the canonical pin, the settling run store, the generated layers, and the census pins)."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.08875000000000002,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C128-7-BOUNDARY-CHALLENGE",
+          "claim_id": "C128-7",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-7-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C128-7",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-7-INDEPENDENCE-UNMODELED",
+          "claim_id": "C128-7",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C128-1, C128-2, C128-3, C128-4, C128-5, C128-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C128-7-DRAFT-CAP",
+          "claim_id": "C128-7",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    }
+  ],
+  "scores": {
+    "C128-1": {
+      "claim_id": "C128-1",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C128-2": {
+      "claim_id": "C128-2",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C128-3": {
+      "claim_id": "C128-3",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C128-4": {
+      "claim_id": "C128-4",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C128-5": {
+      "claim_id": "C128-5",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C128-6": {
+      "claim_id": "C128-6",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C128-7": {
+      "claim_id": "C128-7",
+      "direct_score": 0.08875000000000002,
+      "propagated_score": 0.08875000000000002,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 0.5,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Falsification test \"A diff attributable to this registration in any other spec's standings, records of outcome, or frozen objects, beyond the cascade surfaces the registration record names (the claims ledger, the canonical pin, the settling run store, the generated layers, and the census pins).\" earns partial credit (FR-8.7): failed criteria: no checkable condition (no numeric bound, comparator, or observation/action term)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    }
+  },
+  "verdicts": {},
+  "recoveries": [
+    {
+      "failure_id": "AEE-C128-1-BOUNDARY-CHALLENGE",
+      "claim_id": "C128-1",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C128-2-BOUNDARY-CHALLENGE",
+      "claim_id": "C128-2",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C128-3-BOUNDARY-CHALLENGE",
+      "claim_id": "C128-3",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C128-3-COUNTEREXAMPLE-CHALLENGE",
+      "claim_id": "C128-3",
+      "strategy": "narrow_boundary",
+      "action": "Narrow the claim or document evidence covering the entire domain.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C128-4-BOUNDARY-CHALLENGE",
+      "claim_id": "C128-4",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C128-5-BOUNDARY-CHALLENGE",
+      "claim_id": "C128-5",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C128-5-COUNTEREXAMPLE-CHALLENGE",
+      "claim_id": "C128-5",
+      "strategy": "narrow_boundary",
+      "action": "Narrow the claim or document evidence covering the entire domain.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C128-6-BOUNDARY-CHALLENGE",
+      "claim_id": "C128-6",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C128-6-COUNTEREXAMPLE-CHALLENGE",
+      "claim_id": "C128-6",
+      "strategy": "narrow_boundary",
+      "action": "Narrow the claim or document evidence covering the entire domain.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C128-7-BOUNDARY-CHALLENGE",
+      "claim_id": "C128-7",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C128-1-INDEPENDENCE-UNMODELED",
+      "claim_id": "C128-1",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C128-1-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C128-1",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C128-2-INDEPENDENCE-UNMODELED",
+      "claim_id": "C128-2",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C128-2-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C128-2",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C128-3-INDEPENDENCE-UNMODELED",
+      "claim_id": "C128-3",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C128-3-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C128-3",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C128-4-INDEPENDENCE-UNMODELED",
+      "claim_id": "C128-4",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C128-4-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C128-4",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C128-5-INDEPENDENCE-UNMODELED",
+      "claim_id": "C128-5",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C128-5-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C128-5",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C128-6-INDEPENDENCE-UNMODELED",
+      "claim_id": "C128-6",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C128-6-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C128-6",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C128-7-INDEPENDENCE-UNMODELED",
+      "claim_id": "C128-7",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C128-7-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C128-7",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C128-1-DRAFT-CAP",
+      "claim_id": "C128-1",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C128-2-DRAFT-CAP",
+      "claim_id": "C128-2",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C128-3-DRAFT-CAP",
+      "claim_id": "C128-3",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C128-4-DRAFT-CAP",
+      "claim_id": "C128-4",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C128-5-DRAFT-CAP",
+      "claim_id": "C128-5",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C128-6-DRAFT-CAP",
+      "claim_id": "C128-6",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C128-7-DRAFT-CAP",
+      "claim_id": "C128-7",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    }
+  ],
+  "metadata": {
+    "threshold": 0.7,
+    "input": "/home/tpierson/.syncyard/worktrees/glossa/spec128-eteocypriot-ranking-2026-12-07/clone/specs/128-eteocypriot-candidate-ranking/aee-claims.json",
+    "ledger": {
+      "mode": "custom",
+      "path": "/home/tpierson/.syncyard/worktrees/glossa/spec128-eteocypriot-ranking-2026-12-07/clone/.specify/extensions/aee/ledger/epistemic-ledger.jsonl"
+    },
+    "engine_version": "1.5.3"
+  },
+  "reported_statuses": {
+    "C128-1": "draft",
+    "C128-2": "draft",
+    "C128-3": "draft",
+    "C128-4": "draft",
+    "C128-5": "draft",
+    "C128-6": "draft",
+    "C128-7": "draft"
+  },
+  "stage_caps": [],
+  "not_understood": [
+    "C128-1: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C128-1: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C128-2: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C128-2: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C128-3: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C128-3: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C128-4: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C128-4: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C128-5: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C128-5: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C128-6: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C128-6: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C128-7: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C128-7: propagated score 0.089 is below the 0.70 threshold - the claim is not established by its evidence as recorded."
+  ],
+  "lanes": {
+    "lane_1": {
+      "label": "machine verification",
+      "outcome": "iterate",
+      "threshold": 0.7,
+      "claims_at_or_above_threshold": 0,
+      "claims_below_threshold": 7
+    },
+    "lane_2": {
+      "label": "human acceptance",
+      "stage_counts": {
+        "created": 7,
+        "checked": 0,
+        "explained": 0,
+        "accepted": 0,
+        "digested": 0
+      },
+      "claims_below_explained": 7,
+      "exposition_covered_claims": 0,
+      "exposition_missing_claims": 7,
+      "verified_unexplained_claims": 0,
+      "stage_capped_claims": 0,
+      "attribution_contested_claims": 0
+    },
+    "per_claim": {
+      "C128-1": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C128-2": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C128-3": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C128-4": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C128-5": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C128-6": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C128-7": {
+        "lane_1": {
+          "score": 0.08875000000000002,
+          "direct_score": 0.08875000000000002,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      }
+    }
+  },
+  "digestion": {
+    "C128-1": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C128-2": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C128-3": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C128-4": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C128-5": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C128-6": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C128-7": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    }
+  }
+}
