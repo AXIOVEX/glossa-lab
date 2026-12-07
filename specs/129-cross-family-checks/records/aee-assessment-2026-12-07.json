@@ -1,0 +1,1321 @@
+{
+  "schema_version": "1.0",
+  "methodology_version": "2.0",
+  "project": "clone",
+  "phase": "after_plan",
+  "outcome": "iterate",
+  "summary": "Assessed 7 claim(s); found 31 failure mode(s); 7 claim(s) below the 0.70 confidence threshold. Shared evidence: 1 supporting source(s) shared across 7 of 7 claim(s); the same evidence set supports multiple claims (FR-2.8, reporting only, no outcome effect in this phase). Draft cap: 7 draft claim(s) capped at gather_evidence/iterate (FR-2.3). Stage cap: 7 claim(s) below stage 'explained'; the outcome cannot be 'pass' (Spec 004 R1.4). Not understood: 14 residual unknown(s) are recorded on this assessment (Spec 004 R5.2). Lane 1 (machine verification): outcome iterate; 0 claim(s) at or above the 0.70 threshold, 7 below. Lane 2 (human acceptance): stages by effective stage: created 7. Lane-2 lag: 7 claim(s) below explained.",
+  "created_at": "2026-12-07T23:44:53.293428Z",
+  "claims": [
+    {
+      "id": "C129-1",
+      "text": "The objective of spec.md section 1, the objects and pins of section 2, the priors of section 3, the governing rules of section 4, methods M-1, M-2, and M-3 of sections 5-7, the preflights of section 8, the thresholds of section 9, the sequencing of section 10, the non-interference of section 11, and the kill criteria of section 12 are the Cross-Family Checks of this spec, and no work under it runs under any other design. Does not establish: that either candidate family is or is not affiliated with Meroitic, that any channel is admissible, or that any reading under this spec will pass its bar.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 (Glossa-Lab chat, 13:27 ET: cross language and context checks under similar families), executed as workstream WS-7 of the afternoon commission of 2026-12-07 under the owner's clearance of 2026-12-07 18:31 ET for worktree execution on Specs 125, 126, 127, and 129 and the Spec 123 landings; the design carries the owner's theory of 2026-12-03 (context as a scoring channel, constraint propagation from established anchors, family priors per slot, bidirectional cross-checks, circularity guards). The gold inventory freeze of 2026-12-04: 40 anchors (gold-lexicon entries rated certain whose apparatus cites Rilly 2016 or Rilly & de Voogt 2012) in six slot classes (basic 8; gods 5; titles 7; places 3; kinship 6; cultural/other 11), with twelve cautions carried. The objects of record: gold lexicon SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055 (82 entries, 47 certain); inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held under the frozen Stage 4.4 partition); the RT-M4 comparanda pools of 2026-12-06 (contact-pool.json 958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6, 50 entries all quarantined; comparative-pool.json bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe, 91 entries of which 5 proto-form entries quarantined and 86 unquarantined over 9 anchors in 21 Northern East Sudanic languages; coverage.json 06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581; SOURCES.md 64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a); the frozen Stage 4.2 pipeline pipeline-v2.py SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb in the Spec 119 codecheck package. Spec 119 (registered PR #897; executed and closed 2026-12-07, PR #904, merge 6bb06a4e): native power audit of the frozen Stage 4.2 test over a 30-cell grid at 500 replicates per cell, independently recomputed; S = 4 in the R1 (NES) pool and S = 1 in the R2 (Afroasiatic) pool over the 12-concept frame; Question A, the specified strong Afroasiatic model (k = 9, r = 1.00) EXCLUDED with P(S <= 1) = 0.000; Question B, the specified moderate NES model (k = 6, r = 0.75) NOT COMPATIBLE with P(S <= 4) = 0.012; compatibility surviving only at weaker settings (R1 k = 6 r = 0.50: 0.078; k = 3 r = 0.75: 0.106; k = 3 r = 0.50: 0.288; R2 k = 3 r = 0.50: 0.128); grid of record cell-summary.json SHA-256 b9bfe8788a8abab9e9a8d77e65fc71f4d621ac299702850d971c0e7cd4bdb381. Spec 123 (registered 2026-12-06, PR #903, merge b1175625): the two-stage gloss-induction successor benchmark; its Stage B decision, determined on the Stage A exhibits, is that no channel is admissible (CL 1 of 10 and CT 1 of 17 known correspondences recovered, both below the TH-1 one-half floor; PR, AR, ST exhibits not constituted). Spec 127 (the context channel) has not landed at this registration; Spec 129 names the dependency and consumes the RT-M1 full corpus join of 2026-12-06 directly under the registered fallback (texts-full.csv SHA-256 b731c7dd4c50725a40f3..., 1,102 attestation records over 517 distinct non-protected texts, 434 candidate-new texts sealed). The null conventions (label-permutation null, 99th percentile at B = 999 nearest-rank, delta >= 0.05) are the program's frozen Spec 118/123 conventions, carried unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "Work executed under a design other than its registration; a reading filed that is not the mechanical consequence of a registered method over its frozen pins and bars; Spec 119's test or Spec 123's benchmark re-executed under colour of this spec as if either were this spec's method."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C129-1-BOUNDARY-CHALLENGE",
+          "claim_id": "C129-1",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-1-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C129-1",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-1-INDEPENDENCE-UNMODELED",
+          "claim_id": "C129-1",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C129-2, C129-3, C129-4, C129-5, C129-6, C129-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-1-DRAFT-CAP",
+          "claim_id": "C129-1",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C129-2",
+      "text": "The objects are pinned exactly and the quarantine state is as filed: every object the methods consume is the object of spec.md section 2 at its filed pin (gold lexicon 1215f194...4055, on which the freeze rule reproduces exactly the 40 anchors in their six slot classes; corpus 1e91e3a0...bc4, 335 development / 33 held under the frozen partition; the pools at their pins, 141 entries with 55 quarantined - all 50 contact entries and 5 proto-form comparative entries - and 86 unquarantined comparative entries over 9 anchors in 21 languages; the frozen pipeline 2320efb2...; Spec 119's grid b9bfe878...). apedemk and kdite carry no unquarantined comparative entry and are carried as uncovered-by-unquarantined-supply wherever the section 6 population is stated. Does not establish: that the sources behind the pins are correct; the study applies the records of record at their pins, and each stands or falls with the source it cites.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 (Glossa-Lab chat, 13:27 ET: cross language and context checks under similar families), executed as workstream WS-7 of the afternoon commission of 2026-12-07 under the owner's clearance of 2026-12-07 18:31 ET for worktree execution on Specs 125, 126, 127, and 129 and the Spec 123 landings; the design carries the owner's theory of 2026-12-03 (context as a scoring channel, constraint propagation from established anchors, family priors per slot, bidirectional cross-checks, circularity guards). The gold inventory freeze of 2026-12-04: 40 anchors (gold-lexicon entries rated certain whose apparatus cites Rilly 2016 or Rilly & de Voogt 2012) in six slot classes (basic 8; gods 5; titles 7; places 3; kinship 6; cultural/other 11), with twelve cautions carried. The objects of record: gold lexicon SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055 (82 entries, 47 certain); inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held under the frozen Stage 4.4 partition); the RT-M4 comparanda pools of 2026-12-06 (contact-pool.json 958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6, 50 entries all quarantined; comparative-pool.json bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe, 91 entries of which 5 proto-form entries quarantined and 86 unquarantined over 9 anchors in 21 Northern East Sudanic languages; coverage.json 06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581; SOURCES.md 64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a); the frozen Stage 4.2 pipeline pipeline-v2.py SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb in the Spec 119 codecheck package. Spec 119 (registered PR #897; executed and closed 2026-12-07, PR #904, merge 6bb06a4e): native power audit of the frozen Stage 4.2 test over a 30-cell grid at 500 replicates per cell, independently recomputed; S = 4 in the R1 (NES) pool and S = 1 in the R2 (Afroasiatic) pool over the 12-concept frame; Question A, the specified strong Afroasiatic model (k = 9, r = 1.00) EXCLUDED with P(S <= 1) = 0.000; Question B, the specified moderate NES model (k = 6, r = 0.75) NOT COMPATIBLE with P(S <= 4) = 0.012; compatibility surviving only at weaker settings (R1 k = 6 r = 0.50: 0.078; k = 3 r = 0.75: 0.106; k = 3 r = 0.50: 0.288; R2 k = 3 r = 0.50: 0.128); grid of record cell-summary.json SHA-256 b9bfe8788a8abab9e9a8d77e65fc71f4d621ac299702850d971c0e7cd4bdb381. Spec 123 (registered 2026-12-06, PR #903, merge b1175625): the two-stage gloss-induction successor benchmark; its Stage B decision, determined on the Stage A exhibits, is that no channel is admissible (CL 1 of 10 and CT 1 of 17 known correspondences recovered, both below the TH-1 one-half floor; PR, AR, ST exhibits not constituted). Spec 127 (the context channel) has not landed at this registration; Spec 129 names the dependency and consumes the RT-M1 full corpus join of 2026-12-06 directly under the registered fallback (texts-full.csv SHA-256 b731c7dd4c50725a40f3..., 1,102 attestation records over 517 distinct non-protected texts, 434 candidate-new texts sealed). The null conventions (label-permutation null, 99th percentile at B = 999 nearest-rank, delta >= 0.05) are the program's frozen Spec 118/123 conventions, carried unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "An object at execution differing from its section 2 pin; the freeze rule over the pinned lexicon returning other than the 40 anchors; a pool count re-derived from the pinned files differing from the filed counts (141 entries, 55 quarantine flags, 86 unquarantined over 9 anchors); a quarantined entry found inside a scored population."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C129-2-BOUNDARY-CHALLENGE",
+          "claim_id": "C129-2",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-2-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C129-2",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-2-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C129-2",
+          "challenge": "Counterexample challenge",
+          "breakpoint": "Absolute language is used without a bounded domain",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-2-INDEPENDENCE-UNMODELED",
+          "claim_id": "C129-2",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C129-1, C129-3, C129-4, C129-5, C129-6, C129-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-2-DRAFT-CAP",
+          "claim_id": "C129-2",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C129-3",
+      "text": "The priors are derived mechanically and fixed before scoring: the per-slot family priors of spec.md section 3 are the output of the registered derivation rule over Spec 119's filed grid and no other input - the NES bound is 3.0 expected detectable correspondences over the 12-concept frame (the not-excluded cell k = 6, r = 0.50), the Afroasiatic bound is 1.5 (the not-excluded cell k = 3, r = 0.50), and the per-slot distribution is uniform over the frame by the registered rule; the bounds were fixed at registration, before any method ran, and no execution output revises them. Does not establish: that either bound is the true strength of any historical relationship; the bounds are consistency statements about Spec 119's filed observation under its injected models, nothing more.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 (Glossa-Lab chat, 13:27 ET: cross language and context checks under similar families), executed as workstream WS-7 of the afternoon commission of 2026-12-07 under the owner's clearance of 2026-12-07 18:31 ET for worktree execution on Specs 125, 126, 127, and 129 and the Spec 123 landings; the design carries the owner's theory of 2026-12-03 (context as a scoring channel, constraint propagation from established anchors, family priors per slot, bidirectional cross-checks, circularity guards). The gold inventory freeze of 2026-12-04: 40 anchors (gold-lexicon entries rated certain whose apparatus cites Rilly 2016 or Rilly & de Voogt 2012) in six slot classes (basic 8; gods 5; titles 7; places 3; kinship 6; cultural/other 11), with twelve cautions carried. The objects of record: gold lexicon SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055 (82 entries, 47 certain); inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held under the frozen Stage 4.4 partition); the RT-M4 comparanda pools of 2026-12-06 (contact-pool.json 958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6, 50 entries all quarantined; comparative-pool.json bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe, 91 entries of which 5 proto-form entries quarantined and 86 unquarantined over 9 anchors in 21 Northern East Sudanic languages; coverage.json 06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581; SOURCES.md 64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a); the frozen Stage 4.2 pipeline pipeline-v2.py SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb in the Spec 119 codecheck package. Spec 119 (registered PR #897; executed and closed 2026-12-07, PR #904, merge 6bb06a4e): native power audit of the frozen Stage 4.2 test over a 30-cell grid at 500 replicates per cell, independently recomputed; S = 4 in the R1 (NES) pool and S = 1 in the R2 (Afroasiatic) pool over the 12-concept frame; Question A, the specified strong Afroasiatic model (k = 9, r = 1.00) EXCLUDED with P(S <= 1) = 0.000; Question B, the specified moderate NES model (k = 6, r = 0.75) NOT COMPATIBLE with P(S <= 4) = 0.012; compatibility surviving only at weaker settings (R1 k = 6 r = 0.50: 0.078; k = 3 r = 0.75: 0.106; k = 3 r = 0.50: 0.288; R2 k = 3 r = 0.50: 0.128); grid of record cell-summary.json SHA-256 b9bfe8788a8abab9e9a8d77e65fc71f4d621ac299702850d971c0e7cd4bdb381. Spec 123 (registered 2026-12-06, PR #903, merge b1175625): the two-stage gloss-induction successor benchmark; its Stage B decision, determined on the Stage A exhibits, is that no channel is admissible (CL 1 of 10 and CT 1 of 17 known correspondences recovered, both below the TH-1 one-half floor; PR, AR, ST exhibits not constituted). Spec 127 (the context channel) has not landed at this registration; Spec 129 names the dependency and consumes the RT-M1 full corpus join of 2026-12-06 directly under the registered fallback (texts-full.csv SHA-256 b731c7dd4c50725a40f3..., 1,102 attestation records over 517 distinct non-protected texts, 434 candidate-new texts sealed). The null conventions (label-permutation null, 99th percentile at B = 999 nearest-rank, delta >= 0.05) are the program's frozen Spec 118/123 conventions, carried unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A re-derivation of the bounds from the pinned grid by the section 3 rule returning values other than 3.0 and 1.5; a prior figure in any filing under this spec traced to a source other than the section 3 rule; a prior adjusted after the execution opened."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C129-3-BOUNDARY-CHALLENGE",
+          "claim_id": "C129-3",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-3-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C129-3",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-3-INDEPENDENCE-UNMODELED",
+          "claim_id": "C129-3",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C129-1, C129-2, C129-4, C129-5, C129-6, C129-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-3-DRAFT-CAP",
+          "claim_id": "C129-3",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C129-4",
+      "text": "The design leaves no decision point for an execution to fill by choice: every quantity an execution computes is pinned in spec.md - the populations (sections 5-7), the concept-to-anchor mapping rule (section 5), the statistics (the concentration statistic X_F; the entry hit rate R; the dominant-share statistics), the null constructions and B = 999 (section 9, TH-2), the percentile estimator (nearest-rank, the 990th smallest), the delta >= 0.05 floor and its normalization, the RNG streams (12901, 12902, 12903) and their consumption order, the population floors (TH-4), the attribution rule and ambiguity handling (section 7), the propagation rule (section 6 leg 1), and the disagreement rules (sections 6-7). Does not establish: that the registered choices are the only defensible ones; they are the frozen ones, and a different choice is a new registration, not an execution liberty.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 (Glossa-Lab chat, 13:27 ET: cross language and context checks under similar families), executed as workstream WS-7 of the afternoon commission of 2026-12-07 under the owner's clearance of 2026-12-07 18:31 ET for worktree execution on Specs 125, 126, 127, and 129 and the Spec 123 landings; the design carries the owner's theory of 2026-12-03 (context as a scoring channel, constraint propagation from established anchors, family priors per slot, bidirectional cross-checks, circularity guards). The gold inventory freeze of 2026-12-04: 40 anchors (gold-lexicon entries rated certain whose apparatus cites Rilly 2016 or Rilly & de Voogt 2012) in six slot classes (basic 8; gods 5; titles 7; places 3; kinship 6; cultural/other 11), with twelve cautions carried. The objects of record: gold lexicon SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055 (82 entries, 47 certain); inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held under the frozen Stage 4.4 partition); the RT-M4 comparanda pools of 2026-12-06 (contact-pool.json 958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6, 50 entries all quarantined; comparative-pool.json bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe, 91 entries of which 5 proto-form entries quarantined and 86 unquarantined over 9 anchors in 21 Northern East Sudanic languages; coverage.json 06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581; SOURCES.md 64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a); the frozen Stage 4.2 pipeline pipeline-v2.py SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb in the Spec 119 codecheck package. Spec 119 (registered PR #897; executed and closed 2026-12-07, PR #904, merge 6bb06a4e): native power audit of the frozen Stage 4.2 test over a 30-cell grid at 500 replicates per cell, independently recomputed; S = 4 in the R1 (NES) pool and S = 1 in the R2 (Afroasiatic) pool over the 12-concept frame; Question A, the specified strong Afroasiatic model (k = 9, r = 1.00) EXCLUDED with P(S <= 1) = 0.000; Question B, the specified moderate NES model (k = 6, r = 0.75) NOT COMPATIBLE with P(S <= 4) = 0.012; compatibility surviving only at weaker settings (R1 k = 6 r = 0.50: 0.078; k = 3 r = 0.75: 0.106; k = 3 r = 0.50: 0.288; R2 k = 3 r = 0.50: 0.128); grid of record cell-summary.json SHA-256 b9bfe8788a8abab9e9a8d77e65fc71f4d621ac299702850d971c0e7cd4bdb381. Spec 123 (registered 2026-12-06, PR #903, merge b1175625): the two-stage gloss-induction successor benchmark; its Stage B decision, determined on the Stage A exhibits, is that no channel is admissible (CL 1 of 10 and CT 1 of 17 known correspondences recovered, both below the TH-1 one-half floor; PR, AR, ST exhibits not constituted). Spec 127 (the context channel) has not landed at this registration; Spec 129 names the dependency and consumes the RT-M1 full corpus join of 2026-12-06 directly under the registered fallback (texts-full.csv SHA-256 b731c7dd4c50725a40f3..., 1,102 attestation records over 517 distinct non-protected texts, 434 candidate-new texts sealed). The null conventions (label-permutation null, 99th percentile at B = 999 nearest-rank, delta >= 0.05) are the program's frozen Spec 118/123 conventions, carried unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "An execution decision point found that spec.md does not pin; an execution artefact applying a statistic, null, estimator, stream, floor, or rule other than the registered one; an outcome record omitting a registered reading or finding without the omission itself being filed as a finding."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.08875000000000002,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C129-4-BOUNDARY-CHALLENGE",
+          "claim_id": "C129-4",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-4-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C129-4",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-4-INDEPENDENCE-UNMODELED",
+          "claim_id": "C129-4",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C129-1, C129-2, C129-3, C129-5, C129-6, C129-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-4-DRAFT-CAP",
+          "claim_id": "C129-4",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C129-5",
+      "text": "Every method is gated on its conformance preflight: no method of sections 5-7 produces scoreable output before its section 8 preflights pass - PF-0 (exact reproduction of Spec 119's gate values) gates all methods; PF-1 gates the M-1 and M-2 statistics; PF-2 gates M-2 leg 1; PF-3 gates M-3; a method whose preflight fails closes its execution as a filed design finding and files no scored figure. Does not establish: that a passed preflight makes a method's reading correct; the preflight certifies the machinery on known ground truth, and the reading stands or falls at TH-2 on the real population.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 (Glossa-Lab chat, 13:27 ET: cross language and context checks under similar families), executed as workstream WS-7 of the afternoon commission of 2026-12-07 under the owner's clearance of 2026-12-07 18:31 ET for worktree execution on Specs 125, 126, 127, and 129 and the Spec 123 landings; the design carries the owner's theory of 2026-12-03 (context as a scoring channel, constraint propagation from established anchors, family priors per slot, bidirectional cross-checks, circularity guards). The gold inventory freeze of 2026-12-04: 40 anchors (gold-lexicon entries rated certain whose apparatus cites Rilly 2016 or Rilly & de Voogt 2012) in six slot classes (basic 8; gods 5; titles 7; places 3; kinship 6; cultural/other 11), with twelve cautions carried. The objects of record: gold lexicon SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055 (82 entries, 47 certain); inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held under the frozen Stage 4.4 partition); the RT-M4 comparanda pools of 2026-12-06 (contact-pool.json 958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6, 50 entries all quarantined; comparative-pool.json bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe, 91 entries of which 5 proto-form entries quarantined and 86 unquarantined over 9 anchors in 21 Northern East Sudanic languages; coverage.json 06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581; SOURCES.md 64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a); the frozen Stage 4.2 pipeline pipeline-v2.py SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb in the Spec 119 codecheck package. Spec 119 (registered PR #897; executed and closed 2026-12-07, PR #904, merge 6bb06a4e): native power audit of the frozen Stage 4.2 test over a 30-cell grid at 500 replicates per cell, independently recomputed; S = 4 in the R1 (NES) pool and S = 1 in the R2 (Afroasiatic) pool over the 12-concept frame; Question A, the specified strong Afroasiatic model (k = 9, r = 1.00) EXCLUDED with P(S <= 1) = 0.000; Question B, the specified moderate NES model (k = 6, r = 0.75) NOT COMPATIBLE with P(S <= 4) = 0.012; compatibility surviving only at weaker settings (R1 k = 6 r = 0.50: 0.078; k = 3 r = 0.75: 0.106; k = 3 r = 0.50: 0.288; R2 k = 3 r = 0.50: 0.128); grid of record cell-summary.json SHA-256 b9bfe8788a8abab9e9a8d77e65fc71f4d621ac299702850d971c0e7cd4bdb381. Spec 123 (registered 2026-12-06, PR #903, merge b1175625): the two-stage gloss-induction successor benchmark; its Stage B decision, determined on the Stage A exhibits, is that no channel is admissible (CL 1 of 10 and CT 1 of 17 known correspondences recovered, both below the TH-1 one-half floor; PR, AR, ST exhibits not constituted). Spec 127 (the context channel) has not landed at this registration; Spec 129 names the dependency and consumes the RT-M1 full corpus join of 2026-12-06 directly under the registered fallback (texts-full.csv SHA-256 b731c7dd4c50725a40f3..., 1,102 attestation records over 517 distinct non-protected texts, 434 candidate-new texts sealed). The null conventions (label-permutation null, 99th percentile at B = 999 nearest-rank, delta >= 0.05) are the program's frozen Spec 118/123 conventions, carried unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A scored figure filed for a method whose preflight is not filed as passed before it; a preflight recorded as passed whose filed outputs do not meet the TH-1 bars exactly; a preflight run on objects other than the section 2 pins."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C129-5-BOUNDARY-CHALLENGE",
+          "claim_id": "C129-5",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-5-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C129-5",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-5-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C129-5",
+          "challenge": "Counterexample challenge",
+          "breakpoint": "Absolute language is used without a bounded domain",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-5-INDEPENDENCE-UNMODELED",
+          "claim_id": "C129-5",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C129-1, C129-2, C129-3, C129-4, C129-6, C129-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-5-DRAFT-CAP",
+          "claim_id": "C129-5",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C129-6",
+      "text": "Disagreements are filed, never averaged away, and the input bounds are never reopened: where the two directions of a check disagree, the execution files a named disagreement finding (D-129-n) with both readings stated (rule B); no composite score across directions, families, or methods is computed under this registration (TH-5); and Spec 119's answers and Spec 123's admissibility outcomes enter as inputs only - no output of this study revises, supersedes, or re-adjudicates either (rule N; KC-7). Does not establish: that the program's adjudication routes will resolve any filed disagreement in any particular way, or at all; the study files the tension and does not own its resolution.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 (Glossa-Lab chat, 13:27 ET: cross language and context checks under similar families), executed as workstream WS-7 of the afternoon commission of 2026-12-07 under the owner's clearance of 2026-12-07 18:31 ET for worktree execution on Specs 125, 126, 127, and 129 and the Spec 123 landings; the design carries the owner's theory of 2026-12-03 (context as a scoring channel, constraint propagation from established anchors, family priors per slot, bidirectional cross-checks, circularity guards). The gold inventory freeze of 2026-12-04: 40 anchors (gold-lexicon entries rated certain whose apparatus cites Rilly 2016 or Rilly & de Voogt 2012) in six slot classes (basic 8; gods 5; titles 7; places 3; kinship 6; cultural/other 11), with twelve cautions carried. The objects of record: gold lexicon SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055 (82 entries, 47 certain); inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held under the frozen Stage 4.4 partition); the RT-M4 comparanda pools of 2026-12-06 (contact-pool.json 958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6, 50 entries all quarantined; comparative-pool.json bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe, 91 entries of which 5 proto-form entries quarantined and 86 unquarantined over 9 anchors in 21 Northern East Sudanic languages; coverage.json 06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581; SOURCES.md 64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a); the frozen Stage 4.2 pipeline pipeline-v2.py SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb in the Spec 119 codecheck package. Spec 119 (registered PR #897; executed and closed 2026-12-07, PR #904, merge 6bb06a4e): native power audit of the frozen Stage 4.2 test over a 30-cell grid at 500 replicates per cell, independently recomputed; S = 4 in the R1 (NES) pool and S = 1 in the R2 (Afroasiatic) pool over the 12-concept frame; Question A, the specified strong Afroasiatic model (k = 9, r = 1.00) EXCLUDED with P(S <= 1) = 0.000; Question B, the specified moderate NES model (k = 6, r = 0.75) NOT COMPATIBLE with P(S <= 4) = 0.012; compatibility surviving only at weaker settings (R1 k = 6 r = 0.50: 0.078; k = 3 r = 0.75: 0.106; k = 3 r = 0.50: 0.288; R2 k = 3 r = 0.50: 0.128); grid of record cell-summary.json SHA-256 b9bfe8788a8abab9e9a8d77e65fc71f4d621ac299702850d971c0e7cd4bdb381. Spec 123 (registered 2026-12-06, PR #903, merge b1175625): the two-stage gloss-induction successor benchmark; its Stage B decision, determined on the Stage A exhibits, is that no channel is admissible (CL 1 of 10 and CT 1 of 17 known correspondences recovered, both below the TH-1 one-half floor; PR, AR, ST exhibits not constituted). Spec 127 (the context channel) has not landed at this registration; Spec 129 names the dependency and consumes the RT-M1 full corpus join of 2026-12-06 directly under the registered fallback (texts-full.csv SHA-256 b731c7dd4c50725a40f3..., 1,102 attestation records over 517 distinct non-protected texts, 434 candidate-new texts sealed). The null conventions (label-permutation null, 99th percentile at B = 999 nearest-rank, delta >= 0.05) are the program's frozen Spec 118/123 conventions, carried unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A composite score found in any artefact of this spec; a disagreement between directions present in the filed readings but absent from the disagreement register; an output phrased as revising Spec 119's answers or Spec 123's admissibility outcomes."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C129-6-BOUNDARY-CHALLENGE",
+          "claim_id": "C129-6",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-6-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C129-6",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-6-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C129-6",
+          "challenge": "Counterexample challenge",
+          "breakpoint": "Absolute language is used without a bounded domain",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-6-INDEPENDENCE-UNMODELED",
+          "claim_id": "C129-6",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C129-1, C129-2, C129-3, C129-4, C129-5, C129-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-6-DRAFT-CAP",
+          "claim_id": "C129-6",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C129-7",
+      "text": "Non-interference: this registration and its execution move no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program; Spec 097 Stage 4.2's verdict, Spec 119's answers, Spec 123's admissibility outcomes, and every other filed record stand exactly as filed; the pools, the join, the lexicon, and the corpus are consumed at their pins, not modified; the sealed validation reserve (REM 1327-1379), the 33 held-out texts, and the 434 newly acquired sealed texts are not touched; no paper is changed and nothing is deposited. Does not establish: that the program's other studies are unaffected in their own terms; each stands on its own registration, and this claim covers only acts under this spec.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 (Glossa-Lab chat, 13:27 ET: cross language and context checks under similar families), executed as workstream WS-7 of the afternoon commission of 2026-12-07 under the owner's clearance of 2026-12-07 18:31 ET for worktree execution on Specs 125, 126, 127, and 129 and the Spec 123 landings; the design carries the owner's theory of 2026-12-03 (context as a scoring channel, constraint propagation from established anchors, family priors per slot, bidirectional cross-checks, circularity guards). The gold inventory freeze of 2026-12-04: 40 anchors (gold-lexicon entries rated certain whose apparatus cites Rilly 2016 or Rilly & de Voogt 2012) in six slot classes (basic 8; gods 5; titles 7; places 3; kinship 6; cultural/other 11), with twelve cautions carried. The objects of record: gold lexicon SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055 (82 entries, 47 certain); inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held under the frozen Stage 4.4 partition); the RT-M4 comparanda pools of 2026-12-06 (contact-pool.json 958c8c5d6cad64e9a76ed8c064eda7cb08149d973dd50e86148940a341cd13a6, 50 entries all quarantined; comparative-pool.json bb88c9ec0f028d9d0933207079784ed3bdd67ce5da39e180a6f900a8ac0be0fe, 91 entries of which 5 proto-form entries quarantined and 86 unquarantined over 9 anchors in 21 Northern East Sudanic languages; coverage.json 06411aa0dfe3700af66a2a1eb25fbb465902b0399e42e7c70fb83b0584084581; SOURCES.md 64bc753aac1bafdabf5abf23fda801669817652570f50ba58e07b3007f39e72a); the frozen Stage 4.2 pipeline pipeline-v2.py SHA-256 2320efb2fc79cf2fd976ebf24310555bb38c0661ae9674c8ac51add8823843fb in the Spec 119 codecheck package. Spec 119 (registered PR #897; executed and closed 2026-12-07, PR #904, merge 6bb06a4e): native power audit of the frozen Stage 4.2 test over a 30-cell grid at 500 replicates per cell, independently recomputed; S = 4 in the R1 (NES) pool and S = 1 in the R2 (Afroasiatic) pool over the 12-concept frame; Question A, the specified strong Afroasiatic model (k = 9, r = 1.00) EXCLUDED with P(S <= 1) = 0.000; Question B, the specified moderate NES model (k = 6, r = 0.75) NOT COMPATIBLE with P(S <= 4) = 0.012; compatibility surviving only at weaker settings (R1 k = 6 r = 0.50: 0.078; k = 3 r = 0.75: 0.106; k = 3 r = 0.50: 0.288; R2 k = 3 r = 0.50: 0.128); grid of record cell-summary.json SHA-256 b9bfe8788a8abab9e9a8d77e65fc71f4d621ac299702850d971c0e7cd4bdb381. Spec 123 (registered 2026-12-06, PR #903, merge b1175625): the two-stage gloss-induction successor benchmark; its Stage B decision, determined on the Stage A exhibits, is that no channel is admissible (CL 1 of 10 and CT 1 of 17 known correspondences recovered, both below the TH-1 one-half floor; PR, AR, ST exhibits not constituted). Spec 127 (the context channel) has not landed at this registration; Spec 129 names the dependency and consumes the RT-M1 full corpus join of 2026-12-06 directly under the registered fallback (texts-full.csv SHA-256 b731c7dd4c50725a40f3..., 1,102 attestation records over 517 distinct non-protected texts, 434 candidate-new texts sealed). The null conventions (label-permutation null, 99th percentile at B = 999 nearest-rank, delta >= 0.05) are the program's frozen Spec 118/123 conventions, carried unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A standing, verdict, anchor, tally, or bar changed by any act under this spec; a pinned object modified in custody by an execution; a reserve, held-out, or sealed text found in any population, null, or exhibit."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C129-7-BOUNDARY-CHALLENGE",
+          "claim_id": "C129-7",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-7-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C129-7",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-7-INDEPENDENCE-UNMODELED",
+          "claim_id": "C129-7",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C129-1, C129-2, C129-3, C129-4, C129-5, C129-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C129-7-DRAFT-CAP",
+          "claim_id": "C129-7",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    }
+  ],
+  "scores": {
+    "C129-1": {
+      "claim_id": "C129-1",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C129-2": {
+      "claim_id": "C129-2",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C129-3": {
+      "claim_id": "C129-3",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C129-4": {
+      "claim_id": "C129-4",
+      "direct_score": 0.08875000000000002,
+      "propagated_score": 0.08875000000000002,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 0.5,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Falsification test 'An execution decision point found that spec.md does not pin; an execution artefact applying a statistic, null, estimator, stream, floor, or rule other than the registered one; an outcome record omitting a registered reading or finding without the omission itself being filed as a finding.' earns partial credit (FR-8.7): failed criteria: no checkable condition (no numeric bound, comparator, or observation/action term)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C129-5": {
+      "claim_id": "C129-5",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C129-6": {
+      "claim_id": "C129-6",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C129-7": {
+      "claim_id": "C129-7",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    }
+  },
+  "verdicts": {},
+  "recoveries": [
+    {
+      "failure_id": "AEE-C129-1-BOUNDARY-CHALLENGE",
+      "claim_id": "C129-1",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C129-2-BOUNDARY-CHALLENGE",
+      "claim_id": "C129-2",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C129-2-COUNTEREXAMPLE-CHALLENGE",
+      "claim_id": "C129-2",
+      "strategy": "narrow_boundary",
+      "action": "Narrow the claim or document evidence covering the entire domain.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C129-3-BOUNDARY-CHALLENGE",
+      "claim_id": "C129-3",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C129-4-BOUNDARY-CHALLENGE",
+      "claim_id": "C129-4",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C129-5-BOUNDARY-CHALLENGE",
+      "claim_id": "C129-5",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C129-5-COUNTEREXAMPLE-CHALLENGE",
+      "claim_id": "C129-5",
+      "strategy": "narrow_boundary",
+      "action": "Narrow the claim or document evidence covering the entire domain.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C129-6-BOUNDARY-CHALLENGE",
+      "claim_id": "C129-6",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C129-6-COUNTEREXAMPLE-CHALLENGE",
+      "claim_id": "C129-6",
+      "strategy": "narrow_boundary",
+      "action": "Narrow the claim or document evidence covering the entire domain.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C129-7-BOUNDARY-CHALLENGE",
+      "claim_id": "C129-7",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C129-1-INDEPENDENCE-UNMODELED",
+      "claim_id": "C129-1",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C129-1-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C129-1",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C129-2-INDEPENDENCE-UNMODELED",
+      "claim_id": "C129-2",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C129-2-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C129-2",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C129-3-INDEPENDENCE-UNMODELED",
+      "claim_id": "C129-3",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C129-3-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C129-3",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C129-4-INDEPENDENCE-UNMODELED",
+      "claim_id": "C129-4",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C129-4-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C129-4",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C129-5-INDEPENDENCE-UNMODELED",
+      "claim_id": "C129-5",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C129-5-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C129-5",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C129-6-INDEPENDENCE-UNMODELED",
+      "claim_id": "C129-6",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C129-6-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C129-6",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C129-7-INDEPENDENCE-UNMODELED",
+      "claim_id": "C129-7",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C129-7-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C129-7",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C129-1-DRAFT-CAP",
+      "claim_id": "C129-1",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C129-2-DRAFT-CAP",
+      "claim_id": "C129-2",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C129-3-DRAFT-CAP",
+      "claim_id": "C129-3",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C129-4-DRAFT-CAP",
+      "claim_id": "C129-4",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C129-5-DRAFT-CAP",
+      "claim_id": "C129-5",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C129-6-DRAFT-CAP",
+      "claim_id": "C129-6",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C129-7-DRAFT-CAP",
+      "claim_id": "C129-7",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    }
+  ],
+  "metadata": {
+    "threshold": 0.7,
+    "input": "/home/tpierson/.syncyard/worktrees/glossa/spec129-cross-family-checks-2026-12-07/clone/specs/129-cross-family-checks/aee-claims.json",
+    "ledger": {
+      "mode": "custom",
+      "path": "/home/tpierson/.syncyard/worktrees/glossa/spec129-cross-family-checks-2026-12-07/clone/.specify/extensions/aee/ledger/epistemic-ledger.jsonl"
+    },
+    "engine_version": "1.5.3"
+  },
+  "reported_statuses": {
+    "C129-1": "draft",
+    "C129-2": "draft",
+    "C129-3": "draft",
+    "C129-4": "draft",
+    "C129-5": "draft",
+    "C129-6": "draft",
+    "C129-7": "draft"
+  },
+  "stage_caps": [],
+  "not_understood": [
+    "C129-1: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C129-1: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C129-2: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C129-2: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C129-3: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C129-3: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C129-4: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C129-4: propagated score 0.089 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C129-5: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C129-5: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C129-6: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C129-6: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C129-7: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C129-7: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded."
+  ],
+  "lanes": {
+    "lane_1": {
+      "label": "machine verification",
+      "outcome": "iterate",
+      "threshold": 0.7,
+      "claims_at_or_above_threshold": 0,
+      "claims_below_threshold": 7
+    },
+    "lane_2": {
+      "label": "human acceptance",
+      "stage_counts": {
+        "created": 7,
+        "checked": 0,
+        "explained": 0,
+        "accepted": 0,
+        "digested": 0
+      },
+      "claims_below_explained": 7,
+      "exposition_covered_claims": 0,
+      "exposition_missing_claims": 7,
+      "verified_unexplained_claims": 0,
+      "stage_capped_claims": 0,
+      "attribution_contested_claims": 0
+    },
+    "per_claim": {
+      "C129-1": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C129-2": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C129-3": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C129-4": {
+        "lane_1": {
+          "score": 0.08875000000000002,
+          "direct_score": 0.08875000000000002,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C129-5": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C129-6": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C129-7": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      }
+    }
+  },
+  "digestion": {
+    "C129-1": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C129-2": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C129-3": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C129-4": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C129-5": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C129-6": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C129-7": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    }
+  }
+}
