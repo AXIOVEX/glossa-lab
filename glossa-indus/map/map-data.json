@@ -3,10 +3,10 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl through glossa-indus/matrix/matrix.json and the settling records of record",
  "generated_by": "tools/ledger/generate_map.py (backend/glossa_lab/map_generate.py)",
  "header": {
-  "claims_total": 1203,
+  "claims_total": 1210,
   "claims_by_status": {
    "contradicted": 4,
-   "draft": 1179,
+   "draft": 1186,
    "partially_falsified": 1,
    "partially_supported": 3,
    "strongly_supported": 2,
@@ -55,18 +55,18 @@
    "reason": "the anchors register records no review dates for the pending validations, so they appear as a count, not as dated items (decision Q4)"
   },
   "as_of": {
-   "ledger_sha256": "128ad99dff277e9cc70e6e59ad927a4fcef8bcca544a990dce1a11e154b8a882",
-   "ledger_lines": 1253,
+   "ledger_sha256": "81b032c2aff390d68fb0f28abf230a2a7b0802783e11dd7130028e6095e9d8e1",
+   "ledger_lines": 1260,
    "ledger_date": "2026-12-07",
    "ledger_schema": "ledger-schema v1",
    "matrix_defs": "matrix-defs v1",
    "map_defs": "map-defs v1",
    "settle_semantics": "glossa-settle-1",
-   "matrix_sha256": "33bd5eb8a6262d3f685a3917119b1320f2b0bef8f0c905919142d656b1c1e2bf",
+   "matrix_sha256": "1ab6cdd738bf940074ec6cbdb01004cf8ad52c4a2d13e99ed3fa51c7bf483680",
    "anchors_register_sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-   "assignment_sets_sha256": "032d718f8de43d4efe51fa44c4d7c6a3e5aeac20c0b51da2e0b82130b84d5503",
-   "comparison_sha256": "645591d7391761f530090051423871647ad87631cc9ea5855ade337d4212a9c9",
-   "settling_canonical_sha256": "2921030d6bdf58a7b0efc58c9003638b6909bbac85501d42006e93601edb2fae"
+   "assignment_sets_sha256": "01e9a621491d16c88800fa9fd3320fb06e719d5642f2bf48b64738e6c23f3a3e",
+   "comparison_sha256": "d74ea7123808b668a4f238561e808a0f5e09af04938c123ef0b5dad362314d40",
+   "settling_canonical_sha256": "02dd61d20bbd789220727f4dd68edc9adecadd59590e168c9bce24c6d50b221c"
   }
  },
  "elements": [
@@ -9690,6 +9690,62 @@
    "kind": "claim",
    "id": "128-eteocypriot-candidate-ranking/C128-7",
    "statement": "This registration moves no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program: Spec 109 Stage 4's RANKING NULL stands as filed, Spec 116's closure and its Part E filing stand as filed, Spec 101's C101-1 stands as filed, Spec 110's NOT TESTABLE AT THIS POWER stands as filed, the frozen-study verdict \"Too Thin to Test\" stands until §7's criteria say otherwise, and the sealed validation reserve is not touched. Does not establish: that the program's other standings are correct — only that this registration does not move them.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "129-cross-family-checks/C129-6",
+   "statement": "Disagreements are filed, never averaged away, and the input bounds are never reopened: where the two directions of a check disagree, the execution files a named disagreement finding (D-129-n) with both readings stated (rule B); no composite score across directions, families, or methods is computed under this registration (TH-5); and Spec 119's answers and Spec 123's admissibility outcomes enter as inputs only - no output of this study revises, supersedes, or re-adjudicates either (rule N; KC-7). Does not establish: that the program's adjudication routes will resolve any filed disagreement in any particular way, or at all; the study files the tension and does not own its resolution.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "129-cross-family-checks/C129-7",
+   "statement": "Non-interference: this registration and its execution move no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program; Spec 097 Stage 4.2's verdict, Spec 119's answers, Spec 123's admissibility outcomes, and every other filed record stand exactly as filed; the pools, the join, the lexicon, and the corpus are consumed at their pins, not modified; the sealed validation reserve (REM 1327-1379), the 33 held-out texts, and the 434 newly acquired sealed texts are not touched; no paper is changed and nothing is deposited. Does not establish: that the program's other studies are unaffected in their own terms; each stands on its own registration, and this claim covers only acts under this spec.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "129-cross-family-checks/C129-5",
+   "statement": "Every method is gated on its conformance preflight: no method of sections 5-7 produces scoreable output before its section 8 preflights pass - PF-0 (exact reproduction of Spec 119's gate values) gates all methods; PF-1 gates the M-1 and M-2 statistics; PF-2 gates M-2 leg 1; PF-3 gates M-3; a method whose preflight fails closes its execution as a filed design finding and files no scored figure. Does not establish: that a passed preflight makes a method's reading correct; the preflight certifies the machinery on known ground truth, and the reading stands or falls at TH-2 on the real population.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "129-cross-family-checks/C129-1",
+   "statement": "The objective of spec.md section 1, the objects and pins of section 2, the priors of section 3, the governing rules of section 4, methods M-1, M-2, and M-3 of sections 5-7, the preflights of section 8, the thresholds of section 9, the sequencing of section 10, the non-interference of section 11, and the kill criteria of section 12 are the Cross-Family Checks of this spec, and no work under it runs under any other design. Does not establish: that either candidate family is or is not affiliated with Meroitic, that any channel is admissible, or that any reading under this spec will pass its bar.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "129-cross-family-checks/C129-2",
+   "statement": "The objects are pinned exactly and the quarantine state is as filed: every object the methods consume is the object of spec.md section 2 at its filed pin (gold lexicon 1215f194...4055, on which the freeze rule reproduces exactly the 40 anchors in their six slot classes; corpus 1e91e3a0...bc4, 335 development / 33 held under the frozen partition; the pools at their pins, 141 entries with 55 quarantined - all 50 contact entries and 5 proto-form comparative entries - and 86 unquarantined comparative entries over 9 anchors in 21 languages; the frozen pipeline 2320efb2...; Spec 119's grid b9bfe878...). apedemk and kdite carry no unquarantined comparative entry and are carried as uncovered-by-unquarantined-supply wherever the section 6 population is stated. Does not establish: that the sources behind the pins are correct; the study applies the records of record at their pins, and each stands or falls with the source it cites.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "129-cross-family-checks/C129-3",
+   "statement": "The priors are derived mechanically and fixed before scoring: the per-slot family priors of spec.md section 3 are the output of the registered derivation rule over Spec 119's filed grid and no other input - the NES bound is 3.0 expected detectable correspondences over the 12-concept frame (the not-excluded cell k = 6, r = 0.50), the Afroasiatic bound is 1.5 (the not-excluded cell k = 3, r = 0.50), and the per-slot distribution is uniform over the frame by the registered rule; the bounds were fixed at registration, before any method ran, and no execution output revises them. Does not establish: that either bound is the true strength of any historical relationship; the bounds are consistency statements about Spec 119's filed observation under its injected models, nothing more.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "129-cross-family-checks/C129-4",
+   "statement": "The design leaves no decision point for an execution to fill by choice: every quantity an execution computes is pinned in spec.md - the populations (sections 5-7), the concept-to-anchor mapping rule (section 5), the statistics (the concentration statistic X_F; the entry hit rate R; the dominant-share statistics), the null constructions and B = 999 (section 9, TH-2), the percentile estimator (nearest-rank, the 990th smallest), the delta >= 0.05 floor and its normalization, the RNG streams (12901, 12902, 12903) and their consumption order, the population floors (TH-4), the attribution rule and ambiguity handling (section 7), the propagation rule (section 6 leg 1), and the disagreement rules (sections 6-7). Does not establish: that the registered choices are the only defensible ones; they are the frozen ones, and a different choice is a new registration, not an execution liberty.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
@@ -31114,6 +31170,83 @@
    ]
   },
   {
+   "from": "spec.md",
+   "to": "129-cross-family-checks/C129-1",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "129-cross-family-checks/C129-1",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "129-cross-family-checks/C129-2",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "129-cross-family-checks/C129-2",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "129-cross-family-checks/C129-3",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "129-cross-family-checks/C129-3",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "129-cross-family-checks/C129-4",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "129-cross-family-checks/C129-4",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "129-cross-family-checks/C129-5",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "129-cross-family-checks/C129-5",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "129-cross-family-checks/C129-6",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "129-cross-family-checks/C129-6",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "129-cross-family-checks/C129-7",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "129-cross-family-checks/C129-7",
+    "spec.md"
+   ]
+  },
+  {
    "from": "055",
    "to": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "rel": "opposes",
@@ -37291,6 +37424,41 @@
    "constrains": 0
   },
   "128-eteocypriot-candidate-ranking/C128-7": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "129-cross-family-checks/C129-6": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "129-cross-family-checks/C129-7": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "129-cross-family-checks/C129-5": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "129-cross-family-checks/C129-1": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "129-cross-family-checks/C129-2": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "129-cross-family-checks/C129-3": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "129-cross-family-checks/C129-4": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
@@ -44512,6 +44680,48 @@
    },
    {
     "id": "128-eteocypriot-candidate-ranking/C128-7",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "129-cross-family-checks/C129-6",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "129-cross-family-checks/C129-7",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "129-cross-family-checks/C129-5",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "129-cross-family-checks/C129-1",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "129-cross-family-checks/C129-2",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "129-cross-family-checks/C129-3",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "129-cross-family-checks/C129-4",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
@@ -65938,6 +66148,83 @@
     ]
    },
    {
+    "row": "129-cross-family-checks/C129-1",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "129-cross-family-checks/C129-1",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "129-cross-family-checks/C129-2",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "129-cross-family-checks/C129-2",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "129-cross-family-checks/C129-3",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "129-cross-family-checks/C129-3",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "129-cross-family-checks/C129-4",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "129-cross-family-checks/C129-4",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "129-cross-family-checks/C129-5",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "129-cross-family-checks/C129-5",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "129-cross-family-checks/C129-6",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "129-cross-family-checks/C129-6",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "129-cross-family-checks/C129-7",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "129-cross-family-checks/C129-7",
+     "spec.md"
+    ]
+   },
+   {
     "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
     "column": "055",
     "column_class": "studies",
@@ -66105,8 +66392,8 @@
    }
   ],
   "coverage": {
-   "rows_total": 1203,
-   "rows_with_cells": 1189,
+   "rows_total": 1210,
+   "rows_with_cells": 1196,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -66464,30 +66751,30 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1726,
+   "cells_total": 1733,
    "cells_by_relation": {
-    "supports": 1719,
+    "supports": 1726,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1719,
+    "documents": 1726,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
    },
    "falsifier_coverage": {
-    "covered": 1194,
-    "total": 1203,
+    "covered": 1201,
+    "total": 1210,
     "by_population": {
      "extracted": {
       "covered": 14,
       "total": 23
      },
      "bundle": {
-      "covered": 1180,
-      "total": 1180
+      "covered": 1187,
+      "total": 1187
      }
     }
    },
@@ -71556,8 +71843,8 @@
    }
   },
   "matrix_coverage": {
-   "rows_total": 1203,
-   "rows_with_cells": 1189,
+   "rows_total": 1210,
+   "rows_with_cells": 1196,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -71915,15 +72202,15 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1726,
+   "cells_total": 1733,
    "cells_by_relation": {
-    "supports": 1719,
+    "supports": 1726,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1719,
+    "documents": 1726,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
@@ -71992,7 +72279,7 @@
   "claim_population": {
    "by_status": {
     "contradicted": 4,
-    "draft": 1179,
+    "draft": 1186,
     "partially_falsified": 1,
     "partially_supported": 3,
     "strongly_supported": 2,
@@ -72002,26 +72289,26 @@
    },
    "by_stage": {
     "checked": 3,
-    "created": 1148,
+    "created": 1155,
     "explained": 8
    },
    "no_stage_recorded": 44,
    "by_population": {
-    "bundle": 1180,
+    "bundle": 1187,
     "extracted": 23
    }
   },
   "falsifier_census": {
-   "covered": 1194,
-   "total": 1203,
+   "covered": 1201,
+   "total": 1210,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1180,
-     "total": 1180
+     "covered": 1187,
+     "total": 1187
     }
    },
    "gap_claims": [
@@ -72038,8 +72325,8 @@
   },
   "aee_state_census": {
    "with_state": 0,
-   "without_state": 1203,
-   "total": 1203
+   "without_state": 1210,
+   "total": 1210
   },
   "unresolved": {
    "sign_mentions": [
@@ -73525,7 +73812,7 @@
     "runs": [
      {
       "candidate": "incumbent",
-      "record": "settling-20261207T184013Z-44c0de",
+      "record": "settling-20261207T234602Z-6ddb87",
       "via_signs": [
        "mahadevan:70"
       ],
@@ -73539,7 +73826,7 @@
      },
      {
       "candidate": "full-register",
-      "record": "settling-20261207T184013Z-06d6cf",
+      "record": "settling-20261207T234602Z-1f6c20",
       "via_signs": [
        "mahadevan:72",
        "mahadevan:64",
@@ -187372,6 +187659,601 @@
     },
     "sign_records": []
    }
+  },
+  "129-cross-family-checks/C129-6": {
+   "id": "129-cross-family-checks/C129-6",
+   "statement": "Disagreements are filed, never averaged away, and the input bounds are never reopened: where the two directions of a check disagree, the execution files a named disagreement finding (D-129-n) with both readings stated (rule B); no composite score across directions, families, or methods is computed under this registration (TH-5); and Spec 119's answers and Spec 123's admissibility outcomes enter as inputs only - no output of this study revises, supersedes, or re-adjudicates either (rule N; KC-7). Does not establish: that the program's adjudication routes will resolve any filed disagreement in any particular way, or at all; the study files the tension and does not own its resolution.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "A composite score found in any artefact of this spec; a disagreement between directions present in the filed readings but absent from the disagreement register; an output phrased as revising Spec 119's answers or Spec 123's admissibility outcomes."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C129-6",
+     "document_id": null,
+     "path": "specs/129-cross-family-checks/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "8d5dc0caf181fcda7e2fe79139eb55848a72fc8240bc73583de64bfeb56b72c5",
+     "spec": "129-cross-family-checks"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "129-cross-family-checks/C129-6",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "129-cross-family-checks/C129-6",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C129-6",
+     "document_id": null,
+     "path": "specs/129-cross-family-checks/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "8d5dc0caf181fcda7e2fe79139eb55848a72fc8240bc73583de64bfeb56b72c5",
+     "spec": "129-cross-family-checks"
+    },
+    "sign_records": []
+   }
+  },
+  "129-cross-family-checks/C129-7": {
+   "id": "129-cross-family-checks/C129-7",
+   "statement": "Non-interference: this registration and its execution move no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program; Spec 097 Stage 4.2's verdict, Spec 119's answers, Spec 123's admissibility outcomes, and every other filed record stand exactly as filed; the pools, the join, the lexicon, and the corpus are consumed at their pins, not modified; the sealed validation reserve (REM 1327-1379), the 33 held-out texts, and the 434 newly acquired sealed texts are not touched; no paper is changed and nothing is deposited. Does not establish: that the program's other studies are unaffected in their own terms; each stands on its own registration, and this claim covers only acts under this spec.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "A standing, verdict, anchor, tally, or bar changed by any act under this spec; a pinned object modified in custody by an execution; a reserve, held-out, or sealed text found in any population, null, or exhibit."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C129-7",
+     "document_id": null,
+     "path": "specs/129-cross-family-checks/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "8d5dc0caf181fcda7e2fe79139eb55848a72fc8240bc73583de64bfeb56b72c5",
+     "spec": "129-cross-family-checks"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "129-cross-family-checks/C129-7",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "129-cross-family-checks/C129-7",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C129-7",
+     "document_id": null,
+     "path": "specs/129-cross-family-checks/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "8d5dc0caf181fcda7e2fe79139eb55848a72fc8240bc73583de64bfeb56b72c5",
+     "spec": "129-cross-family-checks"
+    },
+    "sign_records": []
+   }
+  },
+  "129-cross-family-checks/C129-5": {
+   "id": "129-cross-family-checks/C129-5",
+   "statement": "Every method is gated on its conformance preflight: no method of sections 5-7 produces scoreable output before its section 8 preflights pass - PF-0 (exact reproduction of Spec 119's gate values) gates all methods; PF-1 gates the M-1 and M-2 statistics; PF-2 gates M-2 leg 1; PF-3 gates M-3; a method whose preflight fails closes its execution as a filed design finding and files no scored figure. Does not establish: that a passed preflight makes a method's reading correct; the preflight certifies the machinery on known ground truth, and the reading stands or falls at TH-2 on the real population.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "A scored figure filed for a method whose preflight is not filed as passed before it; a preflight recorded as passed whose filed outputs do not meet the TH-1 bars exactly; a preflight run on objects other than the section 2 pins."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C129-5",
+     "document_id": null,
+     "path": "specs/129-cross-family-checks/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "8d5dc0caf181fcda7e2fe79139eb55848a72fc8240bc73583de64bfeb56b72c5",
+     "spec": "129-cross-family-checks"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "129-cross-family-checks/C129-5",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "129-cross-family-checks/C129-5",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C129-5",
+     "document_id": null,
+     "path": "specs/129-cross-family-checks/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "8d5dc0caf181fcda7e2fe79139eb55848a72fc8240bc73583de64bfeb56b72c5",
+     "spec": "129-cross-family-checks"
+    },
+    "sign_records": []
+   }
+  },
+  "129-cross-family-checks/C129-1": {
+   "id": "129-cross-family-checks/C129-1",
+   "statement": "The objective of spec.md section 1, the objects and pins of section 2, the priors of section 3, the governing rules of section 4, methods M-1, M-2, and M-3 of sections 5-7, the preflights of section 8, the thresholds of section 9, the sequencing of section 10, the non-interference of section 11, and the kill criteria of section 12 are the Cross-Family Checks of this spec, and no work under it runs under any other design. Does not establish: that either candidate family is or is not affiliated with Meroitic, that any channel is admissible, or that any reading under this spec will pass its bar.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "Work executed under a design other than its registration; a reading filed that is not the mechanical consequence of a registered method over its frozen pins and bars; Spec 119's test or Spec 123's benchmark re-executed under colour of this spec as if either were this spec's method."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C129-1",
+     "document_id": null,
+     "path": "specs/129-cross-family-checks/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "8d5dc0caf181fcda7e2fe79139eb55848a72fc8240bc73583de64bfeb56b72c5",
+     "spec": "129-cross-family-checks"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "129-cross-family-checks/C129-1",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "129-cross-family-checks/C129-1",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C129-1",
+     "document_id": null,
+     "path": "specs/129-cross-family-checks/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "8d5dc0caf181fcda7e2fe79139eb55848a72fc8240bc73583de64bfeb56b72c5",
+     "spec": "129-cross-family-checks"
+    },
+    "sign_records": []
+   }
+  },
+  "129-cross-family-checks/C129-2": {
+   "id": "129-cross-family-checks/C129-2",
+   "statement": "The objects are pinned exactly and the quarantine state is as filed: every object the methods consume is the object of spec.md section 2 at its filed pin (gold lexicon 1215f194...4055, on which the freeze rule reproduces exactly the 40 anchors in their six slot classes; corpus 1e91e3a0...bc4, 335 development / 33 held under the frozen partition; the pools at their pins, 141 entries with 55 quarantined - all 50 contact entries and 5 proto-form comparative entries - and 86 unquarantined comparative entries over 9 anchors in 21 languages; the frozen pipeline 2320efb2...; Spec 119's grid b9bfe878...). apedemk and kdite carry no unquarantined comparative entry and are carried as uncovered-by-unquarantined-supply wherever the section 6 population is stated. Does not establish: that the sources behind the pins are correct; the study applies the records of record at their pins, and each stands or falls with the source it cites.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "An object at execution differing from its section 2 pin; the freeze rule over the pinned lexicon returning other than the 40 anchors; a pool count re-derived from the pinned files differing from the filed counts (141 entries, 55 quarantine flags, 86 unquarantined over 9 anchors); a quarantined entry found inside a scored population."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C129-2",
+     "document_id": null,
+     "path": "specs/129-cross-family-checks/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "8d5dc0caf181fcda7e2fe79139eb55848a72fc8240bc73583de64bfeb56b72c5",
+     "spec": "129-cross-family-checks"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "129-cross-family-checks/C129-2",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "129-cross-family-checks/C129-2",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C129-2",
+     "document_id": null,
+     "path": "specs/129-cross-family-checks/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "8d5dc0caf181fcda7e2fe79139eb55848a72fc8240bc73583de64bfeb56b72c5",
+     "spec": "129-cross-family-checks"
+    },
+    "sign_records": []
+   }
+  },
+  "129-cross-family-checks/C129-3": {
+   "id": "129-cross-family-checks/C129-3",
+   "statement": "The priors are derived mechanically and fixed before scoring: the per-slot family priors of spec.md section 3 are the output of the registered derivation rule over Spec 119's filed grid and no other input - the NES bound is 3.0 expected detectable correspondences over the 12-concept frame (the not-excluded cell k = 6, r = 0.50), the Afroasiatic bound is 1.5 (the not-excluded cell k = 3, r = 0.50), and the per-slot distribution is uniform over the frame by the registered rule; the bounds were fixed at registration, before any method ran, and no execution output revises them. Does not establish: that either bound is the true strength of any historical relationship; the bounds are consistency statements about Spec 119's filed observation under its injected models, nothing more.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "A re-derivation of the bounds from the pinned grid by the section 3 rule returning values other than 3.0 and 1.5; a prior figure in any filing under this spec traced to a source other than the section 3 rule; a prior adjusted after the execution opened."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C129-3",
+     "document_id": null,
+     "path": "specs/129-cross-family-checks/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "8d5dc0caf181fcda7e2fe79139eb55848a72fc8240bc73583de64bfeb56b72c5",
+     "spec": "129-cross-family-checks"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "129-cross-family-checks/C129-3",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "129-cross-family-checks/C129-3",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C129-3",
+     "document_id": null,
+     "path": "specs/129-cross-family-checks/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "8d5dc0caf181fcda7e2fe79139eb55848a72fc8240bc73583de64bfeb56b72c5",
+     "spec": "129-cross-family-checks"
+    },
+    "sign_records": []
+   }
+  },
+  "129-cross-family-checks/C129-4": {
+   "id": "129-cross-family-checks/C129-4",
+   "statement": "The design leaves no decision point for an execution to fill by choice: every quantity an execution computes is pinned in spec.md - the populations (sections 5-7), the concept-to-anchor mapping rule (section 5), the statistics (the concentration statistic X_F; the entry hit rate R; the dominant-share statistics), the null constructions and B = 999 (section 9, TH-2), the percentile estimator (nearest-rank, the 990th smallest), the delta >= 0.05 floor and its normalization, the RNG streams (12901, 12902, 12903) and their consumption order, the population floors (TH-4), the attribution rule and ambiguity handling (section 7), the propagation rule (section 6 leg 1), and the disagreement rules (sections 6-7). Does not establish: that the registered choices are the only defensible ones; they are the frozen ones, and a different choice is a new registration, not an execution liberty.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "An execution decision point found that spec.md does not pin; an execution artefact applying a statistic, null, estimator, stream, floor, or rule other than the registered one; an outcome record omitting a registered reading or finding without the omission itself being filed as a finding."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C129-4",
+     "document_id": null,
+     "path": "specs/129-cross-family-checks/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "8d5dc0caf181fcda7e2fe79139eb55848a72fc8240bc73583de64bfeb56b72c5",
+     "spec": "129-cross-family-checks"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "129-cross-family-checks/C129-4",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "129-cross-family-checks/C129-4",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C129-4",
+     "document_id": null,
+     "path": "specs/129-cross-family-checks/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "8d5dc0caf181fcda7e2fe79139eb55848a72fc8240bc73583de64bfeb56b72c5",
+     "spec": "129-cross-family-checks"
+    },
+    "sign_records": []
+   }
   }
  },
  "settling": {
@@ -187379,7 +188261,7 @@
   "semantics": "glossa-settle-1",
   "assignment_sets": {
    "record": "glossa-indus/ledger/assignment-sets.json",
-   "sha256": "032d718f8de43d4efe51fa44c4d7c6a3e5aeac20c0b51da2e0b82130b84d5503",
+   "sha256": "01e9a621491d16c88800fa9fd3320fb06e719d5642f2bf48b64738e6c23f3a3e",
    "register": {
     "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
     "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
@@ -187423,15 +188305,15 @@
   },
   "runs": [
    {
-    "record": "settling-20261207T184013Z-44c0de",
+    "record": "settling-20261207T234602Z-6ddb87",
     "scenario": "incumbent-over-subset",
     "candidate": "incumbent",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "128ad99dff277e9cc70e6e59ad927a4fcef8bcca544a990dce1a11e154b8a882",
-      "lines": 1253
+      "sha256": "81b032c2aff390d68fb0f28abf230a2a7b0802783e11dd7130028e6095e9d8e1",
+      "lines": 1260
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -187482,15 +188364,15 @@
     }
    },
    {
-    "record": "settling-20261207T184013Z-06d6cf",
+    "record": "settling-20261207T234602Z-1f6c20",
     "scenario": "full-register-over-subset",
     "candidate": "full-register",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "128ad99dff277e9cc70e6e59ad927a4fcef8bcca544a990dce1a11e154b8a882",
-      "lines": 1253
+      "sha256": "81b032c2aff390d68fb0f28abf230a2a7b0802783e11dd7130028e6095e9d8e1",
+      "lines": 1260
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -187545,7 +188427,7 @@
   ],
   "comparison": {
    "record": "specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json",
-   "sha256": "645591d7391761f530090051423871647ad87631cc9ea5855ade337d4212a9c9",
+   "sha256": "d74ea7123808b668a4f238561e808a0f5e09af04938c123ef0b5dad362314d40",
    "result": {
     "claims_compared": [
      {
@@ -187793,7 +188675,7 @@
   },
   "canonicals": {
    "record": "glossa-indus/ledger/settling-canonical.json",
-   "sha256": "2921030d6bdf58a7b0efc58c9003638b6909bbac85501d42006e93601edb2fae",
+   "sha256": "02dd61d20bbd789220727f4dd68edc9adecadd59590e168c9bce24c6d50b221c",
    "scenarios": [
     {
      "id": "null-over-subset",
@@ -188128,8 +189010,8 @@
   },
   "reach": {
    "claims_with_sign_refs": 1,
-   "claims_total": 1203,
-   "claims_untouched_by_any_run": 1202,
+   "claims_total": 1210,
+   "claims_untouched_by_any_run": 1209,
    "s_r3": {
     "status": "UNMEASURED",
     "class_table": null,

@@ -4,14 +4,14 @@
    "by_class": {
     "closed_other": 2,
     "negative": 7,
-    "open": 1184,
+    "open": 1191,
     "positive": 10
    },
    "by_population": {
-    "bundle": 1180,
+    "bundle": 1187,
     "extracted": 23
    },
-   "total": 1203
+   "total": 1210
   },
   "domains": {
    "Anchors & readings": {
@@ -87,19 +87,19 @@
     }
    },
    "Program infrastructure": {
-    "claims": 415,
+    "claims": 422,
     "claims_by_class": {
      "closed_other": 1,
      "negative": 1,
-     "open": 413,
+     "open": 420,
      "positive": 0
     },
     "restricted_studies": 0,
-    "studies": 45,
+    "studies": 46,
     "studies_by_class": {
      "closed_other": 0,
      "negative": 1,
-     "open": 37,
+     "open": 38,
      "positive": 0,
      "unjudged": 7
     }
@@ -135,8 +135,8 @@
     "the_archaeology_and_epigraphy_of_indus_w_27f45a68_sign_val_0002",
     "without_kings_or_conquests_the_indus_scr_ce9d98cc_language_0001"
    ],
-   "present": 1194,
-   "total": 1203
+   "present": 1201,
+   "total": 1210
   },
   "judgment_call_studies": [],
   "multi_spec_claims": [
@@ -189,12 +189,12 @@
    "by_class": {
     "closed_other": 0,
     "negative": 1,
-    "open": 93,
+    "open": 94,
     "positive": 1,
     "unjudged": 29
    },
    "restricted": 1,
-   "total": 125
+   "total": 126
   },
   "unjudged_studies": [
    "001-glossa-lab-baseline",
@@ -16753,6 +16753,104 @@
    },
    {
     "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "129-cross-family-checks/C129-1",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "129-cross-family-checks",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "129-cross-family-checks/C129-2",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "129-cross-family-checks",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "129-cross-family-checks/C129-3",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "129-cross-family-checks",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "129-cross-family-checks/C129-4",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "129-cross-family-checks",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "129-cross-family-checks/C129-5",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "129-cross-family-checks",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "129-cross-family-checks/C129-6",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "129-cross-family-checks",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "129-cross-family-checks/C129-7",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "129-cross-family-checks",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
     "document": "ancient_writing_and_modern_technologies_51831ac9",
     "domain": "Claim families by study line",
     "falsifier_present": false,
@@ -19067,14 +19165,30 @@
     },
     "restricted": false,
     "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "domain": "Program infrastructure",
+    "id": "129-cross-family-checks",
+    "judgment_call": false,
+    "kind": "study",
+    "member_counts": {
+     "closed_other": 0,
+     "negative": 0,
+     "open": 7,
+     "positive": 0,
+     "total": 7
+    },
+    "restricted": false,
+    "subdomain": "Governance, lifecycle & generated layers"
    }
   ]
  },
  "stamp": {
   "ledger_latest_entry_date": "2026-12-07",
-  "ledger_lines": 1253,
+  "ledger_lines": 1260,
   "ledger_schema": "ledger-schema v1",
-  "ledger_sha256": "128ad99dff277e9cc70e6e59ad927a4fcef8bcca544a990dce1a11e154b8a882",
+  "ledger_sha256": "81b032c2aff390d68fb0f28abf230a2a7b0802783e11dd7130028e6095e9d8e1",
   "program_map_defs": "program-map-defs v1",
   "program_map_taxonomy": "program-map-taxonomy v2"
  },
