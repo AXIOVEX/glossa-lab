@@ -3,8 +3,8 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "128ad99dff277e9cc70e6e59ad927a4fcef8bcca544a990dce1a11e154b8a882",
-  "ledger_lines": 1253,
+  "ledger_sha256": "81b032c2aff390d68fb0f28abf230a2a7b0802783e11dd7130028e6095e9d8e1",
+  "ledger_lines": 1260,
   "ledger_date": "2026-12-07",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
@@ -7224,6 +7224,48 @@
   },
   {
    "id": "128-eteocypriot-candidate-ranking/C128-7",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "129-cross-family-checks/C129-6",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "129-cross-family-checks/C129-7",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "129-cross-family-checks/C129-5",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "129-cross-family-checks/C129-1",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "129-cross-family-checks/C129-2",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "129-cross-family-checks/C129-3",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "129-cross-family-checks/C129-4",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
@@ -28650,6 +28692,83 @@
    ]
   },
   {
+   "row": "129-cross-family-checks/C129-1",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "129-cross-family-checks/C129-1",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "129-cross-family-checks/C129-2",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "129-cross-family-checks/C129-2",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "129-cross-family-checks/C129-3",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "129-cross-family-checks/C129-3",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "129-cross-family-checks/C129-4",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "129-cross-family-checks/C129-4",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "129-cross-family-checks/C129-5",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "129-cross-family-checks/C129-5",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "129-cross-family-checks/C129-6",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "129-cross-family-checks/C129-6",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "129-cross-family-checks/C129-7",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "129-cross-family-checks/C129-7",
+    "spec.md"
+   ]
+  },
+  {
    "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "column": "055",
    "column_class": "studies",
@@ -28817,8 +28936,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1203,
-  "rows_with_cells": 1189,
+  "rows_total": 1210,
+  "rows_with_cells": 1196,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -29176,30 +29295,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1726,
+  "cells_total": 1733,
   "cells_by_relation": {
-   "supports": 1719,
+   "supports": 1726,
    "opposes": 7,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1719,
+   "documents": 1726,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1194,
-   "total": 1203,
+   "covered": 1201,
+   "total": 1210,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1180,
-     "total": 1180
+     "covered": 1187,
+     "total": 1187
     }
    }
   },
