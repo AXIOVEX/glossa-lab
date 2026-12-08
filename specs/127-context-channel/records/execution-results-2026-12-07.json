@@ -1,0 +1,4498 @@
+{
+ "execution": "execution-2026-12-07.py",
+ "pins": {
+  "gold_lexicon.json": "1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055",
+  "inscriptions.jsonl": "1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4",
+  "texts-full.csv": "b731c7dd4c50725a40f349f356c33505c318dd5dbca66d0f335018aa41577389"
+ },
+ "population": {
+  "dev_strata": {
+   "document": 42,
+   "funerary": 223,
+   "graffito": 22,
+   "other": 7,
+   "royal/temple": 41
+  },
+  "development": 335,
+  "distinct_texts": 368,
+  "fit": 157,
+  "held_out": 33,
+  "score": 178
+ },
+ "preflight": {
+  "accuracy": 0.9597701149425287,
+  "bar": "TH-1: accuracy > null p99 AND accuracy - null mean >= 0.05",
+  "class_dev_counts": {
+   "document": 42,
+   "funerary": 223,
+   "graffito": 22,
+   "royal/temple": 41
+  },
+  "classes": [
+   "funerary",
+   "royal/temple",
+   "document",
+   "graffito"
+  ],
+  "delta_over_null_mean": 0.42748495622058846,
+  "excluded_stratum": {
+   "cause": "below the TH-2 class floor of 20 development texts",
+   "other": 7
+  },
+  "feature_families": [
+   "fcc",
+   "obj",
+   "mat"
+  ],
+  "fitted_profiles": {
+   "document": {
+    "fcc": {
+     "burial ground": 0,
+     "other named site": 22,
+     "temple precinct": 4,
+     "unstated": 0
+    },
+    "mat": {
+     "not stated": 26
+    },
+    "obj": {
+     "altar": 0,
+     "amphora": 0,
+     "bark": 0,
+     "cartouche": 0,
+     "column": 0,
+     "gateway": 0,
+     "graffito": 0,
+     "grave": 0,
+     "label": 0,
+     "offering table": 0,
+     "ostracon": 26,
+     "pylon": 0,
+     "ram": 0,
+     "rock": 0,
+     "statue": 0,
+     "stela": 0,
+     "unstated": 0,
+     "wall": 0
+    }
+   },
+   "funerary": {
+    "fcc": {
+     "burial ground": 12,
+     "other named site": 81,
+     "temple precinct": 5,
+     "unstated": 1
+    },
+    "mat": {
+     "not stated": 99
+    },
+    "obj": {
+     "altar": 13,
+     "amphora": 0,
+     "bark": 0,
+     "cartouche": 0,
+     "column": 0,
+     "gateway": 0,
+     "graffito": 0,
+     "grave": 0,
+     "label": 0,
+     "offering table": 12,
+     "ostracon": 0,
+     "pylon": 0,
+     "ram": 0,
+     "rock": 0,
+     "statue": 0,
+     "stela": 11,
+     "unstated": 63,
+     "wall": 0
+    }
+   },
+   "graffito": {
+    "fcc": {
+     "burial ground": 0,
+     "other named site": 5,
+     "temple precinct": 4,
+     "unstated": 0
+    },
+    "mat": {
+     "not stated": 9
+    },
+    "obj": {
+     "altar": 0,
+     "amphora": 0,
+     "bark": 0,
+     "cartouche": 0,
+     "column": 0,
+     "gateway": 0,
+     "graffito": 8,
+     "grave": 0,
+     "label": 0,
+     "offering table": 0,
+     "ostracon": 0,
+     "pylon": 0,
+     "ram": 0,
+     "rock": 1,
+     "statue": 0,
+     "stela": 0,
+     "unstated": 0,
+     "wall": 0
+    }
+   },
+   "royal/temple": {
+    "fcc": {
+     "burial ground": 3,
+     "other named site": 2,
+     "temple precinct": 15,
+     "unstated": 0
+    },
+    "mat": {
+     "not stated": 20
+    },
+    "obj": {
+     "altar": 0,
+     "amphora": 0,
+     "bark": 1,
+     "cartouche": 1,
+     "column": 2,
+     "gateway": 2,
+     "graffito": 0,
+     "grave": 0,
+     "label": 2,
+     "offering table": 0,
+     "ostracon": 0,
+     "pylon": 1,
+     "ram": 1,
+     "rock": 0,
+     "statue": 0,
+     "stela": 0,
+     "unstated": 2,
+     "wall": 8
+    }
+   }
+  },
+  "fitted_profiles_sha256": "68afaa0724b68e878e434b1244ce0477eed6466f5856770255d4fb1b9aa835a7",
+  "majority_baseline": 0.7126436781609196,
+  "null": {
+   "B": 999,
+   "mean": 0.5322851587219403,
+   "p99": 0.5977011494252874,
+   "seed": 12701
+  },
+  "predictions": {
+   "B.O. 6": "document",
+   "F.O. 11": "document",
+   "F.O. 14": "document",
+   "F.O. 15": "document",
+   "F.O. 16": "document",
+   "F.O. 18": "document",
+   "F.O. 24": "document",
+   "F.O. 25": "document",
+   "F.O. 28": "document",
+   "F.O. 30": "document",
+   "F.O. 36": "document",
+   "F.O. 4": "document",
+   "F.O. 40": "document",
+   "F.O. 6": "document",
+   "F.O. 9": "document",
+   "Meroe 24": "funerary",
+   "Meroe 26": "funerary",
+   "Meroe 27": "funerary",
+   "Meroe 29": "funerary",
+   "Meroe 34": "funerary",
+   "Meroe 41": "royal/temple",
+   "Meroe 42": "funerary",
+   "Meroe 44": "funerary",
+   "Meroe 46": "funerary",
+   "Meroe 49": "funerary",
+   "Meroe 6": "royal/temple",
+   "REM 0001": "document",
+   "REM 0002": "graffito",
+   "REM 0005": "royal/temple",
+   "REM 0009": "royal/temple",
+   "REM 0010": "royal/temple",
+   "REM 0016": "royal/temple",
+   "REM 0023": "royal/temple",
+   "REM 0028": "royal/temple",
+   "REM 0031": "royal/temple",
+   "REM 0034": "royal/temple",
+   "REM 0045": "funerary",
+   "REM 0046": "royal/temple",
+   "REM 0049": "funerary",
+   "REM 0057": "royal/temple",
+   "REM 0059": "funerary",
+   "REM 0060": "funerary",
+   "REM 0061": "funerary",
+   "REM 0062": "funerary",
+   "REM 0073": "funerary",
+   "REM 0074": "funerary",
+   "REM 0075": "document",
+   "REM 0078": "royal/temple",
+   "REM 0079": "graffito",
+   "REM 0083": "royal/temple",
+   "REM 0084": "royal/temple",
+   "REM 0085": "funerary",
+   "REM 0086": "graffito",
+   "REM 0091a": "graffito",
+   "REM 0091b": "graffito",
+   "REM 0095": "graffito",
+   "REM 0096": "graffito",
+   "REM 0105": "royal/temple",
+   "REM 0108": "royal/temple",
+   "REM 0116": "graffito",
+   "REM 0117": "graffito",
+   "REM 0118": "graffito",
+   "REM 0120": "graffito",
+   "REM 0124": "graffito",
+   "REM 0125": "graffito",
+   "REM 0127": "document",
+   "REM 0131": "funerary",
+   "REM 0132": "funerary",
+   "REM 0134": "funerary",
+   "REM 0136": "funerary",
+   "REM 0201": "funerary",
+   "REM 0202": "funerary",
+   "REM 0203": "funerary",
+   "REM 0204": "funerary",
+   "REM 0206": "funerary",
+   "REM 0208": "funerary",
+   "REM 0211": "funerary",
+   "REM 0213": "funerary",
+   "REM 0214": "funerary",
+   "REM 0215": "funerary",
+   "REM 0216": "funerary",
+   "REM 0218": "funerary",
+   "REM 0220": "funerary",
+   "REM 0223": "funerary",
+   "REM 0224": "funerary",
+   "REM 0225": "funerary",
+   "REM 0227": "funerary",
+   "REM 0228": "funerary",
+   "REM 0230": "funerary",
+   "REM 0233": "funerary",
+   "REM 0234": "funerary",
+   "REM 0235": "funerary",
+   "REM 0236": "funerary",
+   "REM 0237": "funerary",
+   "REM 0239": "funerary",
+   "REM 0243": "funerary",
+   "REM 0244": "funerary",
+   "REM 0245": "funerary",
+   "REM 0248": "funerary",
+   "REM 0249": "funerary",
+   "REM 0252": "funerary",
+   "REM 0254": "funerary",
+   "REM 0262": "funerary",
+   "REM 0263": "funerary",
+   "REM 0266": "funerary",
+   "REM 0267": "funerary",
+   "REM 0268": "funerary",
+   "REM 0270": "funerary",
+   "REM 0271": "funerary",
+   "REM 0273": "funerary",
+   "REM 0275": "funerary",
+   "REM 0279": "funerary",
+   "REM 0280": "funerary",
+   "REM 0283": "funerary",
+   "REM 0286": "funerary",
+   "REM 0288": "funerary",
+   "REM 0289": "funerary",
+   "REM 0292": "funerary",
+   "REM 0293": "funerary",
+   "REM 0294": "funerary",
+   "REM 0297": "funerary",
+   "REM 0298": "funerary",
+   "REM 0299": "funerary",
+   "REM 0305": "funerary",
+   "REM 0306": "funerary",
+   "REM 0308": "funerary",
+   "REM 0309": "funerary",
+   "REM 0310": "funerary",
+   "REM 0313": "funerary",
+   "REM 0315": "funerary",
+   "REM 0316": "funerary",
+   "REM 0318": "funerary",
+   "REM 0319": "funerary",
+   "REM 0320": "funerary",
+   "REM 0323": "funerary",
+   "REM 0324": "funerary",
+   "REM 0325": "funerary",
+   "REM 0331": "funerary",
+   "REM 0332": "funerary",
+   "REM 0409": "royal/temple",
+   "REM 0410": "royal/temple",
+   "REM 0412": "royal/temple",
+   "REM 0430": "funerary",
+   "REM 0501": "funerary",
+   "REM 0502": "funerary",
+   "REM 0503": "funerary",
+   "REM 0505": "funerary",
+   "REM 0506": "funerary",
+   "REM 0509": "funerary",
+   "REM 0510": "funerary",
+   "REM 0511": "funerary",
+   "REM 0513": "funerary",
+   "REM 0517": "funerary",
+   "REM 0518": "funerary",
+   "REM 0519": "funerary",
+   "REM 0525": "funerary",
+   "REM 0526": "funerary",
+   "REM 0528": "funerary",
+   "REM 0530": "funerary",
+   "REM 0531": "funerary",
+   "REM 0534": "funerary",
+   "REM 0535": "funerary",
+   "REM 0537": "funerary",
+   "REM 0538": "funerary",
+   "REM 0539": "funerary",
+   "REM 0540": "funerary",
+   "Sh. 1": "funerary",
+   "Sh. 13": "funerary",
+   "Sh. 14": "funerary",
+   "Sh. 15": "funerary",
+   "Sh. 17": "funerary",
+   "Sh. 2": "funerary",
+   "Sh. 6": "funerary",
+   "Sh. 8": "funerary"
+  },
+  "score_population": 174,
+  "verdict": "PASS"
+ },
+ "scoring": {
+  "attestation": "corrected segmentation-aware probe (Spec 123 Stage A v2 rule) over the freeze-v2 distinct-text development population",
+  "decidable": {
+   "abr": true,
+   "amni": true,
+   "amnpte": true,
+   "ant": true,
+   "apedemk": true,
+   "apote": true,
+   "asr": true,
+   "at": true,
+   "ato": true,
+   "bedewe": true,
+   "kdi": true,
+   "kdite": true,
+   "ked": true,
+   "kisri": true,
+   "ktke": true,
+   "l-": false,
+   "lẖ": true,
+   "mk": true,
+   "mkdi": true,
+   "mlo": true,
+   "mte": true,
+   "mẖe": true,
+   "nbr": true,
+   "pelmos": true,
+   "pqr": true,
+   "qo": true,
+   "qore": true,
+   "qoreti": true,
+   "sem": true,
+   "sorey": true,
+   "ssor": true,
+   "st": true,
+   "ste": true,
+   "tedḫe": true,
+   "terike": true,
+   "tewiseti": true,
+   "tolkte": true,
+   "wide": true,
+   "wos": true,
+   "yetmde": true
+  },
+  "eligible": [
+   "abr",
+   "kdi",
+   "ato",
+   "mlo",
+   "st",
+   "qo",
+   "wos",
+   "sorey",
+   "amni",
+   "amnpte",
+   "qore",
+   "pqr",
+   "ant",
+   "apote",
+   "pelmos",
+   "ssor",
+   "ste",
+   "wide",
+   "sem",
+   "mte",
+   "yetmde",
+   "at",
+   "asr",
+   "mk",
+   "terike",
+   "tewiseti",
+   "lẖ"
+  ],
+  "field_fit_support": {
+   "basic": 112,
+   "cultural/other": 91,
+   "gods": 89,
+   "kinship": 67,
+   "places": 5,
+   "titles": 86
+  },
+  "field_profiles_counts": {
+   "basic": {
+    "fcc": {
+     "burial ground": 8,
+     "other named site": 85,
+     "temple precinct": 18,
+     "unstated": 1
+    },
+    "mat": {
+     "not stated": 112
+    },
+    "obj": {
+     "altar": 10,
+     "amphora": 0,
+     "bark": 0,
+     "cartouche": 0,
+     "column": 2,
+     "gateway": 1,
+     "graffito": 4,
+     "grave": 0,
+     "label": 2,
+     "offering table": 4,
+     "ostracon": 11,
+     "pylon": 0,
+     "ram": 1,
+     "rock": 1,
+     "statue": 0,
+     "stela": 8,
+     "unstated": 61,
+     "wall": 7
+    },
+    "stratum": {
+     "document": 11,
+     "funerary": 80,
+     "graffito": 5,
+     "other": 2,
+     "royal/temple": 14
+    }
+   },
+   "cultural/other": {
+    "fcc": {
+     "burial ground": 3,
+     "other named site": 80,
+     "temple precinct": 7,
+     "unstated": 1
+    },
+    "mat": {
+     "not stated": 91
+    },
+    "obj": {
+     "altar": 11,
+     "amphora": 0,
+     "bark": 0,
+     "cartouche": 0,
+     "column": 0,
+     "gateway": 1,
+     "graffito": 3,
+     "grave": 0,
+     "label": 0,
+     "offering table": 2,
+     "ostracon": 5,
+     "pylon": 0,
+     "ram": 0,
+     "rock": 1,
+     "statue": 0,
+     "stela": 6,
+     "unstated": 60,
+     "wall": 2
+    },
+    "stratum": {
+     "document": 5,
+     "funerary": 78,
+     "graffito": 4,
+     "other": 0,
+     "royal/temple": 4
+    }
+   },
+   "gods": {
+    "fcc": {
+     "burial ground": 4,
+     "other named site": 76,
+     "temple precinct": 8,
+     "unstated": 1
+    },
+    "mat": {
+     "not stated": 89
+    },
+    "obj": {
+     "altar": 8,
+     "amphora": 0,
+     "bark": 1,
+     "cartouche": 1,
+     "column": 0,
+     "gateway": 2,
+     "graffito": 3,
+     "grave": 0,
+     "label": 0,
+     "offering table": 2,
+     "ostracon": 0,
+     "pylon": 0,
+     "ram": 0,
+     "rock": 1,
+     "statue": 0,
+     "stela": 7,
+     "unstated": 62,
+     "wall": 2
+    },
+    "stratum": {
+     "document": 0,
+     "funerary": 78,
+     "graffito": 4,
+     "other": 0,
+     "royal/temple": 7
+    }
+   },
+   "kinship": {
+    "fcc": {
+     "burial ground": 3,
+     "other named site": 60,
+     "temple precinct": 4,
+     "unstated": 0
+    },
+    "mat": {
+     "not stated": 67
+    },
+    "obj": {
+     "altar": 5,
+     "amphora": 0,
+     "bark": 0,
+     "cartouche": 0,
+     "column": 0,
+     "gateway": 0,
+     "graffito": 3,
+     "grave": 0,
+     "label": 1,
+     "offering table": 2,
+     "ostracon": 9,
+     "pylon": 1,
+     "ram": 0,
+     "rock": 1,
+     "statue": 0,
+     "stela": 8,
+     "unstated": 37,
+     "wall": 0
+    },
+    "stratum": {
+     "document": 9,
+     "funerary": 52,
+     "graffito": 4,
+     "other": 0,
+     "royal/temple": 2
+    }
+   },
+   "places": {
+    "fcc": {
+     "burial ground": 1,
+     "other named site": 3,
+     "temple precinct": 1,
+     "unstated": 0
+    },
+    "mat": {
+     "not stated": 5
+    },
+    "obj": {
+     "altar": 0,
+     "amphora": 0,
+     "bark": 0,
+     "cartouche": 0,
+     "column": 0,
+     "gateway": 1,
+     "graffito": 0,
+     "grave": 0,
+     "label": 0,
+     "offering table": 0,
+     "ostracon": 0,
+     "pylon": 0,
+     "ram": 0,
+     "rock": 0,
+     "statue": 0,
+     "stela": 0,
+     "unstated": 4,
+     "wall": 0
+    },
+    "stratum": {
+     "document": 0,
+     "funerary": 4,
+     "graffito": 0,
+     "other": 0,
+     "royal/temple": 1
+    }
+   },
+   "titles": {
+    "fcc": {
+     "burial ground": 2,
+     "other named site": 76,
+     "temple precinct": 7,
+     "unstated": 1
+    },
+    "mat": {
+     "not stated": 86
+    },
+    "obj": {
+     "altar": 10,
+     "amphora": 0,
+     "bark": 0,
+     "cartouche": 0,
+     "column": 0,
+     "gateway": 0,
+     "graffito": 4,
+     "grave": 0,
+     "label": 1,
+     "offering table": 1,
+     "ostracon": 3,
+     "pylon": 1,
+     "ram": 0,
+     "rock": 1,
+     "statue": 0,
+     "stela": 6,
+     "unstated": 58,
+     "wall": 1
+    },
+    "stratum": {
+     "document": 3,
+     "funerary": 74,
+     "graffito": 5,
+     "other": 0,
+     "royal/temple": 4
+    }
+   }
+  },
+  "field_profiles_sha256": "0c916a2c9aa3064c33cb278addb2502875db1861715786b5b07ff65d288c7f7c",
+  "ineligible": {
+   "apedemk": "unattested in the score subset",
+   "bedewe": "unattested in the score subset",
+   "kdite": "attested in fewer than 2 score-subset texts",
+   "ked": "unattested in the score subset",
+   "kisri": "unattested in the score subset",
+   "ktke": "attested in fewer than 2 score-subset texts",
+   "l-": "not probe-decidable (minimum folded form length < 2)",
+   "mkdi": "unattested in the score subset",
+   "mẖe": "unattested in the score subset",
+   "nbr": "unattested in the score subset",
+   "qoreti": "unattested in the score subset",
+   "tedḫe": "unattested in the score subset",
+   "tolkte": "attested in fewer than 2 score-subset texts"
+  },
+  "match_matrix": {
+   "abr": {
+    "basic": 0.799828691423519,
+    "cultural/other": 0.735055708364949,
+    "gods": 0.7324927097183493,
+    "kinship": 0.7574451611630568,
+    "places": 0.9130995514147688,
+    "titles": 0.7341422466422467
+   },
+   "amni": {
+    "basic": 0.7636402151488358,
+    "cultural/other": 0.7025724726276996,
+    "gods": 0.7134749839361078,
+    "kinship": 0.7066259232114659,
+    "places": 0.8551042053759446,
+    "titles": 0.703021978021978
+   },
+   "amnpte": {
+    "basic": 0.8789658617244824,
+    "cultural/other": 0.9166630315101766,
+    "gods": 0.9151600315988798,
+    "kinship": 0.9062378952861554,
+    "places": 0.7586878097747662,
+    "titles": 0.9149940337440338
+   },
+   "ant": {
+    "basic": 0.8616578135722368,
+    "cultural/other": 0.9362508737481815,
+    "gods": 0.9354116264783867,
+    "kinship": 0.8849830347412663,
+    "places": 0.6679254188344624,
+    "titles": 0.9348939027509401
+   },
+   "apote": {
+    "basic": 0.6977796867883075,
+    "cultural/other": 0.6291303836896245,
+    "gods": 0.6298899970104965,
+    "kinship": 0.6542100792515042,
+    "places": 0.8638120333772508,
+    "titles": 0.6288725163725164
+   },
+   "asr": {
+    "basic": 0.7704244031830239,
+    "cultural/other": 0.6925278997820946,
+    "gods": 0.6935262244901819,
+    "kinship": 0.7310477432215212,
+    "places": 0.9053372352285396,
+    "titles": 0.688240231990232
+   },
+   "at": {
+    "basic": 0.8512244211557608,
+    "cultural/other": 0.9260401663662774,
+    "gods": 0.9298273455237946,
+    "kinship": 0.875081518827074,
+    "places": 0.6587941457670199,
+    "titles": 0.9246831953690361
+   },
+   "ato": {
+    "basic": 0.8677688430492247,
+    "cultural/other": 0.9336295985502785,
+    "gods": 0.9362761168210133,
+    "kinship": 0.8812647394664914,
+    "places": 0.6813703670631699,
+    "titles": 0.9329702188318694
+   },
+   "kdi": {
+    "basic": 0.8786519265670808,
+    "cultural/other": 0.9137829953323676,
+    "gods": 0.9181113769058533,
+    "kinship": 0.9146915471155104,
+    "places": 0.746839562674803,
+    "titles": 0.9131051988946726
+   },
+   "lẖ": {
+    "basic": 0.7009168274254481,
+    "cultural/other": 0.6306020962278507,
+    "gods": 0.6349452221591796,
+    "kinship": 0.6540615349853129,
+    "places": 0.8893006148440932,
+    "titles": 0.6304605117105118
+   },
+   "mk": {
+    "basic": 0.7765607668193875,
+    "cultural/other": 0.7085566416823962,
+    "gods": 0.7133164342803917,
+    "kinship": 0.7265191998694485,
+    "places": 0.9172804128238911,
+    "titles": 0.7084150571650571
+   },
+   "mlo": {
+    "basic": 0.8688409186832231,
+    "cultural/other": 0.8951068054909136,
+    "gods": 0.895502908685396,
+    "kinship": 0.8724968419490466,
+    "places": 0.731986965550062,
+    "titles": 0.8936444483700582
+   },
+   "mte": {
+    "basic": 0.8212659466969812,
+    "cultural/other": 0.7642933667310479,
+    "gods": 0.7580452194476338,
+    "kinship": 0.7990242928157179,
+    "places": 0.8687456866804693,
+    "titles": 0.761637667887668
+   },
+   "pelmos": {
+    "basic": 0.633519641278262,
+    "cultural/other": 0.559460470269711,
+    "gods": 0.5590837199542193,
+    "kinship": 0.5914846102760353,
+    "places": 0.824508281573499,
+    "titles": 0.5580662393162393
+   },
+   "pqr": {
+    "basic": 0.9074696854869269,
+    "cultural/other": 0.8538575869145341,
+    "gods": 0.8568807827045533,
+    "kinship": 0.8643312489314975,
+    "places": 0.8489475500345065,
+    "titles": 0.8525030525030526
+   },
+   "qo": {
+    "basic": 0.9121006532895065,
+    "cultural/other": 0.897829589709285,
+    "gods": 0.8790899218196447,
+    "kinship": 0.9311942925985768,
+    "places": 0.7622772120307509,
+    "titles": 0.8906644873214641
+   },
+   "qore": {
+    "basic": 0.803492023478905,
+    "cultural/other": 0.7425944615035227,
+    "gods": 0.7406943849380051,
+    "kinship": 0.756287682895604,
+    "places": 0.904554282543413,
+    "titles": 0.7404346714129323
+   },
+   "sem": {
+    "basic": 0.8711393280670731,
+    "cultural/other": 0.8367349710284886,
+    "gods": 0.8380306678818034,
+    "kinship": 0.8558376953759017,
+    "places": 0.8302496503941011,
+    "titles": 0.8408859689287321
+   },
+   "sorey": {
+    "basic": 0.820814661041701,
+    "cultural/other": 0.9043515277970962,
+    "gods": 0.9103599953304637,
+    "kinship": 0.8562671627453292,
+    "places": 0.6308053593965094,
+    "titles": 0.9085279198628464
+   },
+   "ssor": {
+    "basic": 0.8669702998151274,
+    "cultural/other": 0.8284051265308809,
+    "gods": 0.831255381057705,
+    "kinship": 0.855191214129698,
+    "places": 0.8628436539306105,
+    "titles": 0.828263542013542
+   },
+   "st": {
+    "basic": 0.8106723292765382,
+    "cultural/other": 0.7559240557038847,
+    "gods": 0.7566611270852961,
+    "kinship": 0.7610078362330848,
+    "places": 0.899027600170503,
+    "titles": 0.7583335577820872
+   },
+   "ste": {
+    "basic": 0.889500442086649,
+    "cultural/other": 0.8596074723903973,
+    "gods": 0.8569285941374601,
+    "kinship": 0.8726264259766745,
+    "places": 0.8445977331846897,
+    "titles": 0.8575244200244201
+   },
+   "terike": {
+    "basic": 0.8259959214138285,
+    "cultural/other": 0.9126627966114137,
+    "gods": 0.9133844916063806,
+    "kinship": 0.8605320111037413,
+    "places": 0.6368624600437384,
+    "titles": 0.9175582742184367
+   },
+   "tewiseti": {
+    "basic": 0.5882468585054792,
+    "cultural/other": 0.5195975554067961,
+    "gods": 0.5203571687276682,
+    "kinship": 0.544677250968676,
+    "places": 0.7542792050944225,
+    "titles": 0.5193396880896881
+   },
+   "wide": {
+    "basic": 0.8968896046482253,
+    "cultural/other": 0.8724302959728489,
+    "gods": 0.8676048515779937,
+    "kinship": 0.8856608152407799,
+    "places": 0.8026180362199853,
+    "titles": 0.8721364363605744
+   },
+   "wos": {
+    "basic": 0.8425665186879713,
+    "cultural/other": 0.926038120802531,
+    "gods": 0.9318622337647646,
+    "kinship": 0.878617220903598,
+    "places": 0.659031251335984,
+    "titles": 0.9295251945694423
+   },
+   "yetmde": {
+    "basic": 0.8721704226205755,
+    "cultural/other": 0.9341598580802652,
+    "gods": 0.9243945844389281,
+    "kinship": 0.9012587443541705,
+    "places": 0.7090394654823127,
+    "titles": 0.9375137239552562
+   }
+  },
+  "ranked": {
+   "abr": {
+    "field_of_record": "basic",
+    "fit_texts": 6,
+    "margin": -0.11327085999124986,
+    "ranked_fields": [
+     [
+      "places",
+      0.9130995514147688
+     ],
+     [
+      "basic",
+      0.799828691423519
+     ],
+     [
+      "kinship",
+      0.7574451611630568
+     ],
+     [
+      "cultural/other",
+      0.735055708364949
+     ],
+     [
+      "titles",
+      0.7341422466422467
+     ],
+     [
+      "gods",
+      0.7324927097183493
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 3
+   },
+   "amni": {
+    "field_of_record": "gods",
+    "fit_texts": 14,
+    "margin": -0.1416292214398368,
+    "ranked_fields": [
+     [
+      "places",
+      0.8551042053759446
+     ],
+     [
+      "basic",
+      0.7636402151488358
+     ],
+     [
+      "gods",
+      0.7134749839361078
+     ],
+     [
+      "kinship",
+      0.7066259232114659
+     ],
+     [
+      "titles",
+      0.703021978021978
+     ],
+     [
+      "cultural/other",
+      0.7025724726276996
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 22
+   },
+   "amnpte": {
+    "field_of_record": "gods",
+    "fit_texts": 8,
+    "margin": -0.0015029999112967651,
+    "ranked_fields": [
+     [
+      "cultural/other",
+      0.9166630315101766
+     ],
+     [
+      "gods",
+      0.9151600315988798
+     ],
+     [
+      "titles",
+      0.9149940337440338
+     ],
+     [
+      "kinship",
+      0.9062378952861554
+     ],
+     [
+      "basic",
+      0.8789658617244824
+     ],
+     [
+      "places",
+      0.7586878097747662
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 17
+   },
+   "ant": {
+    "field_of_record": "titles",
+    "fit_texts": 74,
+    "margin": -0.0013569709972414135,
+    "ranked_fields": [
+     [
+      "cultural/other",
+      0.9362508737481815
+     ],
+     [
+      "gods",
+      0.9354116264783867
+     ],
+     [
+      "titles",
+      0.9348939027509401
+     ],
+     [
+      "kinship",
+      0.8849830347412663
+     ],
+     [
+      "basic",
+      0.8616578135722368
+     ],
+     [
+      "places",
+      0.6679254188344624
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 98
+   },
+   "apote": {
+    "field_of_record": "titles",
+    "fit_texts": 5,
+    "margin": -0.23493951700473437,
+    "ranked_fields": [
+     [
+      "places",
+      0.8638120333772508
+     ],
+     [
+      "basic",
+      0.6977796867883075
+     ],
+     [
+      "kinship",
+      0.6542100792515042
+     ],
+     [
+      "gods",
+      0.6298899970104965
+     ],
+     [
+      "cultural/other",
+      0.6291303836896245
+     ],
+     [
+      "titles",
+      0.6288725163725164
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 4
+   },
+   "asr": {
+    "field_of_record": "cultural/other",
+    "fit_texts": 6,
+    "margin": -0.21280933544644498,
+    "ranked_fields": [
+     [
+      "places",
+      0.9053372352285396
+     ],
+     [
+      "basic",
+      0.7704244031830239
+     ],
+     [
+      "kinship",
+      0.7310477432215212
+     ],
+     [
+      "gods",
+      0.6935262244901819
+     ],
+     [
+      "cultural/other",
+      0.6925278997820946
+     ],
+     [
+      "titles",
+      0.688240231990232
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 8
+   },
+   "at": {
+    "field_of_record": "cultural/other",
+    "fit_texts": 70,
+    "margin": -0.003787179157517251,
+    "ranked_fields": [
+     [
+      "gods",
+      0.9298273455237946
+     ],
+     [
+      "cultural/other",
+      0.9260401663662774
+     ],
+     [
+      "titles",
+      0.9246831953690361
+     ],
+     [
+      "kinship",
+      0.875081518827074
+     ],
+     [
+      "basic",
+      0.8512244211557608
+     ],
+     [
+      "places",
+      0.6587941457670199
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 95
+   },
+   "ato": {
+    "field_of_record": "basic",
+    "fit_texts": 69,
+    "margin": -0.06850727377178856,
+    "ranked_fields": [
+     [
+      "gods",
+      0.9362761168210133
+     ],
+     [
+      "cultural/other",
+      0.9336295985502785
+     ],
+     [
+      "titles",
+      0.9329702188318694
+     ],
+     [
+      "kinship",
+      0.8812647394664914
+     ],
+     [
+      "basic",
+      0.8677688430492247
+     ],
+     [
+      "places",
+      0.6813703670631699
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 99
+   },
+   "kdi": {
+    "field_of_record": "basic",
+    "fit_texts": 14,
+    "margin": -0.03945945033877252,
+    "ranked_fields": [
+     [
+      "gods",
+      0.9181113769058533
+     ],
+     [
+      "kinship",
+      0.9146915471155104
+     ],
+     [
+      "cultural/other",
+      0.9137829953323676
+     ],
+     [
+      "titles",
+      0.9131051988946726
+     ],
+     [
+      "basic",
+      0.8786519265670808
+     ],
+     [
+      "places",
+      0.746839562674803
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 20
+   },
+   "lẖ": {
+    "field_of_record": "cultural/other",
+    "fit_texts": 8,
+    "margin": -0.2586985186162425,
+    "ranked_fields": [
+     [
+      "places",
+      0.8893006148440932
+     ],
+     [
+      "basic",
+      0.7009168274254481
+     ],
+     [
+      "kinship",
+      0.6540615349853129
+     ],
+     [
+      "gods",
+      0.6349452221591796
+     ],
+     [
+      "cultural/other",
+      0.6306020962278507
+     ],
+     [
+      "titles",
+      0.6304605117105118
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 6
+   },
+   "mk": {
+    "field_of_record": "cultural/other",
+    "fit_texts": 14,
+    "margin": -0.20872377114149487,
+    "ranked_fields": [
+     [
+      "places",
+      0.9172804128238911
+     ],
+     [
+      "basic",
+      0.7765607668193875
+     ],
+     [
+      "kinship",
+      0.7265191998694485
+     ],
+     [
+      "gods",
+      0.7133164342803917
+     ],
+     [
+      "cultural/other",
+      0.7085566416823962
+     ],
+     [
+      "titles",
+      0.7084150571650571
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 7
+   },
+   "mlo": {
+    "field_of_record": "basic",
+    "fit_texts": 37,
+    "margin": -0.026661990002172842,
+    "ranked_fields": [
+     [
+      "gods",
+      0.895502908685396
+     ],
+     [
+      "cultural/other",
+      0.8951068054909136
+     ],
+     [
+      "titles",
+      0.8936444483700582
+     ],
+     [
+      "kinship",
+      0.8724968419490466
+     ],
+     [
+      "basic",
+      0.8688409186832231
+     ],
+     [
+      "places",
+      0.731986965550062
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 37
+   },
+   "mte": {
+    "field_of_record": "kinship",
+    "fit_texts": 14,
+    "margin": -0.0697213938647514,
+    "ranked_fields": [
+     [
+      "places",
+      0.8687456866804693
+     ],
+     [
+      "basic",
+      0.8212659466969812
+     ],
+     [
+      "kinship",
+      0.7990242928157179
+     ],
+     [
+      "cultural/other",
+      0.7642933667310479
+     ],
+     [
+      "titles",
+      0.761637667887668
+     ],
+     [
+      "gods",
+      0.7580452194476338
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 10
+   },
+   "pelmos": {
+    "field_of_record": "titles",
+    "fit_texts": 7,
+    "margin": -0.26644204225725965,
+    "ranked_fields": [
+     [
+      "places",
+      0.824508281573499
+     ],
+     [
+      "basic",
+      0.633519641278262
+     ],
+     [
+      "kinship",
+      0.5914846102760353
+     ],
+     [
+      "cultural/other",
+      0.559460470269711
+     ],
+     [
+      "gods",
+      0.5590837199542193
+     ],
+     [
+      "titles",
+      0.5580662393162393
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 2
+   },
+   "pqr": {
+    "field_of_record": "titles",
+    "fit_texts": 5,
+    "margin": -0.054966632983874275,
+    "ranked_fields": [
+     [
+      "basic",
+      0.9074696854869269
+     ],
+     [
+      "kinship",
+      0.8643312489314975
+     ],
+     [
+      "gods",
+      0.8568807827045533
+     ],
+     [
+      "cultural/other",
+      0.8538575869145341
+     ],
+     [
+      "titles",
+      0.8525030525030526
+     ],
+     [
+      "places",
+      0.8489475500345065
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 10
+   },
+   "qo": {
+    "field_of_record": "basic",
+    "fit_texts": 37,
+    "margin": -0.019093639309070265,
+    "ranked_fields": [
+     [
+      "kinship",
+      0.9311942925985768
+     ],
+     [
+      "basic",
+      0.9121006532895065
+     ],
+     [
+      "cultural/other",
+      0.897829589709285
+     ],
+     [
+      "titles",
+      0.8906644873214641
+     ],
+     [
+      "gods",
+      0.8790899218196447
+     ],
+     [
+      "places",
+      0.7622772120307509
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 38
+   },
+   "qore": {
+    "field_of_record": "titles",
+    "fit_texts": 21,
+    "margin": -0.16411961113048068,
+    "ranked_fields": [
+     [
+      "places",
+      0.904554282543413
+     ],
+     [
+      "basic",
+      0.803492023478905
+     ],
+     [
+      "kinship",
+      0.756287682895604
+     ],
+     [
+      "cultural/other",
+      0.7425944615035227
+     ],
+     [
+      "gods",
+      0.7406943849380051
+     ],
+     [
+      "titles",
+      0.7404346714129323
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 19
+   },
+   "sem": {
+    "field_of_record": "kinship",
+    "fit_texts": 13,
+    "margin": -0.015301632691171352,
+    "ranked_fields": [
+     [
+      "basic",
+      0.8711393280670731
+     ],
+     [
+      "kinship",
+      0.8558376953759017
+     ],
+     [
+      "titles",
+      0.8408859689287321
+     ],
+     [
+      "gods",
+      0.8380306678818034
+     ],
+     [
+      "cultural/other",
+      0.8367349710284886
+     ],
+     [
+      "places",
+      0.8302496503941011
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 14
+   },
+   "sorey": {
+    "field_of_record": "gods",
+    "fit_texts": 71,
+    "margin": 0.0018320754676173223,
+    "ranked_fields": [
+     [
+      "gods",
+      0.9103599953304637
+     ],
+     [
+      "titles",
+      0.9085279198628464
+     ],
+     [
+      "cultural/other",
+      0.9043515277970962
+     ],
+     [
+      "kinship",
+      0.8562671627453292
+     ],
+     [
+      "basic",
+      0.820814661041701
+     ],
+     [
+      "places",
+      0.6308053593965094
+     ]
+    ],
+    "recovered": true,
+    "score_texts": 83
+   },
+   "ssor": {
+    "field_of_record": "titles",
+    "fit_texts": 5,
+    "margin": -0.03870675780158539,
+    "ranked_fields": [
+     [
+      "basic",
+      0.8669702998151274
+     ],
+     [
+      "places",
+      0.8628436539306105
+     ],
+     [
+      "kinship",
+      0.855191214129698
+     ],
+     [
+      "gods",
+      0.831255381057705
+     ],
+     [
+      "cultural/other",
+      0.8284051265308809
+     ],
+     [
+      "titles",
+      0.828263542013542
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 7
+   },
+   "st": {
+    "field_of_record": "basic",
+    "fit_texts": 8,
+    "margin": -0.08835527089396478,
+    "ranked_fields": [
+     [
+      "places",
+      0.899027600170503
+     ],
+     [
+      "basic",
+      0.8106723292765382
+     ],
+     [
+      "kinship",
+      0.7610078362330848
+     ],
+     [
+      "titles",
+      0.7583335577820872
+     ],
+     [
+      "gods",
+      0.7566611270852961
+     ],
+     [
+      "cultural/other",
+      0.7559240557038847
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 12
+   },
+   "ste": {
+    "field_of_record": "kinship",
+    "fit_texts": 4,
+    "margin": -0.01687401610997452,
+    "ranked_fields": [
+     [
+      "basic",
+      0.889500442086649
+     ],
+     [
+      "kinship",
+      0.8726264259766745
+     ],
+     [
+      "cultural/other",
+      0.8596074723903973
+     ],
+     [
+      "titles",
+      0.8575244200244201
+     ],
+     [
+      "gods",
+      0.8569285941374601
+     ],
+     [
+      "places",
+      0.8445977331846897
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 8
+   },
+   "terike": {
+    "field_of_record": "cultural/other",
+    "fit_texts": 46,
+    "margin": -0.004895477607023024,
+    "ranked_fields": [
+     [
+      "titles",
+      0.9175582742184367
+     ],
+     [
+      "gods",
+      0.9133844916063806
+     ],
+     [
+      "cultural/other",
+      0.9126627966114137
+     ],
+     [
+      "kinship",
+      0.8605320111037413
+     ],
+     [
+      "basic",
+      0.8259959214138285
+     ],
+     [
+      "places",
+      0.6368624600437384
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 68
+   },
+   "tewiseti": {
+    "field_of_record": "cultural/other",
+    "fit_texts": 2,
+    "margin": -0.2346816496876264,
+    "ranked_fields": [
+     [
+      "places",
+      0.7542792050944225
+     ],
+     [
+      "basic",
+      0.5882468585054792
+     ],
+     [
+      "kinship",
+      0.544677250968676
+     ],
+     [
+      "gods",
+      0.5203571687276682
+     ],
+     [
+      "cultural/other",
+      0.5195975554067961
+     ],
+     [
+      "titles",
+      0.5193396880896881
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 4
+   },
+   "wide": {
+    "field_of_record": "kinship",
+    "fit_texts": 30,
+    "margin": -0.011228789407445428,
+    "ranked_fields": [
+     [
+      "basic",
+      0.8968896046482253
+     ],
+     [
+      "kinship",
+      0.8856608152407799
+     ],
+     [
+      "cultural/other",
+      0.8724302959728489
+     ],
+     [
+      "titles",
+      0.8721364363605744
+     ],
+     [
+      "gods",
+      0.8676048515779937
+     ],
+     [
+      "places",
+      0.8026180362199853
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 24
+   },
+   "wos": {
+    "field_of_record": "gods",
+    "fit_texts": 71,
+    "margin": 0.0023370391953223546,
+    "ranked_fields": [
+     [
+      "gods",
+      0.9318622337647646
+     ],
+     [
+      "titles",
+      0.9295251945694423
+     ],
+     [
+      "cultural/other",
+      0.926038120802531
+     ],
+     [
+      "kinship",
+      0.878617220903598
+     ],
+     [
+      "basic",
+      0.8425665186879713
+     ],
+     [
+      "places",
+      0.659031251335984
+     ]
+    ],
+    "recovered": true,
+    "score_texts": 95
+   },
+   "yetmde": {
+    "field_of_record": "kinship",
+    "fit_texts": 28,
+    "margin": -0.0362549796010857,
+    "ranked_fields": [
+     [
+      "titles",
+      0.9375137239552562
+     ],
+     [
+      "cultural/other",
+      0.9341598580802652
+     ],
+     [
+      "gods",
+      0.9243945844389281
+     ],
+     [
+      "kinship",
+      0.9012587443541705
+     ],
+     [
+      "basic",
+      0.8721704226205755
+     ],
+     [
+      "places",
+      0.7090394654823127
+     ]
+    ],
+    "recovered": false,
+    "score_texts": 27
+   }
+  },
+  "verdict": {
+   "bar": "TH-4: recovery count > null p99 AND recovery rate - null mean rate >= 0.05",
+   "delta_rate": -0.03955807659511362,
+   "eligible": 27,
+   "null": {
+    "B": 999,
+    "mean_count": 3.068068068068068,
+    "mean_rate": 0.11363215066918769,
+    "p99_count": 7,
+    "seed": 12702
+   },
+   "ran": true,
+   "recovered": 2,
+   "recovery_rate": 0.07407407407407407,
+   "verdict": "FAIL"
+  }
+ },
+ "spec": "127-context-channel",
+ "vectors": {
+  "B.O. 2": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Buhen, west of the South Temple (Philadelphia No. 10938)",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "B.O. 3": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Buhen, west of the South Temple (Philadelphia No. 10938)",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "B.O. 4": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Buhen, west of the South Temple (Philadelphia No. 10938)",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "B.O. 5": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Buhen, west of the South Temple (Philadelphia No. 10938)",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "B.O. 6": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Buhen, south of the North Temple (Philadelphia No. 10939)",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "D.O. 1": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Dakkah (from W. E. Crum)",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 1": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 10": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 11": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "F.O. 12": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 13": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 14": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "F.O. 15": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "F.O. 16": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "F.O. 18": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "F.O. 19": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 2": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 20": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 21": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 22": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 23": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 24": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "F.O. 25": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "F.O. 26": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 27": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 28": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "F.O. 3": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 30": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "F.O. 31": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 32": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 33": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 34": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 35": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 36": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "F.O. 37": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the northern Meroitic House",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 4": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "F.O. 40": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras (MacIver, Woolley and Mileham's exploration; the Philadelphia collection)",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "F.O. 5": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 6": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "F.O. 8": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "fit"
+  },
+  "F.O. 9": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ostracon",
+   "site": "Faras, the \"Western Palace\"",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "Meroe 13": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Meroe City, temple of Amun, side of the staircase to the westerly chamber (275)",
+   "stratum": "graffito",
+   "subset": "fit"
+  },
+  "Meroe 14": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "wall",
+   "site": "Meroe City, temple of Amun",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "Meroe 22": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Meroe City, Kenisa (600), at a good depth",
+   "stratum": "other",
+   "subset": "score"
+  },
+  "Meroe 23": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, north group, grave 501",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Meroe 24": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, north group, grave 505",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Meroe 25": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, grave 302",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Meroe 26": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, grave 302",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Meroe 27": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, tomb 307",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Meroe 28": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, tomb 307",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Meroe 29": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, tomb 307",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Meroe 31": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, tomb 307",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Meroe 34": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, tomb 307",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Meroe 36": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, tomb 307",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Meroe 37": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, tomb 307",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Meroe 38": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, tomb 307",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Meroe 41": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "amphora",
+   "site": "Meroe, middle cemetery, grave 325",
+   "stratum": "document",
+   "subset": "score"
+  },
+  "Meroe 42": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, grave 326",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Meroe 44": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Meroe, middle cemetery, grave 340",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Meroe 45": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, grave 362",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Meroe 46": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, grave 362",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Meroe 47": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, grave 362",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Meroe 49": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, grave 307 (excavator's note-book)",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Meroe 51": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Meroe, north group of cemeteries, western portion, grave 415",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Meroe 6": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Meroe City, temple of the lion-god (Apedemak temple)",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0001": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "ram",
+   "site": "Soba",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0002": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "rock",
+   "site": "Gebel Geili (Gebel Qeili)",
+   "stratum": "graffito",
+   "subset": "score"
+  },
+  "REM 0004": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "pylon",
+   "site": "Naga, temple of the lion-god (Apedemak)",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0005": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Naga, temple of the lion-god",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0006": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "wall",
+   "site": "Naga, temple of the lion-god",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0007": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "wall",
+   "site": "Naga, temple of the lion-god",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0008": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "ram",
+   "site": "Naga, temple of the lion-god",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0009": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "wall",
+   "site": "Naga, temple of the lion-god",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0010": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "ram",
+   "site": "Naga, temple of the lion-god",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0015": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "wall",
+   "site": "Naga, temple of the lion-god",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0016": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "wall",
+   "site": "Naga, temple of the lion-god",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0018": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "wall",
+   "site": "Naga, temple of the lion-god",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0019": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "wall",
+   "site": "Naga, temple of the lion-god",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0023": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "pylon",
+   "site": "Naga, temple of Ammon (Lepsius's temple d)",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0026": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "column",
+   "site": "Naga, temple of Ammon",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0028": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "column",
+   "site": "Naga, temple of Ammon",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0029": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "gateway",
+   "site": "Naga, temple of Ammon",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0031": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "gateway",
+   "site": "Naga, temple of Ammon",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0034": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "column",
+   "site": "Naga, temple of Ammon",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0037": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "gateway",
+   "site": "Naga, temple of Ammon",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0039": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Naga, Temple f (the small temple)",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0041": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "bark",
+   "site": "Wad Ben Naga, the eastern (Isis) temple",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0042": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "wall",
+   "site": "Musawwarat es-Sufra",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0043": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Musawwarat es-Sufra",
+   "stratum": "graffito",
+   "subset": "fit"
+  },
+  "REM 0044": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "wall",
+   "site": "Musawwarat es-Sufra",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0045": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Umm Soda (reservoir about 40 miles SE of Ba'sa)",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0046": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "grave",
+   "site": "Ba'sa (reservoir with temple of the Lion-god, Wady Awatib)",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0049": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Meroe, pyramids in the plain (group C), Pyr. C 15",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0050": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, pyramids in the plain (group C) (Lepsius's label)",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0051": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "label",
+   "site": "Meroe, pyramids on the hills, Pyr. A 10",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0053": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Meroe, pyramids on the hills, Pyr. A 10 (as published by Lepsius)",
+   "stratum": "other",
+   "subset": "fit"
+  },
+  "REM 0054": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Meroe, pyramids on the hills, Pyr. A 10 (as published by Lepsius)",
+   "stratum": "other",
+   "subset": "fit"
+  },
+  "REM 0055": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "cartouche",
+   "site": "Meroe, pyramids on the hills, Pyr. A 15",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0057": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "label",
+   "site": "Meroe, pyramids on the hills, Pyr. A 27",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0059": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Meroe, pyramids on the hills, Pyr. A 27",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0060": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Meroe, pyramids on the hills, Pyr. A 28",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0061": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, pyramids on the hills, Pyr. A 28 (Pl. XXXII)",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0062": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Meroe, pyramids on the hills, Pyr. A 31",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0065": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Meroe, pyramids on the hills, Pyr. A 36",
+   "stratum": "other",
+   "subset": "score"
+  },
+  "REM 0073": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Meroe, pyramids on the hills (a: from A 15; b: probably A 6; c: perhaps A 10)",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0074": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Dangêl (Dungeil), north of the Atbara, within 25 miles of the Fifth Cataract",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0075": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "statue",
+   "site": "Napata (Gebel Barkal or Merawi: the squeeze is marked Barkal, L., D. gives Merawi); now Berlin Inv. 2258",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0076": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "column",
+   "site": "Gebel Barkal, great temple of Amun (L): column immediately in front of the right-hand pylon tower, facing the passage (found by Breasted, 1906)",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0077": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Gebel Barkal, pyramid 15 (Lepsius), chapel (shrine) on the north-east wall",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0078": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "label",
+   "site": "Gebel Barkal, pyramid 15 (Lepsius; the only inscribed pyramid, northern group): 78 on the S.W. wall of the shrine, 77 b on the N.E. wall",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0079": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Sûlib (Soleb), temple of Amenhotep III: western face of the middle column on the east side of the third court behind the pylon",
+   "stratum": "graffito",
+   "subset": "score"
+  },
+  "REM 0080": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Adaye (Sedeinga), necropolis west of the temple (Lepsius); Berlin Inv. 2267",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0081": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Adaye (Sedeinga), necropolis west of the temple (Lepsius)",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0083": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Sai, north end of the island, temple of Tuthmosis III; now in the Khartoum Museum storehouse",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0084": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "column",
+   "site": "Amâra (Pezeme), east bank, temple of Natakamani and Amanitere: the six columns of the passage",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0085": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Amâra (Pezeme), found with an old woman at Amâra by F. W. Green, December 1909; taken to Halfa for the Sudan Government collection",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0086": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Wadi Halfa (Buhen), left bank below the Second Cataract, the southern of the two Egyptian temples of Horus of Buhen",
+   "stratum": "graffito",
+   "subset": "score"
+  },
+  "REM 0087": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Wadi es-Sabu', Firth's Meroitic cemetery 150 near the Ramesside temple",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0088": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "rock",
+   "site": "Medik (hamlet of Aqeba, near the Medik station), Lower Nubia",
+   "stratum": "graffito",
+   "subset": "fit"
+  },
+  "REM 0089": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Medik (from the filling of a pit grave cleared by Firth at Aqeba, January 1911), Lower Nubia",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0091a": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "rock",
+   "site": "Dakka: isolated table-shaped hill south of Gebel Abu Dirwa, three miles south-west of the temple (Lower Nubia), south side of the hill",
+   "stratum": "graffito",
+   "subset": "score"
+  },
+  "REM 0091b": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "rock",
+   "site": "Dakka: isolated table-shaped hill south of Gebel Abu Dirwa, three miles south-west of the temple (Lower Nubia), east side of the hill",
+   "stratum": "graffito",
+   "subset": "score"
+  },
+  "REM 0095": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Philae, Great Temple (Isis), East Colonnade, doorway just south of the Temple of Imuthes, west face of the north jamb, about 7.5 ft above the pavement",
+   "stratum": "graffito",
+   "subset": "score"
+  },
+  "REM 0096": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Philae, Temple of Isis, First Pylon, north face of the east tower (cut from the roof of the court, about 2.5 m above it)",
+   "stratum": "graffito",
+   "subset": "score"
+  },
+  "REM 0105": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "label",
+   "site": "Philae, Temple of Isis, the 'Meroitic Chamber'",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0107": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "label",
+   "site": "Philae, temple of Isis, the Meroitic Chamber (second of four small chambers on the east side of the forecourt, between the two pylons, opposite the Birth-house)",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0108": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "label",
+   "site": "Philae, temple of Isis, the Meroitic Chamber (second of four small chambers on the east side of the forecourt, between the two pylons, opposite the Birth-house)",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0112": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Philae, roof of the Birth-house, south side",
+   "stratum": "graffito",
+   "subset": "fit"
+  },
+  "REM 0113": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Philae, roof of the Birth-house, south side",
+   "stratum": "graffito",
+   "subset": "fit"
+  },
+  "REM 0114": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Philae, roof of the Birth-house, south side",
+   "stratum": "graffito",
+   "subset": "fit"
+  },
+  "REM 0116": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Philae, roof of the Birth-house, west side",
+   "stratum": "graffito",
+   "subset": "score"
+  },
+  "REM 0117": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Philae, roof of the Birth-house, north side",
+   "stratum": "graffito",
+   "subset": "score"
+  },
+  "REM 0118": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Philae, West River-gate (undecorated stone doorway in the enclosure wall, south of Hadrian's gateway and west of the Birth-house)",
+   "stratum": "graffito",
+   "subset": "score"
+  },
+  "REM 0119": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Philae, Gate of Hadrian, passage walls (south wall)",
+   "stratum": "graffito",
+   "subset": "fit"
+  },
+  "REM 0120": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Philae, Gate of Hadrian, passage walls (north wall)",
+   "stratum": "graffito",
+   "subset": "score"
+  },
+  "REM 0121": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Philae, Gate of Hadrian: the doorway, in the thickness of the wall, north jamb (the only inscription there)",
+   "stratum": "graffito",
+   "subset": "fit"
+  },
+  "REM 0122": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Philae, Gate of Hadrian: outer face of the west wall of the gateway, south of the gate (looking over to Biga)",
+   "stratum": "graffito",
+   "subset": "fit"
+  },
+  "REM 0124": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Philae, the Town Gate (north end of the island, east shore): passage of the middle arch, S.E. jamb near the S.W. wall, about six feet above the road",
+   "stratum": "graffito",
+   "subset": "score"
+  },
+  "REM 0125": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "graffito",
+   "site": "Philae, loose block on the island; Griffith thinks it may have come from the temple of Harendotes or its approach",
+   "stratum": "graffito",
+   "subset": "score"
+  },
+  "REM 0126": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Provenance not stated (Griffith links the names to the royal trio of the Lion temple at Naga); Moscow, formerly Golenischeff collection; read from the late owner's photograph",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0127": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "statue",
+   "site": "Provenance unknown (obtained a few years before 1912 in Cairo); Louvre; read from a cast sent by M. Bénédite",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0128": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Provenance not stated; Römisches Museum, Hildesheim (marked as given by J. Dümichen); cast in the Berlin Museum, G. 392",
+   "stratum": "other",
+   "subset": "fit"
+  },
+  "REM 0130": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Said to be from Dakka (information from Budge); the BM Guide says \"from the Sudan (?)\"",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0131": {
+   "fcc": "unstated",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0132": {
+   "fcc": "unstated",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0133": {
+   "fcc": "unstated",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0134": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Purchased by Borchardt at Luxor (with nos. 135, 136); find-place not known",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0136": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Purchased with nos. 134, 135 (Borchardt, Luxor)",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0137": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Purchased by Schäfer at Aswan, 1909",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0201": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0202": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0203": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0204": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0205": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0206": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0207": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0208": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0209": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0210": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0211": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0212": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0213": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0214": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0215": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0216": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0217": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0218": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0219": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0220": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0222": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0223": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0224": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0225": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0227": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0228": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0229": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0230": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0231": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0233": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0234": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0235": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0236": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0237": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0238": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0239": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0241": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0242": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0243": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0244": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0245": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0246": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0247": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0248": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0249": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0251": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0252": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0253": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0254": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0255": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0257": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0258": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0259": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0260": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0261": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0262": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0263": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0264": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0265": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0266": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0267": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0268": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0269": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0270": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0271": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0272": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0273": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0274": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0275": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0276": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0277": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0278": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0279": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0280": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0282": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0283": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0284": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0285": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0286": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0287": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0288": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0289": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0290": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0291": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0292": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0293": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0294": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0295": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0296": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0297": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0298": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0299": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0300": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0301": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0302": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0303": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0304": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0305": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0306": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0307": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0308": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0309": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0310": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0311": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0313": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0314": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0315": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0316": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0317": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0318": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0319": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0320": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0322": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0323": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0324": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0325": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0326": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0327": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0328": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0329": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0330": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0331": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0332": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Karanog",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0405": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Meroe City, temple of the lion-god (Apedemak temple, M 6)",
+   "stratum": "royal/temple",
+   "subset": "fit"
+  },
+  "REM 0409": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "statue",
+   "site": "Meroe City, temple of the lion-god",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0410": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "statue",
+   "site": "Meroe City, temple of the lion-god",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0412": {
+   "fcc": "temple precinct",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Meroe City, Kenisa or Isis (?) temple (M 600)",
+   "stratum": "royal/temple",
+   "subset": "score"
+  },
+  "REM 0430": {
+   "fcc": "burial ground",
+   "mat": "not stated",
+   "obj": "offering table",
+   "site": "Meroe, middle cemetery, tomb 307",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0501": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0502": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0503": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0504": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0505": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0506": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0507": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0508": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0509": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0510": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0511": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0512": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0513": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0514": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0515": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0516": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0517": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0518": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0519": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0520": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0521": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0522": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0523": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0524": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0525": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0526": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0528": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0530": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0531": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0532": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0533": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0534": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0535": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0536": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0537": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0538": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0539": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0540": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "REM 0541": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Faras",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "REM 0542": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "other",
+   "subset": "score"
+  },
+  "REM 0546": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Faras",
+   "stratum": "other",
+   "subset": "score"
+  },
+  "Sh. 1": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Sh. 10": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Sh. 11": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Sh. 12": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Sh. 13": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Sh. 14": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Sh. 15": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Sh. 17": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Sh. 18": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "stela",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Sh. 19": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Sh. 2": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "altar",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Sh. 3": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Sh. 4": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Sh. 5": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Sh. 6": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "score"
+  },
+  "Sh. 7": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "fit"
+  },
+  "Sh. 8": {
+   "fcc": "other named site",
+   "mat": "not stated",
+   "obj": "unstated",
+   "site": "Shablul",
+   "stratum": "funerary",
+   "subset": "score"
+  }
+ }
+}
