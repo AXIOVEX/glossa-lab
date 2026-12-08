@@ -1,0 +1,455 @@
+{
+ "M1": {},
+ "M2": {
+  "anchors_with_entries_but_no_hit": [
+   "abr",
+   "asr",
+   "kdi",
+   "ked",
+   "l-",
+   "mlo",
+   "qo"
+  ],
+  "match": {
+   "hit_entries": 10,
+   "rate": 0.11627906976744186,
+   "reading": {
+    "delta_normalized": 0.04630211606955792,
+    "null_mean": 0.06997695369788394,
+    "null_p99": 0.12790697674418605,
+    "pass": false,
+    "statistic": 0.11627906976744186
+   }
+  },
+  "per_anchor": {
+   "abr": {
+    "any_hit": false,
+    "entries": 23,
+    "hit_entries": 0,
+    "slot_class": "basic"
+   },
+   "asr": {
+    "any_hit": false,
+    "entries": 6,
+    "hit_entries": 0,
+    "slot_class": "cultural"
+   },
+   "ato": {
+    "any_hit": true,
+    "entries": 24,
+    "hit_entries": 9,
+    "slot_class": "basic"
+   },
+   "kdi": {
+    "any_hit": false,
+    "entries": 5,
+    "hit_entries": 0,
+    "slot_class": "basic"
+   },
+   "ked": {
+    "any_hit": false,
+    "entries": 6,
+    "hit_entries": 0,
+    "slot_class": "basic"
+   },
+   "l-": {
+    "any_hit": false,
+    "entries": 7,
+    "hit_entries": 0,
+    "slot_class": "basic"
+   },
+   "mlo": {
+    "any_hit": false,
+    "entries": 6,
+    "hit_entries": 0,
+    "slot_class": "basic"
+   },
+   "qo": {
+    "any_hit": false,
+    "entries": 4,
+    "hit_entries": 0,
+    "slot_class": "basic"
+   },
+   "st": {
+    "any_hit": true,
+    "entries": 5,
+    "hit_entries": 1,
+    "slot_class": "basic"
+   }
+  },
+  "per_language": {
+   "AFITTI": {
+    "entries": 11,
+    "hit_entries": 0
+   },
+   "AMA_AFRICA": {
+    "entries": 14,
+    "hit_entries": 0
+   },
+   "ASSANGORI": {
+    "entries": 2,
+    "hit_entries": 0
+   },
+   "BIRKED": {
+    "entries": 1,
+    "hit_entries": 1
+   },
+   "DAIR": {
+    "entries": 1,
+    "hit_entries": 0
+   },
+   "DONGOLESE_NUBIAN": {
+    "entries": 11,
+    "hit_entries": 1
+   },
+   "EL_HUGEIRAT": {
+    "entries": 2,
+    "hit_entries": 2
+   },
+   "KADARU": {
+    "entries": 1,
+    "hit_entries": 1
+   },
+   "KARKO": {
+    "entries": 2,
+    "hit_entries": 1
+   },
+   "KENZI": {
+    "entries": 1,
+    "hit_entries": 0
+   },
+   "KUNUZ_NUBIAN": {
+    "entries": 2,
+    "hit_entries": 0
+   },
+   "MARARIT": {
+    "entries": 1,
+    "hit_entries": 0
+   },
+   "MEIDOB_NUBIAN": {
+    "entries": 2,
+    "hit_entries": 1
+   },
+   "MIISIIRII_TAMA": {
+    "entries": 2,
+    "hit_entries": 0
+   },
+   "NARA": {
+    "entries": 10,
+    "hit_entries": 0
+   },
+   "NOBIIN": {
+    "entries": 2,
+    "hit_entries": 0
+   },
+   "NUBIAN_OF_DONGOLA": {
+    "entries": 2,
+    "hit_entries": 0
+   },
+   "OLD_NUBIAN": {
+    "entries": 4,
+    "hit_entries": 1
+   },
+   "TAMA": {
+    "entries": 12,
+    "hit_entries": 0
+   },
+   "UNCUNWEE": {
+    "entries": 2,
+    "hit_entries": 1
+   },
+   "WALI_SUDAN": {
+    "entries": 1,
+    "hit_entries": 1
+   }
+  },
+  "population": {
+   "anchors": [
+    "abr",
+    "asr",
+    "ato",
+    "kdi",
+    "ked",
+    "l-",
+    "mlo",
+    "qo",
+    "st"
+   ],
+   "entries": 86,
+   "languages": 21
+  },
+  "propagation": {
+   "adjacent_supply_entries": 6,
+   "violation_count": 20,
+   "violations": [
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "wi",
+     "index": 3,
+     "language_id": "AFITTI"
+    },
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "wiaNgor",
+     "index": 4,
+     "language_id": "AFITTI"
+    },
+    {
+     "anchor": "qo",
+     "concept_expected": null,
+     "concept_filed": "THIS",
+     "form": "no",
+     "index": 11,
+     "language_id": "AMA_AFRICA"
+    },
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "wadaN",
+     "index": 15,
+     "language_id": "AMA_AFRICA"
+    },
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "wodaN",
+     "index": 16,
+     "language_id": "AMA_AFRICA"
+    },
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "ma",
+     "index": 25,
+     "language_id": "ASSANGORI"
+    },
+    {
+     "anchor": "qo",
+     "concept_expected": null,
+     "concept_filed": "THIS",
+     "form": "in",
+     "index": 29,
+     "language_id": "DONGOLESE_NUBIAN"
+    },
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "adEm",
+     "index": 32,
+     "language_id": "DONGOLESE_NUBIAN"
+    },
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "kwote",
+     "index": 43,
+     "language_id": "KARKO"
+    },
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "id",
+     "index": 46,
+     "language_id": "KUNUZ_NUBIAN"
+    },
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "ir",
+     "index": 49,
+     "language_id": "MEIDOB_NUBIAN"
+    },
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "ma",
+     "index": 51,
+     "language_id": "MIISIIRII_TAMA"
+    },
+    {
+     "anchor": "qo",
+     "concept_expected": null,
+     "concept_filed": "THIS",
+     "form": "yi",
+     "index": 53,
+     "language_id": "NARA"
+    },
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "ku",
+     "index": 56,
+     "language_id": "NARA"
+    },
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "adem",
+     "index": 63,
+     "language_id": "NOBIIN"
+    },
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "adEm",
+     "index": 65,
+     "language_id": "NUBIAN_OF_DONGOLA"
+    },
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "it",
+     "index": 67,
+     "language_id": "OLD_NUBIAN"
+    },
+    {
+     "anchor": "qo",
+     "concept_expected": null,
+     "concept_filed": "THIS",
+     "form": "iNg",
+     "index": 71,
+     "language_id": "TAMA"
+    },
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "at",
+     "index": 74,
+     "language_id": "TAMA"
+    },
+    {
+     "anchor": "abr",
+     "concept_expected": "MAN",
+     "concept_filed": "PERSON",
+     "form": "id",
+     "index": 83,
+     "language_id": "UNCUNWEE"
+    }
+   ]
+  }
+ },
+ "M3": {},
+ "PF-0": {
+  "S_AA": 1,
+  "S_NES": 4,
+  "p_AA": 0.824017598240176,
+  "p_NES": 0.032596740325967405,
+  "pass": true
+ },
+ "PF-1_M1": {
+  "balanced": {
+   "delta_normalized": -0.04245912579245912,
+   "null_mean": 0.00950950950950951,
+   "null_p99": 1.5,
+   "pass": false,
+   "statistic": -0.5
+  },
+  "pass": false,
+  "planted": {
+   "delta_normalized": 0.20428762095428762,
+   "null_mean": 0.04854854854854855,
+   "null_p99": 2.5,
+   "pass": false,
+   "statistic": 2.5
+  }
+ },
+ "PF-1_M2": {
+  "pass": true,
+  "planted": {
+   "delta_normalized": 0.24467490746560516,
+   "null_mean": 0.10416230183672044,
+   "null_p99": 0.18604651162790697,
+   "pass": true,
+   "statistic": 0.3488372093023256
+  },
+  "zero_control": {
+   "hits": 0,
+   "no_anchor_skeleton_starts_z": true,
+   "rate": 0.0
+  }
+ },
+ "PF-2": {
+  "construction": "passing subset of the unquarantined pool (entries passing leg 1 as filed); 3 disagreements planted",
+  "natural_violation_count_on_pool_as_filed": 20,
+  "pass": true,
+  "planted_indices": [
+   10,
+   40,
+   65
+  ],
+  "subset_size": 66,
+  "violations_returned": [
+   10,
+   40,
+   65
+  ]
+ },
+ "PF-3": {
+  "longest_form": "tewiseti",
+  "longest_form_anchor": "tewiseti",
+  "longest_prefix_leg": true,
+  "negative_control": true,
+  "pass": false,
+  "planted_recovery": false
+ },
+ "disagreement_register": [
+  {
+   "kind": "supply asymmetry (M-2, registered first finding)",
+   "statement": "No unquarantined Afroasiatic anchor-frame supply exists; the Meroitic-to-family direction runs for NES only. The contact pool (50 entries) is wholly quarantined and enters no scored population. This is a supply fact, filed, not repaired by pooling or reclassification."
+  },
+  {
+   "anchor": "abr",
+   "kind": "absence against prior mass (M-2)",
+   "statement": "Anchor abr (basic) carries 23 unquarantined NES entries and no entry-level match under the frozen match(); the NES prior places its mass on the basic frame. Filed as a disagreement under the asymmetry rule; no corroboration is claimed in the other direction."
+  },
+  {
+   "anchor": "asr",
+   "kind": "absence against prior mass (M-2)",
+   "statement": "Anchor asr (cultural) carries 6 unquarantined NES entries and no entry-level match under the frozen match(); the NES prior places its mass on the basic frame. Filed as a disagreement under the asymmetry rule; no corroboration is claimed in the other direction."
+  },
+  {
+   "anchor": "kdi",
+   "kind": "absence against prior mass (M-2)",
+   "statement": "Anchor kdi (basic) carries 5 unquarantined NES entries and no entry-level match under the frozen match(); the NES prior places its mass on the basic frame. Filed as a disagreement under the asymmetry rule; no corroboration is claimed in the other direction."
+  },
+  {
+   "anchor": "ked",
+   "kind": "absence against prior mass (M-2)",
+   "statement": "Anchor ked (basic) carries 6 unquarantined NES entries and no entry-level match under the frozen match(); the NES prior places its mass on the basic frame. Filed as a disagreement under the asymmetry rule; no corroboration is claimed in the other direction."
+  },
+  {
+   "anchor": "l-",
+   "kind": "absence against prior mass (M-2)",
+   "statement": "Anchor l- (basic) carries 7 unquarantined NES entries and no entry-level match under the frozen match(); the NES prior places its mass on the basic frame. Filed as a disagreement under the asymmetry rule; no corroboration is claimed in the other direction."
+  },
+  {
+   "anchor": "mlo",
+   "kind": "absence against prior mass (M-2)",
+   "statement": "Anchor mlo (basic) carries 6 unquarantined NES entries and no entry-level match under the frozen match(); the NES prior places its mass on the basic frame. Filed as a disagreement under the asymmetry rule; no corroboration is claimed in the other direction."
+  },
+  {
+   "anchor": "qo",
+   "kind": "absence against prior mass (M-2)",
+   "statement": "Anchor qo (basic) carries 4 unquarantined NES entries and no entry-level match under the frozen match(); the NES prior places its mass on the basic frame. Filed as a disagreement under the asymmetry rule; no corroboration is claimed in the other direction."
+  }
+ ],
+ "objects_verified": true,
+ "spec": "129"
+}
