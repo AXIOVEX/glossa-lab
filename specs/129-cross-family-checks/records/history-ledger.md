@@ -43,3 +43,22 @@ Ledger and cascade figures are filed in the registration cascade
 record (records/registration-cascade-2026-12-07.md). Execution
 follows as T008–T010 under a follow-up branch off the merged
 registration.
+
+Execution (2026-12-07, records/execution-2026-12-07.py, results at
+records/execution-results-2026-12-07.json; TC-129-05 reproduction
+byte-identical): PF-0 PASS (Spec 119 gate values reproduced
+exactly). M-1 CLOSED as design finding F-129-1: PF-1 unsatisfiable
+as registered (planted statistic 2.5 equals its attainable maximum
+and the null 99th percentile at S = 6, B = 999; TH-2 requires
+strict exceedance); no scoreable output. M-2 EXECUTED: leg 1 filed
+20 propagation violations of 86 entries (abr 16 PERSON-vs-MAN,
+qo 4 THIS-unexpected; asr 6 adjacent-supply); leg 2 match rate
+0.1163 (10/86; ato 9, st 1), TH-2 not passed, recorded as supply
+and match facts under the asymmetry rule; register D-129-1..8
+(supply asymmetry; absence against prior mass for abr, asr, kdi,
+ked, l-, mlo, qo). M-3 CLOSED as design finding F-129-2: PF-3
+planted recovery failed on exactly 1 of 40 anchors (at; the gold
+entry for ant carries the variant "at", a cross-anchor tie under
+the registered rule); longest-form and negative-control legs
+passed; no scoreable output. No claims intake at execution, as
+registered. No bar moved; quarantine and seal intact throughout.
