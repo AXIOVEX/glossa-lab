@@ -57,6 +57,36 @@ def _deferred_for(db: Any) -> dict[str, str]:
     return _undispatchable.setdefault(key, {})
 
 
+# Resource-deferred jobs, per database: db key -> {job_id -> monotonic
+# time at which the job may be peeked again}. A job whose resources are
+# insufficient is excluded from peeks only until its recheck time, so it
+# cannot starve the jobs queued behind it (the resource gate otherwise
+# re-peeks the same head job on every iteration for as long as the
+# machine stays busy), while still being re-evaluated promptly once
+# resources may have freed up.
+_RESOURCE_RECHECK_SEC = 30.0
+_resource_deferred: dict[str, dict[str, float]] = {}
+
+
+def _resource_deferred_for(db: Any) -> dict[str, float]:
+    path = getattr(db, "_path", None)
+    key = str(path) if path is not None else f"obj:{id(db)}"
+    return _resource_deferred.setdefault(key, {})
+
+
+def _dispatch_excluded_ids(db: Any, now: float) -> list[str]:
+    """Job ids to exclude from the next peek/claim: dispatch-deferred
+    jobs plus resource-deferred jobs whose recheck time is still ahead.
+    Expired resource-deferred entries are pruned (and so become
+    peekable again) as a side effect."""
+    excluded = set(_deferred_for(db))
+    res = _resource_deferred_for(db)
+    for jid in [j for j, until in res.items() if until <= now]:
+        del res[jid]
+    excluded.update(res)
+    return sorted(excluded)
+
+
 def _get_system_resources() -> tuple[float, float, float | None]:
     """Return (cpu_pct, ram_free_gb, vram_free_gb).
 
@@ -226,11 +256,13 @@ async def _process_one_on(db: Any) -> bool:
     and retry, keeping the job in 'pending' until the machine is ready.
     """
     # Peek first (no claim) so we can run a resource check before committing.
-    # Jobs already found undispatchable are excluded so they cannot starve
-    # the dispatchable jobs queued behind them.
+    # Jobs already found undispatchable, and jobs resource-deferred until
+    # their recheck time, are excluded so they cannot starve the jobs
+    # queued behind them.
     deferred = _deferred_for(db)
-    if deferred:
-        next_job = await db.peek_next_pending_job(exclude_ids=sorted(deferred))
+    excluded = _dispatch_excluded_ids(db, _time_mod.monotonic())
+    if excluded:
+        next_job = await db.peek_next_pending_job(exclude_ids=excluded)
     else:
         next_job = await db.peek_next_pending_job()
     if next_job is None:
@@ -272,6 +304,11 @@ async def _process_one_on(db: Any) -> bool:
     if not ok:
         jid = next_job["id"]
         now = _time_mod.monotonic()
+        # Exclude this job from peeks until its recheck time so the jobs
+        # behind it get their own gate evaluations; without this the
+        # engine re-peeks the same head job on every iteration for as
+        # long as resources stay insufficient and the queue starves.
+        _resource_deferred_for(db)[jid] = now + _RESOURCE_RECHECK_SEC
         last = _last_resource_log.get(jid, 0.0)
         if now - last >= _RESOURCE_LOG_INTERVAL_SEC:
             logger.warning(
@@ -308,14 +345,16 @@ async def _process_one_on(db: Any) -> bool:
         pass
     _last_resource_log.pop(next_job["id"], None)
 
-    if deferred:
-        job = await db.claim_pending_job(exclude_ids=sorted(deferred))
+    excluded = _dispatch_excluded_ids(db, _time_mod.monotonic())
+    if excluded:
+        job = await db.claim_pending_job(exclude_ids=excluded)
     else:
         job = await db.claim_pending_job()
     if job is None:
         return False  # claimed between peek and claim (race) — harmless
 
     job_id = job["id"]
+    _resource_deferred_for(db).pop(job_id, None)
     logger.info("Running job %s (pipeline=%s)", job_id, job["pipeline"])
 
     try:
