@@ -840,14 +840,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed verbatim from the incumbent records' run.key.command values (new incumbent settling-20261209T093809Z-13de17, new full-register settling-20261209T093810Z-4a7f5c); their result blocks equal the superseded generation (settling-20261207T234602Z-6ddb87, settling-20261207T234602Z-1f6c20) in every block except run and pins, verified programmatically. New materialization settling-20261209T093810Z-1d18e2; assignment sets unchanged (incumbent 94, full-register 286, H003 out of frame). The Stage 4 dual-run comparison was re-filed; its diff is exactly this ledger pin."
+  },
+  {
+   "date": "2026-12-07",
+   "act": "Spec 125 registration landing (branch spec-125-registration; record: specs/125-meroitic-sign-recogniser/records/registration-cascade-2026-12-07.md). Seven claims (C125-1..C125-7) of the Meroitic Sign Recogniser were intaken over the build of record through the sanctioned importer. The registration executes workstream WS-3 of the owner\u2019s commission of 2026-12-07 (afternoon) in the Glossa-Lab chat, registering the program\u2019s Meroitic recogniser line: construction of a tiered image\u2013text benchmark over the joined corpus\u2019s development material (every item tiered by the verification it carries, splits grouped by object and witness family, test membership frozen and pinned before any training) and the two-track recogniser design under the \u0177_visual / \u0177_assisted two-output contract, with sign error rate and calibration as the metrics of record and performance bars expressly reserved to the first evaluation registration. Registration only: no benchmark was constructed, no model was trained, nothing was scored, and no standing moved. The cascade was first executed over the Spec 129 execution landing and re-executed over the Spec 126 registration landing, which took re_derivations[50] first; this entry takes [51].",
+   "reason": "The claims ledger grew by append-only intake: seven proposition entries dated 2026-12-07 were appended through tools/ledger/import_bundle.py (specs/125-meroitic-sign-recogniser), taking the ledger from 1,267 to 1,274 lines. No other ledger entry changed.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "02fdb90a209f2694a31b6957a04832f28f1f8f788ca13cb957563e9109183d34",
+    "lines": 1267
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "ea3e5d9be45c547f4b523daa48860cc45527debc49ed1acb22a93b1819268f79",
+    "lines": 1274
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261209T104514Z-d3c270, full-register settling-20261209T104514Z-565060); both result blocks are equal to the superseded generations (settling-20261209T093809Z-13de17, settling-20261209T093810Z-4a7f5c) in every block except run and pins. Materialization re-run settling-20261209T104514Z-ac44af: assignment sets unchanged (incumbent 94 assignments, full-register 286, H003 out of frame). The Stage 4 dual-run comparison was re-filed; its diff is exactly the ledger pin."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "02fdb90a209f2694a31b6957a04832f28f1f8f788ca13cb957563e9109183d34",
-   "lines": 1267
+   "sha256_canonical": "ea3e5d9be45c547f4b523daa48860cc45527debc49ed1acb22a93b1819268f79",
+   "lines": 1274
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
