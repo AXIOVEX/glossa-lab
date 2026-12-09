@@ -61,3 +61,35 @@ Local gates over the final registration tree: as recorded in
 the cascade record (census, full backend suite under the CI
 invocation, closing ledger gate). Construction follows as
 T009 under a follow-up branch off the merged registration.
+
+## 2026-12-09 — T009 benchmark construction
+
+Construction executed on the merged registration's terms
+by `records/t009-builder.py` over the five pinned objects
+only (all pins verified byte-exact before any read).
+Universe: 203 CORPUS_DEVELOPMENT attestation records,
+grouped into **166 (text, witness) items over 114 keys**.
+Tiers measured: T1 0 and T2 0 (no sign-level alignments
+and no line-level transcription joins exist in the pinned
+artifacts), **T3 43** (verified image joins), **T4 123**
+(demotion default), T5 0 by construction. Register is
+unrecorded in the pinned artifacts, so per-register
+counts file as the unrecorded row and per-track yields
+cannot be separated. Splits under the closure rule
+(object key; witness family as the witness image page —
+the coarser file-level and page-level readings measured
+and filed as degenerate in the construction record):
+96 groups; train 116, validation 25, test 25. Gates
+G-C1, G-C2, G-C3, G-C5 PASS mechanically; G-C4 is the
+freeze: manifest `records/benchmark-manifest-v1.json`
+SHA-256
+`531eba5bb7edf0734ebc065807d87d648ca7ad040be00ce322a3f18a76d494b6`,
+test membership (25 items) SHA-256
+`1bd6c85644b59d8761839f3ff7c78a9d42843b9fe720b08594c4d0cce0693e4d`,
+pinned before any training exists. Scale honesty (§3.5):
+the yields support neither track at the census guidance
+scale; no evaluation registration may cite this benchmark
+as sufficient for either track; the route is the census
+two-pass annotation program over the T3 inventory, a
+separate commission. Full record:
+records/construction-2026-12-09.md.
