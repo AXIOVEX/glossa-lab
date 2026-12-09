@@ -211,3 +211,25 @@ claims; canonical `fd2848d1…`; pin `re_derivations[53]`;
 formative gap G-124-1 still gating the X2 execution under
 KC-1). The merge outcome is appended to this section by the
 completing hand.
+
+Merge outcome (appended by the completing hand): PR #905
+merged 2026-12-09 at `9650251e01472b26b4e98279a56584ef3076de62`
+(merge commit; the substitution comment was posted on the
+PR before merging, and the branch-policy override the
+substitution requires was used). The landed tree was read
+back from main: the Spec 124 package and this record are
+present, the ledger stands at 1,287 lines with canonical
+`fd2848d1…`, and `settling-canonical.json` carries 54
+re-derivations with [53] as recorded above; the closing
+ledger gate re-run over the merged tree returned **32 PASS
+/ 0 FAIL / 1 NOT-RUN — RESULT: PASS**. The five record
+files of the earlier executions (`history-ledger.md`,
+`registration-2026-12-07.md`, and the first, third and
+fourth cascade records), which the fourth execution's
+cascade commit carried and the fifth execution's branch
+reset did not, were restored verbatim to main in the same
+follow-up commit as this append, so the spec's record
+chain is complete on main. The branch
+`spec-124-registration` and the worker clone were deleted
+in the landing motion, and PROGRAM-STATE was updated the
+same day (Phase 1 item 4 complete as registered).
