@@ -25,3 +25,15 @@
   rows are not consumed; Egyptian material is not an
   input. Nothing built, no preflight run, nothing
   scored, no standing moved.
+- 2026-12-07 — Spec 127 executed and closed by its
+  execution landing. The conformance preflight PASSED
+  TH-1 (genre recovery from context features alone:
+  accuracy 0.9598 over 174 score-subset texts, null
+  mean 0.5323, 99th percentile 0.5977, Δ 0.4275;
+  majority baseline 0.7126). The scoring run FAILED
+  TH-4 and is filed as a design finding under KC-5:
+  27 eligible anchors, 2 recovered (wos and sorey, both
+  gods), against a null mean of 3.068 and 99th
+  percentile of 7 (rate Δ −0.0396). The bar was not
+  moved; no standing moved; TC-127-05 reproduces the
+  filed results byte-for-byte.
