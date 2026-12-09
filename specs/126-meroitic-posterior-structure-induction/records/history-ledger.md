@@ -35,3 +35,23 @@
   output exists, nothing was scored, and no standing
   moved; the predecessors' closures stand exactly as
   filed.
+
+- 2026-12-07 — Registration landed (PR #914, merge
+  973d53a1) with its cascade over the post-Spec-129
+  ledger: intake 7 appended (ledger 1,260 → 1,267
+  lines; claims 1,210 → 1,217; canonical 02fdb90a…),
+  pin re_derivations[50]. Execution frozen the same
+  day (harness b207e262…, verifier 499d9e6a…) and run:
+  the fixture proofs failed at (b) and (c) exactly as
+  the development measurements filed at registration
+  said they would (median boundary F1 easy 2/3, hard
+  2/5 against the 0.80 gate; ambiguous suffixed
+  median 1/2; one-part proof passed), the P-0 control
+  refused verbatim under KC-1, the preflight refused
+  by construction, and no Meroitic computation ran.
+  The study is CLOSED at the fixture gate under KC-1:
+  the posterior family is the wrong instrument for
+  this gate, the gate itself stands (Spec 114 scored
+  1.0 on the same fixtures), and the bar was not
+  moved. Close record:
+  records/execution-close-2026-12-07.md.
