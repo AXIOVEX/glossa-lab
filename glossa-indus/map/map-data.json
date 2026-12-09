@@ -3,10 +3,10 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl through glossa-indus/matrix/matrix.json and the settling records of record",
  "generated_by": "tools/ledger/generate_map.py (backend/glossa_lab/map_generate.py)",
  "header": {
-  "claims_total": 1210,
+  "claims_total": 1217,
   "claims_by_status": {
    "contradicted": 4,
-   "draft": 1186,
+   "draft": 1193,
    "partially_falsified": 1,
    "partially_supported": 3,
    "strongly_supported": 2,
@@ -55,18 +55,18 @@
    "reason": "the anchors register records no review dates for the pending validations, so they appear as a count, not as dated items (decision Q4)"
   },
   "as_of": {
-   "ledger_sha256": "81b032c2aff390d68fb0f28abf230a2a7b0802783e11dd7130028e6095e9d8e1",
-   "ledger_lines": 1260,
+   "ledger_sha256": "02fdb90a209f2694a31b6957a04832f28f1f8f788ca13cb957563e9109183d34",
+   "ledger_lines": 1267,
    "ledger_date": "2026-12-07",
    "ledger_schema": "ledger-schema v1",
    "matrix_defs": "matrix-defs v1",
    "map_defs": "map-defs v1",
    "settle_semantics": "glossa-settle-1",
-   "matrix_sha256": "1ab6cdd738bf940074ec6cbdb01004cf8ad52c4a2d13e99ed3fa51c7bf483680",
+   "matrix_sha256": "ab4a4910fa78d4412c51abd1903d0d010a0445d83b31999b8de3b7be149c1d74",
    "anchors_register_sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-   "assignment_sets_sha256": "01e9a621491d16c88800fa9fd3320fb06e719d5642f2bf48b64738e6c23f3a3e",
-   "comparison_sha256": "d74ea7123808b668a4f238561e808a0f5e09af04938c123ef0b5dad362314d40",
-   "settling_canonical_sha256": "02dd61d20bbd789220727f4dd68edc9adecadd59590e168c9bce24c6d50b221c"
+   "assignment_sets_sha256": "29c2ff424ed86856faca97847250817032aaeea0fef215e8e61dd31c2e7fdb3f",
+   "comparison_sha256": "36af649d51c84a7e28183f0a5f3ba95897c7be13c0ad1a4e6df445abc32054af",
+   "settling_canonical_sha256": "b738064d87b9f5475bda9d09bb666b56f68877bcd3bfeb1dd881f11e45bfea0d"
   }
  },
  "elements": [
@@ -9746,6 +9746,62 @@
    "kind": "claim",
    "id": "129-cross-family-checks/C129-4",
    "statement": "The design leaves no decision point for an execution to fill by choice: every quantity an execution computes is pinned in spec.md - the populations (sections 5-7), the concept-to-anchor mapping rule (section 5), the statistics (the concentration statistic X_F; the entry hit rate R; the dominant-share statistics), the null constructions and B = 999 (section 9, TH-2), the percentile estimator (nearest-rank, the 990th smallest), the delta >= 0.05 floor and its normalization, the RNG streams (12901, 12902, 12903) and their consumption order, the population floors (TH-4), the attribution rule and ambiguity handling (section 7), the propagation rule (section 6 leg 1), and the disagreement rules (sections 6-7). Does not establish: that the registered choices are the only defensible ones; they are the frozen ones, and a different choice is a new registration, not an execution liberty.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "126-meroitic-posterior-structure-induction/C126-3",
+   "statement": "The preflight floors of spec.md section 5 (P-1 median boundary F1 at least 0.80; P-2 slot-sequence match at least 0.90 with the presentation slot highest-variance; P-3 precision at least 0.80 AND the character-shuffle proposal ratio at most 0.20 AND the slot-yield ratio at most 0.20) are Spec 112's frozen floors without alteration; the ground-truth sets are Spec 112's filed sets, re-extracted at the freeze by the filed construction and re-pinned in the freeze record with any delta stated; and the scoring rules are as registered in this spec - the P-1 and P-2 constructions being this design's own, as the successor's registration states (sections 3.1, 3.3, 5). The P-0 control floors are this registration's own additions, set at drafting at the same numbers, and they gate conformance only; they alter no Meroitic floor. Does not establish: that the floors are the right floors - they are Spec 112's floors, carried by the kill-criterion discipline - or that meeting them validates the design's outputs as readings.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "126-meroitic-posterior-structure-induction/C126-1",
+   "statement": "The corpus pins of spec.md section 2, the design of section 3 (the posterior segmentation at the form level; partial proposals under the carried tau and shuffle constructions; positional-class slot induction at the text level; the numerical subsystem as its own target), the fixture proofs of section 4, the preflight of section 5 (the P-0 deciphered control first, then P-1, P-2, P-3), the execution sequence of section 7, and the kill criteria of section 8 are the posterior structure-induction study of this spec, and no leg of it runs under any other design. It is corpus-internal structure only and assigns no gloss or meaning to any Meroitic form. Does not establish: that the induction's outputs are correct, that Meroitic has the structure the targets presuppose, or that any structure found is a fact about the language rather than a candidate about the corpus.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "126-meroitic-posterior-structure-induction/C126-4",
+   "statement": "The gates bind all scoreable output, in order: the gated fixture proofs of spec.md section 4 pass before the P-0 control runs (the harness refuses otherwise); P-0 passes in full before the preflight runs; the conformance preflight of section 5 runs once and passes in full before any corpus output of this study is scoreable; and its figures are judged by an independent recomputation from the filed outputs (TC-126-05) that shares no code with the harness beyond the corpus pins. Does not establish: that a passed preflight makes the induction's corpus outputs true - it licenses them as candidates, nothing more - or that the ground-truth sets are beyond challenge by the program's expert-verification routes.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "126-meroitic-posterior-structure-induction/C126-2",
+   "statement": "The study discharges the successor condition of record: Spec 114's closure (claim C114-5) requires a further successor to be a new registration on a new owner commission, and Spec 112's closure requires a genuinely different design on genuinely new information, with the floors never lowered. This registration is commissioned by the owner's commission of 2026-12-07, stated on the face of spec.md; its statistic family (posterior boundary marginals under a Bayesian nonparametric inventory prior, section 3.1) is none of the three failed families (positional-unigram DP; sequence-anchored positional bands; joint semi-Markov span Viterbi), which are excluded as filed; its text machinery is the positional-class family Spec 109's G2 preflight licensed; its corpus is the full joined corpus of record (section 2), which none of the predecessors consumed; and its preflight adds the P-0 real-corpus deciphered control the predecessors lacked. Does not establish: that discharging the successor condition makes the design correct, that it will pass any gate, or that no other successor design was available.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "126-meroitic-posterior-structure-induction/C126-7",
+   "statement": "Non-interference: this study writes nothing into the trees of Spec 102, Spec 109, or Spec 113, changes no gate, source rule, pin, or channel of any of them, supplies no vocabulary to Spec 102, leaves Spec 109 Stage 5 gated on Spec 102 exactly as registered, assigns no gloss to any Meroitic form, and touches neither the 33 held-out texts nor the 434 newly acquired sealed texts under any outcome. Does not establish: that this study's structures could never legitimately inform those studies - only that any such use is a separate, registered decision, not a consequence of this one.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "126-meroitic-posterior-structure-induction/C126-6",
+   "statement": "The measures are read under the Q-M-1 calibration: every figure this study files is read as spec.md section 3.7 states - the reference labels are rule-constructed (over the filed 1,719: suffix-alone 1,703, suffix+filiation 12, suffix+theonym 3, filiation-alone 1; over the re-extracted 1,917: suffix-alone 1,901, suffix+filiation 10, suffix+theonym 3, filiation-alone 2, and 1 double-filiation), per-form independent warrant is absent and marked absent, and P-3 precision is membership in the reference suffix inventory, not demonstrated morphemes. The study's verdicts are verdicts about the specified design against the operational reference on the pinned inputs. The P-0 control's labels are rule-constructed by the same family of construction and are read the same way: as machinery conformance, not as Latin morphology. Does not establish: that the operational reference is worthless - it is the reference all three predecessor executions were judged against, and comparability at an unmoved bar is the point of carrying it - or that no better reference can be constructed under a future registration.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "126-meroitic-posterior-structure-induction/C126-5",
+   "statement": "The outcome is the filed outcome: a preflight pass in full licenses this study's corpus induction (ranked candidates with margins and full generation provenance, no meanings assigned) and nothing else; a failure of any gated fixture proof, any gated P-0 leg, or any preflight leg closes the study as filed under section 8, and a further successor design is a new registration on a new owner commission, outside this registration - as this study itself was commissioned (the owner's commission of 2026-12-07) rather than continued from Spec 114. Does not establish: that a passed study would constitute a decipherment result, or that a failed study falsifies structure induction for Meroitic in general; either outcome is a finding about this design at this corpus (or, at P-0, about this design at any corpus of this shape).",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
@@ -31094,6 +31150,83 @@
   },
   {
    "from": "spec.md",
+   "to": "126-meroitic-posterior-structure-induction/C126-1",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "126-meroitic-posterior-structure-induction/C126-1",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "126-meroitic-posterior-structure-induction/C126-2",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "126-meroitic-posterior-structure-induction/C126-2",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "126-meroitic-posterior-structure-induction/C126-3",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "126-meroitic-posterior-structure-induction/C126-3",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "126-meroitic-posterior-structure-induction/C126-4",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "126-meroitic-posterior-structure-induction/C126-4",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "126-meroitic-posterior-structure-induction/C126-5",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "126-meroitic-posterior-structure-induction/C126-5",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "126-meroitic-posterior-structure-induction/C126-6",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "126-meroitic-posterior-structure-induction/C126-6",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "126-meroitic-posterior-structure-induction/C126-7",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "126-meroitic-posterior-structure-induction/C126-7",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
    "to": "128-eteocypriot-candidate-ranking/C128-1",
    "rel": "supports",
    "rule": "R2",
@@ -37459,6 +37592,41 @@
    "constrains": 0
   },
   "129-cross-family-checks/C129-4": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "126-meroitic-posterior-structure-induction/C126-3": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "126-meroitic-posterior-structure-induction/C126-1": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "126-meroitic-posterior-structure-induction/C126-4": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "126-meroitic-posterior-structure-induction/C126-2": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "126-meroitic-posterior-structure-induction/C126-7": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "126-meroitic-posterior-structure-induction/C126-6": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "126-meroitic-posterior-structure-induction/C126-5": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
@@ -44722,6 +44890,48 @@
    },
    {
     "id": "129-cross-family-checks/C129-4",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "126-meroitic-posterior-structure-induction/C126-3",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "126-meroitic-posterior-structure-induction/C126-1",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "126-meroitic-posterior-structure-induction/C126-4",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "126-meroitic-posterior-structure-induction/C126-2",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "126-meroitic-posterior-structure-induction/C126-7",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "126-meroitic-posterior-structure-induction/C126-6",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "126-meroitic-posterior-structure-induction/C126-5",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
@@ -66071,6 +66281,83 @@
     ]
    },
    {
+    "row": "126-meroitic-posterior-structure-induction/C126-1",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "126-meroitic-posterior-structure-induction/C126-1",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "126-meroitic-posterior-structure-induction/C126-2",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "126-meroitic-posterior-structure-induction/C126-2",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "126-meroitic-posterior-structure-induction/C126-3",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "126-meroitic-posterior-structure-induction/C126-3",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "126-meroitic-posterior-structure-induction/C126-4",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "126-meroitic-posterior-structure-induction/C126-4",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "126-meroitic-posterior-structure-induction/C126-5",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "126-meroitic-posterior-structure-induction/C126-5",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "126-meroitic-posterior-structure-induction/C126-6",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "126-meroitic-posterior-structure-induction/C126-6",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "126-meroitic-posterior-structure-induction/C126-7",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "126-meroitic-posterior-structure-induction/C126-7",
+     "spec.md"
+    ]
+   },
+   {
     "row": "128-eteocypriot-candidate-ranking/C128-1",
     "column": "spec.md",
     "column_class": "documents",
@@ -66392,8 +66679,8 @@
    }
   ],
   "coverage": {
-   "rows_total": 1210,
-   "rows_with_cells": 1196,
+   "rows_total": 1217,
+   "rows_with_cells": 1203,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -66751,30 +67038,30 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1733,
+   "cells_total": 1740,
    "cells_by_relation": {
-    "supports": 1726,
+    "supports": 1733,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1726,
+    "documents": 1733,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
    },
    "falsifier_coverage": {
-    "covered": 1201,
-    "total": 1210,
+    "covered": 1208,
+    "total": 1217,
     "by_population": {
      "extracted": {
       "covered": 14,
       "total": 23
      },
      "bundle": {
-      "covered": 1187,
-      "total": 1187
+      "covered": 1194,
+      "total": 1194
      }
     }
    },
@@ -71843,8 +72130,8 @@
    }
   },
   "matrix_coverage": {
-   "rows_total": 1210,
-   "rows_with_cells": 1196,
+   "rows_total": 1217,
+   "rows_with_cells": 1203,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -72202,15 +72489,15 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1733,
+   "cells_total": 1740,
    "cells_by_relation": {
-    "supports": 1726,
+    "supports": 1733,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1726,
+    "documents": 1733,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
@@ -72279,7 +72566,7 @@
   "claim_population": {
    "by_status": {
     "contradicted": 4,
-    "draft": 1186,
+    "draft": 1193,
     "partially_falsified": 1,
     "partially_supported": 3,
     "strongly_supported": 2,
@@ -72289,26 +72576,26 @@
    },
    "by_stage": {
     "checked": 3,
-    "created": 1155,
+    "created": 1162,
     "explained": 8
    },
    "no_stage_recorded": 44,
    "by_population": {
-    "bundle": 1187,
+    "bundle": 1194,
     "extracted": 23
    }
   },
   "falsifier_census": {
-   "covered": 1201,
-   "total": 1210,
+   "covered": 1208,
+   "total": 1217,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1187,
-     "total": 1187
+     "covered": 1194,
+     "total": 1194
     }
    },
    "gap_claims": [
@@ -72325,8 +72612,8 @@
   },
   "aee_state_census": {
    "with_state": 0,
-   "without_state": 1210,
-   "total": 1210
+   "without_state": 1217,
+   "total": 1217
   },
   "unresolved": {
    "sign_mentions": [
@@ -73812,7 +74099,7 @@
     "runs": [
      {
       "candidate": "incumbent",
-      "record": "settling-20261207T234602Z-6ddb87",
+      "record": "settling-20261209T093809Z-13de17",
       "via_signs": [
        "mahadevan:70"
       ],
@@ -73826,7 +74113,7 @@
      },
      {
       "candidate": "full-register",
-      "record": "settling-20261207T234602Z-1f6c20",
+      "record": "settling-20261209T093810Z-4a7f5c",
       "via_signs": [
        "mahadevan:72",
        "mahadevan:64",
@@ -188254,6 +188541,601 @@
     },
     "sign_records": []
    }
+  },
+  "126-meroitic-posterior-structure-induction/C126-3": {
+   "id": "126-meroitic-posterior-structure-induction/C126-3",
+   "statement": "The preflight floors of spec.md section 5 (P-1 median boundary F1 at least 0.80; P-2 slot-sequence match at least 0.90 with the presentation slot highest-variance; P-3 precision at least 0.80 AND the character-shuffle proposal ratio at most 0.20 AND the slot-yield ratio at most 0.20) are Spec 112's frozen floors without alteration; the ground-truth sets are Spec 112's filed sets, re-extracted at the freeze by the filed construction and re-pinned in the freeze record with any delta stated; and the scoring rules are as registered in this spec - the P-1 and P-2 constructions being this design's own, as the successor's registration states (sections 3.1, 3.3, 5). The P-0 control floors are this registration's own additions, set at drafting at the same numbers, and they gate conformance only; they alter no Meroitic floor. Does not establish: that the floors are the right floors - they are Spec 112's floors, carried by the kill-criterion discipline - or that meeting them validates the design's outputs as readings.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "A floor differing in any particular from Spec 112's; a ground-truth re-extraction whose delta from the filed sets is not stated in the freeze record; a scoring rule applied other than as registered; a floor met by redefinition after the run."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C126-3",
+     "document_id": null,
+     "path": "specs/126-meroitic-posterior-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "6f7fae5ae0dabd9c0887f5254a528a94cdb860f18cd4505bdbfa7cc963df9549",
+     "spec": "126-meroitic-posterior-structure-induction"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "126-meroitic-posterior-structure-induction/C126-3",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "126-meroitic-posterior-structure-induction/C126-3",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C126-3",
+     "document_id": null,
+     "path": "specs/126-meroitic-posterior-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "6f7fae5ae0dabd9c0887f5254a528a94cdb860f18cd4505bdbfa7cc963df9549",
+     "spec": "126-meroitic-posterior-structure-induction"
+    },
+    "sign_records": []
+   }
+  },
+  "126-meroitic-posterior-structure-induction/C126-1": {
+   "id": "126-meroitic-posterior-structure-induction/C126-1",
+   "statement": "The corpus pins of spec.md section 2, the design of section 3 (the posterior segmentation at the form level; partial proposals under the carried tau and shuffle constructions; positional-class slot induction at the text level; the numerical subsystem as its own target), the fixture proofs of section 4, the preflight of section 5 (the P-0 deciphered control first, then P-1, P-2, P-3), the execution sequence of section 7, and the kill criteria of section 8 are the posterior structure-induction study of this spec, and no leg of it runs under any other design. It is corpus-internal structure only and assigns no gloss or meaning to any Meroitic form. Does not establish: that the induction's outputs are correct, that Meroitic has the structure the targets presuppose, or that any structure found is a fact about the language rather than a candidate about the corpus.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "A leg of this study executed under a design other than its registration; a corpus other than the pinned corpus scored; a constant, floor, or threshold adjusted after the execution freeze; an output filed that is not the mechanical consequence of the registered induction over the filed pins; a gloss or meaning assigned to a form anywhere in this study's records."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C126-1",
+     "document_id": null,
+     "path": "specs/126-meroitic-posterior-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "6f7fae5ae0dabd9c0887f5254a528a94cdb860f18cd4505bdbfa7cc963df9549",
+     "spec": "126-meroitic-posterior-structure-induction"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "126-meroitic-posterior-structure-induction/C126-1",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "126-meroitic-posterior-structure-induction/C126-1",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C126-1",
+     "document_id": null,
+     "path": "specs/126-meroitic-posterior-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "6f7fae5ae0dabd9c0887f5254a528a94cdb860f18cd4505bdbfa7cc963df9549",
+     "spec": "126-meroitic-posterior-structure-induction"
+    },
+    "sign_records": []
+   }
+  },
+  "126-meroitic-posterior-structure-induction/C126-4": {
+   "id": "126-meroitic-posterior-structure-induction/C126-4",
+   "statement": "The gates bind all scoreable output, in order: the gated fixture proofs of spec.md section 4 pass before the P-0 control runs (the harness refuses otherwise); P-0 passes in full before the preflight runs; the conformance preflight of section 5 runs once and passes in full before any corpus output of this study is scoreable; and its figures are judged by an independent recomputation from the filed outputs (TC-126-05) that shares no code with the harness beyond the corpus pins. Does not establish: that a passed preflight makes the induction's corpus outputs true - it licenses them as candidates, nothing more - or that the ground-truth sets are beyond challenge by the program's expert-verification routes.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "A scoreable corpus output filed before a full preflight pass; the preflight run before P-0 passed or before the gated fixture proofs passed; a preflight figure the independent recomputation does not reproduce; a Meroitic ground-truth set touched by any computation before the frozen preflight run."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C126-4",
+     "document_id": null,
+     "path": "specs/126-meroitic-posterior-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "6f7fae5ae0dabd9c0887f5254a528a94cdb860f18cd4505bdbfa7cc963df9549",
+     "spec": "126-meroitic-posterior-structure-induction"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "126-meroitic-posterior-structure-induction/C126-4",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "126-meroitic-posterior-structure-induction/C126-4",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C126-4",
+     "document_id": null,
+     "path": "specs/126-meroitic-posterior-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "6f7fae5ae0dabd9c0887f5254a528a94cdb860f18cd4505bdbfa7cc963df9549",
+     "spec": "126-meroitic-posterior-structure-induction"
+    },
+    "sign_records": []
+   }
+  },
+  "126-meroitic-posterior-structure-induction/C126-2": {
+   "id": "126-meroitic-posterior-structure-induction/C126-2",
+   "statement": "The study discharges the successor condition of record: Spec 114's closure (claim C114-5) requires a further successor to be a new registration on a new owner commission, and Spec 112's closure requires a genuinely different design on genuinely new information, with the floors never lowered. This registration is commissioned by the owner's commission of 2026-12-07, stated on the face of spec.md; its statistic family (posterior boundary marginals under a Bayesian nonparametric inventory prior, section 3.1) is none of the three failed families (positional-unigram DP; sequence-anchored positional bands; joint semi-Markov span Viterbi), which are excluded as filed; its text machinery is the positional-class family Spec 109's G2 preflight licensed; its corpus is the full joined corpus of record (section 2), which none of the predecessors consumed; and its preflight adds the P-0 real-corpus deciphered control the predecessors lacked. Does not establish: that discharging the successor condition makes the design correct, that it will pass any gate, or that no other successor design was available.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "An element of the registered design reducing, on inspection of the frozen harness, to one of the three excluded families; the induction run on a corpus other than the joined corpus's development partition; the commission of record found not to be an owner commission postdating Spec 114's closure; a floor of section 5 differing from Spec 112's."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C126-2",
+     "document_id": null,
+     "path": "specs/126-meroitic-posterior-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "6f7fae5ae0dabd9c0887f5254a528a94cdb860f18cd4505bdbfa7cc963df9549",
+     "spec": "126-meroitic-posterior-structure-induction"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "126-meroitic-posterior-structure-induction/C126-2",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "126-meroitic-posterior-structure-induction/C126-2",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C126-2",
+     "document_id": null,
+     "path": "specs/126-meroitic-posterior-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "6f7fae5ae0dabd9c0887f5254a528a94cdb860f18cd4505bdbfa7cc963df9549",
+     "spec": "126-meroitic-posterior-structure-induction"
+    },
+    "sign_records": []
+   }
+  },
+  "126-meroitic-posterior-structure-induction/C126-7": {
+   "id": "126-meroitic-posterior-structure-induction/C126-7",
+   "statement": "Non-interference: this study writes nothing into the trees of Spec 102, Spec 109, or Spec 113, changes no gate, source rule, pin, or channel of any of them, supplies no vocabulary to Spec 102, leaves Spec 109 Stage 5 gated on Spec 102 exactly as registered, assigns no gloss to any Meroitic form, and touches neither the 33 held-out texts nor the 434 newly acquired sealed texts under any outcome. Does not establish: that this study's structures could never legitimately inform those studies - only that any such use is a separate, registered decision, not a consequence of this one.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "An output of this study entered as an input to Spec 102's vocabulary, gates, or scoring, to Spec 109 Stage 5, or to any Spec 113 channel, without a new registration deciding that use on its own record; a write by this study into any of those trees; a gloss assigned anywhere in this study's records; a held-out or sealed text found in any pool, profile, or scoring population of this study."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C126-7",
+     "document_id": null,
+     "path": "specs/126-meroitic-posterior-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "6f7fae5ae0dabd9c0887f5254a528a94cdb860f18cd4505bdbfa7cc963df9549",
+     "spec": "126-meroitic-posterior-structure-induction"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "126-meroitic-posterior-structure-induction/C126-7",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "126-meroitic-posterior-structure-induction/C126-7",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C126-7",
+     "document_id": null,
+     "path": "specs/126-meroitic-posterior-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "6f7fae5ae0dabd9c0887f5254a528a94cdb860f18cd4505bdbfa7cc963df9549",
+     "spec": "126-meroitic-posterior-structure-induction"
+    },
+    "sign_records": []
+   }
+  },
+  "126-meroitic-posterior-structure-induction/C126-6": {
+   "id": "126-meroitic-posterior-structure-induction/C126-6",
+   "statement": "The measures are read under the Q-M-1 calibration: every figure this study files is read as spec.md section 3.7 states - the reference labels are rule-constructed (over the filed 1,719: suffix-alone 1,703, suffix+filiation 12, suffix+theonym 3, filiation-alone 1; over the re-extracted 1,917: suffix-alone 1,901, suffix+filiation 10, suffix+theonym 3, filiation-alone 2, and 1 double-filiation), per-form independent warrant is absent and marked absent, and P-3 precision is membership in the reference suffix inventory, not demonstrated morphemes. The study's verdicts are verdicts about the specified design against the operational reference on the pinned inputs. The P-0 control's labels are rule-constructed by the same family of construction and are read the same way: as machinery conformance, not as Latin morphology. Does not establish: that the operational reference is worthless - it is the reference all three predecessor executions were judged against, and comparability at an unmoved bar is the point of carrying it - or that no better reference can be constructed under a future registration.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "A figure of this study presented as a measurement of Meroitic morphology itself; a proposal described as a demonstrated morpheme; the calibration omitted from any record that files a verdict figure of this study."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C126-6",
+     "document_id": null,
+     "path": "specs/126-meroitic-posterior-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "6f7fae5ae0dabd9c0887f5254a528a94cdb860f18cd4505bdbfa7cc963df9549",
+     "spec": "126-meroitic-posterior-structure-induction"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "126-meroitic-posterior-structure-induction/C126-6",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "126-meroitic-posterior-structure-induction/C126-6",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C126-6",
+     "document_id": null,
+     "path": "specs/126-meroitic-posterior-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "6f7fae5ae0dabd9c0887f5254a528a94cdb860f18cd4505bdbfa7cc963df9549",
+     "spec": "126-meroitic-posterior-structure-induction"
+    },
+    "sign_records": []
+   }
+  },
+  "126-meroitic-posterior-structure-induction/C126-5": {
+   "id": "126-meroitic-posterior-structure-induction/C126-5",
+   "statement": "The outcome is the filed outcome: a preflight pass in full licenses this study's corpus induction (ranked candidates with margins and full generation provenance, no meanings assigned) and nothing else; a failure of any gated fixture proof, any gated P-0 leg, or any preflight leg closes the study as filed under section 8, and a further successor design is a new registration on a new owner commission, outside this registration - as this study itself was commissioned (the owner's commission of 2026-12-07) rather than continued from Spec 114. Does not establish: that a passed study would constitute a decipherment result, or that a failed study falsifies structure induction for Meroitic in general; either outcome is a finding about this design at this corpus (or, at P-0, about this design at any corpus of this shape).",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "The study continuing past a failed gate at any level; a further successor executed under this registration; an induction output presented as a reading, a morpheme identification, a translation, or a numeral value."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C126-5",
+     "document_id": null,
+     "path": "specs/126-meroitic-posterior-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "6f7fae5ae0dabd9c0887f5254a528a94cdb860f18cd4505bdbfa7cc963df9549",
+     "spec": "126-meroitic-posterior-structure-induction"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "126-meroitic-posterior-structure-induction/C126-5",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "126-meroitic-posterior-structure-induction/C126-5",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C126-5",
+     "document_id": null,
+     "path": "specs/126-meroitic-posterior-structure-induction/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "6f7fae5ae0dabd9c0887f5254a528a94cdb860f18cd4505bdbfa7cc963df9549",
+     "spec": "126-meroitic-posterior-structure-induction"
+    },
+    "sign_records": []
+   }
   }
  },
  "settling": {
@@ -188261,7 +189143,7 @@
   "semantics": "glossa-settle-1",
   "assignment_sets": {
    "record": "glossa-indus/ledger/assignment-sets.json",
-   "sha256": "01e9a621491d16c88800fa9fd3320fb06e719d5642f2bf48b64738e6c23f3a3e",
+   "sha256": "29c2ff424ed86856faca97847250817032aaeea0fef215e8e61dd31c2e7fdb3f",
    "register": {
     "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
     "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
@@ -188305,15 +189187,15 @@
   },
   "runs": [
    {
-    "record": "settling-20261207T234602Z-6ddb87",
+    "record": "settling-20261209T093809Z-13de17",
     "scenario": "incumbent-over-subset",
     "candidate": "incumbent",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "81b032c2aff390d68fb0f28abf230a2a7b0802783e11dd7130028e6095e9d8e1",
-      "lines": 1260
+      "sha256": "02fdb90a209f2694a31b6957a04832f28f1f8f788ca13cb957563e9109183d34",
+      "lines": 1267
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -188364,15 +189246,15 @@
     }
    },
    {
-    "record": "settling-20261207T234602Z-1f6c20",
+    "record": "settling-20261209T093810Z-4a7f5c",
     "scenario": "full-register-over-subset",
     "candidate": "full-register",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "81b032c2aff390d68fb0f28abf230a2a7b0802783e11dd7130028e6095e9d8e1",
-      "lines": 1260
+      "sha256": "02fdb90a209f2694a31b6957a04832f28f1f8f788ca13cb957563e9109183d34",
+      "lines": 1267
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -188427,7 +189309,7 @@
   ],
   "comparison": {
    "record": "specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json",
-   "sha256": "d74ea7123808b668a4f238561e808a0f5e09af04938c123ef0b5dad362314d40",
+   "sha256": "36af649d51c84a7e28183f0a5f3ba95897c7be13c0ad1a4e6df445abc32054af",
    "result": {
     "claims_compared": [
      {
@@ -188675,7 +189557,7 @@
   },
   "canonicals": {
    "record": "glossa-indus/ledger/settling-canonical.json",
-   "sha256": "02dd61d20bbd789220727f4dd68edc9adecadd59590e168c9bce24c6d50b221c",
+   "sha256": "b738064d87b9f5475bda9d09bb666b56f68877bcd3bfeb1dd881f11e45bfea0d",
    "scenarios": [
     {
      "id": "null-over-subset",
@@ -189010,8 +189892,8 @@
   },
   "reach": {
    "claims_with_sign_refs": 1,
-   "claims_total": 1210,
-   "claims_untouched_by_any_run": 1209,
+   "claims_total": 1217,
+   "claims_untouched_by_any_run": 1216,
    "s_r3": {
     "status": "UNMEASURED",
     "class_table": null,

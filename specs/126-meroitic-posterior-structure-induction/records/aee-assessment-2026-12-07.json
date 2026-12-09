@@ -1,0 +1,1339 @@
+{
+  "schema_version": "1.0",
+  "methodology_version": "2.0",
+  "project": "clone",
+  "phase": "after_plan",
+  "outcome": "iterate",
+  "summary": "Assessed 7 claim(s); found 32 failure mode(s); 7 claim(s) below the 0.70 confidence threshold. Shared evidence: 1 supporting source(s) shared across 7 of 7 claim(s); the same evidence set supports multiple claims (FR-2.8, reporting only, no outcome effect in this phase). Draft cap: 7 draft claim(s) capped at gather_evidence/iterate (FR-2.3). Stage cap: 7 claim(s) below stage 'explained'; the outcome cannot be 'pass' (Spec 004 R1.4). Not understood: 14 residual unknown(s) are recorded on this assessment (Spec 004 R5.2). Lane 1 (machine verification): outcome iterate; 0 claim(s) at or above the 0.70 threshold, 7 below. Lane 2 (human acceptance): stages by effective stage: created 7. Lane-2 lag: 7 claim(s) below explained.",
+  "created_at": "2026-12-07T23:49:44.294971Z",
+  "claims": [
+    {
+      "id": "C126-1",
+      "text": "The corpus pins of spec.md section 2, the design of section 3 (the posterior segmentation at the form level; partial proposals under the carried tau and shuffle constructions; positional-class slot induction at the text level; the numerical subsystem as its own target), the fixture proofs of section 4, the preflight of section 5 (the P-0 deciphered control first, then P-1, P-2, P-3), the execution sequence of section 7, and the kill criteria of section 8 are the posterior structure-induction study of this spec, and no leg of it runs under any other design. It is corpus-internal structure only and assigns no gloss or meaning to any Meroitic form. Does not establish: that the induction's outputs are correct, that Meroitic has the structure the targets presuppose, or that any structure found is a fact about the language rather than a candidate about the corpus.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 in the Glossa-Lab chat (the full analysis program across the corpus, with cross language and context checks under similar families), under which this study was commissioned by name as WS-4 of the afternoon commission (hidden_files/commission-2026-12-07-pm/ws4-spec126-record.md, the worker's design record). Spec 109 Stage 1 preflight (G2): positional classes PASSED (recovery 1.000) and the numerical/metrological family PASSED (median 1.000) on its controls; its segmentation statistic family FAILED and was closed as filed; recurrent partials NOT licensed (shuffle control at the boundary); its deciphered control was the Latin text of Caesar, De Bello Gallico I-IV (Project Gutenberg #218, SHA-256 84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c, 169,899 bytes, from Spec 107 custody). Spec 112 (specs/112-meroitic-structure-induction): registered design preflight FAILED all three legs (P-1 median boundary F1 = 0; P-2 1/95; P-3 precision 1/9); its revision's fixture proofs passed in full and its preflight FAILED all three legs again (P-1 median F1 = 0; P-2 73/95; P-3 precision 5/14); closed as filed, its closure condition requiring a genuinely different design on genuinely new information or a genuinely different basis, the floors never lowered. Spec 114 (specs/114-meroitic-joint-structure-induction): the Q-M-2 joint successor; fixture proofs passed in full; preflight FAILED all three legs (P-1 median boundary F1 = 0 over the 1,719 pinned ground-truth forms, 1,335 forms at F1 0; P-2 37/95 = 0.389 with the name-slot sub-leg held at 9.490 bits; P-3 precision 1/3, character-shuffle ratio 1/12 inside its cap, slot-yield ratio 1/3 above its 0.20 cap), independently recomputed 17/17; closed as filed; claim C114-5 requires a further successor to be a new registration on a new owner commission. The Round Q calibration account (Q-M-1, Spec 112 records/reference-calibration-account-2026-11-28.md): the reference labels are rule-constructed (of 1,719 provenances: suffix-alone 1,703, suffix+filiation 12, suffix+theonym 3, filiation-alone 1) and P-3 precision is membership in the reference suffix inventory, not demonstrated morphemes; the three failures are failures of the specified designs on the pinned inputs, not a corpus-wide information limit. The corpus of record: inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held out, freeze-v2 partition); gold_morphology.json post-audit SHA-256 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d; the Otten corpus mero-corpus.txt (18,090 lines, custody pin c9158f6865325877112b6b9ceef83b3c80a93c56). The full corpus join (RT-M1, closed 2026-12-06): the 368 texts re-derived from the pinned inscriptions source reproducing the filed split exactly, joined to the witness/attestation layer (18,612 of 18,612 page units accounted; 1,102 attestation records over 517 distinct non-protected texts; texts-full.csv SHA-256 b731c7dd..., attestations-full.jsonl SHA-256 3de92a48...); 434 candidate-new texts classified NEWLY ACQUIRED SEALED, never touched. The Spec 112 filed ground-truth set: 1,719 forms, file SHA-256 a9e30b54a6f477683e9ac9dc352b7c51390803b536fbbb91a3b2620f67a0149a. Re-extraction of the ground truth at drafting over the post-audit gold morphology pin, by the filed construction: 1,917 forms (465 added, 267 removed, 141 changed against Spec 114's filed extract), the gold suffix union 20 strings against the filed 24 - the delta caused by the audit's corpus_form corrections (the -o, -le and -lewi entries written with lowercase e where the pre-audit file wrote capital E, collapsing the E/o stream duplicates), stated in full in spec.md section 2 and in the execution freeze record; the floors are unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A leg of this study executed under a design other than its registration; a corpus other than the pinned corpus scored; a constant, floor, or threshold adjusted after the execution freeze; an output filed that is not the mechanical consequence of the registered induction over the filed pins; a gloss or meaning assigned to a form anywhere in this study's records."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C126-1-BOUNDARY-CHALLENGE",
+          "claim_id": "C126-1",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-1-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C126-1",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-1-INDEPENDENCE-UNMODELED",
+          "claim_id": "C126-1",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C126-2, C126-3, C126-4, C126-5, C126-6, C126-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-1-DRAFT-CAP",
+          "claim_id": "C126-1",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C126-2",
+      "text": "The study discharges the successor condition of record: Spec 114's closure (claim C114-5) requires a further successor to be a new registration on a new owner commission, and Spec 112's closure requires a genuinely different design on genuinely new information, with the floors never lowered. This registration is commissioned by the owner's commission of 2026-12-07, stated on the face of spec.md; its statistic family (posterior boundary marginals under a Bayesian nonparametric inventory prior, section 3.1) is none of the three failed families (positional-unigram DP; sequence-anchored positional bands; joint semi-Markov span Viterbi), which are excluded as filed; its text machinery is the positional-class family Spec 109's G2 preflight licensed; its corpus is the full joined corpus of record (section 2), which none of the predecessors consumed; and its preflight adds the P-0 real-corpus deciphered control the predecessors lacked. Does not establish: that discharging the successor condition makes the design correct, that it will pass any gate, or that no other successor design was available.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 in the Glossa-Lab chat (the full analysis program across the corpus, with cross language and context checks under similar families), under which this study was commissioned by name as WS-4 of the afternoon commission (hidden_files/commission-2026-12-07-pm/ws4-spec126-record.md, the worker's design record). Spec 109 Stage 1 preflight (G2): positional classes PASSED (recovery 1.000) and the numerical/metrological family PASSED (median 1.000) on its controls; its segmentation statistic family FAILED and was closed as filed; recurrent partials NOT licensed (shuffle control at the boundary); its deciphered control was the Latin text of Caesar, De Bello Gallico I-IV (Project Gutenberg #218, SHA-256 84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c, 169,899 bytes, from Spec 107 custody). Spec 112 (specs/112-meroitic-structure-induction): registered design preflight FAILED all three legs (P-1 median boundary F1 = 0; P-2 1/95; P-3 precision 1/9); its revision's fixture proofs passed in full and its preflight FAILED all three legs again (P-1 median F1 = 0; P-2 73/95; P-3 precision 5/14); closed as filed, its closure condition requiring a genuinely different design on genuinely new information or a genuinely different basis, the floors never lowered. Spec 114 (specs/114-meroitic-joint-structure-induction): the Q-M-2 joint successor; fixture proofs passed in full; preflight FAILED all three legs (P-1 median boundary F1 = 0 over the 1,719 pinned ground-truth forms, 1,335 forms at F1 0; P-2 37/95 = 0.389 with the name-slot sub-leg held at 9.490 bits; P-3 precision 1/3, character-shuffle ratio 1/12 inside its cap, slot-yield ratio 1/3 above its 0.20 cap), independently recomputed 17/17; closed as filed; claim C114-5 requires a further successor to be a new registration on a new owner commission. The Round Q calibration account (Q-M-1, Spec 112 records/reference-calibration-account-2026-11-28.md): the reference labels are rule-constructed (of 1,719 provenances: suffix-alone 1,703, suffix+filiation 12, suffix+theonym 3, filiation-alone 1) and P-3 precision is membership in the reference suffix inventory, not demonstrated morphemes; the three failures are failures of the specified designs on the pinned inputs, not a corpus-wide information limit. The corpus of record: inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held out, freeze-v2 partition); gold_morphology.json post-audit SHA-256 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d; the Otten corpus mero-corpus.txt (18,090 lines, custody pin c9158f6865325877112b6b9ceef83b3c80a93c56). The full corpus join (RT-M1, closed 2026-12-06): the 368 texts re-derived from the pinned inscriptions source reproducing the filed split exactly, joined to the witness/attestation layer (18,612 of 18,612 page units accounted; 1,102 attestation records over 517 distinct non-protected texts; texts-full.csv SHA-256 b731c7dd..., attestations-full.jsonl SHA-256 3de92a48...); 434 candidate-new texts classified NEWLY ACQUIRED SEALED, never touched. The Spec 112 filed ground-truth set: 1,719 forms, file SHA-256 a9e30b54a6f477683e9ac9dc352b7c51390803b536fbbb91a3b2620f67a0149a. Re-extraction of the ground truth at drafting over the post-audit gold morphology pin, by the filed construction: 1,917 forms (465 added, 267 removed, 141 changed against Spec 114's filed extract), the gold suffix union 20 strings against the filed 24 - the delta caused by the audit's corpus_form corrections (the -o, -le and -lewi entries written with lowercase e where the pre-audit file wrote capital E, collapsing the E/o stream duplicates), stated in full in spec.md section 2 and in the execution freeze record; the floors are unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "An element of the registered design reducing, on inspection of the frozen harness, to one of the three excluded families; the induction run on a corpus other than the joined corpus's development partition; the commission of record found not to be an owner commission postdating Spec 114's closure; a floor of section 5 differing from Spec 112's."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C126-2-BOUNDARY-CHALLENGE",
+          "claim_id": "C126-2",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-2-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C126-2",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-2-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C126-2",
+          "challenge": "Counterexample challenge",
+          "breakpoint": "Absolute language is used without a bounded domain",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-2-INDEPENDENCE-UNMODELED",
+          "claim_id": "C126-2",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C126-1, C126-3, C126-4, C126-5, C126-6, C126-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-2-DRAFT-CAP",
+          "claim_id": "C126-2",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C126-3",
+      "text": "The preflight floors of spec.md section 5 (P-1 median boundary F1 at least 0.80; P-2 slot-sequence match at least 0.90 with the presentation slot highest-variance; P-3 precision at least 0.80 AND the character-shuffle proposal ratio at most 0.20 AND the slot-yield ratio at most 0.20) are Spec 112's frozen floors without alteration; the ground-truth sets are Spec 112's filed sets, re-extracted at the freeze by the filed construction and re-pinned in the freeze record with any delta stated; and the scoring rules are as registered in this spec - the P-1 and P-2 constructions being this design's own, as the successor's registration states (sections 3.1, 3.3, 5). The P-0 control floors are this registration's own additions, set at drafting at the same numbers, and they gate conformance only; they alter no Meroitic floor. Does not establish: that the floors are the right floors - they are Spec 112's floors, carried by the kill-criterion discipline - or that meeting them validates the design's outputs as readings.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 in the Glossa-Lab chat (the full analysis program across the corpus, with cross language and context checks under similar families), under which this study was commissioned by name as WS-4 of the afternoon commission (hidden_files/commission-2026-12-07-pm/ws4-spec126-record.md, the worker's design record). Spec 109 Stage 1 preflight (G2): positional classes PASSED (recovery 1.000) and the numerical/metrological family PASSED (median 1.000) on its controls; its segmentation statistic family FAILED and was closed as filed; recurrent partials NOT licensed (shuffle control at the boundary); its deciphered control was the Latin text of Caesar, De Bello Gallico I-IV (Project Gutenberg #218, SHA-256 84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c, 169,899 bytes, from Spec 107 custody). Spec 112 (specs/112-meroitic-structure-induction): registered design preflight FAILED all three legs (P-1 median boundary F1 = 0; P-2 1/95; P-3 precision 1/9); its revision's fixture proofs passed in full and its preflight FAILED all three legs again (P-1 median F1 = 0; P-2 73/95; P-3 precision 5/14); closed as filed, its closure condition requiring a genuinely different design on genuinely new information or a genuinely different basis, the floors never lowered. Spec 114 (specs/114-meroitic-joint-structure-induction): the Q-M-2 joint successor; fixture proofs passed in full; preflight FAILED all three legs (P-1 median boundary F1 = 0 over the 1,719 pinned ground-truth forms, 1,335 forms at F1 0; P-2 37/95 = 0.389 with the name-slot sub-leg held at 9.490 bits; P-3 precision 1/3, character-shuffle ratio 1/12 inside its cap, slot-yield ratio 1/3 above its 0.20 cap), independently recomputed 17/17; closed as filed; claim C114-5 requires a further successor to be a new registration on a new owner commission. The Round Q calibration account (Q-M-1, Spec 112 records/reference-calibration-account-2026-11-28.md): the reference labels are rule-constructed (of 1,719 provenances: suffix-alone 1,703, suffix+filiation 12, suffix+theonym 3, filiation-alone 1) and P-3 precision is membership in the reference suffix inventory, not demonstrated morphemes; the three failures are failures of the specified designs on the pinned inputs, not a corpus-wide information limit. The corpus of record: inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held out, freeze-v2 partition); gold_morphology.json post-audit SHA-256 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d; the Otten corpus mero-corpus.txt (18,090 lines, custody pin c9158f6865325877112b6b9ceef83b3c80a93c56). The full corpus join (RT-M1, closed 2026-12-06): the 368 texts re-derived from the pinned inscriptions source reproducing the filed split exactly, joined to the witness/attestation layer (18,612 of 18,612 page units accounted; 1,102 attestation records over 517 distinct non-protected texts; texts-full.csv SHA-256 b731c7dd..., attestations-full.jsonl SHA-256 3de92a48...); 434 candidate-new texts classified NEWLY ACQUIRED SEALED, never touched. The Spec 112 filed ground-truth set: 1,719 forms, file SHA-256 a9e30b54a6f477683e9ac9dc352b7c51390803b536fbbb91a3b2620f67a0149a. Re-extraction of the ground truth at drafting over the post-audit gold morphology pin, by the filed construction: 1,917 forms (465 added, 267 removed, 141 changed against Spec 114's filed extract), the gold suffix union 20 strings against the filed 24 - the delta caused by the audit's corpus_form corrections (the -o, -le and -lewi entries written with lowercase e where the pre-audit file wrote capital E, collapsing the E/o stream duplicates), stated in full in spec.md section 2 and in the execution freeze record; the floors are unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A floor differing in any particular from Spec 112's; a ground-truth re-extraction whose delta from the filed sets is not stated in the freeze record; a scoring rule applied other than as registered; a floor met by redefinition after the run."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C126-3-BOUNDARY-CHALLENGE",
+          "claim_id": "C126-3",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-3-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C126-3",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-3-INDEPENDENCE-UNMODELED",
+          "claim_id": "C126-3",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C126-1, C126-2, C126-4, C126-5, C126-6, C126-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-3-DRAFT-CAP",
+          "claim_id": "C126-3",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C126-4",
+      "text": "The gates bind all scoreable output, in order: the gated fixture proofs of spec.md section 4 pass before the P-0 control runs (the harness refuses otherwise); P-0 passes in full before the preflight runs; the conformance preflight of section 5 runs once and passes in full before any corpus output of this study is scoreable; and its figures are judged by an independent recomputation from the filed outputs (TC-126-05) that shares no code with the harness beyond the corpus pins. Does not establish: that a passed preflight makes the induction's corpus outputs true - it licenses them as candidates, nothing more - or that the ground-truth sets are beyond challenge by the program's expert-verification routes.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 in the Glossa-Lab chat (the full analysis program across the corpus, with cross language and context checks under similar families), under which this study was commissioned by name as WS-4 of the afternoon commission (hidden_files/commission-2026-12-07-pm/ws4-spec126-record.md, the worker's design record). Spec 109 Stage 1 preflight (G2): positional classes PASSED (recovery 1.000) and the numerical/metrological family PASSED (median 1.000) on its controls; its segmentation statistic family FAILED and was closed as filed; recurrent partials NOT licensed (shuffle control at the boundary); its deciphered control was the Latin text of Caesar, De Bello Gallico I-IV (Project Gutenberg #218, SHA-256 84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c, 169,899 bytes, from Spec 107 custody). Spec 112 (specs/112-meroitic-structure-induction): registered design preflight FAILED all three legs (P-1 median boundary F1 = 0; P-2 1/95; P-3 precision 1/9); its revision's fixture proofs passed in full and its preflight FAILED all three legs again (P-1 median F1 = 0; P-2 73/95; P-3 precision 5/14); closed as filed, its closure condition requiring a genuinely different design on genuinely new information or a genuinely different basis, the floors never lowered. Spec 114 (specs/114-meroitic-joint-structure-induction): the Q-M-2 joint successor; fixture proofs passed in full; preflight FAILED all three legs (P-1 median boundary F1 = 0 over the 1,719 pinned ground-truth forms, 1,335 forms at F1 0; P-2 37/95 = 0.389 with the name-slot sub-leg held at 9.490 bits; P-3 precision 1/3, character-shuffle ratio 1/12 inside its cap, slot-yield ratio 1/3 above its 0.20 cap), independently recomputed 17/17; closed as filed; claim C114-5 requires a further successor to be a new registration on a new owner commission. The Round Q calibration account (Q-M-1, Spec 112 records/reference-calibration-account-2026-11-28.md): the reference labels are rule-constructed (of 1,719 provenances: suffix-alone 1,703, suffix+filiation 12, suffix+theonym 3, filiation-alone 1) and P-3 precision is membership in the reference suffix inventory, not demonstrated morphemes; the three failures are failures of the specified designs on the pinned inputs, not a corpus-wide information limit. The corpus of record: inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held out, freeze-v2 partition); gold_morphology.json post-audit SHA-256 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d; the Otten corpus mero-corpus.txt (18,090 lines, custody pin c9158f6865325877112b6b9ceef83b3c80a93c56). The full corpus join (RT-M1, closed 2026-12-06): the 368 texts re-derived from the pinned inscriptions source reproducing the filed split exactly, joined to the witness/attestation layer (18,612 of 18,612 page units accounted; 1,102 attestation records over 517 distinct non-protected texts; texts-full.csv SHA-256 b731c7dd..., attestations-full.jsonl SHA-256 3de92a48...); 434 candidate-new texts classified NEWLY ACQUIRED SEALED, never touched. The Spec 112 filed ground-truth set: 1,719 forms, file SHA-256 a9e30b54a6f477683e9ac9dc352b7c51390803b536fbbb91a3b2620f67a0149a. Re-extraction of the ground truth at drafting over the post-audit gold morphology pin, by the filed construction: 1,917 forms (465 added, 267 removed, 141 changed against Spec 114's filed extract), the gold suffix union 20 strings against the filed 24 - the delta caused by the audit's corpus_form corrections (the -o, -le and -lewi entries written with lowercase e where the pre-audit file wrote capital E, collapsing the E/o stream duplicates), stated in full in spec.md section 2 and in the execution freeze record; the floors are unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A scoreable corpus output filed before a full preflight pass; the preflight run before P-0 passed or before the gated fixture proofs passed; a preflight figure the independent recomputation does not reproduce; a Meroitic ground-truth set touched by any computation before the frozen preflight run."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C126-4-BOUNDARY-CHALLENGE",
+          "claim_id": "C126-4",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-4-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C126-4",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-4-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C126-4",
+          "challenge": "Counterexample challenge",
+          "breakpoint": "Absolute language is used without a bounded domain",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-4-INDEPENDENCE-UNMODELED",
+          "claim_id": "C126-4",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C126-1, C126-2, C126-3, C126-5, C126-6, C126-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-4-DRAFT-CAP",
+          "claim_id": "C126-4",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C126-5",
+      "text": "The outcome is the filed outcome: a preflight pass in full licenses this study's corpus induction (ranked candidates with margins and full generation provenance, no meanings assigned) and nothing else; a failure of any gated fixture proof, any gated P-0 leg, or any preflight leg closes the study as filed under section 8, and a further successor design is a new registration on a new owner commission, outside this registration - as this study itself was commissioned (the owner's commission of 2026-12-07) rather than continued from Spec 114. Does not establish: that a passed study would constitute a decipherment result, or that a failed study falsifies structure induction for Meroitic in general; either outcome is a finding about this design at this corpus (or, at P-0, about this design at any corpus of this shape).",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 in the Glossa-Lab chat (the full analysis program across the corpus, with cross language and context checks under similar families), under which this study was commissioned by name as WS-4 of the afternoon commission (hidden_files/commission-2026-12-07-pm/ws4-spec126-record.md, the worker's design record). Spec 109 Stage 1 preflight (G2): positional classes PASSED (recovery 1.000) and the numerical/metrological family PASSED (median 1.000) on its controls; its segmentation statistic family FAILED and was closed as filed; recurrent partials NOT licensed (shuffle control at the boundary); its deciphered control was the Latin text of Caesar, De Bello Gallico I-IV (Project Gutenberg #218, SHA-256 84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c, 169,899 bytes, from Spec 107 custody). Spec 112 (specs/112-meroitic-structure-induction): registered design preflight FAILED all three legs (P-1 median boundary F1 = 0; P-2 1/95; P-3 precision 1/9); its revision's fixture proofs passed in full and its preflight FAILED all three legs again (P-1 median F1 = 0; P-2 73/95; P-3 precision 5/14); closed as filed, its closure condition requiring a genuinely different design on genuinely new information or a genuinely different basis, the floors never lowered. Spec 114 (specs/114-meroitic-joint-structure-induction): the Q-M-2 joint successor; fixture proofs passed in full; preflight FAILED all three legs (P-1 median boundary F1 = 0 over the 1,719 pinned ground-truth forms, 1,335 forms at F1 0; P-2 37/95 = 0.389 with the name-slot sub-leg held at 9.490 bits; P-3 precision 1/3, character-shuffle ratio 1/12 inside its cap, slot-yield ratio 1/3 above its 0.20 cap), independently recomputed 17/17; closed as filed; claim C114-5 requires a further successor to be a new registration on a new owner commission. The Round Q calibration account (Q-M-1, Spec 112 records/reference-calibration-account-2026-11-28.md): the reference labels are rule-constructed (of 1,719 provenances: suffix-alone 1,703, suffix+filiation 12, suffix+theonym 3, filiation-alone 1) and P-3 precision is membership in the reference suffix inventory, not demonstrated morphemes; the three failures are failures of the specified designs on the pinned inputs, not a corpus-wide information limit. The corpus of record: inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held out, freeze-v2 partition); gold_morphology.json post-audit SHA-256 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d; the Otten corpus mero-corpus.txt (18,090 lines, custody pin c9158f6865325877112b6b9ceef83b3c80a93c56). The full corpus join (RT-M1, closed 2026-12-06): the 368 texts re-derived from the pinned inscriptions source reproducing the filed split exactly, joined to the witness/attestation layer (18,612 of 18,612 page units accounted; 1,102 attestation records over 517 distinct non-protected texts; texts-full.csv SHA-256 b731c7dd..., attestations-full.jsonl SHA-256 3de92a48...); 434 candidate-new texts classified NEWLY ACQUIRED SEALED, never touched. The Spec 112 filed ground-truth set: 1,719 forms, file SHA-256 a9e30b54a6f477683e9ac9dc352b7c51390803b536fbbb91a3b2620f67a0149a. Re-extraction of the ground truth at drafting over the post-audit gold morphology pin, by the filed construction: 1,917 forms (465 added, 267 removed, 141 changed against Spec 114's filed extract), the gold suffix union 20 strings against the filed 24 - the delta caused by the audit's corpus_form corrections (the -o, -le and -lewi entries written with lowercase e where the pre-audit file wrote capital E, collapsing the E/o stream duplicates), stated in full in spec.md section 2 and in the execution freeze record; the floors are unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "The study continuing past a failed gate at any level; a further successor executed under this registration; an induction output presented as a reading, a morpheme identification, a translation, or a numeral value."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C126-5-BOUNDARY-CHALLENGE",
+          "claim_id": "C126-5",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-5-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C126-5",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-5-INDEPENDENCE-UNMODELED",
+          "claim_id": "C126-5",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C126-1, C126-2, C126-3, C126-4, C126-6, C126-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-5-DRAFT-CAP",
+          "claim_id": "C126-5",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C126-6",
+      "text": "The measures are read under the Q-M-1 calibration: every figure this study files is read as spec.md section 3.7 states - the reference labels are rule-constructed (over the filed 1,719: suffix-alone 1,703, suffix+filiation 12, suffix+theonym 3, filiation-alone 1; over the re-extracted 1,917: suffix-alone 1,901, suffix+filiation 10, suffix+theonym 3, filiation-alone 2, and 1 double-filiation), per-form independent warrant is absent and marked absent, and P-3 precision is membership in the reference suffix inventory, not demonstrated morphemes. The study's verdicts are verdicts about the specified design against the operational reference on the pinned inputs. The P-0 control's labels are rule-constructed by the same family of construction and are read the same way: as machinery conformance, not as Latin morphology. Does not establish: that the operational reference is worthless - it is the reference all three predecessor executions were judged against, and comparability at an unmoved bar is the point of carrying it - or that no better reference can be constructed under a future registration.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 in the Glossa-Lab chat (the full analysis program across the corpus, with cross language and context checks under similar families), under which this study was commissioned by name as WS-4 of the afternoon commission (hidden_files/commission-2026-12-07-pm/ws4-spec126-record.md, the worker's design record). Spec 109 Stage 1 preflight (G2): positional classes PASSED (recovery 1.000) and the numerical/metrological family PASSED (median 1.000) on its controls; its segmentation statistic family FAILED and was closed as filed; recurrent partials NOT licensed (shuffle control at the boundary); its deciphered control was the Latin text of Caesar, De Bello Gallico I-IV (Project Gutenberg #218, SHA-256 84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c, 169,899 bytes, from Spec 107 custody). Spec 112 (specs/112-meroitic-structure-induction): registered design preflight FAILED all three legs (P-1 median boundary F1 = 0; P-2 1/95; P-3 precision 1/9); its revision's fixture proofs passed in full and its preflight FAILED all three legs again (P-1 median F1 = 0; P-2 73/95; P-3 precision 5/14); closed as filed, its closure condition requiring a genuinely different design on genuinely new information or a genuinely different basis, the floors never lowered. Spec 114 (specs/114-meroitic-joint-structure-induction): the Q-M-2 joint successor; fixture proofs passed in full; preflight FAILED all three legs (P-1 median boundary F1 = 0 over the 1,719 pinned ground-truth forms, 1,335 forms at F1 0; P-2 37/95 = 0.389 with the name-slot sub-leg held at 9.490 bits; P-3 precision 1/3, character-shuffle ratio 1/12 inside its cap, slot-yield ratio 1/3 above its 0.20 cap), independently recomputed 17/17; closed as filed; claim C114-5 requires a further successor to be a new registration on a new owner commission. The Round Q calibration account (Q-M-1, Spec 112 records/reference-calibration-account-2026-11-28.md): the reference labels are rule-constructed (of 1,719 provenances: suffix-alone 1,703, suffix+filiation 12, suffix+theonym 3, filiation-alone 1) and P-3 precision is membership in the reference suffix inventory, not demonstrated morphemes; the three failures are failures of the specified designs on the pinned inputs, not a corpus-wide information limit. The corpus of record: inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held out, freeze-v2 partition); gold_morphology.json post-audit SHA-256 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d; the Otten corpus mero-corpus.txt (18,090 lines, custody pin c9158f6865325877112b6b9ceef83b3c80a93c56). The full corpus join (RT-M1, closed 2026-12-06): the 368 texts re-derived from the pinned inscriptions source reproducing the filed split exactly, joined to the witness/attestation layer (18,612 of 18,612 page units accounted; 1,102 attestation records over 517 distinct non-protected texts; texts-full.csv SHA-256 b731c7dd..., attestations-full.jsonl SHA-256 3de92a48...); 434 candidate-new texts classified NEWLY ACQUIRED SEALED, never touched. The Spec 112 filed ground-truth set: 1,719 forms, file SHA-256 a9e30b54a6f477683e9ac9dc352b7c51390803b536fbbb91a3b2620f67a0149a. Re-extraction of the ground truth at drafting over the post-audit gold morphology pin, by the filed construction: 1,917 forms (465 added, 267 removed, 141 changed against Spec 114's filed extract), the gold suffix union 20 strings against the filed 24 - the delta caused by the audit's corpus_form corrections (the -o, -le and -lewi entries written with lowercase e where the pre-audit file wrote capital E, collapsing the E/o stream duplicates), stated in full in spec.md section 2 and in the execution freeze record; the floors are unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "A figure of this study presented as a measurement of Meroitic morphology itself; a proposal described as a demonstrated morpheme; the calibration omitted from any record that files a verdict figure of this study."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C126-6-BOUNDARY-CHALLENGE",
+          "claim_id": "C126-6",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-6-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C126-6",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-6-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C126-6",
+          "challenge": "Counterexample challenge",
+          "breakpoint": "Absolute language is used without a bounded domain",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-6-INDEPENDENCE-UNMODELED",
+          "claim_id": "C126-6",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C126-1, C126-2, C126-3, C126-4, C126-5, C126-7 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-6-DRAFT-CAP",
+          "claim_id": "C126-6",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    },
+    {
+      "id": "C126-7",
+      "text": "Non-interference: this study writes nothing into the trees of Spec 102, Spec 109, or Spec 113, changes no gate, source rule, pin, or channel of any of them, supplies no vocabulary to Spec 102, leaves Spec 109 Stage 5 gated on Spec 102 exactly as registered, assigns no gloss to any Meroitic form, and touches neither the 33 held-out texts nor the 434 newly acquired sealed texts under any outcome. Does not establish: that this study's structures could never legitimately inform those studies - only that any such use is a separate, registered decision, not a consequence of this one.",
+      "kind": "requirement",
+      "status": "draft",
+      "boundary": [],
+      "depends_on": [],
+      "conflicts_with": [],
+      "evidence": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "direction": "supports",
+          "source_quality": "unknown",
+          "description": "The owner's commission of 2026-12-07 in the Glossa-Lab chat (the full analysis program across the corpus, with cross language and context checks under similar families), under which this study was commissioned by name as WS-4 of the afternoon commission (hidden_files/commission-2026-12-07-pm/ws4-spec126-record.md, the worker's design record). Spec 109 Stage 1 preflight (G2): positional classes PASSED (recovery 1.000) and the numerical/metrological family PASSED (median 1.000) on its controls; its segmentation statistic family FAILED and was closed as filed; recurrent partials NOT licensed (shuffle control at the boundary); its deciphered control was the Latin text of Caesar, De Bello Gallico I-IV (Project Gutenberg #218, SHA-256 84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c, 169,899 bytes, from Spec 107 custody). Spec 112 (specs/112-meroitic-structure-induction): registered design preflight FAILED all three legs (P-1 median boundary F1 = 0; P-2 1/95; P-3 precision 1/9); its revision's fixture proofs passed in full and its preflight FAILED all three legs again (P-1 median F1 = 0; P-2 73/95; P-3 precision 5/14); closed as filed, its closure condition requiring a genuinely different design on genuinely new information or a genuinely different basis, the floors never lowered. Spec 114 (specs/114-meroitic-joint-structure-induction): the Q-M-2 joint successor; fixture proofs passed in full; preflight FAILED all three legs (P-1 median boundary F1 = 0 over the 1,719 pinned ground-truth forms, 1,335 forms at F1 0; P-2 37/95 = 0.389 with the name-slot sub-leg held at 9.490 bits; P-3 precision 1/3, character-shuffle ratio 1/12 inside its cap, slot-yield ratio 1/3 above its 0.20 cap), independently recomputed 17/17; closed as filed; claim C114-5 requires a further successor to be a new registration on a new owner commission. The Round Q calibration account (Q-M-1, Spec 112 records/reference-calibration-account-2026-11-28.md): the reference labels are rule-constructed (of 1,719 provenances: suffix-alone 1,703, suffix+filiation 12, suffix+theonym 3, filiation-alone 1) and P-3 precision is membership in the reference suffix inventory, not demonstrated morphemes; the three failures are failures of the specified designs on the pinned inputs, not a corpus-wide information limit. The corpus of record: inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held out, freeze-v2 partition); gold_morphology.json post-audit SHA-256 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d; the Otten corpus mero-corpus.txt (18,090 lines, custody pin c9158f6865325877112b6b9ceef83b3c80a93c56). The full corpus join (RT-M1, closed 2026-12-06): the 368 texts re-derived from the pinned inscriptions source reproducing the filed split exactly, joined to the witness/attestation layer (18,612 of 18,612 page units accounted; 1,102 attestation records over 517 distinct non-protected texts; texts-full.csv SHA-256 b731c7dd..., attestations-full.jsonl SHA-256 3de92a48...); 434 candidate-new texts classified NEWLY ACQUIRED SEALED, never touched. The Spec 112 filed ground-truth set: 1,719 forms, file SHA-256 a9e30b54a6f477683e9ac9dc352b7c51390803b536fbbb91a3b2620f67a0149a. Re-extraction of the ground truth at drafting over the post-audit gold morphology pin, by the filed construction: 1,917 forms (465 added, 267 removed, 141 changed against Spec 114's filed extract), the gold suffix union 20 strings against the filed 24 - the delta caused by the audit's corpus_form corrections (the -o, -le and -lewi entries written with lowercase e where the pre-audit file wrote capital E, collapsing the E/o stream duplicates), stated in full in spec.md section 2 and in the execution freeze record; the floors are unchanged.",
+          "source_id": "",
+          "independent_of": [],
+          "observed_at": null,
+          "content_hash": null
+        }
+      ],
+      "assumptions": [],
+      "alternatives": [],
+      "falsification_tests": [
+        "An output of this study entered as an input to Spec 102's vocabulary, gates, or scoring, to Spec 109 Stage 5, or to any Spec 113 channel, without a new registration deciding that use on its own record; a write by this study into any of those trees; a gloss assigned anywhere in this study's records; a held-out or sealed text found in any pool, profile, or scoring population of this study."
+      ],
+      "uncertainty": "insufficient_evidence",
+      "severity": "medium",
+      "source_ref": "spec.md",
+      "domain": "",
+      "confidence": 0.16375000000000003,
+      "confidence_band": "low",
+      "failures": [
+        {
+          "id": "AEE-C126-7-BOUNDARY-CHALLENGE",
+          "claim_id": "C126-7",
+          "challenge": "Boundary challenge",
+          "breakpoint": "Scope and operating assumptions are not explicit",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-7-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C126-7",
+          "challenge": "Irreducibility challenge",
+          "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+          "severity": "medium",
+          "category": "coverage_gap",
+          "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-7-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C126-7",
+          "challenge": "Counterexample challenge",
+          "breakpoint": "Absolute language is used without a bounded domain",
+          "severity": "high",
+          "category": "assumption_unvalidated",
+          "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-7-INDEPENDENCE-UNMODELED",
+          "claim_id": "C126-7",
+          "challenge": "Shared-evidence independence challenge",
+          "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C126-1, C126-2, C126-3, C126-4, C126-5, C126-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+          "severity": "medium",
+          "category": "independence_unmodeled",
+          "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "resolved": false,
+          "disposition": null
+        },
+        {
+          "id": "AEE-C126-7-DRAFT-CAP",
+          "claim_id": "C126-7",
+          "challenge": "Draft outcome cap",
+          "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+          "severity": "low",
+          "category": "draft_cap",
+          "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+          "resolved": false,
+          "disposition": null
+        }
+      ],
+      "metadata": {},
+      "dispositions": [],
+      "stage": "created",
+      "stage_events": [],
+      "headline": false,
+      "role": null
+    }
+  ],
+  "scores": {
+    "C126-1": {
+      "claim_id": "C126-1",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C126-2": {
+      "claim_id": "C126-2",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C126-3": {
+      "claim_id": "C126-3",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C126-4": {
+      "claim_id": "C126-4",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C126-5": {
+      "claim_id": "C126-5",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C126-6": {
+      "claim_id": "C126-6",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    },
+    "C126-7": {
+      "claim_id": "C126-7",
+      "direct_score": 0.16375000000000003,
+      "propagated_score": 0.16375000000000003,
+      "band": "low",
+      "components": {
+        "evidence": 0.025000000000000022,
+        "independence": 0.5,
+        "falsifiability": 1.0,
+        "boundary": 0.0,
+        "contradiction_penalty": 0
+      },
+      "declared_state": {
+        "status": "draft",
+        "uncertainty": "insufficient_evidence",
+        "severity": "medium",
+        "conflicts_with": []
+      },
+      "propagation": {
+        "status": "propagated",
+        "cycle_component": []
+      },
+      "notes": [
+        "No observed supporting evidence",
+        "Fewer than two independent supporting sources",
+        "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+        "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+      ]
+    }
+  },
+  "verdicts": {},
+  "recoveries": [
+    {
+      "failure_id": "AEE-C126-1-BOUNDARY-CHALLENGE",
+      "claim_id": "C126-1",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C126-2-BOUNDARY-CHALLENGE",
+      "claim_id": "C126-2",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C126-2-COUNTEREXAMPLE-CHALLENGE",
+      "claim_id": "C126-2",
+      "strategy": "narrow_boundary",
+      "action": "Narrow the claim or document evidence covering the entire domain.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C126-3-BOUNDARY-CHALLENGE",
+      "claim_id": "C126-3",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C126-4-BOUNDARY-CHALLENGE",
+      "claim_id": "C126-4",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C126-4-COUNTEREXAMPLE-CHALLENGE",
+      "claim_id": "C126-4",
+      "strategy": "narrow_boundary",
+      "action": "Narrow the claim or document evidence covering the entire domain.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C126-5-BOUNDARY-CHALLENGE",
+      "claim_id": "C126-5",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C126-6-BOUNDARY-CHALLENGE",
+      "claim_id": "C126-6",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C126-6-COUNTEREXAMPLE-CHALLENGE",
+      "claim_id": "C126-6",
+      "strategy": "narrow_boundary",
+      "action": "Narrow the claim or document evidence covering the entire domain.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C126-7-BOUNDARY-CHALLENGE",
+      "claim_id": "C126-7",
+      "strategy": "narrow_boundary",
+      "action": "Declare where, when, and under which assumptions the claim holds.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C126-7-COUNTEREXAMPLE-CHALLENGE",
+      "claim_id": "C126-7",
+      "strategy": "narrow_boundary",
+      "action": "Narrow the claim or document evidence covering the entire domain.",
+      "priority": 2,
+      "verification": "The claim identifies its applicable system, population, time, and conditions."
+    },
+    {
+      "failure_id": "AEE-C126-1-INDEPENDENCE-UNMODELED",
+      "claim_id": "C126-1",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C126-1-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C126-1",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C126-2-INDEPENDENCE-UNMODELED",
+      "claim_id": "C126-2",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C126-2-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C126-2",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C126-3-INDEPENDENCE-UNMODELED",
+      "claim_id": "C126-3",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C126-3-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C126-3",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C126-4-INDEPENDENCE-UNMODELED",
+      "claim_id": "C126-4",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C126-4-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C126-4",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C126-5-INDEPENDENCE-UNMODELED",
+      "claim_id": "C126-5",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C126-5-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C126-5",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C126-6-INDEPENDENCE-UNMODELED",
+      "claim_id": "C126-6",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C126-6-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C126-6",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C126-7-INDEPENDENCE-UNMODELED",
+      "claim_id": "C126-7",
+      "strategy": "clarify",
+      "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+      "priority": 3,
+      "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+    },
+    {
+      "failure_id": "AEE-C126-7-IRREDUCIBILITY-CHALLENGE",
+      "claim_id": "C126-7",
+      "strategy": "decompose",
+      "action": "Split the claim into atomic propositions and link them explicitly.",
+      "priority": 3,
+      "verification": "Every resulting claim contains one independently falsifiable proposition."
+    },
+    {
+      "failure_id": "AEE-C126-1-DRAFT-CAP",
+      "claim_id": "C126-1",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C126-2-DRAFT-CAP",
+      "claim_id": "C126-2",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C126-3-DRAFT-CAP",
+      "claim_id": "C126-3",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C126-4-DRAFT-CAP",
+      "claim_id": "C126-4",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C126-5-DRAFT-CAP",
+      "claim_id": "C126-5",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C126-6-DRAFT-CAP",
+      "claim_id": "C126-6",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    },
+    {
+      "failure_id": "AEE-C126-7-DRAFT-CAP",
+      "claim_id": "C126-7",
+      "strategy": "define_falsifier",
+      "action": "Ratify the claim (change its status from draft) to lift the cap.",
+      "priority": 4,
+      "verification": "A concrete observation that would refute the claim is documented."
+    }
+  ],
+  "metadata": {
+    "threshold": 0.7,
+    "input": "/home/tpierson/.syncyard/worktrees/glossa/spec126-structure-induction-2026-12-07/clone/specs/126-meroitic-posterior-structure-induction/aee-claims.json",
+    "ledger": {
+      "mode": "custom",
+      "path": "/home/tpierson/.syncyard/worktrees/glossa/spec126-structure-induction-2026-12-07/clone/.specify/extensions/aee/ledger/epistemic-ledger.jsonl"
+    },
+    "engine_version": "1.5.3"
+  },
+  "reported_statuses": {
+    "C126-1": "draft",
+    "C126-2": "draft",
+    "C126-3": "draft",
+    "C126-4": "draft",
+    "C126-5": "draft",
+    "C126-6": "draft",
+    "C126-7": "draft"
+  },
+  "stage_caps": [],
+  "not_understood": [
+    "C126-1: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C126-1: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C126-2: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C126-2: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C126-3: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C126-3: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C126-4: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C126-4: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C126-5: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C126-5: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C126-6: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C126-6: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+    "C126-7: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+    "C126-7: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded."
+  ],
+  "lanes": {
+    "lane_1": {
+      "label": "machine verification",
+      "outcome": "iterate",
+      "threshold": 0.7,
+      "claims_at_or_above_threshold": 0,
+      "claims_below_threshold": 7
+    },
+    "lane_2": {
+      "label": "human acceptance",
+      "stage_counts": {
+        "created": 7,
+        "checked": 0,
+        "explained": 0,
+        "accepted": 0,
+        "digested": 0
+      },
+      "claims_below_explained": 7,
+      "exposition_covered_claims": 0,
+      "exposition_missing_claims": 7,
+      "verified_unexplained_claims": 0,
+      "stage_capped_claims": 0,
+      "attribution_contested_claims": 0
+    },
+    "per_claim": {
+      "C126-1": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C126-2": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C126-3": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C126-4": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C126-5": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C126-6": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      },
+      "C126-7": {
+        "lane_1": {
+          "score": 0.16375000000000003,
+          "direct_score": 0.16375000000000003,
+          "author_status": "draft",
+          "at_or_above_threshold": false
+        },
+        "lane_2": {
+          "stage": "created",
+          "stored_stage": "created",
+          "stage_capped": false,
+          "cap_reasons": [],
+          "exposition": false,
+          "explainers": [],
+          "verified_unexplained": false,
+          "attribution_contested": false
+        }
+      }
+    }
+  },
+  "digestion": {
+    "C126-1": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C126-2": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C126-3": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C126-4": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C126-5": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C126-6": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    },
+    "C126-7": {
+      "stage": "created",
+      "exposition_present": false,
+      "explainers": []
+    }
+  }
+}
