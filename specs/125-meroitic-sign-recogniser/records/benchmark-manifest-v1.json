@@ -1,0 +1,3562 @@
+{
+ "artifact": "Spec 125 benchmark manifest",
+ "constructed": "2026-12-09",
+ "items": [
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0001",
+   "object_key": "text:REM 0001",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0001",
+   "split": "train",
+   "split_group": "630792ff5962561b",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue14.pdf",
+   "witness_pages": [
+    47
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue18.pdf#p16",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0002",
+   "object_key": "text:REM 0001",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0001",
+   "split": "train",
+   "split_group": "630792ff5962561b",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue18.pdf",
+   "witness_pages": [
+    16
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0003",
+   "object_key": "text:REM 0001",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0001",
+   "split": "train",
+   "split_group": "630792ff5962561b",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    5,
+    24
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue25.pdf#p30",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0004",
+   "object_key": "text:REM 0001",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0001",
+   "split": "train",
+   "split_group": "630792ff5962561b",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue25.pdf",
+   "witness_pages": [
+    30,
+    34
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0005",
+   "object_key": "text:REM 0001",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0001",
+   "split": "train",
+   "split_group": "630792ff5962561b",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue26.pdf",
+   "witness_pages": [
+    85,
+    87
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue28.pdf#p79",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0006",
+   "object_key": "text:REM 0001",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0001",
+   "split": "train",
+   "split_group": "630792ff5962561b",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue28.pdf",
+   "witness_pages": [
+    79
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue29.pdf#p104",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0007",
+   "object_key": "text:REM 0001",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0001",
+   "split": "train",
+   "split_group": "630792ff5962561b",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue29.pdf",
+   "witness_pages": [
+    104,
+    112,
+    146,
+    147
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0008",
+   "object_key": "text:REM 0004",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0004",
+   "split": "train",
+   "split_group": "d0205169f7e15a31",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue26.pdf",
+   "witness_pages": [
+    87
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue28.pdf#p76",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0009",
+   "object_key": "text:REM 0004",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0004",
+   "split": "train",
+   "split_group": "d0205169f7e15a31",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue28.pdf",
+   "witness_pages": [
+    76
+   ]
+  },
+  {
+   "image_witness": "kush19emb::0803_12_rah-rilly.pdf#p5",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0010",
+   "object_key": "text:REM 0005",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0005",
+   "split": "train",
+   "split_group": "5fe1d35cb2b30580",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "kush19emb::0803_12_rah-rilly.pdf",
+   "witness_pages": [
+    5
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0011",
+   "object_key": "text:REM 0005",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0005",
+   "split": "train",
+   "split_group": "5fe1d35cb2b30580",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    111
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0012",
+   "object_key": "text:REM 0009",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0009",
+   "split": "train",
+   "split_group": "0863a91490e498a1",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    116
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0013",
+   "object_key": "text:REM 0009",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0009",
+   "split": "train",
+   "split_group": "0863a91490e498a1",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue29.pdf",
+   "witness_pages": [
+    149
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0014",
+   "object_key": "text:REM 0010",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0010",
+   "split": "validation",
+   "split_group": "2ece78a0c87a0dee",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue29.pdf",
+   "witness_pages": [
+    152
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0015",
+   "object_key": "text:REM 0034",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0034",
+   "split": "test",
+   "split_group": "39b382f37782ec9e",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "kush19emb::0803_13_rilly_rev.pdf",
+   "witness_pages": [
+    29
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue18.pdf#p26",
+   "in_frozen_corpus": false,
+   "item_id": "B125-0016",
+   "object_key": "text:REM 0039A",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0039A",
+   "split": "train",
+   "split_group": "389b8bfe09b83ad2",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue18.pdf",
+   "witness_pages": [
+    26
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": false,
+   "item_id": "B125-0017",
+   "object_key": "text:REM 0039A",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0039A",
+   "split": "train",
+   "split_group": "389b8bfe09b83ad2",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue30.pdf",
+   "witness_pages": [
+    50
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": false,
+   "item_id": "B125-0018",
+   "object_key": "text:REM 0042A",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0042A",
+   "split": "train",
+   "split_group": "cedf9a833057ad84",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue22.pdf",
+   "witness_pages": [
+    14
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue21.pdf#p12",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0019",
+   "object_key": "text:REM 0043",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0043",
+   "split": "train",
+   "split_group": "1d53017d880055c8",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    12
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0020",
+   "object_key": "text:REM 0045",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0045",
+   "split": "validation",
+   "split_group": "917604d3e2feb5ce",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    30
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0021",
+   "object_key": "text:REM 0046",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0046",
+   "split": "train",
+   "split_group": "630792ff5962561b",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue26.pdf",
+   "witness_pages": [
+    86
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue28.pdf#p79",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0022",
+   "object_key": "text:REM 0046",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0046",
+   "split": "train",
+   "split_group": "630792ff5962561b",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue28.pdf",
+   "witness_pages": [
+    79
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue30.pdf#p51",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0023",
+   "object_key": "text:REM 0051",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0051",
+   "split": "train",
+   "split_group": "e8eb90350f19636a",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue30.pdf",
+   "witness_pages": [
+    51
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue30.pdf#p51",
+   "in_frozen_corpus": false,
+   "item_id": "B125-0024",
+   "object_key": "text:REM 0051A",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0051A",
+   "split": "train",
+   "split_group": "e8eb90350f19636a",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue30.pdf",
+   "witness_pages": [
+    51
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0025",
+   "object_key": "text:REM 0053",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0053",
+   "split": "validation",
+   "split_group": "e9172447ffd1d604",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    28
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue29.pdf#p146",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0026",
+   "object_key": "text:REM 0055",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0055",
+   "split": "train",
+   "split_group": "cc97d4d3ab020db8",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue29.pdf",
+   "witness_pages": [
+    146
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0027",
+   "object_key": "text:REM 0059",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0059",
+   "split": "train",
+   "split_group": "a0650d8da31e722f",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue17.pdf",
+   "witness_pages": [
+    50
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0028",
+   "object_key": "text:REM 0059",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0059",
+   "split": "train",
+   "split_group": "a0650d8da31e722f",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    7,
+    16
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0029",
+   "object_key": "text:REM 0060",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0060",
+   "split": "validation",
+   "split_group": "a87c9be178079a79",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "kush19emb::0803_13_rilly_rev.pdf",
+   "witness_pages": [
+    26
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0030",
+   "object_key": "text:REM 0065",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0065",
+   "split": "test",
+   "split_group": "ad4319c743cf77dc",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    112
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": false,
+   "item_id": "B125-0031",
+   "object_key": "text:REM 0073B",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0073B",
+   "split": "test",
+   "split_group": "cbf1946a4c06e3cd",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    24
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue18.pdf#p16",
+   "in_frozen_corpus": false,
+   "item_id": "B125-0032",
+   "object_key": "text:REM 0073F",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0073F",
+   "split": "train",
+   "split_group": "630792ff5962561b",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue18.pdf",
+   "witness_pages": [
+    16
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue16.pdf#p31",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0033",
+   "object_key": "text:REM 0075",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0075",
+   "split": "validation",
+   "split_group": "b3ed0da442732fd0",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue16.pdf",
+   "witness_pages": [
+    31
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0034",
+   "object_key": "text:REM 0075",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0075",
+   "split": "validation",
+   "split_group": "b3ed0da442732fd0",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    88
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0035",
+   "object_key": "text:REM 0076",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0076",
+   "split": "test",
+   "split_group": "ed29217ec8df010c",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "kush19emb::0803_13_rilly_rev.pdf",
+   "witness_pages": [
+    26
+   ]
+  },
+  {
+   "image_witness": "kush19emb::0803_12_rah-rilly.pdf#p3",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0036",
+   "object_key": "text:REM 0077",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0077",
+   "split": "train",
+   "split_group": "8bce775d75b1d43a",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "kush19emb::0803_12_rah-rilly.pdf",
+   "witness_pages": [
+    3
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0037",
+   "object_key": "text:REM 0077",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0077",
+   "split": "train",
+   "split_group": "8bce775d75b1d43a",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    111
+   ]
+  },
+  {
+   "image_witness": "sfdas-kush-vol17-part2.pdf#p39",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0038",
+   "object_key": "text:REM 0080",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0080",
+   "split": "train",
+   "split_group": "e8eb90350f19636a",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-kush-vol17-part2.pdf",
+   "witness_pages": [
+    39,
+    40
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue16.pdf#p33",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0039",
+   "object_key": "text:REM 0080",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0080",
+   "split": "train",
+   "split_group": "e8eb90350f19636a",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue16.pdf",
+   "witness_pages": [
+    33
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue30.pdf#p51",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0040",
+   "object_key": "text:REM 0080",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0080",
+   "split": "train",
+   "split_group": "e8eb90350f19636a",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue30.pdf",
+   "witness_pages": [
+    51
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": false,
+   "item_id": "B125-0041",
+   "object_key": "text:REM 0080I",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0080I",
+   "split": "validation",
+   "split_group": "1b9d0951847289e5",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue01.pdf",
+   "witness_pages": [
+    14
+   ]
+  },
+  {
+   "image_witness": "sfdas-kush-vol17-part2.pdf#p39",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0042",
+   "object_key": "text:REM 0081",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0081",
+   "split": "train",
+   "split_group": "e8eb90350f19636a",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-kush-vol17-part2.pdf",
+   "witness_pages": [
+    39,
+    40
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0043",
+   "object_key": "text:REM 0081",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0081",
+   "split": "train",
+   "split_group": "e8eb90350f19636a",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    21
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0044",
+   "object_key": "text:REM 0084",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0084",
+   "split": "train",
+   "split_group": "63df611675a8c1f0",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "kush19emb::0803_13_rilly_rev.pdf",
+   "witness_pages": [
+    29
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0045",
+   "object_key": "text:REM 0084",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0084",
+   "split": "train",
+   "split_group": "63df611675a8c1f0",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue18.pdf",
+   "witness_pages": [
+    15
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0046",
+   "object_key": "text:REM 0085",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0085",
+   "split": "train",
+   "split_group": "a09f71f084e14553",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "kush19emb::0803_13_rilly_rev.pdf",
+   "witness_pages": [
+    4,
+    6
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue25.pdf#p29",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0047",
+   "object_key": "text:REM 0085",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0085",
+   "split": "train",
+   "split_group": "a09f71f084e14553",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue25.pdf",
+   "witness_pages": [
+    29
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0048",
+   "object_key": "text:REM 0086",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0086",
+   "split": "train",
+   "split_group": "a34a87da192d28ba",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue17.pdf",
+   "witness_pages": [
+    51
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue25.pdf#p32",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0049",
+   "object_key": "text:REM 0086",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0086",
+   "split": "train",
+   "split_group": "a34a87da192d28ba",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue25.pdf",
+   "witness_pages": [
+    32
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0050",
+   "object_key": "text:REM 0087",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0087",
+   "split": "train",
+   "split_group": "6fda28f8f5c05cf0",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue17.pdf",
+   "witness_pages": [
+    49
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0051",
+   "object_key": "text:REM 0087",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0087",
+   "split": "train",
+   "split_group": "6fda28f8f5c05cf0",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    30
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0052",
+   "object_key": "text:REM 0088",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0088",
+   "split": "train",
+   "split_group": "8bf83155800d53d0",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue17.pdf",
+   "witness_pages": [
+    39,
+    40
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0053",
+   "object_key": "text:REM 0089",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0089",
+   "split": "train",
+   "split_group": "2a6c4b4469880d2e",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "kush19emb::0803_13_rilly_rev.pdf",
+   "witness_pages": [
+    24
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue27.pdf#p37",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0054",
+   "object_key": "text:REM 0089",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0089",
+   "split": "train",
+   "split_group": "2a6c4b4469880d2e",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    37
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0055",
+   "object_key": "text:REM 0112",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0112",
+   "split": "validation",
+   "split_group": "f3c1aac373332f0e",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue17.pdf",
+   "witness_pages": [
+    39
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0056",
+   "object_key": "text:REM 0112",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0112",
+   "split": "validation",
+   "split_group": "f3c1aac373332f0e",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue22.pdf",
+   "witness_pages": [
+    26
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue28.pdf#p86",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0057",
+   "object_key": "text:REM 0119",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0119",
+   "split": "train",
+   "split_group": "4811d81bebca0b3f",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue28.pdf",
+   "witness_pages": [
+    86,
+    87
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue28.pdf#p86",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0058",
+   "object_key": "text:REM 0120",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0120",
+   "split": "train",
+   "split_group": "4811d81bebca0b3f",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue28.pdf",
+   "witness_pages": [
+    86
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0059",
+   "object_key": "text:REM 0122",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0122",
+   "split": "test",
+   "split_group": "e4ea4e96cb372c2c",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue17.pdf",
+   "witness_pages": [
+    39
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue29.pdf#p123",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0060",
+   "object_key": "text:REM 0125",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0125",
+   "split": "test",
+   "split_group": "301a4e8d6f622fb5",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue29.pdf",
+   "witness_pages": [
+    123,
+    126
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue28.pdf#p83",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0061",
+   "object_key": "text:REM 0126",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0126",
+   "split": "validation",
+   "split_group": "cd4b28bf9ed59e7e",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue28.pdf",
+   "witness_pages": [
+    83,
+    93
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0062",
+   "object_key": "text:REM 0127",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0127",
+   "split": "train",
+   "split_group": "07416c9529258e59",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    26
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0063",
+   "object_key": "text:REM 0128",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0128",
+   "split": "train",
+   "split_group": "172598e66905b07f",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    23
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0064",
+   "object_key": "text:REM 0130",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0130",
+   "split": "train",
+   "split_group": "ad56995254c419e7",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue17.pdf",
+   "witness_pages": [
+    50
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0065",
+   "object_key": "text:REM 0132",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0132",
+   "split": "test",
+   "split_group": "bc5608b51e08ee4b",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue25.pdf",
+   "witness_pages": [
+    22
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0066",
+   "object_key": "text:REM 0132",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0132",
+   "split": "test",
+   "split_group": "bc5608b51e08ee4b",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    120
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0067",
+   "object_key": "text:REM 0133",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0133",
+   "split": "train",
+   "split_group": "5252f9e9fcbaa206",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue17.pdf",
+   "witness_pages": [
+    50
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0068",
+   "object_key": "text:REM 0137",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0137",
+   "split": "train",
+   "split_group": "80b8261efd78e331",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue17.pdf",
+   "witness_pages": [
+    49
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue18.pdf#p17",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0069",
+   "object_key": "text:REM 0137",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0137",
+   "split": "train",
+   "split_group": "80b8261efd78e331",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue18.pdf",
+   "witness_pages": [
+    17
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": false,
+   "item_id": "B125-0070",
+   "object_key": "text:REM 0137A",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0137A",
+   "split": "test",
+   "split_group": "a8baad4f37403c25",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue26.pdf",
+   "witness_pages": [
+    83
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0071",
+   "object_key": "text:REM 0201",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0201",
+   "split": "train",
+   "split_group": "80b8261efd78e331",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue01.pdf",
+   "witness_pages": [
+    14
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue18.pdf#p17",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0072",
+   "object_key": "text:REM 0201",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0201",
+   "split": "train",
+   "split_group": "80b8261efd78e331",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue18.pdf",
+   "witness_pages": [
+    17
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0073",
+   "object_key": "text:REM 0201",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0201",
+   "split": "train",
+   "split_group": "80b8261efd78e331",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    5
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue21.pdf#p12",
+   "in_frozen_corpus": false,
+   "item_id": "B125-0074",
+   "object_key": "text:REM 0202B",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0202B",
+   "split": "train",
+   "split_group": "1d53017d880055c8",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    12
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0075",
+   "object_key": "text:REM 0203",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0203",
+   "split": "validation",
+   "split_group": "c193285a8520ae39",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    86
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue21.pdf#p12",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0076",
+   "object_key": "text:REM 0207",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0207",
+   "split": "train",
+   "split_group": "1d53017d880055c8",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    12
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0077",
+   "object_key": "text:REM 0209",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0209",
+   "split": "validation",
+   "split_group": "7ddec2c59652e7b7",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    7
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0078",
+   "object_key": "text:REM 0211",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0211",
+   "split": "validation",
+   "split_group": "0a030edf584c9c28",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue16.pdf",
+   "witness_pages": [
+    20
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0079",
+   "object_key": "text:REM 0212",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0212",
+   "split": "test",
+   "split_group": "20061fb348e4e7fe",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    6,
+    7
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0080",
+   "object_key": "text:REM 0213",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0213",
+   "split": "test",
+   "split_group": "56ca4077b3914cf2",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    10,
+    16
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0081",
+   "object_key": "text:REM 0215",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0215",
+   "split": "train",
+   "split_group": "49bd30afae1deb24",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue02.pdf",
+   "witness_pages": [
+    6
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0082",
+   "object_key": "text:REM 0215",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0215",
+   "split": "train",
+   "split_group": "49bd30afae1deb24",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue26.pdf",
+   "witness_pages": [
+    83
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0083",
+   "object_key": "text:REM 0217",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0217",
+   "split": "train",
+   "split_group": "480e96c5bb221bcd",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    10,
+    17
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0084",
+   "object_key": "text:REM 0217",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0217",
+   "split": "train",
+   "split_group": "480e96c5bb221bcd",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    111
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0085",
+   "object_key": "text:REM 0220",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0220",
+   "split": "test",
+   "split_group": "b9ffd483eed95008",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    22
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue21.pdf#p12",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0086",
+   "object_key": "text:REM 0222",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0222",
+   "split": "train",
+   "split_group": "1d53017d880055c8",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    7,
+    12
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0087",
+   "object_key": "text:REM 0224",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0224",
+   "split": "validation",
+   "split_group": "34bb097b8ec3449f",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue16.pdf",
+   "witness_pages": [
+    20
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0088",
+   "object_key": "text:REM 0229",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0229",
+   "split": "train",
+   "split_group": "2db5523414f122c0",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    8,
+    10,
+    16
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0089",
+   "object_key": "text:REM 0233",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0233",
+   "split": "train",
+   "split_group": "40c71af2d5ccb576",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    23
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0090",
+   "object_key": "text:REM 0234",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0234",
+   "split": "validation",
+   "split_group": "f26834be049ee55e",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    86
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0091",
+   "object_key": "text:REM 0236",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0236",
+   "split": "train",
+   "split_group": "aa782ee230e99e00",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    8,
+    10,
+    16
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue21.pdf#p12",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0092",
+   "object_key": "text:REM 0238",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0238",
+   "split": "train",
+   "split_group": "1d53017d880055c8",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    12
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": false,
+   "item_id": "B125-0093",
+   "object_key": "text:REM 0239A",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0239A",
+   "split": "validation",
+   "split_group": "e17d832e5a0c2d26",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    16
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0094",
+   "object_key": "text:REM 0241",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0241",
+   "split": "train",
+   "split_group": "9c7c5aadb7bb36e1",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue14.pdf",
+   "witness_pages": [
+    51
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0095",
+   "object_key": "text:REM 0241",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0241",
+   "split": "train",
+   "split_group": "9c7c5aadb7bb36e1",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue18.pdf",
+   "witness_pages": [
+    7
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0096",
+   "object_key": "text:REM 0245",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0245",
+   "split": "validation",
+   "split_group": "cff9290bd530021a",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    27
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0097",
+   "object_key": "text:REM 0247",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0247",
+   "split": "train",
+   "split_group": "4ccccfa1d67c46d0",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    6
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue28.pdf#p45",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0098",
+   "object_key": "text:REM 0247",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0247",
+   "split": "train",
+   "split_group": "4ccccfa1d67c46d0",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue28.pdf",
+   "witness_pages": [
+    45,
+    52,
+    60
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0099",
+   "object_key": "text:REM 0252",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0252",
+   "split": "test",
+   "split_group": "8875d93c4316eec2",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    16
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0100",
+   "object_key": "text:REM 0258",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0258",
+   "split": "test",
+   "split_group": "4fe467cbd86e1f5c",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    22
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0101",
+   "object_key": "text:REM 0268",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0268",
+   "split": "validation",
+   "split_group": "77b5d26dfdaefc28",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "kush19emb::0803_13_rilly_rev.pdf",
+   "witness_pages": [
+    1
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0102",
+   "object_key": "text:REM 0269",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0269",
+   "split": "test",
+   "split_group": "f8e5776121f143c5",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "kush19emb::0803_13_rilly_rev.pdf",
+   "witness_pages": [
+    6
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0103",
+   "object_key": "text:REM 0269",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0269",
+   "split": "test",
+   "split_group": "f8e5776121f143c5",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    116
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0104",
+   "object_key": "text:REM 0272",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0272",
+   "split": "train",
+   "split_group": "f5b058f5c35678e3",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue17.pdf",
+   "witness_pages": [
+    49
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue21.pdf#p5",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0105",
+   "object_key": "text:REM 0272",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0272",
+   "split": "train",
+   "split_group": "f5b058f5c35678e3",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    5
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0106",
+   "object_key": "text:REM 0277",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0277",
+   "split": "train",
+   "split_group": "4ccccfa1d67c46d0",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    7
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0107",
+   "object_key": "text:REM 0277",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0277",
+   "split": "train",
+   "split_group": "4ccccfa1d67c46d0",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    86
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue28.pdf#p45",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0108",
+   "object_key": "text:REM 0277",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0277",
+   "split": "train",
+   "split_group": "4ccccfa1d67c46d0",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue28.pdf",
+   "witness_pages": [
+    45,
+    52,
+    59,
+    61
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue28.pdf#p45",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0109",
+   "object_key": "text:REM 0278",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0278",
+   "split": "train",
+   "split_group": "4ccccfa1d67c46d0",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue28.pdf",
+   "witness_pages": [
+    45,
+    52,
+    59
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue21.pdf#p12",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0110",
+   "object_key": "text:REM 0282",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0282",
+   "split": "train",
+   "split_group": "1d53017d880055c8",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    12
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0111",
+   "object_key": "text:REM 0285",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0285",
+   "split": "test",
+   "split_group": "fff6b60064ca3638",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    23
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0112",
+   "object_key": "text:REM 0289",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0289",
+   "split": "train",
+   "split_group": "bf8b3b2014dfadba",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue02.pdf",
+   "witness_pages": [
+    2
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0113",
+   "object_key": "text:REM 0290",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0290",
+   "split": "test",
+   "split_group": "8164202f29458936",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    7,
+    8,
+    16
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0114",
+   "object_key": "text:REM 0291",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0291",
+   "split": "train",
+   "split_group": "47ed13784b073d2d",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue14.pdf",
+   "witness_pages": [
+    52
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0115",
+   "object_key": "text:REM 0291",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0291",
+   "split": "train",
+   "split_group": "47ed13784b073d2d",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    10,
+    16
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0116",
+   "object_key": "text:REM 0296",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0296",
+   "split": "train",
+   "split_group": "9da643682ff0aadc",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue16.pdf",
+   "witness_pages": [
+    20
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0117",
+   "object_key": "text:REM 0301",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0301",
+   "split": "train",
+   "split_group": "7d360d6d36fc987c",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue16.pdf",
+   "witness_pages": [
+    20
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0118",
+   "object_key": "text:REM 0301",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0301",
+   "split": "train",
+   "split_group": "7d360d6d36fc987c",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    7
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0119",
+   "object_key": "text:REM 0308",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0308",
+   "split": "validation",
+   "split_group": "68eb56b04781067d",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    10,
+    16
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0120",
+   "object_key": "text:REM 0309",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0309",
+   "split": "test",
+   "split_group": "ce83a09ab131567f",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "kush19emb::0803_13_rilly_rev.pdf",
+   "witness_pages": [
+    8
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0121",
+   "object_key": "text:REM 0314",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0314",
+   "split": "train",
+   "split_group": "840335a3c6bf8d27",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    6
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0122",
+   "object_key": "text:REM 0320",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0320",
+   "split": "test",
+   "split_group": "7a378f841aed2b1f",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    10,
+    16
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0123",
+   "object_key": "text:REM 0324",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0324",
+   "split": "test",
+   "split_group": "0b613a255ad5c030",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    10,
+    16
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0124",
+   "object_key": "text:REM 0325",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0325",
+   "split": "train",
+   "split_group": "f5b058f5c35678e3",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    27
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue21.pdf#p5",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0125",
+   "object_key": "text:REM 0325",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0325",
+   "split": "train",
+   "split_group": "f5b058f5c35678e3",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    5
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0126",
+   "object_key": "text:REM 0326",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0326",
+   "split": "validation",
+   "split_group": "ad1d40a8550292e4",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue14.pdf",
+   "witness_pages": [
+    51
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": false,
+   "item_id": "B125-0127",
+   "object_key": "text:REM 0327N",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0327N",
+   "split": "validation",
+   "split_group": "8636388a08d5b9f6",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue26.pdf",
+   "witness_pages": [
+    85
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0128",
+   "object_key": "text:REM 0328",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0328",
+   "split": "train",
+   "split_group": "decaac35dbae8aeb",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue17.pdf",
+   "witness_pages": [
+    45,
+    50
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0129",
+   "object_key": "text:REM 0332",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0332",
+   "split": "test",
+   "split_group": "9aa066c3b33ae969",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    26
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0130",
+   "object_key": "text:REM 0405",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0405",
+   "split": "train",
+   "split_group": "8abc9fc08f3a1073",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "kush19emb::0803_12_rah-rilly.pdf",
+   "witness_pages": [
+    6
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0131",
+   "object_key": "text:REM 0405",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0405",
+   "split": "train",
+   "split_group": "8abc9fc08f3a1073",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    21
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0132",
+   "object_key": "text:REM 0405",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0405",
+   "split": "train",
+   "split_group": "8abc9fc08f3a1073",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    108
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0133",
+   "object_key": "text:REM 0405",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0405",
+   "split": "train",
+   "split_group": "8abc9fc08f3a1073",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue29.pdf",
+   "witness_pages": [
+    152
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": false,
+   "item_id": "B125-0134",
+   "object_key": "text:REM 0405A",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0405A",
+   "split": "train",
+   "split_group": "5c40f1b1a6111e6f",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    109
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue29.pdf#p114",
+   "in_frozen_corpus": false,
+   "item_id": "B125-0135",
+   "object_key": "text:REM 0410A",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0410A",
+   "split": "test",
+   "split_group": "a28e80c470c43ecc",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue29.pdf",
+   "witness_pages": [
+    114
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": false,
+   "item_id": "B125-0136",
+   "object_key": "text:REM 0412E",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0412E",
+   "split": "train",
+   "split_group": "7516df7f88e30892",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue26.pdf",
+   "witness_pages": [
+    85
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0137",
+   "object_key": "text:REM 0501",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0501",
+   "split": "train",
+   "split_group": "f5b058f5c35678e3",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue11.pdf",
+   "witness_pages": [
+    25,
+    36
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0138",
+   "object_key": "text:REM 0501",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0501",
+   "split": "train",
+   "split_group": "f5b058f5c35678e3",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    6
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue21.pdf#p5",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0139",
+   "object_key": "text:REM 0501",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0501",
+   "split": "train",
+   "split_group": "f5b058f5c35678e3",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    5
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0140",
+   "object_key": "text:REM 0502",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0502",
+   "split": "train",
+   "split_group": "f5b058f5c35678e3",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue11.pdf",
+   "witness_pages": [
+    25
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue21.pdf#p5",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0141",
+   "object_key": "text:REM 0502",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0502",
+   "split": "train",
+   "split_group": "f5b058f5c35678e3",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    5
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0142",
+   "object_key": "text:REM 0503",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0503",
+   "split": "train",
+   "split_group": "4f6097d5ca204b74",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue11.pdf",
+   "witness_pages": [
+    25
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0143",
+   "object_key": "text:REM 0503",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0503",
+   "split": "train",
+   "split_group": "4f6097d5ca204b74",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    17
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0144",
+   "object_key": "text:REM 0504",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0504",
+   "split": "train",
+   "split_group": "e7a09e7b90631f62",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue11.pdf",
+   "witness_pages": [
+    25
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0145",
+   "object_key": "text:REM 0505",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0505",
+   "split": "validation",
+   "split_group": "55908fa5e04032a6",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    21
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0146",
+   "object_key": "text:REM 0506",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0506",
+   "split": "train",
+   "split_group": "308e45e4944f0006",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue11.pdf",
+   "witness_pages": [
+    25
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0147",
+   "object_key": "text:REM 0507",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0507",
+   "split": "train",
+   "split_group": "225d3fd1d86c9e43",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue11.pdf",
+   "witness_pages": [
+    26
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0148",
+   "object_key": "text:REM 0507",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0507",
+   "split": "train",
+   "split_group": "225d3fd1d86c9e43",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue16.pdf",
+   "witness_pages": [
+    20
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0149",
+   "object_key": "text:REM 0508",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0508",
+   "split": "train",
+   "split_group": "f02504000670a6f7",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue16.pdf",
+   "witness_pages": [
+    20
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0150",
+   "object_key": "text:REM 0509",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0509",
+   "split": "test",
+   "split_group": "70a8c3263a3a3486",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue16.pdf",
+   "witness_pages": [
+    20
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0151",
+   "object_key": "text:REM 0510",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0510",
+   "split": "train",
+   "split_group": "a78916c2c0a6013f",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue11.pdf",
+   "witness_pages": [
+    26
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0152",
+   "object_key": "text:REM 0511",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0511",
+   "split": "validation",
+   "split_group": "45799d23f2ab854a",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue11.pdf",
+   "witness_pages": [
+    26
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0153",
+   "object_key": "text:REM 0517",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0517",
+   "split": "validation",
+   "split_group": "a14a0f93fdd11664",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue11.pdf",
+   "witness_pages": [
+    27
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0154",
+   "object_key": "text:REM 0518",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0518",
+   "split": "validation",
+   "split_group": "b3bc5a46c9633f0c",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    112
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0155",
+   "object_key": "text:REM 0519",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0519",
+   "split": "train",
+   "split_group": "9b2cc4d6edd308ce",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    24
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0156",
+   "object_key": "text:REM 0519",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0519",
+   "split": "train",
+   "split_group": "9b2cc4d6edd308ce",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    7
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue27.pdf#p39",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0157",
+   "object_key": "text:REM 0519",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0519",
+   "split": "train",
+   "split_group": "9b2cc4d6edd308ce",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    39
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0158",
+   "object_key": "text:REM 0521",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0521",
+   "split": "train",
+   "split_group": "6a7af25d16d87445",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "kush19emb::0803_13_rilly_rev.pdf",
+   "witness_pages": [
+    16
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0159",
+   "object_key": "text:REM 0521",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0521",
+   "split": "train",
+   "split_group": "6a7af25d16d87445",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue14.pdf",
+   "witness_pages": [
+    49
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0160",
+   "object_key": "text:REM 0521",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0521",
+   "split": "train",
+   "split_group": "6a7af25d16d87445",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue26.pdf",
+   "witness_pages": [
+    85
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0161",
+   "object_key": "text:REM 0521",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0521",
+   "split": "train",
+   "split_group": "6a7af25d16d87445",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    108
+   ]
+  },
+  {
+   "image_witness": "sfdas-mnl-issue21.pdf#p12",
+   "in_frozen_corpus": true,
+   "item_id": "B125-0162",
+   "object_key": "text:REM 0522",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0522",
+   "split": "train",
+   "split_group": "1d53017d880055c8",
+   "tier": "T3",
+   "tier_basis": "witness page flagged as an image page in the pinned page accounting; the page's identity as a witness of this inscription is established by the join attestation, whose extraction the join verified at the fj5 standard (critical-span agreement 1,282 of 1,307 REM instances, 98.1 percent)",
+   "witness_file": "sfdas-mnl-issue21.pdf",
+   "witness_pages": [
+    12
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0163",
+   "object_key": "text:REM 0534",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "OCR"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0534",
+   "split": "train",
+   "split_group": "7b6ef65d8d0e60ea",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue27.pdf",
+   "witness_pages": [
+    111
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0164",
+   "object_key": "text:REM 0535",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0535",
+   "split": "train",
+   "split_group": "710466171096eeef",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue11.pdf",
+   "witness_pages": [
+    29
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0165",
+   "object_key": "text:REM 0535",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0535",
+   "split": "train",
+   "split_group": "710466171096eeef",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue19.pdf",
+   "witness_pages": [
+    26
+   ]
+  },
+  {
+   "image_witness": null,
+   "in_frozen_corpus": true,
+   "item_id": "B125-0166",
+   "object_key": "text:REM 0541",
+   "object_key_source": "text_default",
+   "page_grades": [
+    "TEXT_LAYER"
+   ],
+   "partition_class": "CORPUS_DEVELOPMENT",
+   "register": "unrecorded",
+   "rem_key": "REM 0541",
+   "split": "test",
+   "split_group": "dce9d620b09bfaa6",
+   "tier": "T4",
+   "tier_basis": "attestation joins the key to a witness page that is not flagged as an image page in the pinned page accounting; no verified image-to-inscription join on file (demotion by default, Spec 125 section 3.2)",
+   "witness_file": "sfdas-mnl-issue11.pdf",
+   "witness_pages": [
+    29
+   ]
+  }
+ ],
+ "pins": {
+  "inscriptions.jsonl": "1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4",
+  "join-summary.json": "e66da727a95f42fe5a54ebcf12e5ae3e14455b56f6ee85acb28a5e974fe385af",
+  "objects-full.csv": "3a34bfb9124dfd6d41d14c5401b5985f9ae2d2ca82a52259503445b0bae23064",
+  "page-accounting-full.csv": "4009b876778722813dac7529ad5b222fd8c6fd0c2b157a6a655011a4b3413150",
+  "texts-full.csv": "b731c7dd4c50725a40f349f356c33505c318dd5dbca66d0f335018aa41577389"
+ },
+ "register_note": "no per-text script register (cursive vs hieroglyphic) is recorded in the pinned artifacts; every item files register as unrecorded, and per-tier per-register counts are the unrecorded row",
+ "spec": "125-meroitic-sign-recogniser",
+ "split_counts": {
+  "test": 25,
+  "train": 116,
+  "validation": 25
+ },
+ "split_groups": 96,
+ "split_rule": "closure of the item set under shared object key and shared witness family, where the witness family is the plate lineage the join records: items sharing a witness image page (file and page, image flag set in the pinned page accounting) are one family; a page carrying no image has no plate lineage to share and confers no family relation. Coarser readings are measured and filed in the construction record (family as the witness file: one closure group of all 166 items; family as any shared witness page: 27 groups, largest 111 — both chain through co-discussion in the journal literature, which is not a property of any witness image). Groups assigned whole, largest first by (size, group hash), each to the split furthest below its target share (train 0.70, validation 0.15, test 0.15)",
+ "task": "T009",
+ "tier_counts": {
+  "T1": 0,
+  "T2": 0,
+  "T3": 43,
+  "T4": 123,
+  "T5": 0
+ },
+ "tier_rule": "strongest tier whose verification is carried on file; T1 requires sign-level alignments verified on file (none exist in the pinned artifacts: 0 items); T2 requires line-image to transliterated-line joins verified at line level (none exist in the pinned artifacts: 0 items); T3 = attested witness page flagged as an image page in the pinned page accounting; T4 = the demotion default otherwise",
+ "universe": {
+  "attestation_records_total": 1102,
+  "development_keys_in_join": 137,
+  "distinct_keys": 114,
+  "items": 166,
+  "rule": "attestation records whose key's partition class is CORPUS_DEVELOPMENT (Spec 125 section 3.1)"
+ },
+ "version": "v1"
+}
