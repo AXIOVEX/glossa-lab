@@ -3,8 +3,8 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "81b032c2aff390d68fb0f28abf230a2a7b0802783e11dd7130028e6095e9d8e1",
-  "ledger_lines": 1260,
+  "ledger_sha256": "02fdb90a209f2694a31b6957a04832f28f1f8f788ca13cb957563e9109183d34",
+  "ledger_lines": 1267,
   "ledger_date": "2026-12-07",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
@@ -7266,6 +7266,48 @@
   },
   {
    "id": "129-cross-family-checks/C129-4",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "126-meroitic-posterior-structure-induction/C126-3",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "126-meroitic-posterior-structure-induction/C126-1",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "126-meroitic-posterior-structure-induction/C126-4",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "126-meroitic-posterior-structure-induction/C126-2",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "126-meroitic-posterior-structure-induction/C126-7",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "126-meroitic-posterior-structure-induction/C126-6",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "126-meroitic-posterior-structure-induction/C126-5",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
@@ -28615,6 +28657,83 @@
    ]
   },
   {
+   "row": "126-meroitic-posterior-structure-induction/C126-1",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "126-meroitic-posterior-structure-induction/C126-1",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "126-meroitic-posterior-structure-induction/C126-2",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "126-meroitic-posterior-structure-induction/C126-2",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "126-meroitic-posterior-structure-induction/C126-3",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "126-meroitic-posterior-structure-induction/C126-3",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "126-meroitic-posterior-structure-induction/C126-4",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "126-meroitic-posterior-structure-induction/C126-4",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "126-meroitic-posterior-structure-induction/C126-5",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "126-meroitic-posterior-structure-induction/C126-5",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "126-meroitic-posterior-structure-induction/C126-6",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "126-meroitic-posterior-structure-induction/C126-6",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "126-meroitic-posterior-structure-induction/C126-7",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "126-meroitic-posterior-structure-induction/C126-7",
+    "spec.md"
+   ]
+  },
+  {
    "row": "128-eteocypriot-candidate-ranking/C128-1",
    "column": "spec.md",
    "column_class": "documents",
@@ -28936,8 +29055,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1210,
-  "rows_with_cells": 1196,
+  "rows_total": 1217,
+  "rows_with_cells": 1203,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -29295,30 +29414,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1733,
+  "cells_total": 1740,
   "cells_by_relation": {
-   "supports": 1726,
+   "supports": 1733,
    "opposes": 7,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1726,
+   "documents": 1733,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1201,
-   "total": 1210,
+   "covered": 1208,
+   "total": 1217,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1187,
-     "total": 1187
+     "covered": 1194,
+     "total": 1194
     }
    }
   },
