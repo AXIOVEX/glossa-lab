@@ -143,27 +143,6 @@ reported, not a gate (owner ruling, 2026-12-07).
 
 ## Merge outcome (2026-12-09)
 
-PR #915 merged at 
-(2026-12-09T11:09:45Z), over the Spec 126 execution landing
-(), which touched only Spec 126 spec files and did
-not move the ledger or any generated layer. GitHub Actions
-returned no verdict on either head: run 48282289750 (pass 1)
-and run 48288140703 (pass 2) each failed all 10 jobs in 2–4
-seconds with 0 steps executed, verified per job through the
-API. The PR landed under the fleet local-CI substitution on
-the exact-tree results recorded above (full backend suite
-3,101 passed / 0 failed; census 114 passed / 0 failed; ledger
-gate 32 PASS / 0 FAIL / 1 NOT-RUN), with the branch-policy
-override the substitution requires; both substitution notes
-are on the PR. **Owed and tracked:** an Actions re-run of the
-merged head, to replace the no-verdict runs with a genuine
-per-job read when Actions job startup recovers. The branch
-and the worker clone were deleted in the same motion as the
-merge. Benchmark construction (T009) follows under a
-follow-up branch off this merged registration.
-
-## Merge outcome (2026-12-09)
-
 PR #915 merged at `421f55029b765527fa3a316a35b207706664505c`
 (2026-12-09T11:09:45Z), over the Spec 126 execution landing
 (`fb90959f`), which touched only Spec 126 spec files and did
