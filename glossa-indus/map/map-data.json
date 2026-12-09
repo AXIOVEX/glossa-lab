@@ -3,10 +3,10 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl through glossa-indus/matrix/matrix.json and the settling records of record",
  "generated_by": "tools/ledger/generate_map.py (backend/glossa_lab/map_generate.py)",
  "header": {
-  "claims_total": 1217,
+  "claims_total": 1224,
   "claims_by_status": {
    "contradicted": 4,
-   "draft": 1193,
+   "draft": 1200,
    "partially_falsified": 1,
    "partially_supported": 3,
    "strongly_supported": 2,
@@ -55,18 +55,18 @@
    "reason": "the anchors register records no review dates for the pending validations, so they appear as a count, not as dated items (decision Q4)"
   },
   "as_of": {
-   "ledger_sha256": "02fdb90a209f2694a31b6957a04832f28f1f8f788ca13cb957563e9109183d34",
-   "ledger_lines": 1267,
+   "ledger_sha256": "ea3e5d9be45c547f4b523daa48860cc45527debc49ed1acb22a93b1819268f79",
+   "ledger_lines": 1274,
    "ledger_date": "2026-12-07",
    "ledger_schema": "ledger-schema v1",
    "matrix_defs": "matrix-defs v1",
    "map_defs": "map-defs v1",
    "settle_semantics": "glossa-settle-1",
-   "matrix_sha256": "ab4a4910fa78d4412c51abd1903d0d010a0445d83b31999b8de3b7be149c1d74",
+   "matrix_sha256": "3618eed65884c0c5aac0f9670e57a60963fd743a6e6df7b62031864f165e4e68",
    "anchors_register_sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-   "assignment_sets_sha256": "29c2ff424ed86856faca97847250817032aaeea0fef215e8e61dd31c2e7fdb3f",
-   "comparison_sha256": "36af649d51c84a7e28183f0a5f3ba95897c7be13c0ad1a4e6df445abc32054af",
-   "settling_canonical_sha256": "b738064d87b9f5475bda9d09bb666b56f68877bcd3bfeb1dd881f11e45bfea0d"
+   "assignment_sets_sha256": "6d47a30dae750c58fe9a5e4d0c2d833d0ec83591911b91eef01a9c9c30ad6076",
+   "comparison_sha256": "65bc4e4a179cf0ee30caca8271ebfb98363691b96e5e0d9a9f9ef82a32f0cfc8",
+   "settling_canonical_sha256": "d47497d679bf8d9cd5e365000ddcf0cab27403e6b40f6b4d059a1a4c628ef9a5"
   }
  },
  "elements": [
@@ -9802,6 +9802,62 @@
    "kind": "claim",
    "id": "126-meroitic-posterior-structure-induction/C126-5",
    "statement": "The outcome is the filed outcome: a preflight pass in full licenses this study's corpus induction (ranked candidates with margins and full generation provenance, no meanings assigned) and nothing else; a failure of any gated fixture proof, any gated P-0 leg, or any preflight leg closes the study as filed under section 8, and a further successor design is a new registration on a new owner commission, outside this registration - as this study itself was commissioned (the owner's commission of 2026-12-07) rather than continued from Spec 114. Does not establish: that a passed study would constitute a decipherment result, or that a failed study falsifies structure induction for Meroitic in general; either outcome is a finding about this design at this corpus (or, at P-0, about this design at any corpus of this shape).",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "125-meroitic-sign-recogniser/C125-1",
+   "statement": "The objective of spec.md §1, the objects and pins of §2, the benchmark construction of §3, the recogniser design of §4, the relation to prior work of §5, the sequencing and closure of §6, the non-interference of §7, and the kill criteria of §8 are the Meroitic Sign Recogniser of this spec, and no work under it runs under any other design. Does not establish: that the construction will reach any tier yield, that any evaluation will be registered, or that the study will reach any particular outcome.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "125-meroitic-sign-recogniser/C125-6",
+   "statement": "The claim of this line is exactly Meroitic-first and benchmark-first: the first image–text benchmark for Meroitic and the first Meroitic recogniser design registered against a frozen benchmark, with Dixit et al. 2025 standing as the Indus precedent and engineering reference and no wider first claimed. The tier rules, split rules, two-output contract, metric definitions, and track separation of spec.md §§3–4 are frozen at registration; the construction measures yields under those rules and does not redesign them, lower a tier rule to manufacture yield, or relax a grouping rule to make a freeze pass. Does not establish: that no Meroitic recogniser will ever be built elsewhere — the bound is on this program's claim, stated against the census's finding that none exists anywhere at registration.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "125-meroitic-sign-recogniser/C125-3",
+   "statement": "Under spec.md §3, the construction universe is exactly the join's CORPUS_DEVELOPMENT attestation records; every item carries exactly one tier assigned by the verification it carries on file, with basis-less items demoted to T4; the protected partitions (the 33 held-out texts, the validation reserve, the 434 CANDIDATE_NEW_SEALED keys) enter no tier and no split; the splits are grouped by object and by witness family under the closure rule, with the test membership and manifest hash pinned before any training exists; and the 41 Object rows serve as grouping keys only, unpromoted, supplying no label. Does not establish: that the measured yields will support either track's evaluation — §3.5's scale honesty governs that question, and the construction record answers it with figures, not with this claim.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "125-meroitic-sign-recogniser/C125-2",
+   "statement": "The joined corpus stands in tower custody at corpus-join-2026-12-04/work/fulljoin/: texts-full.csv at SHA-256 b731c7dd4c50725a40f349f356c33505c318dd5dbca66d0f335018aa41577389 (651 rows, one per distinct REM key), objects-full.csv at 3a34bfb9124dfd6d41d14c5401b5985f9ae2d2ca82a52259503445b0bae23064 (the 41 candidate-grade Object rows), join-summary.json at e66da727a95f42fe5a54ebcf12e5ae3e14455b56f6ee85acb28a5e974fe385af, and page-accounting-full.csv at 4009b876778722813dac7529ad5b222fd8c6fd0c2b157a6a655011a4b3413150 (18,612 page units); the join summary of record states 651 distinct REM keys (344 multi-witness; CORPUS_DEVELOPMENT 137, HELDOUT 13, RESERVE 67, CANDIDATE_NEW_SEALED 434) and 1,102 attestation records over 517 distinct non-protected texts. The corpus of record stands at glossa-custody/spec097/meroitic-kovetsky-src/data/inscriptions.jsonl, SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4: 368 distinct texts, 335 development / 33 held-out. These are the objects the construction derives from, and none is edited by this study under any outcome. Does not establish: that the join is correct — its correctness is the corpus join commission's record, and the benchmark inherits the join as its object, not as its finding.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "125-meroitic-sign-recogniser/C125-4",
+   "statement": "Under spec.md §§4.3 and 4.7, every evaluated item files ŷ_visual from the image alone and, where a prior is applied, ŷ_assisted as a rescoring restricted to the visually admissible set L(I): the prior never introduces a sign or a sequence outside L(I) into any output, an abstention is never filled by the prior, and the diplomatic output of any pre-annotation is ŷ_visual. Machine output enters the transcription protocol as pre-annotation and candidate list for human adjudication; it is never the transcription of record. Does not establish: that any recogniser will be built, or that its outputs will be accurate — the contract governs the form of any output, not its quality.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "125-meroitic-sign-recogniser/C125-7",
+   "statement": "This registration moves no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program: the corpus of record and the gold files stand unedited, the protected partitions stand untouched, the 41 Object rows stand unpromoted at candidate grade, Spec 123's benchmark and Spec 124's inventory stand as filed, and no transcription of record changes, which only human adjudication under the census protocol can effect. Does not establish: that the program's other standings are correct — only that this registration does not move them.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "125-meroitic-sign-recogniser/C125-5",
+   "statement": "Under spec.md §§4.5 and 4.6, the cursive (line-level CTC) and hieroglyphic (detection + explicit reading-order) tracks are evaluated separately before any unified recogniser is registered; SER as defined in §4.5 and the §4.5 calibration measures are the metrics of record; no recogniser output on material outside the benchmark is scoreable without a passed conformance preflight under an evaluation registration; and performance bars are set by the first evaluation registration from the construction's measured yields — none is set by this registration, and the ChatGPT review's proposed gates (50 held-out inscriptions; SER ≤15% / ≤25%; accepted-sign precision ≥98%) stand as proposed, not adopted. Does not establish: that either track will pass a preflight or reach any performance — those are the evaluation registrations' measurements, not this registration's claims.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
@@ -31150,6 +31206,83 @@
   },
   {
    "from": "spec.md",
+   "to": "125-meroitic-sign-recogniser/C125-1",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "125-meroitic-sign-recogniser/C125-1",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "125-meroitic-sign-recogniser/C125-2",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "125-meroitic-sign-recogniser/C125-2",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "125-meroitic-sign-recogniser/C125-3",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "125-meroitic-sign-recogniser/C125-3",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "125-meroitic-sign-recogniser/C125-4",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "125-meroitic-sign-recogniser/C125-4",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "125-meroitic-sign-recogniser/C125-5",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "125-meroitic-sign-recogniser/C125-5",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "125-meroitic-sign-recogniser/C125-6",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "125-meroitic-sign-recogniser/C125-6",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "125-meroitic-sign-recogniser/C125-7",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "125-meroitic-sign-recogniser/C125-7",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
    "to": "126-meroitic-posterior-structure-induction/C126-1",
    "rel": "supports",
    "rule": "R2",
@@ -37627,6 +37760,41 @@
    "constrains": 0
   },
   "126-meroitic-posterior-structure-induction/C126-5": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "125-meroitic-sign-recogniser/C125-1": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "125-meroitic-sign-recogniser/C125-6": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "125-meroitic-sign-recogniser/C125-3": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "125-meroitic-sign-recogniser/C125-2": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "125-meroitic-sign-recogniser/C125-4": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "125-meroitic-sign-recogniser/C125-7": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "125-meroitic-sign-recogniser/C125-5": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
@@ -44932,6 +45100,48 @@
    },
    {
     "id": "126-meroitic-posterior-structure-induction/C126-5",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "125-meroitic-sign-recogniser/C125-1",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "125-meroitic-sign-recogniser/C125-6",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "125-meroitic-sign-recogniser/C125-3",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "125-meroitic-sign-recogniser/C125-2",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "125-meroitic-sign-recogniser/C125-4",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "125-meroitic-sign-recogniser/C125-7",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "125-meroitic-sign-recogniser/C125-5",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
@@ -66281,6 +66491,83 @@
     ]
    },
    {
+    "row": "125-meroitic-sign-recogniser/C125-1",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "125-meroitic-sign-recogniser/C125-1",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "125-meroitic-sign-recogniser/C125-2",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "125-meroitic-sign-recogniser/C125-2",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "125-meroitic-sign-recogniser/C125-3",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "125-meroitic-sign-recogniser/C125-3",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "125-meroitic-sign-recogniser/C125-4",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "125-meroitic-sign-recogniser/C125-4",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "125-meroitic-sign-recogniser/C125-5",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "125-meroitic-sign-recogniser/C125-5",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "125-meroitic-sign-recogniser/C125-6",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "125-meroitic-sign-recogniser/C125-6",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "125-meroitic-sign-recogniser/C125-7",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "125-meroitic-sign-recogniser/C125-7",
+     "spec.md"
+    ]
+   },
+   {
     "row": "126-meroitic-posterior-structure-induction/C126-1",
     "column": "spec.md",
     "column_class": "documents",
@@ -66679,8 +66966,8 @@
    }
   ],
   "coverage": {
-   "rows_total": 1217,
-   "rows_with_cells": 1203,
+   "rows_total": 1224,
+   "rows_with_cells": 1210,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -67038,30 +67325,30 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1740,
+   "cells_total": 1747,
    "cells_by_relation": {
-    "supports": 1733,
+    "supports": 1740,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1733,
+    "documents": 1740,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
    },
    "falsifier_coverage": {
-    "covered": 1208,
-    "total": 1217,
+    "covered": 1215,
+    "total": 1224,
     "by_population": {
      "extracted": {
       "covered": 14,
       "total": 23
      },
      "bundle": {
-      "covered": 1194,
-      "total": 1194
+      "covered": 1201,
+      "total": 1201
      }
     }
    },
@@ -72130,8 +72417,8 @@
    }
   },
   "matrix_coverage": {
-   "rows_total": 1217,
-   "rows_with_cells": 1203,
+   "rows_total": 1224,
+   "rows_with_cells": 1210,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -72489,15 +72776,15 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1740,
+   "cells_total": 1747,
    "cells_by_relation": {
-    "supports": 1733,
+    "supports": 1740,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1733,
+    "documents": 1740,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
@@ -72566,7 +72853,7 @@
   "claim_population": {
    "by_status": {
     "contradicted": 4,
-    "draft": 1193,
+    "draft": 1200,
     "partially_falsified": 1,
     "partially_supported": 3,
     "strongly_supported": 2,
@@ -72576,26 +72863,26 @@
    },
    "by_stage": {
     "checked": 3,
-    "created": 1162,
+    "created": 1169,
     "explained": 8
    },
    "no_stage_recorded": 44,
    "by_population": {
-    "bundle": 1194,
+    "bundle": 1201,
     "extracted": 23
    }
   },
   "falsifier_census": {
-   "covered": 1208,
-   "total": 1217,
+   "covered": 1215,
+   "total": 1224,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1194,
-     "total": 1194
+     "covered": 1201,
+     "total": 1201
     }
    },
    "gap_claims": [
@@ -72612,8 +72899,8 @@
   },
   "aee_state_census": {
    "with_state": 0,
-   "without_state": 1217,
-   "total": 1217
+   "without_state": 1224,
+   "total": 1224
   },
   "unresolved": {
    "sign_mentions": [
@@ -74099,7 +74386,7 @@
     "runs": [
      {
       "candidate": "incumbent",
-      "record": "settling-20261209T093809Z-13de17",
+      "record": "settling-20261209T104514Z-d3c270",
       "via_signs": [
        "mahadevan:70"
       ],
@@ -74113,7 +74400,7 @@
      },
      {
       "candidate": "full-register",
-      "record": "settling-20261209T093810Z-4a7f5c",
+      "record": "settling-20261209T104514Z-565060",
       "via_signs": [
        "mahadevan:72",
        "mahadevan:64",
@@ -189136,6 +189423,601 @@
     },
     "sign_records": []
    }
+  },
+  "125-meroitic-sign-recogniser/C125-1": {
+   "id": "125-meroitic-sign-recogniser/C125-1",
+   "statement": "The objective of spec.md §1, the objects and pins of §2, the benchmark construction of §3, the recogniser design of §4, the relation to prior work of §5, the sequencing and closure of §6, the non-interference of §7, and the kill criteria of §8 are the Meroitic Sign Recogniser of this spec, and no work under it runs under any other design. Does not establish: that the construction will reach any tier yield, that any evaluation will be registered, or that the study will reach any particular outcome.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "Work executed under a design other than its registration; a benchmark item tiered, a split formed, or a recogniser output produced other than under §§3 and 4; an outcome filed that is not the mechanical consequence of a registered act over its filed pins."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C125-1",
+     "document_id": null,
+     "path": "specs/125-meroitic-sign-recogniser/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "86a085dcd23b4c8aca7bf4d51b8dbc72f45fbde1522bc65f9bee066b1bab37fd",
+     "spec": "125-meroitic-sign-recogniser"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "125-meroitic-sign-recogniser/C125-1",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "125-meroitic-sign-recogniser/C125-1",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C125-1",
+     "document_id": null,
+     "path": "specs/125-meroitic-sign-recogniser/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "86a085dcd23b4c8aca7bf4d51b8dbc72f45fbde1522bc65f9bee066b1bab37fd",
+     "spec": "125-meroitic-sign-recogniser"
+    },
+    "sign_records": []
+   }
+  },
+  "125-meroitic-sign-recogniser/C125-6": {
+   "id": "125-meroitic-sign-recogniser/C125-6",
+   "statement": "The claim of this line is exactly Meroitic-first and benchmark-first: the first image–text benchmark for Meroitic and the first Meroitic recogniser design registered against a frozen benchmark, with Dixit et al. 2025 standing as the Indus precedent and engineering reference and no wider first claimed. The tier rules, split rules, two-output contract, metric definitions, and track separation of spec.md §§3–4 are frozen at registration; the construction measures yields under those rules and does not redesign them, lower a tier rule to manufacture yield, or relax a grouping rule to make a freeze pass. Does not establish: that no Meroitic recogniser will ever be built elsewhere — the bound is on this program's claim, stated against the census's finding that none exists anywhere at registration.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "A record of this study claiming a wider first for ancient-script recognition in general; a tier rule, split rule, contract term, metric definition, or track boundary applied in any form other than its registered form; a yield figure produced by relaxing a registered rule."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C125-6",
+     "document_id": null,
+     "path": "specs/125-meroitic-sign-recogniser/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "86a085dcd23b4c8aca7bf4d51b8dbc72f45fbde1522bc65f9bee066b1bab37fd",
+     "spec": "125-meroitic-sign-recogniser"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "125-meroitic-sign-recogniser/C125-6",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "125-meroitic-sign-recogniser/C125-6",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C125-6",
+     "document_id": null,
+     "path": "specs/125-meroitic-sign-recogniser/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "86a085dcd23b4c8aca7bf4d51b8dbc72f45fbde1522bc65f9bee066b1bab37fd",
+     "spec": "125-meroitic-sign-recogniser"
+    },
+    "sign_records": []
+   }
+  },
+  "125-meroitic-sign-recogniser/C125-3": {
+   "id": "125-meroitic-sign-recogniser/C125-3",
+   "statement": "Under spec.md §3, the construction universe is exactly the join's CORPUS_DEVELOPMENT attestation records; every item carries exactly one tier assigned by the verification it carries on file, with basis-less items demoted to T4; the protected partitions (the 33 held-out texts, the validation reserve, the 434 CANDIDATE_NEW_SEALED keys) enter no tier and no split; the splits are grouped by object and by witness family under the closure rule, with the test membership and manifest hash pinned before any training exists; and the 41 Object rows serve as grouping keys only, unpromoted, supplying no label. Does not establish: that the measured yields will support either track's evaluation — §3.5's scale honesty governs that question, and the construction record answers it with figures, not with this claim.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "A manifest item from a protected partition; an item with two tiers, or a tier above T4 without its verification basis on file; a split group straddling splits; test material used for training, validation, rule decisions, or augmentation sourcing; an Object row promoted, or an item label derived from an Object row, under colour of this study."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C125-3",
+     "document_id": null,
+     "path": "specs/125-meroitic-sign-recogniser/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "86a085dcd23b4c8aca7bf4d51b8dbc72f45fbde1522bc65f9bee066b1bab37fd",
+     "spec": "125-meroitic-sign-recogniser"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "125-meroitic-sign-recogniser/C125-3",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "125-meroitic-sign-recogniser/C125-3",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C125-3",
+     "document_id": null,
+     "path": "specs/125-meroitic-sign-recogniser/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "86a085dcd23b4c8aca7bf4d51b8dbc72f45fbde1522bc65f9bee066b1bab37fd",
+     "spec": "125-meroitic-sign-recogniser"
+    },
+    "sign_records": []
+   }
+  },
+  "125-meroitic-sign-recogniser/C125-2": {
+   "id": "125-meroitic-sign-recogniser/C125-2",
+   "statement": "The joined corpus stands in tower custody at corpus-join-2026-12-04/work/fulljoin/: texts-full.csv at SHA-256 b731c7dd4c50725a40f349f356c33505c318dd5dbca66d0f335018aa41577389 (651 rows, one per distinct REM key), objects-full.csv at 3a34bfb9124dfd6d41d14c5401b5985f9ae2d2ca82a52259503445b0bae23064 (the 41 candidate-grade Object rows), join-summary.json at e66da727a95f42fe5a54ebcf12e5ae3e14455b56f6ee85acb28a5e974fe385af, and page-accounting-full.csv at 4009b876778722813dac7529ad5b222fd8c6fd0c2b157a6a655011a4b3413150 (18,612 page units); the join summary of record states 651 distinct REM keys (344 multi-witness; CORPUS_DEVELOPMENT 137, HELDOUT 13, RESERVE 67, CANDIDATE_NEW_SEALED 434) and 1,102 attestation records over 517 distinct non-protected texts. The corpus of record stands at glossa-custody/spec097/meroitic-kovetsky-src/data/inscriptions.jsonl, SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4: 368 distinct texts, 335 development / 33 held-out. These are the objects the construction derives from, and none is edited by this study under any outcome. Does not establish: that the join is correct — its correctness is the corpus join commission's record, and the benchmark inherits the join as its object, not as its finding.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "Any pinned file failing to reproduce its stated hash, row count, partition figures, or text counts on re-derivation; any edit of a pinned object under colour of this study."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C125-2",
+     "document_id": null,
+     "path": "specs/125-meroitic-sign-recogniser/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "86a085dcd23b4c8aca7bf4d51b8dbc72f45fbde1522bc65f9bee066b1bab37fd",
+     "spec": "125-meroitic-sign-recogniser"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "125-meroitic-sign-recogniser/C125-2",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "125-meroitic-sign-recogniser/C125-2",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C125-2",
+     "document_id": null,
+     "path": "specs/125-meroitic-sign-recogniser/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "86a085dcd23b4c8aca7bf4d51b8dbc72f45fbde1522bc65f9bee066b1bab37fd",
+     "spec": "125-meroitic-sign-recogniser"
+    },
+    "sign_records": []
+   }
+  },
+  "125-meroitic-sign-recogniser/C125-4": {
+   "id": "125-meroitic-sign-recogniser/C125-4",
+   "statement": "Under spec.md §§4.3 and 4.7, every evaluated item files ŷ_visual from the image alone and, where a prior is applied, ŷ_assisted as a rescoring restricted to the visually admissible set L(I): the prior never introduces a sign or a sequence outside L(I) into any output, an abstention is never filled by the prior, and the diplomatic output of any pre-annotation is ŷ_visual. Machine output enters the transcription protocol as pre-annotation and candidate list for human adjudication; it is never the transcription of record. Does not establish: that any recogniser will be built, or that its outputs will be accurate — the contract governs the form of any output, not its quality.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "An output in which a prior-introduced sign or sequence outside L(I) appears; an abstention filled by a prior; machine output filed, cited, or served as a transcription of record under colour of this study."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C125-4",
+     "document_id": null,
+     "path": "specs/125-meroitic-sign-recogniser/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "86a085dcd23b4c8aca7bf4d51b8dbc72f45fbde1522bc65f9bee066b1bab37fd",
+     "spec": "125-meroitic-sign-recogniser"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "125-meroitic-sign-recogniser/C125-4",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "125-meroitic-sign-recogniser/C125-4",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C125-4",
+     "document_id": null,
+     "path": "specs/125-meroitic-sign-recogniser/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "86a085dcd23b4c8aca7bf4d51b8dbc72f45fbde1522bc65f9bee066b1bab37fd",
+     "spec": "125-meroitic-sign-recogniser"
+    },
+    "sign_records": []
+   }
+  },
+  "125-meroitic-sign-recogniser/C125-7": {
+   "id": "125-meroitic-sign-recogniser/C125-7",
+   "statement": "This registration moves no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program: the corpus of record and the gold files stand unedited, the protected partitions stand untouched, the 41 Object rows stand unpromoted at candidate grade, Spec 123's benchmark and Spec 124's inventory stand as filed, and no transcription of record changes, which only human adjudication under the census protocol can effect. Does not establish: that the program's other standings are correct — only that this registration does not move them.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "A diff attributable to this registration in any other spec's standings, records of outcome, or frozen objects, beyond the cascade surfaces the registration record names (the claims ledger, the canonical pin, the settling run store, the generated layers, and the census pins); a transcription of record changed under colour of machine output."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C125-7",
+     "document_id": null,
+     "path": "specs/125-meroitic-sign-recogniser/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "86a085dcd23b4c8aca7bf4d51b8dbc72f45fbde1522bc65f9bee066b1bab37fd",
+     "spec": "125-meroitic-sign-recogniser"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "125-meroitic-sign-recogniser/C125-7",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "125-meroitic-sign-recogniser/C125-7",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C125-7",
+     "document_id": null,
+     "path": "specs/125-meroitic-sign-recogniser/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "86a085dcd23b4c8aca7bf4d51b8dbc72f45fbde1522bc65f9bee066b1bab37fd",
+     "spec": "125-meroitic-sign-recogniser"
+    },
+    "sign_records": []
+   }
+  },
+  "125-meroitic-sign-recogniser/C125-5": {
+   "id": "125-meroitic-sign-recogniser/C125-5",
+   "statement": "Under spec.md §§4.5 and 4.6, the cursive (line-level CTC) and hieroglyphic (detection + explicit reading-order) tracks are evaluated separately before any unified recogniser is registered; SER as defined in §4.5 and the §4.5 calibration measures are the metrics of record; no recogniser output on material outside the benchmark is scoreable without a passed conformance preflight under an evaluation registration; and performance bars are set by the first evaluation registration from the construction's measured yields — none is set by this registration, and the ChatGPT review's proposed gates (50 held-out inscriptions; SER ≤15% / ≤25%; accepted-sign precision ≥98%) stand as proposed, not adopted. Does not establish: that either track will pass a preflight or reach any performance — those are the evaluation registrations' measurements, not this registration's claims.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-07",
+   "falsifier": [
+    "A unified recogniser evaluated before the two tracks are separately evaluated; an output scored without a passed preflight on file; a performance bar applied that this registration or an evaluation registration did not set; SER or calibration computed in any form other than §4.5's."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C125-5",
+     "document_id": null,
+     "path": "specs/125-meroitic-sign-recogniser/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "86a085dcd23b4c8aca7bf4d51b8dbc72f45fbde1522bc65f9bee066b1bab37fd",
+     "spec": "125-meroitic-sign-recogniser"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "125-meroitic-sign-recogniser/C125-5",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "125-meroitic-sign-recogniser/C125-5",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C125-5",
+     "document_id": null,
+     "path": "specs/125-meroitic-sign-recogniser/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "86a085dcd23b4c8aca7bf4d51b8dbc72f45fbde1522bc65f9bee066b1bab37fd",
+     "spec": "125-meroitic-sign-recogniser"
+    },
+    "sign_records": []
+   }
   }
  },
  "settling": {
@@ -189143,7 +190025,7 @@
   "semantics": "glossa-settle-1",
   "assignment_sets": {
    "record": "glossa-indus/ledger/assignment-sets.json",
-   "sha256": "29c2ff424ed86856faca97847250817032aaeea0fef215e8e61dd31c2e7fdb3f",
+   "sha256": "6d47a30dae750c58fe9a5e4d0c2d833d0ec83591911b91eef01a9c9c30ad6076",
    "register": {
     "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
     "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
@@ -189187,15 +190069,15 @@
   },
   "runs": [
    {
-    "record": "settling-20261209T093809Z-13de17",
+    "record": "settling-20261209T104514Z-d3c270",
     "scenario": "incumbent-over-subset",
     "candidate": "incumbent",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "02fdb90a209f2694a31b6957a04832f28f1f8f788ca13cb957563e9109183d34",
-      "lines": 1267
+      "sha256": "ea3e5d9be45c547f4b523daa48860cc45527debc49ed1acb22a93b1819268f79",
+      "lines": 1274
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -189246,15 +190128,15 @@
     }
    },
    {
-    "record": "settling-20261209T093810Z-4a7f5c",
+    "record": "settling-20261209T104514Z-565060",
     "scenario": "full-register-over-subset",
     "candidate": "full-register",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "02fdb90a209f2694a31b6957a04832f28f1f8f788ca13cb957563e9109183d34",
-      "lines": 1267
+      "sha256": "ea3e5d9be45c547f4b523daa48860cc45527debc49ed1acb22a93b1819268f79",
+      "lines": 1274
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -189309,7 +190191,7 @@
   ],
   "comparison": {
    "record": "specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json",
-   "sha256": "36af649d51c84a7e28183f0a5f3ba95897c7be13c0ad1a4e6df445abc32054af",
+   "sha256": "65bc4e4a179cf0ee30caca8271ebfb98363691b96e5e0d9a9f9ef82a32f0cfc8",
    "result": {
     "claims_compared": [
      {
@@ -189557,7 +190439,7 @@
   },
   "canonicals": {
    "record": "glossa-indus/ledger/settling-canonical.json",
-   "sha256": "b738064d87b9f5475bda9d09bb666b56f68877bcd3bfeb1dd881f11e45bfea0d",
+   "sha256": "d47497d679bf8d9cd5e365000ddcf0cab27403e6b40f6b4d059a1a4c628ef9a5",
    "scenarios": [
     {
      "id": "null-over-subset",
@@ -189892,8 +190774,8 @@
   },
   "reach": {
    "claims_with_sign_refs": 1,
-   "claims_total": 1217,
-   "claims_untouched_by_any_run": 1216,
+   "claims_total": 1224,
+   "claims_untouched_by_any_run": 1223,
    "s_r3": {
     "status": "UNMEASURED",
     "class_table": null,
