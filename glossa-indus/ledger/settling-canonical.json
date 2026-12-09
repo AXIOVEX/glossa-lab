@@ -843,7 +843,7 @@
   },
   {
    "date": "2026-12-07",
-   "act": "Spec 125 registration landing (branch spec-125-registration; record: specs/125-meroitic-sign-recogniser/records/registration-cascade-2026-12-07.md). Seven claims (C125-1..C125-7) of the Meroitic Sign Recogniser were intaken over the build of record through the sanctioned importer. The registration executes workstream WS-3 of the owner\u2019s commission of 2026-12-07 (afternoon) in the Glossa-Lab chat, registering the program\u2019s Meroitic recogniser line: construction of a tiered image\u2013text benchmark over the joined corpus\u2019s development material (every item tiered by the verification it carries, splits grouped by object and witness family, test membership frozen and pinned before any training) and the two-track recogniser design under the \u0177_visual / \u0177_assisted two-output contract, with sign error rate and calibration as the metrics of record and performance bars expressly reserved to the first evaluation registration. Registration only: no benchmark was constructed, no model was trained, nothing was scored, and no standing moved. The cascade was first executed over the Spec 129 execution landing and re-executed over the Spec 126 registration landing, which took re_derivations[50] first; this entry takes [51].",
+   "act": "Spec 125 registration landing (branch spec-125-registration; record: specs/125-meroitic-sign-recogniser/records/registration-cascade-2026-12-07.md). Seven claims (C125-1..C125-7) of the Meroitic Sign Recogniser were intaken over the build of record through the sanctioned importer. The registration executes workstream WS-3 of the owner’s commission of 2026-12-07 (afternoon) in the Glossa-Lab chat, registering the program’s Meroitic recogniser line: construction of a tiered image–text benchmark over the joined corpus’s development material (every item tiered by the verification it carries, splits grouped by object and witness family, test membership frozen and pinned before any training) and the two-track recogniser design under the ŷ_visual / ŷ_assisted two-output contract, with sign error rate and calibration as the metrics of record and performance bars expressly reserved to the first evaluation registration. Registration only: no benchmark was constructed, no model was trained, nothing was scored, and no standing moved. The cascade was first executed over the Spec 129 execution landing and re-executed over the Spec 126 registration landing, which took re_derivations[50] first; this entry takes [51].",
    "reason": "The claims ledger grew by append-only intake: seven proposition entries dated 2026-12-07 were appended through tools/ledger/import_bundle.py (specs/125-meroitic-sign-recogniser), taking the ledger from 1,267 to 1,274 lines. No other ledger entry changed.",
    "prior_ledger_pin": {
     "path": "glossa-indus/ledger/claims.jsonl",
@@ -857,14 +857,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261209T104514Z-d3c270, full-register settling-20261209T104514Z-565060); both result blocks are equal to the superseded generations (settling-20261209T093809Z-13de17, settling-20261209T093810Z-4a7f5c) in every block except run and pins. Materialization re-run settling-20261209T104514Z-ac44af: assignment sets unchanged (incumbent 94 assignments, full-register 286, H003 out of frame). The Stage 4 dual-run comparison was re-filed; its diff is exactly the ledger pin."
+  },
+  {
+   "date": "2026-12-09",
+   "act": "Spec 127 registration landing (branch spec-127-registration; record: specs/127-context-channel/records/registration-cascade-landing2-2026-12-09.md). Seven claims (C127-1..C127-7) of the Meroitic Context Channel were intaken over the build of record through the sanctioned importer. The registration executes workstream WS-5 of the owner's commission of 2026-12-07 (afternoon) in the Glossa-Lab chat (\"Do all of these\"), registering discovery part (3), the context channel: per-text context vectors over the 335 development texts of the freeze-v2 population, a genre-recovery conformance preflight, and context-profile scoring of the frozen 40-anchor inventory under a circularity guard. Registration only: no vector was built, no preflight was run, nothing was scored, and no standing moved. Landing refresh: the cascade first executed 2026-12-07 over cda65e2b (record: specs/127-context-channel/records/registration-cascade-2026-12-07.md) was re-executed over 7a518933 after Spec 129 landed (record: specs/127-context-channel/records/registration-cascade-landing-2026-12-09.md) and re-executed a second time over 2a78fa1b, after the Spec 126 and Spec 125 registrations landed over the shared baseline and took re_derivations[50] and re_derivations[51]; the appended claim lines are byte-identical to the first execution's.",
+   "reason": "The claims ledger grew by append-only intake: seven proposition entries dated 2026-12-07 were appended through tools/ledger/import_bundle.py (specs/127-context-channel), taking the ledger from 1,274 to 1,281 lines. No other ledger entry changed.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "ea3e5d9be45c547f4b523daa48860cc45527debc49ed1acb22a93b1819268f79",
+    "lines": 1274
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "c213180c09cdc360ea8fa5d11f1d691a617df8bcb3eaa9a37b001ad9d1427f04",
+    "lines": 1281
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261209T112759Z-010eae, full-register settling-20261209T112759Z-f1db65); both result blocks are equal to the superseded generations (settling-20261209T104514Z-d3c270, settling-20261209T104514Z-565060) in every block except run and pins. Materialization re-run settling-20261209T112759Z-0d44b8: assignment sets unchanged (incumbent 94 assignments, full-register 286, H003 out of frame). The Stage 4 dual-run comparison was re-filed; its diff is exactly the ledger pin."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "ea3e5d9be45c547f4b523daa48860cc45527debc49ed1acb22a93b1819268f79",
-   "lines": 1274
+   "sha256_canonical": "c213180c09cdc360ea8fa5d11f1d691a617df8bcb3eaa9a37b001ad9d1427f04",
+   "lines": 1281
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",

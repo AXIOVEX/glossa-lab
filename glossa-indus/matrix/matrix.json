@@ -3,8 +3,8 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "ea3e5d9be45c547f4b523daa48860cc45527debc49ed1acb22a93b1819268f79",
-  "ledger_lines": 1274,
+  "ledger_sha256": "c213180c09cdc360ea8fa5d11f1d691a617df8bcb3eaa9a37b001ad9d1427f04",
+  "ledger_lines": 1281,
   "ledger_date": "2026-12-07",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
@@ -7350,6 +7350,48 @@
   },
   {
    "id": "125-meroitic-sign-recogniser/C125-5",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "127-context-channel/C127-5",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "127-context-channel/C127-7",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "127-context-channel/C127-6",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "127-context-channel/C127-4",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "127-context-channel/C127-2",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "127-context-channel/C127-1",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "127-context-channel/C127-3",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
@@ -28853,6 +28895,83 @@
    ]
   },
   {
+   "row": "127-context-channel/C127-1",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "127-context-channel/C127-1",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "127-context-channel/C127-2",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "127-context-channel/C127-2",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "127-context-channel/C127-3",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "127-context-channel/C127-3",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "127-context-channel/C127-4",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "127-context-channel/C127-4",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "127-context-channel/C127-5",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "127-context-channel/C127-5",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "127-context-channel/C127-6",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "127-context-channel/C127-6",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "127-context-channel/C127-7",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "127-context-channel/C127-7",
+    "spec.md"
+   ]
+  },
+  {
    "row": "128-eteocypriot-candidate-ranking/C128-1",
    "column": "spec.md",
    "column_class": "documents",
@@ -29174,8 +29293,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1224,
-  "rows_with_cells": 1210,
+  "rows_total": 1231,
+  "rows_with_cells": 1217,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -29533,30 +29652,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1747,
+  "cells_total": 1754,
   "cells_by_relation": {
-   "supports": 1740,
+   "supports": 1747,
    "opposes": 7,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1740,
+   "documents": 1747,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1215,
-   "total": 1224,
+   "covered": 1222,
+   "total": 1231,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1201,
-     "total": 1201
+     "covered": 1208,
+     "total": 1208
     }
    }
   },
