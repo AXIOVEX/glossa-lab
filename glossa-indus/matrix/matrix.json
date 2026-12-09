@@ -3,9 +3,9 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "c213180c09cdc360ea8fa5d11f1d691a617df8bcb3eaa9a37b001ad9d1427f04",
-  "ledger_lines": 1281,
-  "ledger_date": "2026-12-07",
+  "ledger_sha256": "fd2848d116fb553a4ed970518147a11284c73e33f02ecfc66a6da8716b53f3fa",
+  "ledger_lines": 1287,
+  "ledger_date": "2026-12-09",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
  },
@@ -7392,6 +7392,42 @@
   },
   {
    "id": "127-context-channel/C127-3",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "124-formative-rival-inventory-x2/C124-4",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "124-formative-rival-inventory-x2/C124-1",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "124-formative-rival-inventory-x2/C124-2",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "124-formative-rival-inventory-x2/C124-3",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "124-formative-rival-inventory-x2/C124-6",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "124-formative-rival-inventory-x2/C124-5",
    "population": "bundle",
    "status": "draft",
    "stage": "created"
@@ -28741,6 +28777,72 @@
    ]
   },
   {
+   "row": "124-formative-rival-inventory-x2/C124-1",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "124-formative-rival-inventory-x2/C124-1",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "124-formative-rival-inventory-x2/C124-2",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "124-formative-rival-inventory-x2/C124-2",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "124-formative-rival-inventory-x2/C124-3",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "124-formative-rival-inventory-x2/C124-3",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "124-formative-rival-inventory-x2/C124-4",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "124-formative-rival-inventory-x2/C124-4",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "124-formative-rival-inventory-x2/C124-5",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "124-formative-rival-inventory-x2/C124-5",
+    "spec.md"
+   ]
+  },
+  {
+   "row": "124-formative-rival-inventory-x2/C124-6",
+   "column": "spec.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "124-formative-rival-inventory-x2/C124-6",
+    "spec.md"
+   ]
+  },
+  {
    "row": "125-meroitic-sign-recogniser/C125-1",
    "column": "spec.md",
    "column_class": "documents",
@@ -29293,8 +29395,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1231,
-  "rows_with_cells": 1217,
+  "rows_total": 1237,
+  "rows_with_cells": 1223,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -29652,30 +29754,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1754,
+  "cells_total": 1760,
   "cells_by_relation": {
-   "supports": 1747,
+   "supports": 1753,
    "opposes": 7,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1747,
+   "documents": 1753,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1222,
-   "total": 1231,
+   "covered": 1228,
+   "total": 1237,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1208,
-     "total": 1208
+     "covered": 1214,
+     "total": 1214
     }
    }
   },
