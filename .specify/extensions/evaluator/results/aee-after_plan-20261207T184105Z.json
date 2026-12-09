@@ -1,0 +1,1561 @@
+{
+  "schema_version": "1.0",
+  "evaluator": {
+    "id": "aee",
+    "version": "1.0.0",
+    "name": "Applied Epistemic Engineering",
+    "url": "https://github.com/electrohire/spec-kit-aee"
+  },
+  "phase": "after_plan",
+  "outcome": "iterate",
+  "summary": "Assessed 6 claim(s); found 27 failure mode(s); 6 claim(s) below the 0.70 confidence threshold. Shared evidence: 1 supporting source(s) shared across 6 of 6 claim(s); the same evidence set supports multiple claims (FR-2.8, reporting only, no outcome effect in this phase). Draft cap: 6 draft claim(s) capped at gather_evidence/iterate (FR-2.3). Stage cap: 6 claim(s) below stage 'explained'; the outcome cannot be 'pass' (Spec 004 R1.4). Not understood: 12 residual unknown(s) are recorded on this ass",
+  "findings": [
+    {
+      "id": "AEE-C124-1-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C124-1-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "spec.md",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C124-1-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C124-2, C124-3, C124-4, C124-5, C124-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C124-1-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    },
+    {
+      "id": "AEE-C124-2-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C124-2-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "spec.md",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C124-2-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C124-1, C124-3, C124-4, C124-5, C124-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C124-2-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    },
+    {
+      "id": "AEE-C124-3-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C124-3-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "spec.md",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C124-3-COUNTEREXAMPLE-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Absolute language is used without a bounded domain",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Counterexample challenge"
+    },
+    {
+      "id": "AEE-C124-3-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C124-1, C124-2, C124-4, C124-5, C124-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C124-3-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    },
+    {
+      "id": "AEE-C124-4-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C124-4-PRECISION-CHALLENGE",
+      "severity": "medium",
+      "kind": "ambiguous_requirement",
+      "subject": "spec.md",
+      "description": "Claim contains an undefined or non-measurable term",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "clarify",
+      "rationale": "Precision challenge"
+    },
+    {
+      "id": "AEE-C124-4-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "spec.md",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C124-4-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C124-1, C124-2, C124-3, C124-5, C124-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C124-4-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    },
+    {
+      "id": "AEE-C124-5-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C124-5-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "spec.md",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C124-5-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C124-1, C124-2, C124-3, C124-4, C124-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C124-5-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    },
+    {
+      "id": "AEE-C124-6-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C124-6-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "spec.md",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C124-6-COUNTEREXAMPLE-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Absolute language is used without a bounded domain",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Counterexample challenge"
+    },
+    {
+      "id": "AEE-C124-6-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C124-1, C124-2, C124-3, C124-4, C124-5 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C124-6-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "spec.md",
+          "kind": "asserted",
+          "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary "
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    }
+  ],
+  "next_action": {
+    "kind": "iterate",
+    "target_phase": "plan",
+    "message": "Revise the current phase to address 27 finding(s)."
+  },
+  "metadata": {
+    "timestamp": "2026-12-07T18:41:05.897744Z",
+    "artifacts_evaluated": [
+      "specs/124-formative-rival-inventory-x2/aee-claims.json"
+    ],
+    "model": null,
+    "deterministic": true,
+    "engine_version": "1.5.3",
+    "aee_methodology_version": "2.0",
+    "lanes": {
+      "lane_1": {
+        "label": "machine verification",
+        "outcome": "iterate",
+        "threshold": 0.7,
+        "claims_at_or_above_threshold": 0,
+        "claims_below_threshold": 6
+      },
+      "lane_2": {
+        "label": "human acceptance",
+        "stage_counts": {
+          "created": 6,
+          "checked": 0,
+          "explained": 0,
+          "accepted": 0,
+          "digested": 0
+        },
+        "claims_below_explained": 6,
+        "exposition_covered_claims": 0,
+        "exposition_missing_claims": 6,
+        "verified_unexplained_claims": 0,
+        "stage_capped_claims": 0,
+        "attribution_contested_claims": 0
+      }
+    },
+    "not_understood": [
+      "C124-1: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C124-1: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+      "C124-2: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C124-2: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+      "C124-3: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C124-3: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+      "C124-4: open challenges this assessment does not resolve: ambiguous_requirement, assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C124-4: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+      "C124-5: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C124-5: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+      "C124-6: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C124-6: propagated score 0.089 is below the 0.70 threshold - the claim is not established by its evidence as recorded."
+    ],
+    "reported_statuses": {
+      "C124-1": "draft",
+      "C124-2": "draft",
+      "C124-3": "draft",
+      "C124-4": "draft",
+      "C124-5": "draft",
+      "C124-6": "draft"
+    }
+  },
+  "state": {
+    "aee": {
+      "project": "clone",
+      "claims": [
+        {
+          "id": "C124-1",
+          "text": "The objective of spec.md section 1, the inventory and its clauses E-1..E-7 of section 2, the measurement basis of section 3, the competing-model test of section 4, the self-check and validated-template rule of section 5, the reporting duties of section 6, the kill criteria of section 7, the sequencing and consequence path of section 8, and the non-interference of section 9 are the Formative-Rival Inventory and X2 Test of this spec, and no work under it runs under any other design. Does not establish: that any candidate will be supported under any rival, that the formative gap will close, or that the X2 execution will ever open.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "spec.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary template controls) and the first X2 competing-model test over the six Stage 4.3 candidate forms (soreyi, asoreyi, xolkete, pxolkete, xolkte, wisi) on the corrected basis; filed outcome: all six candidates UNRESOLVED, soreyi failing the >=10-nat margin leg (4.46) and the null leg independently, the other five failing the >=3-held-occurrences leg; the outcome stands and is not re-opened. The Spec 120 audit of 2026-12-05 (program audit dossier: audit-synthesis.md, leg-a-requirement-fidelity.md, census-gold-lexicon-82.csv, census-gold-morphology-26.csv; corrections landed as Spec 120's amendment of 2026-12-05, PR #899): M-1 confirmed; B-1 registers the eligibility rule the registration had left implicit (certain entries only; noun, adjective and kinship categories; no titles, verbs, deity or place entries; one control per distinct headword; no candidate forms) and completes the lexical set (the filed 12 plus abr, asr, tewiseti, kdite, mkdi, ked; completed pooled lexical development mass 643, not the filed 631; sensitivity rerun leaves every outcome UNRESOLVED); B-2/C-2 corrects the percentile computation (filed soreyi p99 8.5057 at index int(0.99*999)-1, the 989th smallest; corrected nearest-rank 8.5148, the 990th smallest; outcome unchanged) and corrects TC-120-04's no-gap claim as false and untestable by its own substring-check implementation; B-3/F-1 amends the R-SEG remainder basis to the as-executed single-raw-token basis, with the both-bases recount showing the identical R-SEG model for every candidate; B-4/F-2 files the missing sorey-variant report with the corrected premise (the candidate is asoreyi; sorey's counting forms {asorey, asori, sere, sorey, sori}, none a candidate; sorey development mass 4, held 0) and records that Spec 120 inventory section 5's premise misidentified the variant asorey as a candidate; B-5/F-7 annotates the results-JSON tie-break artefact for the zero-occurrence candidates; B-6/F-8 corrects the norm_form cross-reference (the operative definition is the registration's own: NFD fold + h->x + hyphen strip; pipeline-v2 additionally strips non-[a-z]); B-7 (C-3, C-4, C-5, with F-3, F-6) corrects the independence wording (of Spec 120's 10 formatives, -lowi and qo-wi are registered composites and -b- is bound-internal, so at most 7 are strongly independent), corrects the smoothing description (add-1 per feature category, so a zero-occurrence control contributes literally nothing), and pins as executed the single sequential Random(12001) stream, the decomposition priority (prefixes ps, a, p; suffixes kete, te, se, wi, l, o, i, verified never to bind), the fourth counting-form exclusion (-lowi's l-o-wi, F-3, inert) and the self-check comparison set (the four pooled templates only, F-6). Leg A finding F-9: the best-fitting rival for the only scoreable candidate (soreyi) was R-FORMULA, the one template the self-check could not validate (pooled held mass 2 against the >=10 threshold); no requirement was violated, and the audit directs any successor registration to decide on its face whether a rival template that cannot pass its own self-check may be returned as best rival. The gold files of record, post-audit custody pins (Spec 120 amendment section A; glossa-custody/spec097/meroitic-kovetsky-src/data/): gold_lexicon.json SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055 (82 entries; corpus_token_count values set to the registered-basis values, filed sum 85,971 corrected to 1,313), gold_morphology.json SHA-256 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d (26 entries), inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held under the frozen Stage 4.4 partition). The Spec 124 inventory as built at this registration (records/build_inventory.py over those pins; records/control-inventory-2026-12-07.json SHA-256 b5b58e300964bfb8f3a11db334a7ae7b9a6eca16d8f7cf93fc55b177276d98e0): 15 counted lexical controls (pooled development 643, held 40), 8 counted formative controls (pooled development 177, held 30), 3 formative tier-2 filings (-\u1e2b(e) 13/1, -kete 8/2, kelw 1/0; probable, counted nowhere), 13 name template controls (pooled development 200, held 25, including the B-1 completion akine, arome, atiye, npte, pilqe), 3 formula template controls (pooled development 6, held 0), 49 lexicon and 14 morphology registered exclusions, all 108 gold entries accounted for; the formative shortfall filed as gap G-124-1 with closers (the Rilly 2010 Spec 102 acquisition expected in custody around 2026-12-16; the outstanding expert letter to Claude Rilly sent 2026-11-22; the registered nomination-and-certification experiment).",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "Work executed under a design other than its registration; an inventory rebuilt under clauses other than E-1..E-7; a verdict filed that is not the mechanical consequence of a registered act over its frozen pins and bars; Spec 120's test re-executed under colour of this spec as if it were this spec's test."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "spec.md",
+          "domain": "",
+          "confidence": 0.16375000000000003,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C124-1-BOUNDARY-CHALLENGE",
+              "claim_id": "C124-1",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-1-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C124-1",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-1-INDEPENDENCE-UNMODELED",
+              "claim_id": "C124-1",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C124-2, C124-3, C124-4, C124-5, C124-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-1-DRAFT-CAP",
+              "claim_id": "C124-1",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        },
+        {
+          "id": "C124-2",
+          "text": "The inventory is complete and honestly counted: every one of the 82 gold-lexicon entries and every one of the 26 gold-morphology entries is accounted for in the filed inventory as a counted control, a tier-2 filing, an auxiliary template control, or a registered exclusion with its cause: 15 counted lexical controls (pooled development 643, pooled held 40, reproducing the audit-completed figure of Spec 120's amendment B-1), 8 counted formative controls (pooled development 177, pooled held 30), 3 formative tier-2 filings counted nowhere, 13 name template controls (pooled development 200), 3 formula template controls (pooled development 6, pooled held 0), and 63 registered exclusions. The formative class is short of the registered floor of 10, and the shortfall is filed as named gap G-124-1 with its closers; it is not padded by relabelling tier-2, composite, bound-internal, debated or zero-mass entries as independent. Does not establish: that the gold files' categories or confidences are correct; the inventory applies the sources of record under registered clauses, and each entry stands or falls with the source it cites.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "spec.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary template controls) and the first X2 competing-model test over the six Stage 4.3 candidate forms (soreyi, asoreyi, xolkete, pxolkete, xolkte, wisi) on the corrected basis; filed outcome: all six candidates UNRESOLVED, soreyi failing the >=10-nat margin leg (4.46) and the null leg independently, the other five failing the >=3-held-occurrences leg; the outcome stands and is not re-opened. The Spec 120 audit of 2026-12-05 (program audit dossier: audit-synthesis.md, leg-a-requirement-fidelity.md, census-gold-lexicon-82.csv, census-gold-morphology-26.csv; corrections landed as Spec 120's amendment of 2026-12-05, PR #899): M-1 confirmed; B-1 registers the eligibility rule the registration had left implicit (certain entries only; noun, adjective and kinship categories; no titles, verbs, deity or place entries; one control per distinct headword; no candidate forms) and completes the lexical set (the filed 12 plus abr, asr, tewiseti, kdite, mkdi, ked; completed pooled lexical development mass 643, not the filed 631; sensitivity rerun leaves every outcome UNRESOLVED); B-2/C-2 corrects the percentile computation (filed soreyi p99 8.5057 at index int(0.99*999)-1, the 989th smallest; corrected nearest-rank 8.5148, the 990th smallest; outcome unchanged) and corrects TC-120-04's no-gap claim as false and untestable by its own substring-check implementation; B-3/F-1 amends the R-SEG remainder basis to the as-executed single-raw-token basis, with the both-bases recount showing the identical R-SEG model for every candidate; B-4/F-2 files the missing sorey-variant report with the corrected premise (the candidate is asoreyi; sorey's counting forms {asorey, asori, sere, sorey, sori}, none a candidate; sorey development mass 4, held 0) and records that Spec 120 inventory section 5's premise misidentified the variant asorey as a candidate; B-5/F-7 annotates the results-JSON tie-break artefact for the zero-occurrence candidates; B-6/F-8 corrects the norm_form cross-reference (the operative definition is the registration's own: NFD fold + h->x + hyphen strip; pipeline-v2 additionally strips non-[a-z]); B-7 (C-3, C-4, C-5, with F-3, F-6) corrects the independence wording (of Spec 120's 10 formatives, -lowi and qo-wi are registered composites and -b- is bound-internal, so at most 7 are strongly independent), corrects the smoothing description (add-1 per feature category, so a zero-occurrence control contributes literally nothing), and pins as executed the single sequential Random(12001) stream, the decomposition priority (prefixes ps, a, p; suffixes kete, te, se, wi, l, o, i, verified never to bind), the fourth counting-form exclusion (-lowi's l-o-wi, F-3, inert) and the self-check comparison set (the four pooled templates only, F-6). Leg A finding F-9: the best-fitting rival for the only scoreable candidate (soreyi) was R-FORMULA, the one template the self-check could not validate (pooled held mass 2 against the >=10 threshold); no requirement was violated, and the audit directs any successor registration to decide on its face whether a rival template that cannot pass its own self-check may be returned as best rival. The gold files of record, post-audit custody pins (Spec 120 amendment section A; glossa-custody/spec097/meroitic-kovetsky-src/data/): gold_lexicon.json SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055 (82 entries; corpus_token_count values set to the registered-basis values, filed sum 85,971 corrected to 1,313), gold_morphology.json SHA-256 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d (26 entries), inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held under the frozen Stage 4.4 partition). The Spec 124 inventory as built at this registration (records/build_inventory.py over those pins; records/control-inventory-2026-12-07.json SHA-256 b5b58e300964bfb8f3a11db334a7ae7b9a6eca16d8f7cf93fc55b177276d98e0): 15 counted lexical controls (pooled development 643, held 40), 8 counted formative controls (pooled development 177, held 30), 3 formative tier-2 filings (-\u1e2b(e) 13/1, -kete 8/2, kelw 1/0; probable, counted nowhere), 13 name template controls (pooled development 200, held 25, including the B-1 completion akine, arome, atiye, npte, pilqe), 3 formula template controls (pooled development 6, held 0), 49 lexicon and 14 morphology registered exclusions, all 108 gold entries accounted for; the formative shortfall filed as gap G-124-1 with closers (the Rilly 2010 Spec 102 acquisition expected in custody around 2026-12-16; the outstanding expert letter to Claude Rilly sent 2026-11-22; the registered nomination-and-certification experiment).",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "A gold entry found in no inventory section; a counted control failing any of clauses E-1..E-7 on re-derivation; a pooled figure in the inventory failing to reproduce from the filed builder over the pinned custody files; a tier-2 or excluded entry found inside a counted set."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "spec.md",
+          "domain": "",
+          "confidence": 0.16375000000000003,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C124-2-BOUNDARY-CHALLENGE",
+              "claim_id": "C124-2",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-2-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C124-2",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-2-INDEPENDENCE-UNMODELED",
+              "claim_id": "C124-2",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C124-1, C124-3, C124-4, C124-5, C124-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-2-DRAFT-CAP",
+              "claim_id": "C124-2",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        },
+        {
+          "id": "C124-3",
+          "text": "The measurement basis is pinned exactly: all counting under this spec uses the basis of spec.md section 3 and no other: the corpus at SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 exact-text deduplicated to 368 distinct texts (335 development / 33 held under the frozen Stage 4.4 partition rule); the gold files at their post-audit pins (1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055, 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d); pipeline-v2 tokens_of tokenisation; exact-token matching under the operative norm_form definition stated in section 3 (NFD fold, diacritic removal, h->x, hyphen strip; not pipeline-v2's full function); exactly four excluded counting forms (wide's wi, qo-wi's qo, -lowi's lo and l-o-wi); example phrases excluded entirely; the sealed validation reserve not designated, opened or consumed. Does not establish: that the basis is the only defensible one; it is the registered one, stricter than the freeze's, and it governs this study only.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "spec.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary template controls) and the first X2 competing-model test over the six Stage 4.3 candidate forms (soreyi, asoreyi, xolkete, pxolkete, xolkte, wisi) on the corrected basis; filed outcome: all six candidates UNRESOLVED, soreyi failing the >=10-nat margin leg (4.46) and the null leg independently, the other five failing the >=3-held-occurrences leg; the outcome stands and is not re-opened. The Spec 120 audit of 2026-12-05 (program audit dossier: audit-synthesis.md, leg-a-requirement-fidelity.md, census-gold-lexicon-82.csv, census-gold-morphology-26.csv; corrections landed as Spec 120's amendment of 2026-12-05, PR #899): M-1 confirmed; B-1 registers the eligibility rule the registration had left implicit (certain entries only; noun, adjective and kinship categories; no titles, verbs, deity or place entries; one control per distinct headword; no candidate forms) and completes the lexical set (the filed 12 plus abr, asr, tewiseti, kdite, mkdi, ked; completed pooled lexical development mass 643, not the filed 631; sensitivity rerun leaves every outcome UNRESOLVED); B-2/C-2 corrects the percentile computation (filed soreyi p99 8.5057 at index int(0.99*999)-1, the 989th smallest; corrected nearest-rank 8.5148, the 990th smallest; outcome unchanged) and corrects TC-120-04's no-gap claim as false and untestable by its own substring-check implementation; B-3/F-1 amends the R-SEG remainder basis to the as-executed single-raw-token basis, with the both-bases recount showing the identical R-SEG model for every candidate; B-4/F-2 files the missing sorey-variant report with the corrected premise (the candidate is asoreyi; sorey's counting forms {asorey, asori, sere, sorey, sori}, none a candidate; sorey development mass 4, held 0) and records that Spec 120 inventory section 5's premise misidentified the variant asorey as a candidate; B-5/F-7 annotates the results-JSON tie-break artefact for the zero-occurrence candidates; B-6/F-8 corrects the norm_form cross-reference (the operative definition is the registration's own: NFD fold + h->x + hyphen strip; pipeline-v2 additionally strips non-[a-z]); B-7 (C-3, C-4, C-5, with F-3, F-6) corrects the independence wording (of Spec 120's 10 formatives, -lowi and qo-wi are registered composites and -b- is bound-internal, so at most 7 are strongly independent), corrects the smoothing description (add-1 per feature category, so a zero-occurrence control contributes literally nothing), and pins as executed the single sequential Random(12001) stream, the decomposition priority (prefixes ps, a, p; suffixes kete, te, se, wi, l, o, i, verified never to bind), the fourth counting-form exclusion (-lowi's l-o-wi, F-3, inert) and the self-check comparison set (the four pooled templates only, F-6). Leg A finding F-9: the best-fitting rival for the only scoreable candidate (soreyi) was R-FORMULA, the one template the self-check could not validate (pooled held mass 2 against the >=10 threshold); no requirement was violated, and the audit directs any successor registration to decide on its face whether a rival template that cannot pass its own self-check may be returned as best rival. The gold files of record, post-audit custody pins (Spec 120 amendment section A; glossa-custody/spec097/meroitic-kovetsky-src/data/): gold_lexicon.json SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055 (82 entries; corpus_token_count values set to the registered-basis values, filed sum 85,971 corrected to 1,313), gold_morphology.json SHA-256 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d (26 entries), inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held under the frozen Stage 4.4 partition). The Spec 124 inventory as built at this registration (records/build_inventory.py over those pins; records/control-inventory-2026-12-07.json SHA-256 b5b58e300964bfb8f3a11db334a7ae7b9a6eca16d8f7cf93fc55b177276d98e0): 15 counted lexical controls (pooled development 643, held 40), 8 counted formative controls (pooled development 177, held 30), 3 formative tier-2 filings (-\u1e2b(e) 13/1, -kete 8/2, kelw 1/0; probable, counted nowhere), 13 name template controls (pooled development 200, held 25, including the B-1 completion akine, arome, atiye, npte, pilqe), 3 formula template controls (pooled development 6, held 0), 49 lexicon and 14 morphology registered exclusions, all 108 gold entries accounted for; the formative shortfall filed as gap G-124-1 with closers (the Rilly 2010 Spec 102 acquisition expected in custody around 2026-12-16; the outstanding expert letter to Claude Rilly sent 2026-11-22; the registered nomination-and-certification experiment).",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "A count under this spec taken on any other basis reproducing differently from the filed inventory; a fifth counting-form exclusion found in an execution artefact; an example phrase or reserve text found in any count."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "spec.md",
+          "domain": "",
+          "confidence": 0.16375000000000003,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C124-3-BOUNDARY-CHALLENGE",
+              "claim_id": "C124-3",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-3-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C124-3",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-3-COUNTEREXAMPLE-CHALLENGE",
+              "claim_id": "C124-3",
+              "challenge": "Counterexample challenge",
+              "breakpoint": "Absolute language is used without a bounded domain",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-3-INDEPENDENCE-UNMODELED",
+              "claim_id": "C124-3",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C124-1, C124-2, C124-4, C124-5, C124-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-3-DRAFT-CAP",
+              "claim_id": "C124-3",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        },
+        {
+          "id": "C124-4",
+          "text": "The X2 design leaves no decision point for an execution to fill by choice, and the audit's six findings are answered on its face: the R-SEG remainder is counted on the section 3 basis (F-1); every reporting duty is enumerated as the RD-1..RD-6 checklist of section 6, and every overlap claim in the registration is verified against the gold files (F-2); the percentile estimator is pinned by name (nearest-rank, the 990th smallest of 999) and the null's RNG is one sequential Random(12401) stream in measurement-set order (F-4); the decomposition priority order is registered (prefixes ps, a, p; suffixes kete, te, se, wi, l, o, i) (F-5); the self-check comparison set is registered as the four pooled templates only, R-SEG excluded with its reason (F-6); and the validated-template rule of section 5 decides in advance that a candidate whose best-scoring rival is a template not applicable to the self-check is filed UNRESOLVED with that cause (F-9). Zero-held-occurrence candidates file no best rival in any artefact (F-7), and norm_form is defined operatively with no cross-reference shorthand (F-8). Does not establish: that the registered choices are the only defensible ones; they are the frozen ones, and a different choice is a new registration, not an execution liberty.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "spec.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary template controls) and the first X2 competing-model test over the six Stage 4.3 candidate forms (soreyi, asoreyi, xolkete, pxolkete, xolkte, wisi) on the corrected basis; filed outcome: all six candidates UNRESOLVED, soreyi failing the >=10-nat margin leg (4.46) and the null leg independently, the other five failing the >=3-held-occurrences leg; the outcome stands and is not re-opened. The Spec 120 audit of 2026-12-05 (program audit dossier: audit-synthesis.md, leg-a-requirement-fidelity.md, census-gold-lexicon-82.csv, census-gold-morphology-26.csv; corrections landed as Spec 120's amendment of 2026-12-05, PR #899): M-1 confirmed; B-1 registers the eligibility rule the registration had left implicit (certain entries only; noun, adjective and kinship categories; no titles, verbs, deity or place entries; one control per distinct headword; no candidate forms) and completes the lexical set (the filed 12 plus abr, asr, tewiseti, kdite, mkdi, ked; completed pooled lexical development mass 643, not the filed 631; sensitivity rerun leaves every outcome UNRESOLVED); B-2/C-2 corrects the percentile computation (filed soreyi p99 8.5057 at index int(0.99*999)-1, the 989th smallest; corrected nearest-rank 8.5148, the 990th smallest; outcome unchanged) and corrects TC-120-04's no-gap claim as false and untestable by its own substring-check implementation; B-3/F-1 amends the R-SEG remainder basis to the as-executed single-raw-token basis, with the both-bases recount showing the identical R-SEG model for every candidate; B-4/F-2 files the missing sorey-variant report with the corrected premise (the candidate is asoreyi; sorey's counting forms {asorey, asori, sere, sorey, sori}, none a candidate; sorey development mass 4, held 0) and records that Spec 120 inventory section 5's premise misidentified the variant asorey as a candidate; B-5/F-7 annotates the results-JSON tie-break artefact for the zero-occurrence candidates; B-6/F-8 corrects the norm_form cross-reference (the operative definition is the registration's own: NFD fold + h->x + hyphen strip; pipeline-v2 additionally strips non-[a-z]); B-7 (C-3, C-4, C-5, with F-3, F-6) corrects the independence wording (of Spec 120's 10 formatives, -lowi and qo-wi are registered composites and -b- is bound-internal, so at most 7 are strongly independent), corrects the smoothing description (add-1 per feature category, so a zero-occurrence control contributes literally nothing), and pins as executed the single sequential Random(12001) stream, the decomposition priority (prefixes ps, a, p; suffixes kete, te, se, wi, l, o, i, verified never to bind), the fourth counting-form exclusion (-lowi's l-o-wi, F-3, inert) and the self-check comparison set (the four pooled templates only, F-6). Leg A finding F-9: the best-fitting rival for the only scoreable candidate (soreyi) was R-FORMULA, the one template the self-check could not validate (pooled held mass 2 against the >=10 threshold); no requirement was violated, and the audit directs any successor registration to decide on its face whether a rival template that cannot pass its own self-check may be returned as best rival. The gold files of record, post-audit custody pins (Spec 120 amendment section A; glossa-custody/spec097/meroitic-kovetsky-src/data/): gold_lexicon.json SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055 (82 entries; corpus_token_count values set to the registered-basis values, filed sum 85,971 corrected to 1,313), gold_morphology.json SHA-256 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d (26 entries), inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held under the frozen Stage 4.4 partition). The Spec 124 inventory as built at this registration (records/build_inventory.py over those pins; records/control-inventory-2026-12-07.json SHA-256 b5b58e300964bfb8f3a11db334a7ae7b9a6eca16d8f7cf93fc55b177276d98e0): 15 counted lexical controls (pooled development 643, held 40), 8 counted formative controls (pooled development 177, held 30), 3 formative tier-2 filings (-\u1e2b(e) 13/1, -kete 8/2, kelw 1/0; probable, counted nowhere), 13 name template controls (pooled development 200, held 25, including the B-1 completion akine, arome, atiye, npte, pilqe), 3 formula template controls (pooled development 6, held 0), 49 lexicon and 14 morphology registered exclusions, all 108 gold entries accounted for; the formative shortfall filed as gap G-124-1 with closers (the Rilly 2010 Spec 102 acquisition expected in custody around 2026-12-16; the outstanding expert letter to Claude Rilly sent 2026-11-22; the registered nomination-and-certification experiment).",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "An execution decision point found that sections 3-6 do not pin; an execution artefact applying a percentile index, decomposition order, comparison set or RNG discipline other than the registered one; an outcome record omitting an RD item without the omission being filed as a finding."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "spec.md",
+          "domain": "",
+          "confidence": 0.16375000000000003,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C124-4-BOUNDARY-CHALLENGE",
+              "claim_id": "C124-4",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-4-PRECISION-CHALLENGE",
+              "claim_id": "C124-4",
+              "challenge": "Precision challenge",
+              "breakpoint": "Claim contains an undefined or non-measurable term",
+              "severity": "medium",
+              "category": "ambiguous_requirement",
+              "recovery_hint": "Replace vague language with a threshold, observable, or decision rule.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-4-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C124-4",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-4-INDEPENDENCE-UNMODELED",
+              "claim_id": "C124-4",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C124-1, C124-2, C124-3, C124-5, C124-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-4-DRAFT-CAP",
+              "claim_id": "C124-4",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        },
+        {
+          "id": "C124-5",
+          "text": "The execution gate holds: the X2 execution does not open while any counted class is below the registered floor of 10 (KC-1). As filed, the formative class is at 8 (gap G-124-1); the gate clears only when a closer named in section 2 lands (the Rilly 2010 acquisition and certification by gold-file amendment, an expert ruling from the outstanding Rilly correspondence, or the registered nomination-and-certification experiment), the inventory is re-filed by amendment, and TC-124-02 re-executes against the amended inventory. No candidate is scored under this spec before the gate clears, and no outcome is filed under it at registration. Does not establish: that the gap will close, or that the program owes the gap a closer on any schedule; the closers are named routes, not commitments by any correspondent.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "spec.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary template controls) and the first X2 competing-model test over the six Stage 4.3 candidate forms (soreyi, asoreyi, xolkete, pxolkete, xolkte, wisi) on the corrected basis; filed outcome: all six candidates UNRESOLVED, soreyi failing the >=10-nat margin leg (4.46) and the null leg independently, the other five failing the >=3-held-occurrences leg; the outcome stands and is not re-opened. The Spec 120 audit of 2026-12-05 (program audit dossier: audit-synthesis.md, leg-a-requirement-fidelity.md, census-gold-lexicon-82.csv, census-gold-morphology-26.csv; corrections landed as Spec 120's amendment of 2026-12-05, PR #899): M-1 confirmed; B-1 registers the eligibility rule the registration had left implicit (certain entries only; noun, adjective and kinship categories; no titles, verbs, deity or place entries; one control per distinct headword; no candidate forms) and completes the lexical set (the filed 12 plus abr, asr, tewiseti, kdite, mkdi, ked; completed pooled lexical development mass 643, not the filed 631; sensitivity rerun leaves every outcome UNRESOLVED); B-2/C-2 corrects the percentile computation (filed soreyi p99 8.5057 at index int(0.99*999)-1, the 989th smallest; corrected nearest-rank 8.5148, the 990th smallest; outcome unchanged) and corrects TC-120-04's no-gap claim as false and untestable by its own substring-check implementation; B-3/F-1 amends the R-SEG remainder basis to the as-executed single-raw-token basis, with the both-bases recount showing the identical R-SEG model for every candidate; B-4/F-2 files the missing sorey-variant report with the corrected premise (the candidate is asoreyi; sorey's counting forms {asorey, asori, sere, sorey, sori}, none a candidate; sorey development mass 4, held 0) and records that Spec 120 inventory section 5's premise misidentified the variant asorey as a candidate; B-5/F-7 annotates the results-JSON tie-break artefact for the zero-occurrence candidates; B-6/F-8 corrects the norm_form cross-reference (the operative definition is the registration's own: NFD fold + h->x + hyphen strip; pipeline-v2 additionally strips non-[a-z]); B-7 (C-3, C-4, C-5, with F-3, F-6) corrects the independence wording (of Spec 120's 10 formatives, -lowi and qo-wi are registered composites and -b- is bound-internal, so at most 7 are strongly independent), corrects the smoothing description (add-1 per feature category, so a zero-occurrence control contributes literally nothing), and pins as executed the single sequential Random(12001) stream, the decomposition priority (prefixes ps, a, p; suffixes kete, te, se, wi, l, o, i, verified never to bind), the fourth counting-form exclusion (-lowi's l-o-wi, F-3, inert) and the self-check comparison set (the four pooled templates only, F-6). Leg A finding F-9: the best-fitting rival for the only scoreable candidate (soreyi) was R-FORMULA, the one template the self-check could not validate (pooled held mass 2 against the >=10 threshold); no requirement was violated, and the audit directs any successor registration to decide on its face whether a rival template that cannot pass its own self-check may be returned as best rival. The gold files of record, post-audit custody pins (Spec 120 amendment section A; glossa-custody/spec097/meroitic-kovetsky-src/data/): gold_lexicon.json SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055 (82 entries; corpus_token_count values set to the registered-basis values, filed sum 85,971 corrected to 1,313), gold_morphology.json SHA-256 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d (26 entries), inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held under the frozen Stage 4.4 partition). The Spec 124 inventory as built at this registration (records/build_inventory.py over those pins; records/control-inventory-2026-12-07.json SHA-256 b5b58e300964bfb8f3a11db334a7ae7b9a6eca16d8f7cf93fc55b177276d98e0): 15 counted lexical controls (pooled development 643, held 40), 8 counted formative controls (pooled development 177, held 30), 3 formative tier-2 filings (-\u1e2b(e) 13/1, -kete 8/2, kelw 1/0; probable, counted nowhere), 13 name template controls (pooled development 200, held 25, including the B-1 completion akine, arome, atiye, npte, pilqe), 3 formula template controls (pooled development 6, held 0), 49 lexicon and 14 morphology registered exclusions, all 108 gold entries accounted for; the formative shortfall filed as gap G-124-1 with closers (the Rilly 2010 Spec 102 acquisition expected in custody around 2026-12-16; the outstanding expert letter to Claude Rilly sent 2026-11-22; the registered nomination-and-certification experiment).",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "A candidate scored, or an outcome filed, under this spec while the counted formative inventory stands below 10 on the filed inventory; a tier-2 or excluded entry promoted into the count by any route other than a gold-file amendment followed by the inventory's re-filing."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "spec.md",
+          "domain": "",
+          "confidence": 0.16375000000000003,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C124-5-BOUNDARY-CHALLENGE",
+              "claim_id": "C124-5",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-5-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C124-5",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-5-INDEPENDENCE-UNMODELED",
+              "claim_id": "C124-5",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C124-1, C124-2, C124-3, C124-4, C124-6 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-5-DRAFT-CAP",
+              "claim_id": "C124-5",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        },
+        {
+          "id": "C124-6",
+          "text": "Non-interference: this registration moves no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program: Spec 120's filed outcome (all six candidates UNRESOLVED) stands exactly as filed and is not re-opened; Spec 097's Stage 4.3 and Stage 4.4 standings are untouched, and the screen is cited only in the corrected form of section 1; the gold files are consumed at their pins and not amended; the sealed validation reserve is not touched; no paper is changed and nothing is deposited. Does not establish: that the program's other standings are correct; only that this study does not move them.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "spec.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "The rolling forward plan Phase 1 item 4 (formative-rival control inventory + X2 test design, from red-team finding M-1), PROGRAM-STATE of record, in its completion form under the owner's commission of 2026-12-07 (the full analysis program across the corpus; WS-2). Spec 120 (specs/120-formative-rival-competing-model/spec.md; registration PR #896, execution PR #898): the first formative-rival control inventory (12 lexical + 10 formative controls claimed independent, 8 name and 4 formula auxiliary template controls) and the first X2 competing-model test over the six Stage 4.3 candidate forms (soreyi, asoreyi, xolkete, pxolkete, xolkte, wisi) on the corrected basis; filed outcome: all six candidates UNRESOLVED, soreyi failing the >=10-nat margin leg (4.46) and the null leg independently, the other five failing the >=3-held-occurrences leg; the outcome stands and is not re-opened. The Spec 120 audit of 2026-12-05 (program audit dossier: audit-synthesis.md, leg-a-requirement-fidelity.md, census-gold-lexicon-82.csv, census-gold-morphology-26.csv; corrections landed as Spec 120's amendment of 2026-12-05, PR #899): M-1 confirmed; B-1 registers the eligibility rule the registration had left implicit (certain entries only; noun, adjective and kinship categories; no titles, verbs, deity or place entries; one control per distinct headword; no candidate forms) and completes the lexical set (the filed 12 plus abr, asr, tewiseti, kdite, mkdi, ked; completed pooled lexical development mass 643, not the filed 631; sensitivity rerun leaves every outcome UNRESOLVED); B-2/C-2 corrects the percentile computation (filed soreyi p99 8.5057 at index int(0.99*999)-1, the 989th smallest; corrected nearest-rank 8.5148, the 990th smallest; outcome unchanged) and corrects TC-120-04's no-gap claim as false and untestable by its own substring-check implementation; B-3/F-1 amends the R-SEG remainder basis to the as-executed single-raw-token basis, with the both-bases recount showing the identical R-SEG model for every candidate; B-4/F-2 files the missing sorey-variant report with the corrected premise (the candidate is asoreyi; sorey's counting forms {asorey, asori, sere, sorey, sori}, none a candidate; sorey development mass 4, held 0) and records that Spec 120 inventory section 5's premise misidentified the variant asorey as a candidate; B-5/F-7 annotates the results-JSON tie-break artefact for the zero-occurrence candidates; B-6/F-8 corrects the norm_form cross-reference (the operative definition is the registration's own: NFD fold + h->x + hyphen strip; pipeline-v2 additionally strips non-[a-z]); B-7 (C-3, C-4, C-5, with F-3, F-6) corrects the independence wording (of Spec 120's 10 formatives, -lowi and qo-wi are registered composites and -b- is bound-internal, so at most 7 are strongly independent), corrects the smoothing description (add-1 per feature category, so a zero-occurrence control contributes literally nothing), and pins as executed the single sequential Random(12001) stream, the decomposition priority (prefixes ps, a, p; suffixes kete, te, se, wi, l, o, i, verified never to bind), the fourth counting-form exclusion (-lowi's l-o-wi, F-3, inert) and the self-check comparison set (the four pooled templates only, F-6). Leg A finding F-9: the best-fitting rival for the only scoreable candidate (soreyi) was R-FORMULA, the one template the self-check could not validate (pooled held mass 2 against the >=10 threshold); no requirement was violated, and the audit directs any successor registration to decide on its face whether a rival template that cannot pass its own self-check may be returned as best rival. The gold files of record, post-audit custody pins (Spec 120 amendment section A; glossa-custody/spec097/meroitic-kovetsky-src/data/): gold_lexicon.json SHA-256 1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055 (82 entries; corpus_token_count values set to the registered-basis values, filed sum 85,971 corrected to 1,313), gold_morphology.json SHA-256 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d (26 entries), inscriptions.jsonl SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 (368 distinct texts, 335 development / 33 held under the frozen Stage 4.4 partition). The Spec 124 inventory as built at this registration (records/build_inventory.py over those pins; records/control-inventory-2026-12-07.json SHA-256 b5b58e300964bfb8f3a11db334a7ae7b9a6eca16d8f7cf93fc55b177276d98e0): 15 counted lexical controls (pooled development 643, held 40), 8 counted formative controls (pooled development 177, held 30), 3 formative tier-2 filings (-\u1e2b(e) 13/1, -kete 8/2, kelw 1/0; probable, counted nowhere), 13 name template controls (pooled development 200, held 25, including the B-1 completion akine, arome, atiye, npte, pilqe), 3 formula template controls (pooled development 6, held 0), 49 lexicon and 14 morphology registered exclusions, all 108 gold entries accounted for; the formative shortfall filed as gap G-124-1 with closers (the Rilly 2010 Spec 102 acquisition expected in custody around 2026-12-16; the outstanding expert letter to Claude Rilly sent 2026-11-22; the registered nomination-and-certification experiment).",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "A diff attributable to this registration in any other spec's standings, records of outcome, or frozen objects, beyond the cascade surfaces the registration record names (the claims ledger, the canonical pin, the settling run store, the generated layers, and the census pins)."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "spec.md",
+          "domain": "",
+          "confidence": 0.08875000000000002,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C124-6-BOUNDARY-CHALLENGE",
+              "claim_id": "C124-6",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-6-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C124-6",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-6-COUNTEREXAMPLE-CHALLENGE",
+              "claim_id": "C124-6",
+              "challenge": "Counterexample challenge",
+              "breakpoint": "Absolute language is used without a bounded domain",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-6-INDEPENDENCE-UNMODELED",
+              "claim_id": "C124-6",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'spec.md' (ref(s): spec.md) is shared with claim(s) C124-1, C124-2, C124-3, C124-4, C124-5 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C124-6-DRAFT-CAP",
+              "claim_id": "C124-6",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        }
+      ],
+      "scores": {
+        "C124-1": {
+          "claim_id": "C124-1",
+          "direct_score": 0.16375000000000003,
+          "propagated_score": 0.16375000000000003,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 1.0,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        },
+        "C124-2": {
+          "claim_id": "C124-2",
+          "direct_score": 0.16375000000000003,
+          "propagated_score": 0.16375000000000003,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 1.0,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        },
+        "C124-3": {
+          "claim_id": "C124-3",
+          "direct_score": 0.16375000000000003,
+          "propagated_score": 0.16375000000000003,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 1.0,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        },
+        "C124-4": {
+          "claim_id": "C124-4",
+          "direct_score": 0.16375000000000003,
+          "propagated_score": 0.16375000000000003,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 1.0,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        },
+        "C124-5": {
+          "claim_id": "C124-5",
+          "direct_score": 0.16375000000000003,
+          "propagated_score": 0.16375000000000003,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 1.0,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        },
+        "C124-6": {
+          "claim_id": "C124-6",
+          "direct_score": 0.08875000000000002,
+          "propagated_score": 0.08875000000000002,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 0.5,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Falsification test \"A diff attributable to this registration in any other spec's standings, records of outcome, or frozen objects, beyond the cascade surfaces the registration record names (the claims ledger, the canonical pin, the settling run store, the generated layers, and the census pins).\" earns partial credit (FR-8.7): failed criteria: no checkable condition (no numeric bound, comparator, or observation/action term)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        }
+      },
+      "recoveries": [
+        {
+          "failure_id": "AEE-C124-1-BOUNDARY-CHALLENGE",
+          "claim_id": "C124-1",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C124-2-BOUNDARY-CHALLENGE",
+          "claim_id": "C124-2",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C124-3-BOUNDARY-CHALLENGE",
+          "claim_id": "C124-3",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C124-3-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C124-3",
+          "strategy": "narrow_boundary",
+          "action": "Narrow the claim or document evidence covering the entire domain.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C124-4-BOUNDARY-CHALLENGE",
+          "claim_id": "C124-4",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C124-5-BOUNDARY-CHALLENGE",
+          "claim_id": "C124-5",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C124-6-BOUNDARY-CHALLENGE",
+          "claim_id": "C124-6",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C124-6-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C124-6",
+          "strategy": "narrow_boundary",
+          "action": "Narrow the claim or document evidence covering the entire domain.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C124-1-INDEPENDENCE-UNMODELED",
+          "claim_id": "C124-1",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C124-1-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C124-1",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C124-2-INDEPENDENCE-UNMODELED",
+          "claim_id": "C124-2",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C124-2-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C124-2",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C124-3-INDEPENDENCE-UNMODELED",
+          "claim_id": "C124-3",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C124-3-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C124-3",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C124-4-INDEPENDENCE-UNMODELED",
+          "claim_id": "C124-4",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C124-4-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C124-4",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C124-4-PRECISION-CHALLENGE",
+          "claim_id": "C124-4",
+          "strategy": "clarify",
+          "action": "Replace vague language with a threshold, observable, or decision rule.",
+          "priority": 3,
+          "verification": "The revised claim contains a measurable observable or decision rule."
+        },
+        {
+          "failure_id": "AEE-C124-5-INDEPENDENCE-UNMODELED",
+          "claim_id": "C124-5",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C124-5-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C124-5",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C124-6-INDEPENDENCE-UNMODELED",
+          "claim_id": "C124-6",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C124-6-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C124-6",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C124-1-DRAFT-CAP",
+          "claim_id": "C124-1",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        },
+        {
+          "failure_id": "AEE-C124-2-DRAFT-CAP",
+          "claim_id": "C124-2",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        },
+        {
+          "failure_id": "AEE-C124-3-DRAFT-CAP",
+          "claim_id": "C124-3",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        },
+        {
+          "failure_id": "AEE-C124-4-DRAFT-CAP",
+          "claim_id": "C124-4",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        },
+        {
+          "failure_id": "AEE-C124-5-DRAFT-CAP",
+          "claim_id": "C124-5",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        },
+        {
+          "failure_id": "AEE-C124-6-DRAFT-CAP",
+          "claim_id": "C124-6",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        }
+      ]
+    }
+  }
+}

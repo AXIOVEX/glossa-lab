@@ -874,14 +874,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261209T112759Z-010eae, full-register settling-20261209T112759Z-f1db65); both result blocks are equal to the superseded generations (settling-20261209T104514Z-d3c270, settling-20261209T104514Z-565060) in every block except run and pins. Materialization re-run settling-20261209T112759Z-0d44b8: assignment sets unchanged (incumbent 94 assignments, full-register 286, H003 out of frame). The Stage 4 dual-run comparison was re-filed; its diff is exactly the ledger pin."
+  },
+  {
+   "date": "2026-12-09",
+   "act": "Spec 124 registration landing (branch spec-124-registration; registration commit b0f071c2b42f587214b59fb95447c4b6a6dc63de; record: specs/124-formative-rival-inventory-x2/records/registration-cascade-2026-12-09-fifth-execution.md). Six claims (C124-1..C124-6) of the Formative-Rival Control Inventory (audited rebuild) and the X2 Competing-Model Test were intaken over the build of record through the sanctioned importer. The registration completes Phase 1 item 4 of the rolling forward plan: it rebuilds Spec 120’s control inventory from the pinned gold files under the registered independence clauses E-1..E-7 (15 counted lexical controls, 8 counted formative controls, the formative shortfall filed as named gap G-124-1, not padded), and registers the successor X2 design answering the Spec 120 audit findings F-1, F-2, F-4, F-5, F-6 and F-9 on its face. Registration only: no candidate was scored, the X2 execution gate (KC-1) is closed as filed, and no standing moved. Serialization: this cascade was executed five times; the first execution (pin cc7585d6…, 1,252 lines, computed 2026-12-07 over the Spec 123 registration landing) was superseded before landing during a repo-wide GitHub Actions startup outage while the Spec 127, 128 and 129 cascades moved the ledger on main, the second execution (pin c117187e…, 1,266 lines, over the Spec 129 execution landing) was itself superseded before landing when the Spec 126 registration landed (PR #914, 973d53a1) and took re_derivations[50], the third execution (pin c48c69cf…, 1,273 lines, over the Spec 126 registration landing) was superseded before landing when the Spec 125 registration landed (PR #915) and took re_derivations[51], and the fourth execution (pin 4d1e5b3a…, 1,280 lines, over the Spec 125 T009 construction landing 2a78fa1b) stood as the documented preparation state under the owner’s landing order of 2026-12-09 and was superseded before landing when the Spec 127 registration landed (PR #909) and took re_derivations[52]; the cascade was re-executed in full over the final merged build, as the cascade record states, and lands with this execution.",
+   "reason": "The claims ledger grew by append-only intake: six proposition entries dated 2026-12-09 were appended through tools/ledger/import_bundle.py (specs/124-formative-rival-inventory-x2), taking the ledger from 1,281 to 1,287 lines. No other ledger entry changed.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "c213180c09cdc360ea8fa5d11f1d691a617df8bcb3eaa9a37b001ad9d1427f04",
+    "lines": 1281
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "fd2848d116fb553a4ed970518147a11284c73e33f02ecfc66a6da8716b53f3fa",
+    "lines": 1287
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261209T152153Z-c0dff8, full-register settling-20261209T152154Z-0d8dda) with the canonical invocations taken verbatim from the incumbent records’ run.key.command; both result blocks are equal to the superseded generation’s (settling-20261209T112759Z-010eae, settling-20261209T112759Z-f1db65) in every block except run and pins, verified programmatically. The Stage 4 dual-run comparison was re-filed; its diff is exactly the ledger pin. The materialization re-run (settling-20261209T152208Z-7e5182) leaves the assignment sets unchanged (incumbent 94, full-register 286, H003 out of frame)."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "c213180c09cdc360ea8fa5d11f1d691a617df8bcb3eaa9a37b001ad9d1427f04",
-   "lines": 1281
+   "sha256_canonical": "fd2848d116fb553a4ed970518147a11284c73e33f02ecfc66a6da8716b53f3fa",
+   "lines": 1287
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",

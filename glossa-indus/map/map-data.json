@@ -3,10 +3,10 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl through glossa-indus/matrix/matrix.json and the settling records of record",
  "generated_by": "tools/ledger/generate_map.py (backend/glossa_lab/map_generate.py)",
  "header": {
-  "claims_total": 1231,
+  "claims_total": 1237,
   "claims_by_status": {
    "contradicted": 4,
-   "draft": 1207,
+   "draft": 1213,
    "partially_falsified": 1,
    "partially_supported": 3,
    "strongly_supported": 2,
@@ -55,18 +55,18 @@
    "reason": "the anchors register records no review dates for the pending validations, so they appear as a count, not as dated items (decision Q4)"
   },
   "as_of": {
-   "ledger_sha256": "c213180c09cdc360ea8fa5d11f1d691a617df8bcb3eaa9a37b001ad9d1427f04",
-   "ledger_lines": 1281,
-   "ledger_date": "2026-12-07",
+   "ledger_sha256": "fd2848d116fb553a4ed970518147a11284c73e33f02ecfc66a6da8716b53f3fa",
+   "ledger_lines": 1287,
+   "ledger_date": "2026-12-09",
    "ledger_schema": "ledger-schema v1",
    "matrix_defs": "matrix-defs v1",
    "map_defs": "map-defs v1",
    "settle_semantics": "glossa-settle-1",
-   "matrix_sha256": "58c32d3d7722097a3d427bc7f53bc50addfd3d181ac8c79a7ccadf6c520afaa1",
+   "matrix_sha256": "cc41e4cb4515bde9928262b95bbff6bcc8e5f8c299b219f08abfcd585686bbf7",
    "anchors_register_sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-   "assignment_sets_sha256": "9d3a5011ba67f81bf54d96de649d4192bb261408ff4857cf10e088b8bad28172",
-   "comparison_sha256": "c9a2347b5e00e0d89f5cdd8ecfd9e288693d0c06ea8f69879e65a455227058cf",
-   "settling_canonical_sha256": "dd37e5aef0918d9abb2e2a25abdf29f89bb05290b5cd544e915be93d51296cb4"
+   "assignment_sets_sha256": "9dff972b89aef898caa9085cd6698aceb9752e8417bd54e4f5d11bd016c45519",
+   "comparison_sha256": "acfa3759b8f5383bdc6695bfd3b8f5f4a40b12702b491514341c3b997b828d65",
+   "settling_canonical_sha256": "e6160088d76c02e5516adb0d94a7840f39b8f5769030f5ae56745a97d7dae2d7"
   }
  },
  "elements": [
@@ -9914,6 +9914,54 @@
    "kind": "claim",
    "id": "127-context-channel/C127-3",
    "statement": "Every context vector is built deterministically from the text's first-occurrence row under spec.md section 3's frozen rules (find-context class by the registered keyword rule over the site string; object type by the registered normalisation map and carrier set over kind_by; material as registered; the site string carried as recorded), and no wording of any text, no translation, and no gloss enters any vector, profile, or score; the 41 candidate-grade Object rows are not consumed, and Egyptian material is not an input to the channel's machinery. Does not establish: that the carried context is sufficient for any recovery; sufficiency is what the preflight and the scoring run test.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "124-formative-rival-inventory-x2/C124-4",
+   "statement": "The X2 design leaves no decision point for an execution to fill by choice, and the audit's six findings are answered on its face: the R-SEG remainder is counted on the section 3 basis (F-1); every reporting duty is enumerated as the RD-1..RD-6 checklist of section 6, and every overlap claim in the registration is verified against the gold files (F-2); the percentile estimator is pinned by name (nearest-rank, the 990th smallest of 999) and the null's RNG is one sequential Random(12401) stream in measurement-set order (F-4); the decomposition priority order is registered (prefixes ps, a, p; suffixes kete, te, se, wi, l, o, i) (F-5); the self-check comparison set is registered as the four pooled templates only, R-SEG excluded with its reason (F-6); and the validated-template rule of section 5 decides in advance that a candidate whose best-scoring rival is a template not applicable to the self-check is filed UNRESOLVED with that cause (F-9). Zero-held-occurrence candidates file no best rival in any artefact (F-7), and norm_form is defined operatively with no cross-reference shorthand (F-8). Does not establish: that the registered choices are the only defensible ones; they are the frozen ones, and a different choice is a new registration, not an execution liberty.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "124-formative-rival-inventory-x2/C124-1",
+   "statement": "The objective of spec.md section 1, the inventory and its clauses E-1..E-7 of section 2, the measurement basis of section 3, the competing-model test of section 4, the self-check and validated-template rule of section 5, the reporting duties of section 6, the kill criteria of section 7, the sequencing and consequence path of section 8, and the non-interference of section 9 are the Formative-Rival Inventory and X2 Test of this spec, and no work under it runs under any other design. Does not establish: that any candidate will be supported under any rival, that the formative gap will close, or that the X2 execution will ever open.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "124-formative-rival-inventory-x2/C124-2",
+   "statement": "The inventory is complete and honestly counted: every one of the 82 gold-lexicon entries and every one of the 26 gold-morphology entries is accounted for in the filed inventory as a counted control, a tier-2 filing, an auxiliary template control, or a registered exclusion with its cause: 15 counted lexical controls (pooled development 643, pooled held 40, reproducing the audit-completed figure of Spec 120's amendment B-1), 8 counted formative controls (pooled development 177, pooled held 30), 3 formative tier-2 filings counted nowhere, 13 name template controls (pooled development 200), 3 formula template controls (pooled development 6, pooled held 0), and 63 registered exclusions. The formative class is short of the registered floor of 10, and the shortfall is filed as named gap G-124-1 with its closers; it is not padded by relabelling tier-2, composite, bound-internal, debated or zero-mass entries as independent. Does not establish: that the gold files' categories or confidences are correct; the inventory applies the sources of record under registered clauses, and each entry stands or falls with the source it cites.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "124-formative-rival-inventory-x2/C124-3",
+   "statement": "The measurement basis is pinned exactly: all counting under this spec uses the basis of spec.md section 3 and no other: the corpus at SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 exact-text deduplicated to 368 distinct texts (335 development / 33 held under the frozen Stage 4.4 partition rule); the gold files at their post-audit pins (1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055, 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d); pipeline-v2 tokens_of tokenisation; exact-token matching under the operative norm_form definition stated in section 3 (NFD fold, diacritic removal, h->x, hyphen strip; not pipeline-v2's full function); exactly four excluded counting forms (wide's wi, qo-wi's qo, -lowi's lo and l-o-wi); example phrases excluded entirely; the sealed validation reserve not designated, opened or consumed. Does not establish: that the basis is the only defensible one; it is the registered one, stricter than the freeze's, and it governs this study only.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "124-formative-rival-inventory-x2/C124-6",
+   "statement": "Non-interference: this registration moves no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program: Spec 120's filed outcome (all six candidates UNRESOLVED) stands exactly as filed and is not re-opened; Spec 097's Stage 4.3 and Stage 4.4 standings are untouched, and the screen is cited only in the corrected form of section 1; the gold files are consumed at their pins and not amended; the sealed validation reserve is not touched; no paper is changed and nothing is deposited. Does not establish: that the program's other standings are correct; only that this study does not move them.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle"
+  },
+  {
+   "kind": "claim",
+   "id": "124-formative-rival-inventory-x2/C124-5",
+   "statement": "The execution gate holds: the X2 execution does not open while any counted class is below the registered floor of 10 (KC-1). As filed, the formative class is at 8 (gap G-124-1); the gate clears only when a closer named in section 2 lands (the Rilly 2010 acquisition and certification by gold-file amendment, an expert ruling from the outstanding Rilly correspondence, or the registered nomination-and-certification experiment), the inventory is re-filed by amendment, and TC-124-02 re-executes against the amended inventory. No candidate is scored under this spec before the gate clears, and no outcome is filed under it at registration. Does not establish: that the gap will close, or that the program owes the gap a closer on any schedule; the closers are named routes, not commitments by any correspondent.",
    "status": "draft",
    "stage": "created",
    "population": "bundle"
@@ -31262,6 +31310,72 @@
   },
   {
    "from": "spec.md",
+   "to": "124-formative-rival-inventory-x2/C124-1",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "124-formative-rival-inventory-x2/C124-1",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "124-formative-rival-inventory-x2/C124-2",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "124-formative-rival-inventory-x2/C124-2",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "124-formative-rival-inventory-x2/C124-3",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "124-formative-rival-inventory-x2/C124-3",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "124-formative-rival-inventory-x2/C124-4",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "124-formative-rival-inventory-x2/C124-4",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "124-formative-rival-inventory-x2/C124-5",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "124-formative-rival-inventory-x2/C124-5",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
+   "to": "124-formative-rival-inventory-x2/C124-6",
+   "rel": "supports",
+   "rule": "R2",
+   "column_class": "documents",
+   "citations": [
+    "124-formative-rival-inventory-x2/C124-6",
+    "spec.md"
+   ]
+  },
+  {
+   "from": "spec.md",
    "to": "125-meroitic-sign-recogniser/C125-1",
    "rel": "supports",
    "rule": "R2",
@@ -37963,6 +38077,36 @@
    "constrains": 0
   },
   "127-context-channel/C127-3": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "124-formative-rival-inventory-x2/C124-4": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "124-formative-rival-inventory-x2/C124-1": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "124-formative-rival-inventory-x2/C124-2": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "124-formative-rival-inventory-x2/C124-3": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "124-formative-rival-inventory-x2/C124-6": {
+   "supports": 1,
+   "opposes": 0,
+   "constrains": 0
+  },
+  "124-formative-rival-inventory-x2/C124-5": {
    "supports": 1,
    "opposes": 0,
    "constrains": 0
@@ -45352,6 +45496,42 @@
    },
    {
     "id": "127-context-channel/C127-3",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "124-formative-rival-inventory-x2/C124-4",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "124-formative-rival-inventory-x2/C124-1",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "124-formative-rival-inventory-x2/C124-2",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "124-formative-rival-inventory-x2/C124-3",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "124-formative-rival-inventory-x2/C124-6",
+    "population": "bundle",
+    "status": "draft",
+    "stage": "created"
+   },
+   {
+    "id": "124-formative-rival-inventory-x2/C124-5",
     "population": "bundle",
     "status": "draft",
     "stage": "created"
@@ -66701,6 +66881,72 @@
     ]
    },
    {
+    "row": "124-formative-rival-inventory-x2/C124-1",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "124-formative-rival-inventory-x2/C124-1",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "124-formative-rival-inventory-x2/C124-2",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "124-formative-rival-inventory-x2/C124-2",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "124-formative-rival-inventory-x2/C124-3",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "124-formative-rival-inventory-x2/C124-3",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "124-formative-rival-inventory-x2/C124-4",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "124-formative-rival-inventory-x2/C124-4",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "124-formative-rival-inventory-x2/C124-5",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "124-formative-rival-inventory-x2/C124-5",
+     "spec.md"
+    ]
+   },
+   {
+    "row": "124-formative-rival-inventory-x2/C124-6",
+    "column": "spec.md",
+    "column_class": "documents",
+    "relation": "supports",
+    "rule": "R2",
+    "citations": [
+     "124-formative-rival-inventory-x2/C124-6",
+     "spec.md"
+    ]
+   },
+   {
     "row": "125-meroitic-sign-recogniser/C125-1",
     "column": "spec.md",
     "column_class": "documents",
@@ -67253,8 +67499,8 @@
    }
   ],
   "coverage": {
-   "rows_total": 1231,
-   "rows_with_cells": 1217,
+   "rows_total": 1237,
+   "rows_with_cells": 1223,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -67612,30 +67858,30 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1754,
+   "cells_total": 1760,
    "cells_by_relation": {
-    "supports": 1747,
+    "supports": 1753,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1747,
+    "documents": 1753,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
    },
    "falsifier_coverage": {
-    "covered": 1222,
-    "total": 1231,
+    "covered": 1228,
+    "total": 1237,
     "by_population": {
      "extracted": {
       "covered": 14,
       "total": 23
      },
      "bundle": {
-      "covered": 1208,
-      "total": 1208
+      "covered": 1214,
+      "total": 1214
      }
     }
    },
@@ -72704,8 +72950,8 @@
    }
   },
   "matrix_coverage": {
-   "rows_total": 1231,
-   "rows_with_cells": 1217,
+   "rows_total": 1237,
+   "rows_with_cells": 1223,
    "empty_rows": [
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
     "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -73063,15 +73309,15 @@
     ],
     "corpus_texts": []
    },
-   "cells_total": 1754,
+   "cells_total": 1760,
    "cells_by_relation": {
-    "supports": 1747,
+    "supports": 1753,
     "opposes": 7,
     "constrains": 0
    },
    "cells_by_class": {
     "studies": 7,
-    "documents": 1747,
+    "documents": 1753,
     "research_checks": 0,
     "anchors": 0,
     "corpus_texts": 0
@@ -73140,7 +73386,7 @@
   "claim_population": {
    "by_status": {
     "contradicted": 4,
-    "draft": 1207,
+    "draft": 1213,
     "partially_falsified": 1,
     "partially_supported": 3,
     "strongly_supported": 2,
@@ -73150,26 +73396,26 @@
    },
    "by_stage": {
     "checked": 3,
-    "created": 1176,
+    "created": 1182,
     "explained": 8
    },
    "no_stage_recorded": 44,
    "by_population": {
-    "bundle": 1208,
+    "bundle": 1214,
     "extracted": 23
    }
   },
   "falsifier_census": {
-   "covered": 1222,
-   "total": 1231,
+   "covered": 1228,
+   "total": 1237,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1208,
-     "total": 1208
+     "covered": 1214,
+     "total": 1214
     }
    },
    "gap_claims": [
@@ -73186,8 +73432,8 @@
   },
   "aee_state_census": {
    "with_state": 0,
-   "without_state": 1231,
-   "total": 1231
+   "without_state": 1237,
+   "total": 1237
   },
   "unresolved": {
    "sign_mentions": [
@@ -74673,7 +74919,7 @@
     "runs": [
      {
       "candidate": "incumbent",
-      "record": "settling-20261209T112759Z-010eae",
+      "record": "settling-20261209T152153Z-c0dff8",
       "via_signs": [
        "mahadevan:70"
       ],
@@ -74687,7 +74933,7 @@
      },
      {
       "candidate": "full-register",
-      "record": "settling-20261209T112759Z-f1db65",
+      "record": "settling-20261209T152154Z-0d8dda",
       "via_signs": [
        "mahadevan:72",
        "mahadevan:64",
@@ -190900,6 +191146,516 @@
     },
     "sign_records": []
    }
+  },
+  "124-formative-rival-inventory-x2/C124-4": {
+   "id": "124-formative-rival-inventory-x2/C124-4",
+   "statement": "The X2 design leaves no decision point for an execution to fill by choice, and the audit's six findings are answered on its face: the R-SEG remainder is counted on the section 3 basis (F-1); every reporting duty is enumerated as the RD-1..RD-6 checklist of section 6, and every overlap claim in the registration is verified against the gold files (F-2); the percentile estimator is pinned by name (nearest-rank, the 990th smallest of 999) and the null's RNG is one sequential Random(12401) stream in measurement-set order (F-4); the decomposition priority order is registered (prefixes ps, a, p; suffixes kete, te, se, wi, l, o, i) (F-5); the self-check comparison set is registered as the four pooled templates only, R-SEG excluded with its reason (F-6); and the validated-template rule of section 5 decides in advance that a candidate whose best-scoring rival is a template not applicable to the self-check is filed UNRESOLVED with that cause (F-9). Zero-held-occurrence candidates file no best rival in any artefact (F-7), and norm_form is defined operatively with no cross-reference shorthand (F-8). Does not establish: that the registered choices are the only defensible ones; they are the frozen ones, and a different choice is a new registration, not an execution liberty.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-09",
+   "falsifier": [
+    "An execution decision point found that sections 3-6 do not pin; an execution artefact applying a percentile index, decomposition order, comparison set or RNG discipline other than the registered one; an outcome record omitting an RD item without the omission being filed as a finding."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C124-4",
+     "document_id": null,
+     "path": "specs/124-formative-rival-inventory-x2/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "940b11992dc2d95c8726838c2f01aaded13163535a8df985919be0831c6c8506",
+     "spec": "124-formative-rival-inventory-x2"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "124-formative-rival-inventory-x2/C124-4",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "124-formative-rival-inventory-x2/C124-4",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C124-4",
+     "document_id": null,
+     "path": "specs/124-formative-rival-inventory-x2/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "940b11992dc2d95c8726838c2f01aaded13163535a8df985919be0831c6c8506",
+     "spec": "124-formative-rival-inventory-x2"
+    },
+    "sign_records": []
+   }
+  },
+  "124-formative-rival-inventory-x2/C124-1": {
+   "id": "124-formative-rival-inventory-x2/C124-1",
+   "statement": "The objective of spec.md section 1, the inventory and its clauses E-1..E-7 of section 2, the measurement basis of section 3, the competing-model test of section 4, the self-check and validated-template rule of section 5, the reporting duties of section 6, the kill criteria of section 7, the sequencing and consequence path of section 8, and the non-interference of section 9 are the Formative-Rival Inventory and X2 Test of this spec, and no work under it runs under any other design. Does not establish: that any candidate will be supported under any rival, that the formative gap will close, or that the X2 execution will ever open.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-09",
+   "falsifier": [
+    "Work executed under a design other than its registration; an inventory rebuilt under clauses other than E-1..E-7; a verdict filed that is not the mechanical consequence of a registered act over its frozen pins and bars; Spec 120's test re-executed under colour of this spec as if it were this spec's test."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C124-1",
+     "document_id": null,
+     "path": "specs/124-formative-rival-inventory-x2/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "940b11992dc2d95c8726838c2f01aaded13163535a8df985919be0831c6c8506",
+     "spec": "124-formative-rival-inventory-x2"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "124-formative-rival-inventory-x2/C124-1",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "124-formative-rival-inventory-x2/C124-1",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C124-1",
+     "document_id": null,
+     "path": "specs/124-formative-rival-inventory-x2/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "940b11992dc2d95c8726838c2f01aaded13163535a8df985919be0831c6c8506",
+     "spec": "124-formative-rival-inventory-x2"
+    },
+    "sign_records": []
+   }
+  },
+  "124-formative-rival-inventory-x2/C124-2": {
+   "id": "124-formative-rival-inventory-x2/C124-2",
+   "statement": "The inventory is complete and honestly counted: every one of the 82 gold-lexicon entries and every one of the 26 gold-morphology entries is accounted for in the filed inventory as a counted control, a tier-2 filing, an auxiliary template control, or a registered exclusion with its cause: 15 counted lexical controls (pooled development 643, pooled held 40, reproducing the audit-completed figure of Spec 120's amendment B-1), 8 counted formative controls (pooled development 177, pooled held 30), 3 formative tier-2 filings counted nowhere, 13 name template controls (pooled development 200), 3 formula template controls (pooled development 6, pooled held 0), and 63 registered exclusions. The formative class is short of the registered floor of 10, and the shortfall is filed as named gap G-124-1 with its closers; it is not padded by relabelling tier-2, composite, bound-internal, debated or zero-mass entries as independent. Does not establish: that the gold files' categories or confidences are correct; the inventory applies the sources of record under registered clauses, and each entry stands or falls with the source it cites.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-09",
+   "falsifier": [
+    "A gold entry found in no inventory section; a counted control failing any of clauses E-1..E-7 on re-derivation; a pooled figure in the inventory failing to reproduce from the filed builder over the pinned custody files; a tier-2 or excluded entry found inside a counted set."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C124-2",
+     "document_id": null,
+     "path": "specs/124-formative-rival-inventory-x2/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "940b11992dc2d95c8726838c2f01aaded13163535a8df985919be0831c6c8506",
+     "spec": "124-formative-rival-inventory-x2"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "124-formative-rival-inventory-x2/C124-2",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "124-formative-rival-inventory-x2/C124-2",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C124-2",
+     "document_id": null,
+     "path": "specs/124-formative-rival-inventory-x2/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "940b11992dc2d95c8726838c2f01aaded13163535a8df985919be0831c6c8506",
+     "spec": "124-formative-rival-inventory-x2"
+    },
+    "sign_records": []
+   }
+  },
+  "124-formative-rival-inventory-x2/C124-3": {
+   "id": "124-formative-rival-inventory-x2/C124-3",
+   "statement": "The measurement basis is pinned exactly: all counting under this spec uses the basis of spec.md section 3 and no other: the corpus at SHA-256 1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4 exact-text deduplicated to 368 distinct texts (335 development / 33 held under the frozen Stage 4.4 partition rule); the gold files at their post-audit pins (1215f194be37d3c03c22638a0710e55f4e5d80bc306b6fbd61b42ea7cc0c4055, 644a148d55adb1a72d2179cffebc9357fd14f3e750b34b5c54ce9cb5f943362d); pipeline-v2 tokens_of tokenisation; exact-token matching under the operative norm_form definition stated in section 3 (NFD fold, diacritic removal, h->x, hyphen strip; not pipeline-v2's full function); exactly four excluded counting forms (wide's wi, qo-wi's qo, -lowi's lo and l-o-wi); example phrases excluded entirely; the sealed validation reserve not designated, opened or consumed. Does not establish: that the basis is the only defensible one; it is the registered one, stricter than the freeze's, and it governs this study only.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-09",
+   "falsifier": [
+    "A count under this spec taken on any other basis reproducing differently from the filed inventory; a fifth counting-form exclusion found in an execution artefact; an example phrase or reserve text found in any count."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C124-3",
+     "document_id": null,
+     "path": "specs/124-formative-rival-inventory-x2/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "940b11992dc2d95c8726838c2f01aaded13163535a8df985919be0831c6c8506",
+     "spec": "124-formative-rival-inventory-x2"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "124-formative-rival-inventory-x2/C124-3",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "124-formative-rival-inventory-x2/C124-3",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C124-3",
+     "document_id": null,
+     "path": "specs/124-formative-rival-inventory-x2/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "940b11992dc2d95c8726838c2f01aaded13163535a8df985919be0831c6c8506",
+     "spec": "124-formative-rival-inventory-x2"
+    },
+    "sign_records": []
+   }
+  },
+  "124-formative-rival-inventory-x2/C124-6": {
+   "id": "124-formative-rival-inventory-x2/C124-6",
+   "statement": "Non-interference: this registration moves no standing, verdict, anchor, tally, frequency, denominator, or floor anywhere in the program: Spec 120's filed outcome (all six candidates UNRESOLVED) stands exactly as filed and is not re-opened; Spec 097's Stage 4.3 and Stage 4.4 standings are untouched, and the screen is cited only in the corrected form of section 1; the gold files are consumed at their pins and not amended; the sealed validation reserve is not touched; no paper is changed and nothing is deposited. Does not establish: that the program's other standings are correct; only that this study does not move them.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-09",
+   "falsifier": [
+    "A diff attributable to this registration in any other spec's standings, records of outcome, or frozen objects, beyond the cascade surfaces the registration record names (the claims ledger, the canonical pin, the settling run store, the generated layers, and the census pins)."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C124-6",
+     "document_id": null,
+     "path": "specs/124-formative-rival-inventory-x2/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "940b11992dc2d95c8726838c2f01aaded13163535a8df985919be0831c6c8506",
+     "spec": "124-formative-rival-inventory-x2"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "124-formative-rival-inventory-x2/C124-6",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "124-formative-rival-inventory-x2/C124-6",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C124-6",
+     "document_id": null,
+     "path": "specs/124-formative-rival-inventory-x2/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "940b11992dc2d95c8726838c2f01aaded13163535a8df985919be0831c6c8506",
+     "spec": "124-formative-rival-inventory-x2"
+    },
+    "sign_records": []
+   }
+  },
+  "124-formative-rival-inventory-x2/C124-5": {
+   "id": "124-formative-rival-inventory-x2/C124-5",
+   "statement": "The execution gate holds: the X2 execution does not open while any counted class is below the registered floor of 10 (KC-1). As filed, the formative class is at 8 (gap G-124-1); the gate clears only when a closer named in section 2 lands (the Rilly 2010 acquisition and certification by gold-file amendment, an expert ruling from the outstanding Rilly correspondence, or the registered nomination-and-certification experiment), the inventory is re-filed by amendment, and TC-124-02 re-executes against the amended inventory. No candidate is scored under this spec before the gate clears, and no outcome is filed under it at registration. Does not establish: that the gap will close, or that the program owes the gap a closer on any schedule; the closers are named routes, not commitments by any correspondent.",
+   "status": "draft",
+   "stage": "created",
+   "population": "bundle",
+   "author": null,
+   "author_kind": null,
+   "as_of": null,
+   "date": "2026-12-09",
+   "falsifier": [
+    "A candidate scored, or an outcome filed, under this spec while the counted formative inventory stands below 10 on the filed inventory; a tier-2 or excluded entry promoted into the count by any route other than a gold-file amendment followed by the inventory's re-filing."
+   ],
+   "falsifier_counts": {
+    "present": 1,
+    "evaluable": null
+   },
+   "does_not_establish": null,
+   "aee_state": null,
+   "displayed_score": {
+    "state": "empty"
+   },
+   "sign_refs": [],
+   "sources": [
+    {
+     "claim_id": "C124-5",
+     "document_id": null,
+     "path": "specs/124-formative-rival-inventory-x2/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "940b11992dc2d95c8726838c2f01aaded13163535a8df985919be0831c6c8506",
+     "spec": "124-formative-rival-inventory-x2"
+    }
+   ],
+   "matrix_row": {
+    "cells": [
+     {
+      "row": "124-formative-rival-inventory-x2/C124-5",
+      "column": "spec.md",
+      "column_class": "documents",
+      "relation": "supports",
+      "rule": "R2",
+      "citations": [
+       "124-formative-rival-inventory-x2/C124-5",
+       "spec.md"
+      ]
+     }
+    ],
+    "empty": false
+   },
+   "settling_bearing": null,
+   "annotations": [],
+   "evidence": {
+    "column_summary": {
+     "studies": {
+      "columns": 10,
+      "cells": 0
+     },
+     "documents": {
+      "columns": 321,
+      "cells": 1
+     },
+     "research_checks": {
+      "columns": 31,
+      "cells": 0
+     },
+     "anchors": {
+      "columns": 287,
+      "cells": 0
+     },
+     "corpus_texts": {
+      "columns": 0,
+      "cells": 0
+     }
+    },
+    "source_document": {
+     "claim_id": "C124-5",
+     "document_id": null,
+     "path": "specs/124-formative-rival-inventory-x2/aee-claims.json",
+     "role": "source_of_record",
+     "sha256": "940b11992dc2d95c8726838c2f01aaded13163535a8df985919be0831c6c8506",
+     "spec": "124-formative-rival-inventory-x2"
+    },
+    "sign_records": []
+   }
   }
  },
  "settling": {
@@ -190907,7 +191663,7 @@
   "semantics": "glossa-settle-1",
   "assignment_sets": {
    "record": "glossa-indus/ledger/assignment-sets.json",
-   "sha256": "9d3a5011ba67f81bf54d96de649d4192bb261408ff4857cf10e088b8bad28172",
+   "sha256": "9dff972b89aef898caa9085cd6698aceb9752e8417bd54e4f5d11bd016c45519",
    "register": {
     "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
     "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
@@ -190951,15 +191707,15 @@
   },
   "runs": [
    {
-    "record": "settling-20261209T112759Z-010eae",
+    "record": "settling-20261209T152153Z-c0dff8",
     "scenario": "incumbent-over-subset",
     "candidate": "incumbent",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "c213180c09cdc360ea8fa5d11f1d691a617df8bcb3eaa9a37b001ad9d1427f04",
-      "lines": 1281
+      "sha256": "fd2848d116fb553a4ed970518147a11284c73e33f02ecfc66a6da8716b53f3fa",
+      "lines": 1287
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -191010,15 +191766,15 @@
     }
    },
    {
-    "record": "settling-20261209T112759Z-f1db65",
+    "record": "settling-20261209T152154Z-0d8dda",
     "scenario": "full-register-over-subset",
     "candidate": "full-register",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "c213180c09cdc360ea8fa5d11f1d691a617df8bcb3eaa9a37b001ad9d1427f04",
-      "lines": 1281
+      "sha256": "fd2848d116fb553a4ed970518147a11284c73e33f02ecfc66a6da8716b53f3fa",
+      "lines": 1287
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -191073,7 +191829,7 @@
   ],
   "comparison": {
    "record": "specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json",
-   "sha256": "c9a2347b5e00e0d89f5cdd8ecfd9e288693d0c06ea8f69879e65a455227058cf",
+   "sha256": "acfa3759b8f5383bdc6695bfd3b8f5f4a40b12702b491514341c3b997b828d65",
    "result": {
     "claims_compared": [
      {
@@ -191321,7 +192077,7 @@
   },
   "canonicals": {
    "record": "glossa-indus/ledger/settling-canonical.json",
-   "sha256": "dd37e5aef0918d9abb2e2a25abdf29f89bb05290b5cd544e915be93d51296cb4",
+   "sha256": "e6160088d76c02e5516adb0d94a7840f39b8f5769030f5ae56745a97d7dae2d7",
    "scenarios": [
     {
      "id": "null-over-subset",
@@ -191656,8 +192412,8 @@
   },
   "reach": {
    "claims_with_sign_refs": 1,
-   "claims_total": 1231,
-   "claims_untouched_by_any_run": 1230,
+   "claims_total": 1237,
+   "claims_untouched_by_any_run": 1236,
    "s_r3": {
     "status": "UNMEASURED",
     "class_table": null,
