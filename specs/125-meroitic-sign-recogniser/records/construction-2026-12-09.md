@@ -147,3 +147,22 @@ box ground truth by alignment, with register assigned
 in the same pass. That annotation program is a separate
 commission; this construction measures the gap and does
 not lower any tier rule to manufacture yield.
+
+## Merge outcome (2026-12-09)
+
+PR #917 merged at `4a21f0f9538e2edefaf6f817f708798f3a95e219`.
+GitHub Actions run 48290598551 returned no verdict (all 10
+jobs failed in 3–4 seconds, 0 steps executed in total,
+verified through the API); the PR landed under the fleet
+local-CI substitution on the exact-tree results (full
+backend suite 3,101 passed / 0 failed; ledger gate 32
+PASS / 0 FAIL / 1 NOT-RUN), with the substitution note on
+the PR. The Actions re-run owed for this head joins the
+same tracked item as PR #915's landing. The landed
+manifest on main re-hashes to the freeze pin above
+(`531eba5b…`). The branch and the construction clone were
+deleted in the same motion as the merge. Spec 125's
+registered work is complete: registration landed (PR
+#915) and construction landed with the test freeze
+pinned; any recogniser evaluation requires its own later
+registration, and performance bars remain reserved to it.
