@@ -98,7 +98,6 @@ function FilterChip({ label, active, onClick }: { label: string; active: boolean
 // ── Sign Card ───────────────────────────────────────────────────────────
 function SignCard({ sign, onClick }: { sign: SignEntry; onClick?: () => void }) {
   const phase = sign.source?.phase;
-  const dedr = sign.source?.dedr_ref;
   const expName = sign.source?.experiment || "";
   // Truncate long experiment names
   const shortExp = expName.length > 30 ? expName.slice(0, 30) + "…" : expName;
@@ -145,13 +144,10 @@ function SignCard({ sign, onClick }: { sign: SignEntry; onClick?: () => void }) 
         {phase != null && phase > 0 && (
           <div>Source: <span style={{ color: "#cbd5e1" }}>Phase {phase} Anchored SA</span></div>
         )}
-        {dedr && (
-          <div>Evidence: <span style={{ color: "#fbbf24" }}>{dedr}</span>{sign.gloss ? ` (${sign.gloss})` : ""}</div>
-        )}
         {shortExp && (
           <div>Experiment: <span style={{ color: "#a78bfa" }}>{shortExp}</span></div>
         )}
-        {sign.basis && !dedr && (
+        {sign.basis && (
           <div style={{ color: "#6b7280", fontSize: 10, marginTop: 2 }}>
             {sign.basis.length > 80 ? sign.basis.slice(0, 80) + "…" : sign.basis}
           </div>
@@ -303,7 +299,6 @@ function SignDetail({ sign, onClose }: { sign: SignEntry; onClose: () => void })
         ["Numbering System", sign.numbering_system || "—"],
         ["Phase", sign.source?.phase?.toString() || "—"],
         ["Source Experiment", sign.source?.experiment || "—"],
-        ["DEDR Reference", sign.source?.dedr_ref || "—"],
         ["Report", sign.source?.report_ref || "—"],
       ].map(([k, v]) => (
         <div key={k} style={{ display: "flex", justifyContent: "space-between", padding: "6px 0", borderBottom: "1px solid rgba(255,255,255,0.04)" }}>

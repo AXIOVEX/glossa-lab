@@ -37,6 +37,7 @@ All data sources used in this project are documented in detail in
 | Holdat LLC Indus Corpus v3 | Miller 2025 | Proprietary — statistical derivatives only, no raw data redistributed | Primary inscription corpus |
 | Mahadevan 1977 (M77) | Iravatham Mahadevan | Public domain (ASI / Govt. of India) | Sign numbering (M001–M397) |
 | DEDR | Burrow & Emeneau 1984 | © Clarendon Press — reference use | Dravidian etymological evidence |
+| DSAL Burrow digital edition | University of Chicago DSAL | No-reproduction notice, reference use only | Spec 130 verification, no text reproduced |
 | Parpola 1994 / 2010 | Asko Parpola | © CUP / open conference paper | Decipherment framework, phoneme map |
 | ePSD2 | Tinney et al. / Penn | CC BY-SA | Sumerian/Akkadian name corpus |
 | CDLI | Englund et al. | CC BY-NC-SA 3.0 | Bibliographic reference only (no data committed) |

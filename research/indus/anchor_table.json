@@ -166,7 +166,7 @@
     "M063": {
       "reading": "mutalai",
       "confidence": "HIGH",
-      "basis": "FACT-CHECK CORRECTION 2026-05-11: Original V7 assignment was HIGH based on claimed 'lift > 5.0 on gharial seals'. Actual measured gharial lift = 4.35 (below threshold). M063 appears on 3/18 seals with gharial motif (vs. 4 unicorn, 3 zebu bull). Reading 'mutalai' (Tamil: crocodile/gharial, DEDR 4954) is plausible given gharial association, but not exclusive enough for HIGH confidence. Downgraded HIGH → MEDIUM. Previous: {'reading': 'mutalai', 'confidence': 'HIGH', 'basis': 'Exclusive to gharial seals (lift > 5.0); PDR mutalai = crocodile'}",
+      "basis": "FACT-CHECK CORRECTION 2026-05-11: Original V7 assignment was HIGH based on claimed 'lift > 5.0 on gharial seals'. Actual measured gharial lift = 4.35 (below threshold). M063 appears on 3/18 seals with gharial motif (vs. 4 unicorn, 3 zebu bull). Reading 'mutalai' (Tamil: crocodile/gharial, [dictionary citation withdrawn, Spec 130]) is plausible given gharial association, but not exclusive enough for HIGH confidence. Downgraded HIGH → MEDIUM. Previous: {'reading': 'mutalai', 'confidence': 'HIGH', 'basis': 'Exclusive to gharial seals (lift > 5.0); PDR mutalai = crocodile'}",
       "source": "+Phase48_validated"
     },
     "M077": {
@@ -278,7 +278,7 @@
     "M071": {
       "reading": "nal",
       "confidence": "HIGH",
-      "basis": "Round 1: INITIAL position (freq=16), distributional assignment; UPGRADED-V18: consistent INITIAL (n=16); HIGH-anchor collocate M267 (n=4); HIGH-anchor collocate M342 (n=4); has specific PDR reading [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": "Round 1: INITIAL position (freq=16), distributional assignment; UPGRADED-V18: consistent INITIAL (n=16); HIGH-anchor collocate M267 (n=4); HIGH-anchor collocate M342 (n=4); has specific PDR reading [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M009": {
       "reading": "āṇ",
@@ -298,7 +298,7 @@
     "M031": {
       "reading": "kai",
       "confidence": "HIGH",
-      "basis": "Round 2: INITIAL position (freq=16), distributional assignment; UPGRADED-V18: consistent INITIAL (n=16); HIGH-anchor collocate M342 (n=5); has specific PDR reading [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": "Round 2: INITIAL position (freq=16), distributional assignment; UPGRADED-V18: consistent INITIAL (n=16); HIGH-anchor collocate M342 (n=5); has specific PDR reading [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M002": {
       "reading": "kuṉ",
@@ -318,7 +318,7 @@
     "M011": {
       "reading": "kaḷiṟu",
       "confidence": "HIGH",
-      "basis": "Round 2: INITIAL position (freq=15), distributional assignment; UPGRADED-V18: consistent INITIAL (n=15); has specific PDR reading [Phase-116 recal: SA-cons=0.50✓ DEDR✓]"
+      "basis": "Round 2: INITIAL position (freq=15), distributional assignment; UPGRADED-V18: consistent INITIAL (n=15); has specific PDR reading [Phase-116 recal: SA-cons=0.50✓ ]"
     },
     "M036": {
       "reading": "tiru",
@@ -344,82 +344,76 @@
     "M042": {
       "confidence": "HIGH",
       "reading": "vaN",
-      "dedr_id": "DEDR 5231",
       "meaning": "arch/bow",
-      "source": "Phase-89 systematic DEDR (ICON, MEDIUM)",
+      "source": "Phase-89 systematic withdrawn dictionary (ICON, MEDIUM)",
       "corpus_freq": 13,
       "evidence_score": 1.7,
-      "basis": " [Phase-116 recal: SA-cons=0.62✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.62✓ ]"
     },
     "M040": {
       "reading": "ri",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='ri' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. DEDR : . freq=13.",
+      "basis": "Phase-122 syllabic LM SA: modal='ri' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. freq=13.",
       "source": "Phase-122"
     },
     "M024": {
       "reading": "nē",
       "confidence": "MEDIUM",
-      "basis": "Phase-73 SA syl_modal='nē' (Dravidian syllabic LM). Iconography: potted-plant/sprout sign ~ nē (sprouting). Phase-103: appears in 13 name slots; NAME_AY_AN pattern. DEDR 3741 nē = 'you (formal)' or nēr = 'straight/true'. Personal name component: Nē-an (true man). Freq=13; Pos=INITIAL; name_slots=5.",
+      "basis": "Phase-73 SA syl_modal='nē' (Dravidian syllabic LM). Iconography: potted-plant/sprout sign ~ nē (sprouting). Phase-103: appears in 13 name slots; NAME_AY_AN pattern. [dictionary citation withdrawn, Spec 130] nē = 'you (formal)' or nēr = 'straight/true'. Personal name component: Nē-an (true man). Freq=13; Pos=INITIAL; name_slots=5.",
       "source": "Phase-105"
     },
     "M049": {
       "reading": "pu",
       "confidence": "HIGH",
-      "source": "Phase-80 DEDR rebus (puL = DEDR 4349)",
+      "source": "Phase-80 withdrawn dictionary rebus (puL = [dictionary citation withdrawn, Spec 130])",
       "gloss": "fish+mark -> puL (bird/mark on fish)",
-      "dedr": "DEDR 4349",
       "bigram_consistency": 0.0421,
-      "basis": " [Phase-116 recal: SA-cons=0.12✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.12✓ ]"
     },
     "M081": {
       "reading": "ve",
       "confidence": "HIGH",
-      "source": "Phase-80 DEDR rebus (veeNkai = DEDR 5500)",
+      "source": "Phase-80 withdrawn dictionary rebus (veeNkai = [dictionary citation withdrawn, Spec 130])",
       "gloss": "kino variant -> veeNkai (kino tree variant)",
-      "dedr": "DEDR 5500",
       "bigram_consistency": 0.0,
-      "basis": " [Phase-116 recal: SA-cons=0.50✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.50✓ ]"
     },
     "M047": {
       "reading": "min/mīn",
       "confidence": "MEDIUM",
-      "basis": "FACT-CHECK CORRECTION 2026-05-11: Distributional assignment 'par' (LOW, Round 2) overridden by crosswalk evidence. M047 = P47 = 'fish (plain)' per mahadevan_parpola_crosswalk.json (sourced from Parpola 1994a + Mahadevan 1977). Reading 'mīn' (fish/star, DEDR 4897) is the Parpola canonical anchor confirmed by iconographic_anchors.json (fish-in-crocodile-mouth, H-902B offerings tablet, eZu-miin compound). Freq=13 in Holdat corpus. Previous distributional: {'reading': 'pār', 'confidence': 'LOW', 'basis': 'Round 2: INITIAL position (freq=13), distributional assignment'}"
+      "basis": "FACT-CHECK CORRECTION 2026-05-11: Distributional assignment 'par' (LOW, Round 2) overridden by crosswalk evidence. M047 = P47 = 'fish (plain)' per mahadevan_parpola_crosswalk.json (sourced from Parpola 1994a + Mahadevan 1977). Reading 'mīn' (fish/star, [dictionary citation withdrawn, Spec 130]) is the Parpola canonical anchor confirmed by iconographic_anchors.json (fish-in-crocodile-mouth, H-902B offerings tablet, eZu-miin compound). Freq=13 in Holdat corpus. Previous distributional: {'reading': 'pār', 'confidence': 'LOW', 'basis': 'Round 2: INITIAL position (freq=13), distributional assignment'}"
     },
     "M033": {
       "reading": "puli",
       "confidence": "HIGH",
-      "basis": "Round 2: INITIAL position (freq=12), distributional assignment; UPGRADED-V18: HIGH-anchor collocate M267 (n=4); has specific PDR reading [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": "Round 2: INITIAL position (freq=12), distributional assignment; UPGRADED-V18: HIGH-anchor collocate M267 (n=4); has specific PDR reading [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M074": {
       "confidence": "MEDIUM",
       "reading": "ker",
-      "source": "Phase-87 DEDR_REBUS_EXTENDED",
+      "source": "Phase-87 WITHDRAWN_DICTIONARY_REBUS",
       "corpus_freq": 12,
       "evidence_score": 2.0
     },
     "M054": {
       "reading": "mi",
       "confidence": "MEDIUM",
-      "source": "Phase-80 DEDR rebus (miiNDu = DEDR 4855)",
+      "source": "Phase-80 withdrawn dictionary rebus (miiNDu = [dictionary citation withdrawn, Spec 130])",
       "gloss": "fish+two -> miiNDu (fish again)",
-      "dedr": "DEDR 4855",
       "bigram_consistency": 0.0
     },
     "M072": {
       "reading": "mā",
       "confidence": "MEDIUM",
-      "basis": "Phase-129 positional squeeze: M072 is consistently INITIAL (12/12 tokens). SA modal = 'mā'. DEDR 4751 mā = great/large (very common Tamil adjective). INITIAL position pattern matches existing HIGH anchor M026=mā, suggesting M072 is a graphic allograph of the same 'mā' (great) morpheme. Collocates: M305=comitative, M264=peN/female, M087=veL/white — all consistent with 'mā' as a title prefix: mā-peN (great woman), mā-veL (great white). SA consistency: 1.00 (all 12 instances give 'mā'). Phase-129 MEDIUM.",
-      "dedr": "DEDR 4751 (mā = great/large, Tamil)",
+      "basis": "Phase-129 positional squeeze: M072 is consistently INITIAL (12/12 tokens). SA modal = 'mā'. [dictionary citation withdrawn, Spec 130] mā = great/large (very common Tamil adjective). INITIAL position pattern matches existing HIGH anchor M026=mā, suggesting M072 is a graphic allograph of the same 'mā' (great) morpheme. Collocates: M305=comitative, M264=peN/female, M087=veL/white — all consistent with 'mā' as a title prefix: mā-peN (great woman), mā-veL (great white). SA consistency: 1.00 (all 12 instances give 'mā'). Phase-129 MEDIUM.",
       "source": "Phase-129 positional upgrade",
       "corpus_freq": 12
     },
     "M055": {
       "confidence": "MEDIUM",
       "reading": "miN3",
-      "dedr_id": "DEDR 4826",
       "meaning": "fish+3",
-      "source": "Phase-89 systematic DEDR (ICON, MEDIUM)",
+      "source": "Phase-89 systematic withdrawn dictionary (ICON, MEDIUM)",
       "corpus_freq": 12,
       "evidence_score": 1.7
     },
@@ -432,11 +426,10 @@
     "M043": {
       "reading": "mu",
       "confidence": "HIGH",
-      "source": "Phase-80 DEDR rebus (muukku = DEDR 5009)",
+      "source": "Phase-80 withdrawn dictionary rebus (muukku = [dictionary citation withdrawn, Spec 130])",
       "gloss": "trident -> muukku (three-pronged)",
-      "dedr": "DEDR 5009",
       "bigram_consistency": 0.0421,
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M029": {
       "reading": "yānai",
@@ -447,139 +440,130 @@
     "M064": {
       "reading": "va",
       "confidence": "HIGH",
-      "source": "Phase-80 DEDR rebus (vaai = DEDR 5243)",
+      "source": "Phase-80 withdrawn dictionary rebus (vaai = [dictionary citation withdrawn, Spec 130])",
       "gloss": "wide mouth -> vaai (mouth sign)",
-      "dedr": "DEDR 5243",
       "bigram_consistency": 0.0421,
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M007": {
       "confidence": "MEDIUM",
       "reading": "aaL",
-      "dedr_id": "DEDR 0340",
       "meaning": "person",
-      "source": "Phase-89 systematic DEDR (ICON, HIGH)",
+      "source": "Phase-89 systematic withdrawn dictionary (ICON, HIGH)",
       "corpus_freq": 11,
       "evidence_score": 2.2
     },
     "M046": {
       "confidence": "HIGH",
       "reading": "kaL",
-      "dedr_id": "DEDR 1286",
       "meaning": "leg/stem",
-      "source": "Phase-89 systematic DEDR (ICON, MEDIUM)",
+      "source": "Phase-89 systematic withdrawn dictionary (ICON, MEDIUM)",
       "corpus_freq": 11,
       "evidence_score": 1.7,
-      "basis": " [Phase-116 recal: SA-cons=0.12✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.12✓ ]"
     },
     "M032": {
       "confidence": "HIGH",
       "reading": "koL",
-      "dedr_id": "DEDR 2173",
       "meaning": "take/hold",
-      "source": "Phase-89 systematic DEDR (ICON, MEDIUM)",
+      "source": "Phase-89 systematic withdrawn dictionary (ICON, MEDIUM)",
       "corpus_freq": 9,
       "evidence_score": 1.6,
-      "basis": " [Phase-116 recal: SA-cons=0.12✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.12✓ ]"
     },
     "M169": {
       "reading": "rā",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='rā' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. DEDR : . freq=8.",
+      "basis": "Phase-122 syllabic LM SA: modal='rā' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. freq=8.",
       "source": "Phase-122"
     },
     "M237": {
       "reading": "ce",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='ce' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. DEDR : . freq=8.",
+      "basis": "Phase-122 syllabic LM SA: modal='ce' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. freq=8.",
       "source": "Phase-122"
     },
     "M102": {
       "reading": "ni",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='ni' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. DEDR 3596: water. freq=8.",
+      "basis": "Phase-122 syllabic LM SA: modal='ni' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. [dictionary citation withdrawn, Spec 130]: water. freq=8.",
       "source": "Phase-122"
     },
     "M076": {
       "confidence": "HIGH",
       "reading": "naN",
-      "dedr_id": "DEDR 3537",
       "meaning": "comb+3 strokes",
       "source": "Phase-91 threshold-1.0 (score=1.00)",
       "corpus_freq": 7,
-      "basis": " [Phase-116 recal: SA-cons=0.12✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.12✓ ]"
     },
     "M272": {
       "reading": "ma",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='ma' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. DEDR 4751: great. freq=7.",
+      "basis": "Phase-122 syllabic LM SA: modal='ma' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. [dictionary citation withdrawn, Spec 130]: great. freq=7.",
       "source": "Phase-122"
     },
     "M128": {
       "reading": "kaṇ",
       "confidence": "HIGH",
-      "basis": "Round 3: MEDIAL position (freq=7), distributional assignment [Phase-116 recal: SA-cons=0.12✓ DEDR✓]",
+      "basis": "Round 3: MEDIAL position (freq=7), distributional assignment [Phase-116 recal: SA-cons=0.12✓ ]",
       "source": "Parpola 1994+"
     },
     "M082": {
       "reading": "pa",
       "confidence": "MEDIUM",
-      "source": "Phase-80 DEDR rebus (pal = DEDR 3966)",
+      "source": "Phase-80 withdrawn dictionary rebus (pal = [dictionary citation withdrawn, Spec 130])",
       "gloss": "plant+stroke -> pal (plant with mark)",
-      "dedr": "DEDR 3966",
       "bigram_consistency": 0.0211
     },
     "M235": {
       "reading": "vē",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='vē' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. DEDR : . freq=7.",
+      "basis": "Phase-122 syllabic LM SA: modal='vē' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. freq=7.",
       "source": "Phase-122"
     },
     "M149": {
       "reading": "or",
       "confidence": "MEDIUM",
-      "basis": "Phase-129 positional squeeze: MEDIAL position (7/7 tokens). SA modal = 'or'. DEDR 987 oru/or = one (numeral/article). Collocates before: M073=kōṉ (king/bull), M391=ka/kaṇ (numeral), M293=ta. Collocates after: M176=an/aṇ (masc suffix), M087=veL. Pattern: [king-sign]→M149→[masc-suffix] = '[kōṉ]-or-an' = 'the one who is king' or 'a certain king' — Dravidian partitive/numeral in title compound. SA consistency: 0.71 (5/7 instances give 'or'). Phase-129 MEDIUM.",
-      "dedr": "DEDR 987 (oru = one/a, Tamil); DEDR 994 (oru = a certain)",
+      "basis": "Phase-129 positional squeeze: MEDIAL position (7/7 tokens). SA modal = 'or'. [dictionary citation withdrawn, Spec 130] oru/or = one (numeral/article). Collocates before: M073=kōṉ (king/bull), M391=ka/kaṇ (numeral), M293=ta. Collocates after: M176=an/aṇ (masc suffix), M087=veL. Pattern: [king-sign]→M149→[masc-suffix] = '[kōṉ]-or-an' = 'the one who is king' or 'a certain king' — Dravidian partitive/numeral in title compound. SA consistency: 0.71 (5/7 instances give 'or'). Phase-129 MEDIUM.",
       "source": "Phase-129 positional upgrade",
       "corpus_freq": 7
     },
     "M185": {
       "reading": "pul",
       "confidence": "MEDIUM",
-      "basis": "Phase-129 positional squeeze: MEDIAL position (7/7 tokens). SA modal = 'pol'. Nearest DEDR: 4336 pul (grass/humble/low, Tamil) or 4532 pol (resemble). 'pul' fits better: humble/low used in descriptive epithets (pulavar = humble one). Collocates before: M048=mu/muṉ (front), M249=tii (scorpion), M039=āṉai (elephant). Collocates after: M328=āl (man), M391=kaṇ (numeral), M362=aṇi. Pattern: [elephant/animal]→M185→[man/numeral] = animal-guild descriptor compound. SA consistency: 0.57. Phase-129 MEDIUM (borderline — DEDR + positional both fit).",
-      "dedr": "DEDR 4336 (pul = grass/humble/low, Tamil)",
+      "basis": "Phase-129 positional squeeze: MEDIAL position (7/7 tokens). SA modal = 'pol'. Nearest [dictionary citation withdrawn, Spec 130] pul (grass/humble/low, Tamil) or 4532 pol (resemble). 'pul' fits better: humble/low used in descriptive epithets (pulavar = humble one). Collocates before: M048=mu/muṉ (front), M249=tii (scorpion), M039=āṉai (elephant). Collocates after: M328=āl (man), M391=kaṇ (numeral), M362=aṇi. Pattern: [elephant/animal]→M185→[man/numeral] = animal-guild descriptor compound. SA consistency: 0.57. Phase-129 MEDIUM (borderline — withdrawn dictionary + positional both fit).",
       "source": "Phase-129 positional upgrade",
       "corpus_freq": 7
     },
     "M383": {
       "reading": "kol",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='kol' (CV syllable), consistency=0.25, 12 seeds, 243 H+M anchors pinned. DEDR : . freq=7.",
+      "basis": "Phase-122 syllabic LM SA: modal='kol' (CV syllable), consistency=0.25, 12 seeds, 243 H+M anchors pinned. freq=7.",
       "source": "Phase-122"
     },
     "M375": {
       "reading": "taṇ",
       "confidence": "MEDIUM",
-      "basis": "Folded-arm sign ~ taṇ 'cool/refreshing' (DEDR 3009) or taṇṭu 'staff/rod'. Phase-103 NAME_AY_AN pattern: [M375]-M342-M176 (taṇ-ay-an = 'cool/noble man'). Sangam Akam poetry: taṇ- is a common personal name prefix. Freq=7; Pos=MEDIAL; name_slots=4.",
+      "basis": "Folded-arm sign ~ taṇ 'cool/refreshing' ([dictionary citation withdrawn, Spec 130]) or taṇṭu 'staff/rod'. Phase-103 NAME_AY_AN pattern: [M375]-M342-M176 (taṇ-ay-an = 'cool/noble man'). Sangam Akam poetry: taṇ- is a common personal name prefix. Freq=7; Pos=MEDIAL; name_slots=4.",
       "source": "Phase-105"
     },
     "M270": {
       "reading": "muḷ",
       "confidence": "LOW",
       "basis": "Round 4: MEDIAL position (freq=6), distributional assignment",
-      "phase129_basis": "Phase-129 positional squeeze: MEDIAL. SA modal 'பி' = 'pi'. No strong DEDR match for 'pi' as standalone morpheme. Before M022=kalam (vessel), M328=āl. After M342=ay (terminal). Likely a syllabic component in a personal name rather than a morpheme. Insufficient evidence for MEDIUM — remains LOW. Phase-129 assessment."
+      "phase129_basis": "Phase-129 positional squeeze: MEDIAL. SA modal 'பி' = 'pi'. No strong withdrawn dictionary match for 'pi' as standalone morpheme. Before M022=kalam (vessel), M328=āl. After M342=ay (terminal). Likely a syllabic component in a personal name rather than a morpheme. Insufficient evidence for MEDIUM — remains LOW. Phase-129 assessment."
     },
     "M401": {
       "reading": "vē",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='vē' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. DEDR : . freq=6.",
+      "basis": "Phase-122 syllabic LM SA: modal='vē' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. freq=6.",
       "source": "Phase-122"
     },
     "M374": {
       "reading": "kul",
       "confidence": "MEDIUM",
-      "basis": "Phase-123 substrate match: Munda 'kul' (tiger/king-tiger, Witzel 1999). DEDR 1709 kulam = clan/lineage — attested Tamil noun. Positional: MEDIAL between authority signs (M328=āl/man, M073=kōṉ/king) and vessel/cargo signs (M065=kuTam, M099=kol). Semantic fit: 'kul' (clan-guild) as a social-group identifier within guild-title inscriptions. The Munda substrate + Dravidian cognate confirms this is a loanword or shared isogloss. Phase-128 SUBSTRATE-MEDIUM.",
-      "dedr": "DEDR 1709 (kulam = clan/lineage, Tamil)",
+      "basis": "Phase-123 substrate match: Munda 'kul' (tiger/king-tiger, Witzel 1999). [dictionary citation withdrawn, Spec 130] kulam = clan/lineage — attested Tamil noun. Positional: MEDIAL between authority signs (M328=āl/man, M073=kōṉ/king) and vessel/cargo signs (M065=kuTam, M099=kol). Semantic fit: 'kul' (clan-guild) as a social-group identifier within guild-title inscriptions. The Munda substrate + Dravidian cognate confirms this is a loanword or shared isogloss. Phase-128 SUBSTRATE-MEDIUM.",
       "substrate": "Munda 'kul' (tiger/king-tiger), also Brahui 'kur'",
       "source": "Phase-128 substrate upgrade",
       "corpus_freq": 6
@@ -587,26 +571,25 @@
     "M127": {
       "reading": "vē",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='vē' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. DEDR : . freq=6.",
+      "basis": "Phase-122 syllabic LM SA: modal='vē' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. freq=6.",
       "source": "Phase-122"
     },
     "M252": {
       "reading": "kur",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='kur' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. DEDR : . freq=6.",
+      "basis": "Phase-122 syllabic LM SA: modal='kur' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. freq=6.",
       "source": "Phase-122"
     },
     "M386": {
       "reading": "maṇ",
       "confidence": "LOW",
       "basis": "Round 4: MEDIAL position (freq=6), distributional assignment",
-      "phase129_basis": "Phase-129 positional squeeze: MEDIAL. SA modal 'bā' → Dravidian shift to 'pā'. DEDR 4053 pā = song/poem (Tamil) — culturally plausible in guild inscriptions. Substrate: Munda 'ba' (water) is less likely given collocates. Before M029=yānai (elephant), M267=in (genitive). After M328=āl (man). Pattern: [elephant-of]-M386-[man] — possibly a descriptor. Insufficient frequency and consistency for MEDIUM. Remains LOW."
+      "phase129_basis": "Phase-129 positional squeeze: MEDIAL. SA modal 'bā' → Dravidian shift to 'pā'. [dictionary citation withdrawn, Spec 130] pā = song/poem (Tamil) — culturally plausible in guild inscriptions. Substrate: Munda 'ba' (water) is less likely given collocates. Before M029=yānai (elephant), M267=in (genitive). After M328=āl (man). Pattern: [elephant-of]-M386-[man] — possibly a descriptor. Insufficient frequency and consistency for MEDIUM. Remains LOW."
     },
     "M351": {
       "reading": "vī",
       "confidence": "MEDIUM",
-      "basis": "Phase-123 substrate match: Munda 'bi' (seed/sprout). DEDR 5388 vī = seed — attested Tamil/Telugu agricultural vocabulary. Phonological: Munda 'bi' → Dravidian 'vī' (voiced bilabial shift p/b→v). Positional: MEDIAL after locative M336=iṉ and before unicorn M211=kol and terminal M342=ay. Semantic fit: vī (seed/grain) in agricultural-guild inscriptions. Phase-128 SUBSTRATE-MEDIUM.",
-      "dedr": "DEDR 5388 (vī = seed, Tamil/Telugu)",
+      "basis": "Phase-123 substrate match: Munda 'bi' (seed/sprout). [dictionary citation withdrawn, Spec 130] vī = seed — attested Tamil/Telugu agricultural vocabulary. Phonological: Munda 'bi' → Dravidian 'vī' (voiced bilabial shift p/b→v). Positional: MEDIAL after locative M336=iṉ and before unicorn M211=kol and terminal M342=ay. Semantic fit: vī (seed/grain) in agricultural-guild inscriptions. Phase-128 SUBSTRATE-MEDIUM.",
       "substrate": "Munda 'bi' (seed/sprout, Witzel 1999)",
       "source": "Phase-128 substrate upgrade",
       "corpus_freq": 6
@@ -615,18 +598,18 @@
       "reading": "co",
       "confidence": "MEDIUM",
       "basis": "Phase-163 sibilant discovery: reading 'co' found in literature (3 mentions across sources: Wells_2015). Provides partial coverage for Shu-ilishu /su/ phonological slot.",
-      "phase129_basis": "Phase-129 positional squeeze: MEDIAL. SA modal 'du'. No DEDR match — Dravidian generally avoids word-initial 'd'. Possible substrate element or phonetically conditioned allophone. Before M051=pū/puḷ, M045=yānai. After M089=tu, M367=am. Possible allograph of M089=tu (dental stop). Remains LOW."
+      "phase129_basis": "Phase-129 positional squeeze: MEDIAL. SA modal 'du'. No withdrawn dictionary match — Dravidian generally avoids word-initial 'd'. Possible substrate element or phonetically conditioned allophone. Before M051=pū/puḷ, M045=yānai. After M089=tu, M367=am. Possible allograph of M089=tu (dental stop). Remains LOW."
     },
     "M168": {
       "reading": "inci",
       "confidence": "MEDIUM",
-      "basis": "Phase-110 targeted SA: modal='inci', consistency=0.90, 10 seeds, 130 anchors pinned. DEDR : . freq=6.",
+      "basis": "Phase-110 targeted SA: modal='inci', consistency=0.90, 10 seeds, 130 anchors pinned. freq=6.",
       "source": "Phase-110"
     },
     "M332": {
       "reading": "intu",
       "confidence": "MEDIUM",
-      "basis": "Phase-106 name SA sprint: SA modal='intu', consistency=0.50, PD-valid. DEDR : . Freq=6.",
+      "basis": "Phase-106 name SA sprint: SA modal='intu', consistency=0.50, PD-valid. Freq=6.",
       "source": "Phase-108"
     },
     "M183": {
@@ -640,7 +623,7 @@
       "source": "anchor_staging_archive:compound_semantic_coherence",
       "corpus_freq": 5,
       "evidence_score": 1.0,
-      "basis": "Promoted from anchor staging archive (2026-06-07T18:20:18Z); evidence_type=compound_slot_coherence; score=1.00; status=verified; DEDR: shine / lightning (verb). Register correction 2026-11-21: the earlier Phase-87 reading kur for this sign is superseded in the canonical register; this public table is corrected to the register value."
+      "basis": "Promoted from anchor staging archive (2026-06-07T18:20:18Z); evidence_type=compound_slot_coherence; score=1.00; status=verified; withdrawn dictionary: shine / lightning (verb). Register correction 2026-11-21: the earlier Phase-87 reading kur for this sign is superseded in the canonical register; this public table is corrected to the register value."
     },
     "M365": {
       "reading": "vāṉ",
@@ -652,7 +635,7 @@
       "confidence": "LOW",
       "basis": "Round 4: MEDIAL position (freq=5), distributional assignment",
       "substrate_note": "Brahui 'ded' (two) — SA modal 'del' is partial match",
-      "phase128_assessment": "Phase-123 substrate partial match: Brahui 'ded' (two). SA modal 'del'. Dravidian cognate for 'two' is iraNDu — no match. Alternative: DEDR 3435 tēl (clarity) or substrate personal-name element. Positional: MEDIAL between rhinoceros (M060) and terminal M342. Insufficient evidence for MEDIUM — remains LOW. Phase-128 assessment: substrate-informed but not promotable."
+      "phase128_assessment": "Phase-123 substrate partial match: Brahui 'ded' (two). SA modal 'del'. Dravidian cognate for 'two' is iraNDu — no match. Alternative: [dictionary citation withdrawn, Spec 130] tēl (clarity) or substrate personal-name element. Positional: MEDIAL between rhinoceros (M060) and terminal M342. Insufficient evidence for MEDIUM — remains LOW. Phase-128 assessment: substrate-informed but not promotable."
     },
     "M151": {
       "reading": "viḷ",
@@ -667,37 +650,36 @@
     "M355": {
       "reading": "lu",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='lu' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. DEDR : . freq=5.",
+      "basis": "Phase-122 syllabic LM SA: modal='lu' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. freq=5.",
       "source": "Phase-122"
     },
     "M178": {
       "reading": "i",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='i' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. DEDR : . freq=5.",
+      "basis": "Phase-122 syllabic LM SA: modal='i' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. freq=5.",
       "source": "Phase-122"
     },
     "M163": {
       "confidence": "HIGH",
       "reading": "il",
-      "source": "Phase-87 DEDR_REBUS_EXTENDED",
+      "source": "Phase-87 WITHDRAWN_DICTIONARY_REBUS",
       "corpus_freq": 5,
       "evidence_score": 2.5,
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M108": {
       "confidence": "HIGH",
       "reading": "kaL",
-      "dedr_id": "DEDR 1286",
       "meaning": "wheel/circle",
-      "source": "Phase-89 systematic DEDR (ICON, MEDIUM)",
+      "source": "Phase-89 systematic withdrawn dictionary (ICON, MEDIUM)",
       "corpus_freq": 5,
       "evidence_score": 1.6,
-      "basis": " [Phase-116 recal: SA-cons=0.12✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.12✓ ]"
     },
     "M231": {
       "reading": "kur",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='kur' (CV syllable), consistency=0.25, 12 seeds, 243 H+M anchors pinned. DEDR : . freq=5.",
+      "basis": "Phase-122 syllabic LM SA: modal='kur' (CV syllable), consistency=0.25, 12 seeds, 243 H+M anchors pinned. freq=5.",
       "source": "Phase-122"
     },
     "M321": {
@@ -708,13 +690,13 @@
     "M153": {
       "reading": "pu",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='pu' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. DEDR 4317: flower. freq=5.",
+      "basis": "Phase-122 syllabic LM SA: modal='pu' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. [dictionary citation withdrawn, Spec 130]: flower. freq=5.",
       "source": "Phase-122"
     },
     "M177": {
       "reading": "na",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='na' (CV syllable), consistency=0.25, 12 seeds, 243 H+M anchors pinned. DEDR 3549: word. freq=5.",
+      "basis": "Phase-122 syllabic LM SA: modal='na' (CV syllable), consistency=0.25, 12 seeds, 243 H+M anchors pinned. [dictionary citation withdrawn, Spec 130]: word. freq=5.",
       "source": "Phase-122"
     },
     "M357": {
@@ -730,7 +712,7 @@
     "M155": {
       "reading": "ka",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='ka' (CV syllable), consistency=0.25, 12 seeds, 243 H+M anchors pinned. DEDR 1145: eye. freq=5.",
+      "basis": "Phase-122 syllabic LM SA: modal='ka' (CV syllable), consistency=0.25, 12 seeds, 243 H+M anchors pinned. [dictionary citation withdrawn, Spec 130]: eye. freq=5.",
       "source": "Phase-122"
     },
     "M239": {
@@ -746,7 +728,7 @@
     "M103": {
       "reading": "kol",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='kol' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. DEDR : . freq=5.",
+      "basis": "Phase-122 syllabic LM SA: modal='kol' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. freq=5.",
       "source": "Phase-122"
     },
     "M254": {
@@ -757,13 +739,13 @@
     "M262": {
       "reading": "i",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='i' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. DEDR : . freq=5.",
+      "basis": "Phase-122 syllabic LM SA: modal='i' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. freq=5.",
       "source": "Phase-122"
     },
     "M416": {
       "reading": "na",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='na' (CV syllable), consistency=0.25, 12 seeds, 243 H+M anchors pinned. DEDR 3549: word. freq=5.",
+      "basis": "Phase-122 syllabic LM SA: modal='na' (CV syllable), consistency=0.25, 12 seeds, 243 H+M anchors pinned. [dictionary citation withdrawn, Spec 130]: word. freq=5.",
       "source": "Phase-122"
     },
     "M143": {
@@ -856,14 +838,14 @@
       "confidence": "HIGH",
       "source": "Parpola_1994_via_phase51",
       "gloss": "white / two strokes",
-      "basis": " [Phase-116 recal: SA-cons=0.12✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.12✓ ]"
     },
     "M091": {
       "reading": "aru",
       "confidence": "HIGH",
       "source": "Parpola_1994_via_phase51",
       "gloss": "six (numerical)",
-      "basis": " [Phase-116 recal: SA-cons=0.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.00✓ ]"
     },
     "M092": {
       "reading": "elu",
@@ -882,21 +864,21 @@
       "confidence": "HIGH",
       "source": "Parpola_1994_via_phase51",
       "gloss": "spindle / rays",
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M261": {
       "reading": "muruku",
       "confidence": "HIGH",
       "source": "Parpola_1994_via_phase51",
       "gloss": "young man / god",
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M264": {
       "reading": "peN",
       "confidence": "HIGH",
       "source": "Parpola_1994_via_phase51",
       "gloss": "female / woman",
-      "basis": " [Phase-116 recal: SA-cons=0.12✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.12✓ ]"
     },
     "M281": {
       "reading": "piLLai",
@@ -909,21 +891,21 @@
       "confidence": "HIGH",
       "source": "Parpola_1994_via_phase51",
       "gloss": "north star",
-      "basis": " [Phase-116 recal: SA-cons=0.12✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.12✓ ]"
     },
     "M117": {
       "reading": "ar",
       "confidence": "HIGH",
       "source": "Parpola_1994_via_phase51",
       "gloss": "wheel spoke",
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M088": {
       "reading": "muu(n)-",
       "confidence": "HIGH",
       "source": "Parpola_1994_via_phase51",
       "gloss": "three vertical strokes, possibly 'three' or 'three worlds'",
-      "basis": " [Phase-116 recal: SA-cons=0.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.00✓ ]"
     },
     "M090": {
       "reading": "aintu",
@@ -954,7 +936,7 @@
       "confidence": "HIGH",
       "source": "Parpola 1994",
       "gloss": "doe/deer [maa]",
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M101": {
       "reading": "kur",
@@ -967,7 +949,7 @@
       "confidence": "HIGH",
       "source": "Parpola 1994",
       "gloss": "bow [vil]",
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M202": {
       "reading": "can",
@@ -981,7 +963,7 @@
       "confidence": "HIGH",
       "source": "Phase-46+Parpola",
       "gloss": "unicorn = kol/lord [rebus]",
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M249": {
       "reading": "tii",
@@ -992,17 +974,15 @@
     "M293": {
       "confidence": "HIGH",
       "reading": "ta",
-      "dedr_id": "DEDR 3003",
       "meaning": "body/self — personal name element",
       "source": "Phase-101 positional adjudication",
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M058": {
       "reading": "ke",
       "confidence": "MEDIUM",
-      "source": "Phase-80 DEDR rebus (keeDu = DEDR 1994)",
+      "source": "Phase-80 withdrawn dictionary rebus (keeDu = [dictionary citation withdrawn, Spec 130])",
       "gloss": "cut/section -> keeDu (cut/harm sign)",
-      "dedr": "DEDR 1994",
       "bigram_consistency": 0.0211
     },
     "M065": {
@@ -1014,55 +994,51 @@
     "M220": {
       "confidence": "MEDIUM",
       "reading": "al",
-      "dedr_id": "DEDR 0180",
       "meaning": "not/without",
-      "source": "Phase-89 systematic DEDR (PHON, MEDIUM)",
+      "source": "Phase-89 systematic withdrawn dictionary (PHON, MEDIUM)",
       "corpus_freq": 62,
       "evidence_score": 1.6
     },
     "M052": {
       "reading": "ta",
       "confidence": "HIGH",
-      "source": "Phase-80 DEDR rebus (taNal = DEDR 3036)",
+      "source": "Phase-80 withdrawn dictionary rebus (taNal = [dictionary citation withdrawn, Spec 130])",
       "gloss": "fish+stroke -> taNal (mark on fish)",
-      "dedr": "DEDR 3036",
       "bigram_consistency": 0.1264,
-      "basis": " [Phase-116 recal: SA-cons=0.12✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.12✓ ]"
     },
     "M053": {
       "reading": "mi",
       "confidence": "MEDIUM",
-      "source": "Phase-80 DEDR rebus (miiN = DEDR 4839)",
+      "source": "Phase-80 withdrawn dictionary rebus (miiN = [dictionary citation withdrawn, Spec 130])",
       "gloss": "fish variant -> miiN (fish variant)",
-      "dedr": "DEDR 4839",
       "bigram_consistency": 0.0
     },
     "M061": {
       "reading": "ka",
       "confidence": "HIGH",
-      "source": "Phase-80 DEDR rebus (kaNan = DEDR 1166)",
+      "source": "Phase-80 withdrawn dictionary rebus (kaNan = [dictionary citation withdrawn, Spec 130])",
       "gloss": "bull+sign -> kaNan (bull+marker)",
-      "dedr": "DEDR 1166",
       "bigram_consistency": 0.1685,
-      "basis": " [Phase-116 recal: SA-cons=0.25✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.25✓ ]"
     },
     "M079": {
       "confidence": "HIGH",
       "reading": "ir",
       "source": "Phase-83 gap sprint",
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M022": {
       "confidence": "HIGH",
       "reading": "kalam",
       "source": "Phase-83 gap sprint",
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M019": {
       "confidence": "HIGH",
       "reading": "ampu",
       "source": "Phase-83 gap sprint",
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M044": {
       "confidence": "MEDIUM",
@@ -1072,115 +1048,104 @@
     "M035": {
       "confidence": "HIGH",
       "reading": "po",
-      "source": "Phase-87 DEDR_REBUS_EXTENDED",
+      "source": "Phase-87 WITHDRAWN_DICTIONARY_REBUS",
       "corpus_freq": 19,
       "evidence_score": 2.0,
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M003": {
       "confidence": "HIGH",
       "reading": "kalam",
-      "dedr_id": "DEDR 1284",
       "meaning": "pot/vessel",
-      "source": "Phase-89 systematic DEDR (ICON, HIGH)",
+      "source": "Phase-89 systematic withdrawn dictionary (ICON, HIGH)",
       "corpus_freq": 19,
       "evidence_score": 2.2,
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M107": {
       "confidence": "HIGH",
       "reading": "ko",
-      "dedr_id": "DEDR 2169",
       "meaning": "kol allograph",
-      "source": "Phase-89 systematic DEDR (ICON, HIGH)",
+      "source": "Phase-89 systematic withdrawn dictionary (ICON, HIGH)",
       "corpus_freq": 3,
       "evidence_score": 2.1,
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M164": {
       "confidence": "HIGH",
       "reading": "il",
-      "dedr_id": "DEDR 0507",
       "meaning": "house variant",
-      "source": "Phase-89 systematic DEDR (ICON, HIGH)",
+      "source": "Phase-89 systematic withdrawn dictionary (ICON, HIGH)",
       "corpus_freq": 3,
       "evidence_score": 2.1,
-      "basis": " [Phase-116 recal: SA-cons=1.00✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=1.00✓ ]"
     },
     "M056": {
       "confidence": "MEDIUM",
       "reading": "miN4",
-      "dedr_id": "DEDR 4826",
       "meaning": "fish+4",
-      "source": "Phase-89 systematic DEDR (ICON, MEDIUM)",
+      "source": "Phase-89 systematic withdrawn dictionary (ICON, MEDIUM)",
       "corpus_freq": 19,
       "evidence_score": 1.7
     },
     "M118": {
       "confidence": "MEDIUM",
       "reading": "car",
-      "dedr_id": "DEDR 2446",
       "meaning": "turn/wheel",
-      "source": "Phase-89 systematic DEDR (ICON, MEDIUM)",
+      "source": "Phase-89 systematic withdrawn dictionary (ICON, MEDIUM)",
       "corpus_freq": 3,
       "evidence_score": 1.6
     },
     "M130": {
       "confidence": "HIGH",
       "reading": "mui",
-      "dedr_id": "DEDR 4951",
       "meaning": "sprout/shoot",
-      "source": "Phase-89 systematic DEDR (ICON, MEDIUM)",
+      "source": "Phase-89 systematic withdrawn dictionary (ICON, MEDIUM)",
       "corpus_freq": 3,
       "evidence_score": 1.6,
-      "basis": " [Phase-116 recal: SA-cons=0.12✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.12✓ ]"
     },
     "M221": {
       "confidence": "MEDIUM",
       "reading": "al",
-      "dedr_id": "DEDR 0180",
       "meaning": "abstract variant",
       "source": "Phase-91 threshold completion"
     },
     "M192": {
       "confidence": "MEDIUM",
       "reading": "ṇā",
-      "dedr_id": "DEDR 3540",
       "meaning": "approach",
       "source": "Phase-95 retroflex expansion (score=1.90)"
     },
     "M193": {
       "confidence": "MEDIUM",
       "reading": "ḷā",
-      "dedr_id": "DEDR 0507",
       "meaning": "inside",
       "source": "Phase-95 retroflex expansion (score=1.90)"
     },
     "M194": {
       "confidence": "HIGH",
       "reading": "kaṭ",
-      "dedr_id": "DEDR 1161",
       "meaning": "pass/cross",
       "source": "Phase-95 retroflex expansion (score=1.90)",
-      "basis": " [Phase-116 recal: SA-cons=0.12✓ DEDR✓]"
+      "basis": " [Phase-116 recal: SA-cons=0.12✓ ]"
     },
     "M145": {
       "confidence": "MEDIUM",
       "reading": "miṭ",
-      "dedr_id": "DEDR 4836",
       "meaning": "fish+mark2",
       "source": "Phase-95 retroflex expansion (score=1.90)"
     },
     "M362": {
       "reading": "aṇi",
       "confidence": "MEDIUM",
-      "basis": "Starburst / asterisk iconography ~ aṇi 'ornament/adorn' (DEDR 0145). Phase-103: appears in name-slot patterns between animal classifiers and titles. Sangam literature: aṇi- prefix in personal names (Aṇi-van, Aṇi-tan). Positional: predominantly MEDIAL in personal name sequences. Freq=3; Pos=MEDIAL; name_slots=2.",
+      "basis": "Starburst / asterisk iconography ~ aṇi 'ornament/adorn' ([dictionary citation withdrawn, Spec 130]). Phase-103: appears in name-slot patterns between animal classifiers and titles. Sangam literature: aṇi- prefix in personal names (Aṇi-van, Aṇi-tan). Positional: predominantly MEDIAL in personal name sequences. Freq=3; Pos=MEDIAL; name_slots=2.",
       "source": "Phase-105"
     },
     "M398": {
       "reading": "kuṟi",
       "confidence": "MEDIUM",
-      "basis": "Hook+ring iconography ~ kuṟi 'mark/sign' (DEDR 1769) or kuṟu 'small/short'. Phase-103: NAME_AY_AN + GENITIVE_NAME_SUFFIX patterns. Pattern [M267]-[M398]-[M342]: 'of-kuṟi-belonging' = genitive personal name. Score 1.2 (highest name_score in Phase-103 top candidates). Freq=3; Pos=MEDIAL; name_slots=3.",
+      "basis": "Hook+ring iconography ~ kuṟi 'mark/sign' ([dictionary citation withdrawn, Spec 130]) or kuṟu 'small/short'. Phase-103: NAME_AY_AN + GENITIVE_NAME_SUFFIX patterns. Pattern [M267]-[M398]-[M342]: 'of-kuṟi-belonging' = genitive personal name. Score 1.2 (highest name_score in Phase-103 top candidates). Freq=3; Pos=MEDIAL; name_slots=3.",
       "source": "Phase-105"
     },
     "M326": {
@@ -2561,7 +2526,7 @@
     "M350": {
       "reading": "vē",
       "confidence": "MEDIUM",
-      "basis": "Phase-122 syllabic LM SA: modal='vē' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. DEDR : . freq=5.",
+      "basis": "Phase-122 syllabic LM SA: modal='vē' (CV syllable), consistency=0.17, 12 seeds, 243 H+M anchors pinned. freq=5.",
       "source": "Phase-122"
     }
   },
@@ -2577,7 +2542,7 @@
       "Mahadevan, Iravatham (1977) — M-number sign system",
       "Miller, William Sr / Holdat LLC (2025) — corpus for distributional analysis",
       "Parpola, Asko (1994, 2010) — iconographic anchors (animal-sign readings)",
-      "Burrow, T. & Emeneau, M.B. (1984) — DEDR: Tamil word readings (DEDR refs in basis fields)"
+      "Burrow, T. & Emeneau, M.B. (1984) — withdrawn dictionary: Tamil word readings (withdrawn dictionary refs in basis fields)"
     ],
     "see_also": "CITATIONS.md sections A.1, A.10, C.1, C.2, E.1",
     "caveat": "HIGH: 7 anchors — iconographic or terminal case-marker evidence. MEDIUM: 65 anchors — distributional + collocation evidence. LOW: 260 anchors — positional heuristic only, NOT verified phonetic readings. UNCERTAIN: 1 (M267 — high-frequency functional sign, identity unknown). For publication: report only HIGH + MEDIUM anchors as scientifically supportable.",
@@ -2603,8 +2568,9 @@
   "corpus_tokens": 7002,
   "corpus_token_coverage": 0.9075,
   "_note": "total = H+M confirmed anchors. total_all_entries includes LOW allographs/grammar inferences. DO NOT use total/corpus_signs for % coverage — use corpus_token_coverage instead.",
-  "_phase128_129_note": "Phase-128: M374=kul (MEDIUM, substrate Munda/DEDR 1709), M351=vī (MEDIUM, substrate Munda/DEDR 5388). Phase-129: M072=mā (MEDIUM, INITIAL position/DEDR 4751), M149=or (MEDIUM, MEDIAL/DEDR 987), M185=pul (MEDIUM, MEDIAL/DEDR 4336). Remaining 20 of 25 unresolved signs stay LOW — insufficient DEDR+positional evidence for promotion.",
+  "_phase128_129_note": "Phase-128: M374=kul (MEDIUM, substrate Munda/[dictionary citation withdrawn, Spec 130]), M351=vī (MEDIUM, substrate Munda/[dictionary citation withdrawn, Spec 130]). Phase-129: M072=mā (MEDIUM, INITIAL position/[dictionary citation withdrawn, Spec 130]), M149=or (MEDIUM, MEDIAL/[dictionary citation withdrawn, Spec 130]), M185=pul (MEDIUM, MEDIAL/[dictionary citation withdrawn, Spec 130]). Remaining 20 of 25 unresolved signs stay LOW — insufficient withdrawn dictionary+positional evidence for promotion.",
   "_phase132_note": "Phase-132 validation: 114 Phase-111 kur-allograph MEDIUM signs downgraded to LOW. These were positional parking spots (all-MEDIAL L1=0), not genuine phonetic readings. New H+M=157, coverage=0.9075. Genuine phonetically-anchored coverage (H+M, non-parking) = 90.75%.",
   "_phase133_note": "Phase-133 resolutions: V11=RESOLVED (dual-function particles M048/M367/M089 legitimately appear INITIAL); Grammar model=CONFIRMED (45.8% explained variance, 8.4% full relaxed pattern); Kur-parking=NO_NEW_READINGS (corpus too sparse for collocate promotion); Decode audit=UPDATED (1154/1670=69.1% with 157 H+M); V12=RESOLVED (test methodology mismatch; Phase-61 94% = within-reading harmony, correct).",
-  "_phase163_note": "Phase-163 sibilant discovery: 4 MEDIUM upgrades (M165=cul, M330=can, M202=can, M372=can). total updated 157->161."
+  "_phase163_note": "Phase-163 sibilant discovery: 4 MEDIUM upgrades (M165=cul, M330=can, M202=can, M372=can). total updated 157->161.",
+  "_spec130_correction": "Unverified dictionary numbers, ticks and placeholders withdrawn 2026-12-10; readings and confidence unchanged pending owner adjudication."
 }

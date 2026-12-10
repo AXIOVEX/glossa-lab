@@ -43,6 +43,12 @@ def _parse_phase(source_exp: str) -> int | None:
     return int(m.group(1)) if m else None
 
 
+def _withdraw_dedr(text: str) -> str:
+    # Spec 130 overlay: preserved canonical basis is not served as evidence.
+    text=re.sub(r"DEDR\s*✓|DEDR\s*:\s*\.","",text or "")
+    return re.sub(r"DEDR\s*:?\s*\d+","[dictionary citation withdrawn, Spec 130]",text)
+
+
 def _build_sign_entry(
     sign_id: str,
     reading: str,
@@ -74,7 +80,7 @@ def _build_sign_entry(
         "corpus_freq": corpus_freq,
         "evidence_type": evidence_type,
         "evidence_score": evidence_score,
-        "basis": basis,
+        "basis": _withdraw_dedr(basis),
         "gloss": gloss,
         "source": {
             "experiment": source_experiment,
@@ -82,8 +88,8 @@ def _build_sign_entry(
             "job_id": None,
             "report_ref": f"Phase {phase} Anchored SA" if phase else "",
             "staging_entry": None,
-            "dedr_ref": f"DEDR {dedr}" if dedr else "",
-            "dedr_source": dedr_source,
+            "dedr_ref": "",  # Spec 130: unverified citations not served
+            "dedr_source": "",
         },
         "wells_ids": wells_ids or [],
         "mahadevan_ids": mahadevan_ids or [],

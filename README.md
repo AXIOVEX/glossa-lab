@@ -320,3 +320,6 @@ The programme's provenance registry is indexed publicly on the Open Science Fram
 ## Status
 
 **Preprint v11 published (Zenodo DOI: 10.5281/zenodo.24376384; v9, DOI 10.5281/zenodo.23668053, and v8, DOI 10.5281/zenodo.23604590, superseded). Not peer-reviewed.** Backend and frontend operational at `http://localhost:8001`.
+
+
+**DEDR correction prepared (Spec 130, 2026-12-10, not yet landed on main):** repo-wide census found the May-2026 dictionary numbers and ticks unverified; public citations are withdrawn in that preparation and 19 class-I rows await owner re-adjudication. Standings have not changed by the preparation.

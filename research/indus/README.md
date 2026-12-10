@@ -33,7 +33,7 @@ for all 397 Mahadevan catalogue signs. Columns:
 | `Sign` | Mahadevan M-number (e.g. M342) |
 | `Reading` | Candidate phonetic reading (e.g. ay/ā) |
 | `Confidence` | HIGH / MEDIUM / LOW / PROVISIONAL_MEDIUM |
-| `DEDR` | Dravidian Etymological Dictionary reference number |
+| `DEDR` | Blank in the prepared Spec 130 correction: May-2026 numbers were unverified and withdrawn; readings/confidence await owner adjudication |
 | `Source` | Phase and method that assigned this reading |
 | `Basis` | One-line evidence summary |
 
@@ -90,7 +90,7 @@ The full Glossa-Lab analysis pipeline is in `backend/`. Key scripts:
 ```
 backend/scripts/phase128_129_anchor_upgrades.py   # anchor upgrade methodology
 backend/scripts/phase133_resolution.py             # sign count correction
-backend/scripts/phase153_sibilant_anchors.py       # sibilant DEDR cross-validation
+backend/scripts/phase153_sibilant_anchors.py       # historical sibilant script; check retired by Spec 130
 ```
 
 The pipeline uses `backend/glossa_lab/pipelines/decipher.py` (simulated annealing engine)

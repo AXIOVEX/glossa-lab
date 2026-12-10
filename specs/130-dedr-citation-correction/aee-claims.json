@@ -1,0 +1,151 @@
+{
+ "claims": [
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 130 census and correction records at base 94fb49d0636121e4c2f3c72c0f0694195fab42d4",
+     "source_ref": "records/census-summary.md"
+    }
+   ],
+   "falsification_tests": [
+    "One undispositioned occurrence in scope at the pinned base."
+   ],
+   "id": "C130-1",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "Census totality: every DEDR number, tick and placeholder in the named surfaces at base 94fb49d0 is dispositioned in the filed sanitized census. Does not establish: That nearest-field family attribution is exact for every dense JSON occurrence.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 130 census and correction records at base 94fb49d0636121e4c2f3c72c0f0694195fab42d4",
+     "source_ref": "records/census-summary.md"
+    }
+   ],
+   "falsification_tests": [
+    "A lookup path in a named script at its generating commit."
+   ],
+   "id": "C130-2",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "Mechanism: the named assigning scripts hardcoded numbers with no lookup path. Does not establish: The model or version that generated them.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 130 census and correction records at base 94fb49d0636121e4c2f3c72c0f0694195fab42d4",
+     "source_ref": "records/census-summary.md"
+    }
+   ],
+   "falsification_tests": [
+    "The guard test red, or one surviving string in a named live surface."
+   ],
+   "id": "C130-3",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "No named live surface in the guard list carries an unverified DEDR number, tick or placeholder after the prepared correction. Does not establish: That the preserved canonical anchors file or historical records are corrected.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 130 census and correction records at base 94fb49d0636121e4c2f3c72c0f0694195fab42d4",
+     "source_ref": "records/census-summary.md"
+    }
+   ],
+   "falsification_tests": [
+    "One reading, class, tier or count changed by this branch."
+   ],
+   "id": "C130-4",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "Standings move only by filed owner adjudication acts; no reading changes here. Does not establish: What the owner will rule for the 19 rows.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 130 census and correction records at base 94fb49d0636121e4c2f3c72c0f0694195fab42d4",
+     "source_ref": "records/census-summary.md"
+    }
+   ],
+   "falsification_tests": [
+    "One such file in the branch diff."
+   ],
+   "id": "C130-5",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "Historical records named in the exemption list are byte-unchanged by this branch. Does not establish: That historical statements are true.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 130 census and correction records at base 94fb49d0636121e4c2f3c72c0f0694195fab42d4",
+     "source_ref": "records/census-summary.md"
+    }
+   ],
+   "falsification_tests": [
+    "One allowlist relation absent from the census correct families."
+   ],
+   "id": "C130-6",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "Verified allowlist relations were read in DSAL/restored tree at stated census pins, entry and page recorded where available. Does not establish: Any sign value; a dictionary attests a word, not a reading.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 130 census and correction records at base 94fb49d0636121e4c2f3c72c0f0694195fab42d4",
+     "source_ref": "records/census-summary.md"
+    }
+   ],
+   "falsification_tests": [
+    "One unitemized change."
+   ],
+   "id": "C130-7",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "No ledger verdict, Spec 098 outcome or corpus statistic changes except as itemized. Does not establish: That ledger intake or the pin cascade has been executed.",
+   "uncertainty": "insufficient_evidence"
+  }
+ ]
+}

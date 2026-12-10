@@ -15266,3 +15266,8 @@ public validation checks, Ledger/matrix/map equivalence
 gate, Shell wrappers (macos-latest), Shell wrappers
 (ubuntu-latest), Shell wrappers (windows-latest)); no
 failures, no reruns. PR #679.
+
+
+## 2026-12-10 — Spec 130 DEDR correction prepared (not landed)
+
+AI-assisted work. Repo-wide census and prepared correction in specs/130-dedr-citation-correction/; no standing, ledger verdict, deposit or external act changed. The defect was exposed by external contributor shivaraj-arch in PR #919 (2026-12-10), whose six flagged upstream numbers were all genuinely wrong; the PR itself was not merged, for reasons recorded in the audit. This credit does not endorse or adopt PR #919, its table, readings, or Kittel citations.

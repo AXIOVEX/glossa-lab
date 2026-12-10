@@ -637,7 +637,7 @@ solid_claims += [
     ("Phase-56 expanded Parpola crosswalk",
      "14 new MEDIUM anchors added; 75-entry EXTENDED_PARPOLA_MAP; total anchors 163"
      + _historical_label("Phase-56"),
-     "VERIFIED — Parpola 1994/2010 sources cross-referenced with DEDR"),
+     "HISTORICAL — dictionary cross-reference withdrawn by Spec 130"),
     ("Phase-58 phonotactic VALID",
      "0 violations in HIGH/MEDIUM set; 16 distinct initials; max phoneme share 24.7% (<30%)",
      "VERIFIED — Krishnamurti 2003 Dravidian phonotactic rules"),
@@ -683,8 +683,8 @@ solid_claims += [
     ("Phase-68 formula type annotation",
      "20 formulas with candidate readings classified: 9 PLACE_FORMULA, "
      "3 TITLE_FORMULA, 8 UNCERTAIN. "
-     "48 DEDR citations assigned to morpheme slots.",
-     "VERIFIED — morphological role database + DEDR citations"),
+     "48 dictionary citations formerly assigned to morpheme slots are withdrawn (Spec 130).",
+     "CAVEATED — morphological role database; dictionary citations withdrawn by Spec 130"),
 ]
 caveated_claims += [
     ("Phase-67 Sanskrit falsification 1.85x",
@@ -706,7 +706,7 @@ caveated_claims += [
 ]
 
 # ── NEW-S: Phase-166 sibilant DEDR validation ──────────────────────────────
-print("\n── CHECK NEW-S: Phase-166 sibilant DEDR cross-validation ─────────────")
+print("\n── CHECK NEW-S: Phase-166 sibilant check retired (Spec 130) ─────────────")
 p166_path = BKRPT / "phase166_sibilant_dedr_validation.json"
 if p166_path.exists():
     p166 = json.loads(p166_path.read_text(encoding="utf-8"))
@@ -714,10 +714,7 @@ if p166_path.exists():
     n_confirmed = p166.get("n_confirmed", 0)
     overall = p166.get("overall_verdict", "UNKNOWN")
     dedr_hits = p166.get("dedr_hit_count", 0)
-    CHECK("Phase-166 sibilant DEDR hits == 4", dedr_hits == 4,
-          f"{dedr_hits}/4 sibilant upgrades have DEDR phonological backing")
-    CHECK("Phase-166 sibilant n_rejected == 0", n_rejected == 0,
-          f"{n_rejected} rejected, {n_confirmed} confirmed, overall={overall}")
+    WARN("Phase-166 sibilant retired", "Spec 130: void self-referential dictionary check; historical output preserved, not certified")
 else:
     WARN("Phase-166 result", "phase166_sibilant_dedr_validation.json not found")
 
@@ -827,4 +824,3 @@ for _name, _detail, _status in caveated_claims:
     "send_to_fuls": "YES — for ICIT access request only. Present Phase-31 T3, Phase-29d, anchor data. Caveat TB correlation and distributional assignments. DO NOT claim phonetic decipherment.",
 }, indent=2), encoding="utf-8")
 print("Report saved: foundation_check_report.json")
-

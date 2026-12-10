@@ -12,7 +12,8 @@ their licenses, and how they are used in the released outputs.
 |--------|---------|---------|-----|
 | **Holdat LLC Indus Corpus v3** (Miller 2025) | Proprietary — not publicly available | All released outputs | Statistical analysis only; no raw corpus data committed or released |
 | **Mahadevan 1977** — M-number sign system | Public domain (ASI / Govt. of India) | anchor_table, all phase reports | Sign numbering conventions (M001–M397); no text reproduction |
-| **DEDR** (Burrow & Emeneau 1984) | © Clarendon Press — reference use | anchor_table (DEDR column) | DEDR entry numbers cited as phonetic evidence; no verbatim text |
+| **DEDR** (Burrow & Emeneau 1984) | © Clarendon Press — reference use | anchor_table (DEDR column) | entry numbers only where primary-source verified; May-2026 numbers withdrawn by Spec 130; no verbatim text |
+| **DSAL Burrow digital edition** | No-reproduction notice — reference use only | Spec 130 census | Entry numbers, pages and short gloss facts; no DSAL text in tree; access 2026-12-10; CC BY 4.0 for research/indus does not license DSAL text |
 | **Parpola 1994 / 2010** | © CUP / open conference paper | anchor_table, iconographic_formula_pairs.csv | Phoneme map cross-validation (44/75 HIGH readings compared); no text reproduced |
 | **Laursen 2010** | © Wiley / AAE journal — reference use | phase127, phase156 | Gulf seal catalog mined for fish-sign occurrences; no text reproduced |
 | **Nair 2026** (arXiv:2604.17828) | CC BY / arXiv | phase_reports (external validation) | Independent replication study cited; not included in outputs |
