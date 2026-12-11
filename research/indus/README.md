@@ -4,7 +4,7 @@
 **Author:** Tristen Kyle Pierson — BitConcepts LLC
 **Date:** May 2026 (directory) · Current preprint v8, deposited 2026-10-23 — Not peer-reviewed · DOI: 10.5281/zenodo.23604590
 
-> **Currency note (2026-10-25, programme red team):** this header previously read "Preprint v2". The anchor table in this directory is the historical 161-candidate table of the published preprint; the canonical current anchor table is `backend/reports/INDUS_FINAL_ANCHORS.json` (287 entries; strict core 94 readings). Where the two differ, the canonical file governs.
+> **Currency note (2026-10-25, programme red team):** this header previously read "Preprint v2". The anchor table in this directory is the historical 161-candidate table of the published preprint; the canonical current anchor table is `backend/reports/INDUS_FINAL_ANCHORS.json` (287 entries; strict core 73 readings after Spec 130 (2026-12-10)). Where the two differ, the canonical file governs.
 
 ---
 
@@ -25,7 +25,7 @@ The LaTeX source for the preprint is in `glossa-corpus/indus/preprint.tex`.
 
 ## Anchor Table
 
-`anchor_table.csv` / `anchor_table.json` contain the canonical sign reading assignments
+`anchor_table.csv` / `anchor_table.json` contain the historical May sign reading assignments (canonical current file is `backend/reports/INDUS_FINAL_ANCHORS.json`)
 for all 397 Mahadevan catalogue signs. Columns:
 
 | Column | Description |
@@ -33,7 +33,7 @@ for all 397 Mahadevan catalogue signs. Columns:
 | `Sign` | Mahadevan M-number (e.g. M342) |
 | `Reading` | Candidate phonetic reading (e.g. ay/ā) |
 | `Confidence` | HIGH / MEDIUM / LOW / PROVISIONAL_MEDIUM |
-| `DEDR` | Blank in the prepared Spec 130 correction: May-2026 numbers were unverified and withdrawn; readings/confidence await owner adjudication |
+| `DEDR` | Blank: all live numbers withdrawn delete-only by Spec 130. This table's confidence column is the historical May snapshot, not current standings; canonical anchors + Spec 130 audit v2 govern (19 rows to R, strict 73) |
 | `Source` | Phase and method that assigned this reading |
 | `Basis` | One-line evidence summary |
 

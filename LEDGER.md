@@ -15271,3 +15271,5 @@ failures, no reruns. PR #679.
 ## 2026-12-10 — Spec 130 DEDR correction prepared (not landed)
 
 AI-assisted work. Repo-wide census and prepared correction in specs/130-dedr-citation-correction/; no standing, ledger verdict, deposit or external act changed. The defect was exposed by external contributor shivaraj-arch in PR #919 (2026-12-10), whose six flagged upstream numbers were all genuinely wrong; the PR itself was not merged, for reasons recorded in the audit. This credit does not endorse or adopt PR #919, its table, readings, or Kittel citations.
+
+- 2026-12-10 Spec 130 phase 1 (AI-executed, local commit, not landed): canonical DEDR delete-only act, 19 to R, strict 94->73, audit v2; cascade/Lane 3 owed. Credit shivaraj-arch (PR #919 exposed six wrong numbers; PR not merged/endorsed).

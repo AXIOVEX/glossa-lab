@@ -290,7 +290,11 @@ def _get_dedr_vocab() -> dict[str, str]:
 
 
 def _dedr_support(reading: str) -> str | None:
-    """Return DEDR gloss if reading matches a Dravidian root, else None."""
+    """Internal unsourced-vocab match for candidate generation only.
+
+    Spec 130: this is not DEDR support, is never served as evidence,
+    and candidates carry dedr_support=None.
+    """
     if not reading:
         return None
     vocab = _get_dedr_vocab()
@@ -1264,7 +1268,7 @@ class ResearchLoop:
                         "sign": sign, "proposed_reading": prop_r,
                         "evidence_type": "high_neighbor_concentration",
                         "evidence_score": round(score, 3),
-                        "dedr_support": dedr,
+                        "dedr_support": None,
                         "neighbor_reading": top_r,
                         "neighbor_count": nbr_r[top_r],
                         "source_experiment": template,
@@ -1302,7 +1306,7 @@ class ResearchLoop:
                             "evidence_type": "suffix_slot_behavior",
                             "evidence_score": round(
                                 freq / max(len(self.corpus_seqs), 1), 4),
-                            "dedr_support": dedr, "animal_freq": freq,
+                            "dedr_support": None, "animal_freq": freq,
                             "source_experiment": template,
                             "conflict": conflict,
                             "review_status": "staged" if not conflict else "blocked",
@@ -1329,7 +1333,7 @@ class ResearchLoop:
                                 "evidence_type": "zipf_rank_match",
                                 "evidence_score": round(
                                     min(freq / max(expected, 1), 1.0), 3),
-                                "dedr_support": dedr,
+                                "dedr_support": None,
                                 "corpus_freq": freq, "zipf_rank": rank,
                                 "source_experiment": template,
                                 "conflict": conflict,
@@ -1357,7 +1361,7 @@ class ResearchLoop:
                                     "sign": sign, "proposed_reading": prop_r,
                                     "evidence_type": "compound_slot_coherence",
                                     "evidence_score": round(valid_pct / 100, 3),
-                                    "dedr_support": _dedr_support(prop_r),
+                                    "dedr_support": None,
                                     "partner_reading": nbr_r,
                                     "source_experiment": template,
                                     "conflict": conflict,

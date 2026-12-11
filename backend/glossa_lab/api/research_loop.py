@@ -1886,16 +1886,13 @@ async def promote_to_anchors(request: Request) -> dict[str, Any]:
             # per-candidate evaluation verified this candidate.
             basis_parts.append(
                 f"verification_evaluator={c.get('verification_evaluator', '')}")
-        if c.get("dedr_support"):
-            basis_parts.append(f"DEDR: {c['dedr_support']}")
         current_anchors[sid] = {
             "reading":    reading,
             "confidence": new_conf,
             "basis":      "; ".join(p for p in basis_parts if p),
             "source":     f"anchor_staging_archive:{c.get('source_experiment', '')}",
         }
-        if c.get("dedr_support"):
-            current_anchors[sid]["dedr_support"] = c["dedr_support"]
+        # Spec 130: dedr_support is never copied into canonical anchors
         promoted_signs.append(sid)
 
     # Default: unchanged if dry_run. A recalculation that cannot run

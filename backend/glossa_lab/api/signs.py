@@ -44,7 +44,7 @@ def _parse_phase(source_exp: str) -> int | None:
 
 
 def _withdraw_dedr(text: str) -> str:
-    # Spec 130 overlay: preserved canonical basis is not served as evidence.
+    # Spec 130 defence in depth: canonical is corrected; never serve a DEDR citation.
     text=re.sub(r"DEDR\s*✓|DEDR\s*:\s*\.","",text or "")
     return re.sub(r"DEDR\s*:?\s*\d+","[dictionary citation withdrawn, Spec 130]",text)
 

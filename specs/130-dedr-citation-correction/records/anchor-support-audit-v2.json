@@ -1,0 +1,2290 @@
+{
+  "audit_id": "anchor-support-audit-v2-2026-12-10",
+  "claims": [
+    "C091-13",
+    "C130-3",
+    "C130-4",
+    "C130-5"
+  ],
+  "generated_by": "specs/130-dedr-citation-correction/tools/build_audit_v2.py",
+  "producing_run_id": "spec130-phase1-2026-12-10",
+  "inputs": {
+    "wp5_audit_v1": {
+      "path": "docs/repair-2026-10-26/anchor-support-audit.json",
+      "sha256": "c1382017f44d63e7e811b71b77917d9e3bfb40849f95806987135bae895ea52a"
+    },
+    "t302_acts": {
+      "path": "specs/091-anchor-comparison-integrity/records/t302-reclassification-acts.json",
+      "sha256": "c3708e2ec47c63e67b48e791236381a090c22a1148237d8a8fed4d442b44cfab"
+    },
+    "t303_acts": {
+      "path": "specs/091-anchor-comparison-integrity/records/t303-reclassification-acts.json",
+      "sha256": "0950ab83cbbfc42f0ba9f53f69a4562b6da9cd98ee6f744fda80df6f2996a6b9"
+    },
+    "standings_acts": {
+      "path": "specs/091-anchor-comparison-integrity/records/standings-relabel-acts-2026-11-21.json",
+      "sha256": "599ef24b1b59a9b723498cc778f136366765d6e296a8fd60343ca5bcf2d21b76"
+    },
+    "canonical_act": {
+      "path": "specs/130-dedr-citation-correction/records/canonical-act.json",
+      "sha256": "c5b42f458a07d46acaf86a2f0300633356007bc1b92b9c52a8b47654b8598d41"
+    },
+    "canonical_anchors": {
+      "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
+      "sha256": "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8"
+    },
+    "provenance_register": {
+      "path": "reports/phase108_provenance_register.json",
+      "sha256": "2b04fed49d50a2958776c80e74a64fffd024b827c7da182077a405ace23f6a25"
+    }
+  },
+  "scope": "Complete census of the former 94 with every disposition change produced so far (WP5, T302, T303, 2026-11-21/22 standings, Spec 130) carrying its act. T401-T403/T501 uncommissioned 2026-11-26, not done and not represented. Frozen WP5/WP4/Phase-48/crosswalk/Spec 091/Spec 098 records byte-untouched. E is a register of external-support claims on file, not supported_independent. Audit v2 is the current word, not the final word.",
+  "credit": "The defect was exposed by external contributor shivaraj-arch in PR #919 (2026-12-10), whose six flagged upstream numbers were all genuinely wrong; the PR itself was not merged, for reasons recorded in the audit. This credit does not endorse or adopt PR #919, its table, readings, or Kittel citations.",
+  "summary_counts": {
+    "former_94": 94,
+    "former_94_classes": {
+      "U": 18,
+      "I": 47,
+      "R": 23,
+      "E": 3,
+      "P": 3
+    },
+    "former_94_q4": {
+      "N": 31,
+      "S": 59,
+      "M": 3,
+      "A": 1
+    },
+    "current_strict": 73,
+    "current_strict_classes": {
+      "U": 14,
+      "I": 47,
+      "R": 6,
+      "E": 3,
+      "P": 3
+    },
+    "current_strict_tiers": {
+      "HIGH": 43,
+      "MEDIUM": 30
+    },
+    "canonical_counts": {
+      "tiers_before": {
+        "LOW": 3,
+        "HIGH": 166,
+        "CANDIDATE": 113,
+        "MEDIUM": 5
+      },
+      "tiers_after": {
+        "LOW": 60,
+        "MEDIUM": 69,
+        "HIGH": 45,
+        "CANDIDATE": 113
+      },
+      "strict_before": 94,
+      "strict_after": 73,
+      "strict_tiers_before": {
+        "HIGH": 90,
+        "MEDIUM": 4
+      },
+      "strict_tiers_after": {
+        "MEDIUM": 30,
+        "HIGH": 43
+      },
+      "former_94_classes_before": {
+        "U": 18,
+        "E": 3,
+        "I": 66,
+        "R": 4,
+        "P": 3
+      },
+      "former_94_classes_after": {
+        "U": 18,
+        "E": 3,
+        "I": 47,
+        "R": 23,
+        "P": 3
+      },
+      "current_strict_classes": {
+        "I": 47,
+        "U": 14,
+        "R": 6,
+        "E": 3,
+        "P": 3
+      },
+      "q4_former_94_before": {
+        "M": 5,
+        "A": 1,
+        "S": 75,
+        "N": 13
+      },
+      "q4_former_94_after": {
+        "M": 3,
+        "A": 1,
+        "S": 59,
+        "N": 31
+      },
+      "strict_tokens_before": 5159,
+      "strict_tokens_after": 4881,
+      "hm_tokens_after": 5868,
+      "corpus_tokens": 7002,
+      "tier_changes": 121,
+      "strict_exits": [
+        "M007",
+        "M032",
+        "M042",
+        "M044",
+        "M046",
+        "M049",
+        "M052",
+        "M053",
+        "M054",
+        "M055",
+        "M061",
+        "M074",
+        "M076",
+        "M082",
+        "M108",
+        "M130",
+        "M145",
+        "M194",
+        "M220",
+        "M351",
+        "M374"
+      ],
+      "strict_entries": []
+    }
+  },
+  "records": [
+    {
+      "sign": "M328",
+      "reading": "ā/āl",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "insufficient_evidence"
+        }
+      ],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "N",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M059",
+      "reading": "ēḷ/eḷ",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "insufficient_evidence"
+        }
+      ],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "N",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M162",
+      "reading": "il/iḷ",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "insufficient_evidence"
+        }
+      ],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "N",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M391",
+      "reading": "ka/kaṇ",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "N",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M367",
+      "reading": "am/neuter",
+      "wp5_v1_status": "insufficient_evidence",
+      "wp5_rule": "R4_pass1_only_record",
+      "spec091_acts": [],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "N",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M233",
+      "reading": "ūr",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "insufficient_evidence"
+        }
+      ],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "N",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M089",
+      "reading": "tu/tū",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "N",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M051",
+      "reading": "pū/puḷ",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "N",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M336",
+      "reading": "iṉ/locative",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "insufficient_evidence"
+        }
+      ],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "N",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M048",
+      "reading": "mu/muṉ",
+      "wp5_v1_status": "insufficient_evidence",
+      "wp5_rule": "R4_pass1_only_record",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "N",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M012",
+      "reading": "oṉṟu/1",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "insufficient_evidence"
+        }
+      ],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "N",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M305",
+      "reading": "ōṭu/comitative",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "insufficient_evidence"
+        }
+      ],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M073",
+      "reading": "kōṉ",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M013",
+      "reading": "nakaram",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M060",
+      "reading": "kāṇṭāmirukam",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M080",
+      "reading": "vēṅkai",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M057",
+      "reading": "māṭu",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M039",
+      "reading": "āṉai",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "insufficient_evidence"
+        }
+      ],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M063",
+      "reading": "mutalai",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M077",
+      "reading": "nal",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "insufficient_evidence"
+        }
+      ],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M018",
+      "reading": "nēr",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M030",
+      "reading": "kō",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M017",
+      "reading": "kai",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M020",
+      "reading": "kuṉ",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M004",
+      "reading": "kēḷ",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M014",
+      "reading": "tiru",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M026",
+      "reading": "mā",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M034",
+      "reading": "tōḷ",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M027",
+      "reading": "māṟ",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M041",
+      "reading": "pēr",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5a_phase48_promotion",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t302-reclassification-acts",
+          "run_id": "study-20261117T103816Z-a25969",
+          "from": "requires_revalidation",
+          "to": "supported_internal_only"
+        }
+      ],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-48 battery scanned the real dataset (no anchor numbers); its other defects were adjudicated in WP5/Spec 091 and classes carry that. Preservation is not validation",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M002",
+      "reading": "kuṉ",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-272 HIGH if injected DEDR number plus a basis substring"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M005",
+      "reading": "kōṉ",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-272 HIGH if injected DEDR number plus a basis substring"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M006",
+      "reading": "puli",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: no defective DEDR gate found in source/basis/phase_upgraded/register chain",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M007",
+      "reading": "aaL",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-89 systematic hardcoded table; threshold cut to 1.6 so MEDIUM/ICON always passed",
+        "Phase-255 MEDIUM->HIGH on commodity-phoneme match against hardcoded DEDR table (trade>=3)"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M009",
+      "reading": "āṇ",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-272 HIGH if injected DEDR number plus a basis substring"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M010",
+      "reading": "paṭ",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-255 MEDIUM->HIGH on commodity-phoneme match against hardcoded DEDR table (trade>=3)"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M015",
+      "reading": "mā",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-272 HIGH if injected DEDR number plus a basis substring"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M016",
+      "reading": "kaḷiṟu",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: no defective DEDR gate found in source/basis/phase_upgraded/register chain",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M023",
+      "reading": "vaḷ",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-255 MEDIUM->HIGH on commodity-phoneme match against hardcoded DEDR table (trade>=3)"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M025",
+      "reading": "cem",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-255 MEDIUM->HIGH on commodity-phoneme match against hardcoded DEDR table (trade>=3)"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M029",
+      "reading": "yānai",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M032",
+      "reading": "koL",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-89 systematic hardcoded table; threshold cut to 1.6 so MEDIUM/ICON always passed",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M037",
+      "reading": "kēḷ",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-272 HIGH if injected DEDR number plus a basis substring"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M038",
+      "reading": "pōr",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-272 HIGH if injected DEDR number plus a basis substring"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M042",
+      "reading": "vaN",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5b_restored_reading",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t303-reclassification-acts",
+          "run_id": "study-20261118T151605Z-4c5c8b",
+          "from": "requires_revalidation",
+          "to": "insufficient_evidence"
+        }
+      ],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-89 systematic hardcoded table; threshold cut to 1.6 so MEDIUM/ICON always passed",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M044",
+      "reading": "ku",
+      "wp5_v1_status": "supported_independent",
+      "wp5_rule": "R3_dual_external_corroboration",
+      "spec091_acts": [],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "M",
+      "q4_source_flag": "M",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-83 gap sprint; self-assigned plausibility plus PD-valid bonus"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains; claim struck 2026-11-21, supplement: no basis remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M045",
+      "reading": "yānai",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: no defective DEDR gate found in source/basis/phase_upgraded/register chain",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M046",
+      "reading": "kaL",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5b_restored_reading",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t303-reclassification-acts",
+          "run_id": "study-20261118T151605Z-4c5c8b",
+          "from": "requires_revalidation",
+          "to": "insufficient_evidence"
+        }
+      ],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-89 systematic hardcoded table; threshold cut to 1.6 so MEDIUM/ICON always passed",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M047",
+      "reading": "min/mīn",
+      "wp5_v1_status": "supported_independent",
+      "wp5_rule": "R3_dual_external_corroboration",
+      "spec091_acts": [],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "A",
+      "q4_source_flag": "A",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-276 gate required Elamite+Sanskrit table matches only; has_dedr was noted, not a condition. Not re-adjudicated beyond DEDR scope",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M049",
+      "reading": "pu",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-80 hardcoded rebus table; bigram check ungated/self-scoring, in-corpus candidates became MEDIUM",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M050",
+      "reading": "pār",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-272 HIGH if injected DEDR number plus a basis substring"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M052",
+      "reading": "ta",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-80 hardcoded rebus table; bigram check ungated/self-scoring, in-corpus candidates became MEDIUM",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M053",
+      "reading": "mi",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-80 hardcoded rebus table; bigram check ungated/self-scoring, in-corpus candidates became MEDIUM",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M054",
+      "reading": "mi",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-80 hardcoded rebus table; bigram check ungated/self-scoring, in-corpus candidates became MEDIUM",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M055",
+      "reading": "miN3",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-89 systematic hardcoded table; threshold cut to 1.6 so MEDIUM/ICON always passed",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M061",
+      "reading": "ka",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-80 hardcoded rebus table; bigram check ungated/self-scoring, in-corpus candidates became MEDIUM",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M062",
+      "reading": "erutu",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: no defective DEDR gate found in source/basis/phase_upgraded/register chain",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M065",
+      "reading": "kuTam",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-255 MEDIUM->HIGH on commodity-phoneme match against hardcoded DEDR table (trade>=3)"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M066",
+      "reading": "cōḻ",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-272 HIGH if injected DEDR number plus a basis substring"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M067",
+      "reading": "kōṭṭāṉ",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-272 HIGH if injected DEDR number plus a basis substring"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved; motif line remains (annotated not reproducible from held records), class R by owner ruling",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M068",
+      "reading": "maṟi",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-272 HIGH if injected DEDR number plus a basis substring"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved; motif line remains (annotated not reproducible from held records), class R by owner ruling",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M069",
+      "reading": "nēr",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-272 HIGH if injected DEDR number plus a basis substring"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M070",
+      "reading": "vēl",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-272 HIGH if injected DEDR number plus a basis substring"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M074",
+      "reading": "ker",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-87 DEDR_REBUS_EXTENDED sprint; self-assigned scores",
+        "Phase-255 MEDIUM->HIGH on commodity-phoneme match against hardcoded DEDR table (trade>=3)"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M075",
+      "reading": "māṟ",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-272 HIGH if injected DEDR number plus a basis substring"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M076",
+      "reading": "naN",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-91 threshold lowered to 1.0 for target count",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M078",
+      "reading": "cēr",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-272 HIGH if injected DEDR number plus a basis substring"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M082",
+      "reading": "pa",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-80 hardcoded rebus table; bigram check ungated/self-scoring, in-corpus candidates became MEDIUM",
+        "Phase-255 MEDIUM->HIGH on commodity-phoneme match against hardcoded DEDR table (trade>=3)"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M087",
+      "reading": "veL",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5d_sole_crosswalk_or_literature_import",
+      "spec091_acts": [],
+      "class_before_spec130": "R",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M099",
+      "reading": "kol/koḷ",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "N",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: no defective DEDR gate found in source/basis/phase_upgraded/register chain",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M108",
+      "reading": "kaL",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5b_restored_reading",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t303-reclassification-acts",
+          "run_id": "study-20261118T151605Z-4c5c8b",
+          "from": "requires_revalidation",
+          "to": "insufficient_evidence"
+        }
+      ],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-89 systematic hardcoded table; threshold cut to 1.6 so MEDIUM/ICON always passed",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M124",
+      "reading": "kuTam",
+      "wp5_v1_status": "supported_independent",
+      "wp5_rule": "R3_dual_external_corroboration",
+      "spec091_acts": [],
+      "class_before_spec130": "E",
+      "class": "E",
+      "current_disposition": "external_support_claim_on_file",
+      "q4_source_flag_before": "M",
+      "q4_source_flag": "M",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-276 gate required Elamite+Sanskrit table matches only (has_dedr was noted, not a condition); dictionary leg later primary-source verified on the record (M124 kuTam, M329 poṉ), live number still withdrawn delete-only",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M128",
+      "reading": "kaṇ",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M130",
+      "reading": "mui",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-89 systematic hardcoded table; threshold cut to 1.6 so MEDIUM/ICON always passed",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M145",
+      "reading": "miṭ",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-95 retroflex hardcoded table",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M151",
+      "reading": "viḷ",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-244 injection citation-only per impact record; HIGH gate was Phase-252 positional allograph correlation, no DEDR condition in code",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M165",
+      "reading": "cul",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5d_sole_crosswalk_or_literature_import",
+      "spec091_acts": [],
+      "class_before_spec130": "R",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M176",
+      "reading": "an/aṇ",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5c_phase48_cited_as_support",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t303-reclassification-acts",
+          "run_id": "study-20261118T151605Z-4c5c8b",
+          "from": "requires_revalidation",
+          "to": "insufficient_evidence"
+        }
+      ],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "N",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: no defective DEDR gate found in source/basis/phase_upgraded/register chain",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M194",
+      "reading": "kaṭ",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-95 retroflex hardcoded table",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M202",
+      "reading": "can",
+      "wp5_v1_status": "supported_independent",
+      "wp5_rule": "R3_dual_external_corroboration",
+      "spec091_acts": [],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-276 gate required Elamite+Sanskrit table matches only; has_dedr was noted, not a condition. Not re-adjudicated beyond DEDR scope",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M220",
+      "reading": "al",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "N",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-89 systematic hardcoded table; threshold cut to 1.6 so MEDIUM/ICON always passed",
+        "Phase-255 MEDIUM->HIGH on commodity-phoneme match against hardcoded DEDR table (trade>=3)"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M222",
+      "reading": "min",
+      "wp5_v1_status": "expert_adjudication_pending",
+      "wp5_rule": "R2a_loop_value_crosswalk_retention",
+      "spec091_acts": [],
+      "class_before_spec130": "P",
+      "class": "P",
+      "current_disposition": "expert_adjudication_pending",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "MEDIUM",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: MEDIUM retained Phase-109 Step 1(a) on crosswalk Parpola attribution; dedr_support gloss withdrawn",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M264",
+      "reading": "peN",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5d_sole_crosswalk_or_literature_import",
+      "spec091_acts": [],
+      "class_before_spec130": "R",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M267",
+      "reading": "iN/in (genitive of)",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "MEDIUM",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: current MEDIUM, grammar/positional record; Phase-273 HIGH and its DEDR leg do not carry the current tier, 494 leg already struck 2026-11-22",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M311",
+      "reading": "vaTamiin",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5d_sole_crosswalk_or_literature_import",
+      "spec091_acts": [],
+      "class_before_spec130": "R",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M329",
+      "reading": "poṉ",
+      "wp5_v1_status": "supported_independent",
+      "wp5_rule": "R3_dual_external_corroboration",
+      "spec091_acts": [],
+      "class_before_spec130": "E",
+      "class": "E",
+      "current_disposition": "external_support_claim_on_file",
+      "q4_source_flag_before": "M",
+      "q4_source_flag": "M",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-276 gate required Elamite+Sanskrit table matches only (has_dedr was noted, not a condition); dictionary leg later primary-source verified on the record (M124 kuTam, M329 poṉ), live number still withdrawn delete-only",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M330",
+      "reading": "can",
+      "wp5_v1_status": "supported_independent",
+      "wp5_rule": "R3_dual_external_corroboration",
+      "spec091_acts": [],
+      "class_before_spec130": "E",
+      "class": "E",
+      "current_disposition": "external_support_claim_on_file",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: Phase-276 gate required Elamite+Sanskrit table matches only; has_dedr was noted, not a condition. Not re-adjudicated beyond DEDR scope",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M342",
+      "reading": "ay/ā",
+      "wp5_v1_status": "requires_revalidation",
+      "wp5_rule": "R5c_phase48_cited_as_support",
+      "spec091_acts": [
+        {
+          "act_record": "spec091-t303-reclassification-acts",
+          "run_id": "study-20261118T151605Z-4c5c8b",
+          "from": "requires_revalidation",
+          "to": "insufficient_evidence"
+        }
+      ],
+      "class_before_spec130": "U",
+      "class": "U",
+      "current_disposition": "insufficient_evidence",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "HIGH",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: no defective DEDR gate found in source/basis/phase_upgraded/register chain",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M347",
+      "reading": "ka",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M351",
+      "reading": "vī",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "M",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-128 pre-written MEDIUM; stated DEDR+positional standard not in code",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M362",
+      "reading": "aṇi",
+      "wp5_v1_status": "expert_adjudication_pending",
+      "wp5_rule": "R2b_phase109_step3_inconclusive",
+      "spec091_acts": [],
+      "class_before_spec130": "P",
+      "class": "P",
+      "current_disposition": "expert_adjudication_pending",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "MEDIUM",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: tick HIGH already capped to MEDIUM by Phase-109 individual re-review (2026-10-06); current MEDIUM is that adjudication, not the tick",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M374",
+      "reading": "kul",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "R",
+      "current_disposition": "requires_revalidation",
+      "q4_source_flag_before": "M",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "LOW",
+      "strict_member": false,
+      "defective_gates": [
+        "Phase-128 pre-written MEDIUM; stated DEDR+positional standard not in code",
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "MEDIUM origin and HIGH chain defective; no independently earned H/M tier remains",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M375",
+      "reading": "taṇ",
+      "wp5_v1_status": "supported_internal_only",
+      "wp5_rule": "R6_internal_derivation",
+      "spec091_acts": [],
+      "class_before_spec130": "I",
+      "class": "I",
+      "current_disposition": "supported_internal_only",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "HIGH",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [
+        "Phase-116/216 tick gate: passed = has_dedr (basis regex or 2-char prefix of DEDR_QUICK) and (SA>=0.40 or source whitelist); positional relaxed/True"
+      ],
+      "determination": "HIGH promotion had a necessary defective DEDR condition; prior MEDIUM preserved",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    },
+    {
+      "sign": "M398",
+      "reading": "kuṟi",
+      "wp5_v1_status": "expert_adjudication_pending",
+      "wp5_rule": "R2b_phase109_step3_inconclusive",
+      "spec091_acts": [],
+      "class_before_spec130": "P",
+      "class": "P",
+      "current_disposition": "expert_adjudication_pending",
+      "q4_source_flag_before": "S",
+      "q4_source_flag": "S",
+      "tier_before": "MEDIUM",
+      "tier": "MEDIUM",
+      "strict_member": true,
+      "defective_gates": [],
+      "determination": "preserved: tick HIGH already capped to MEDIUM by Phase-109 individual re-review (2026-10-06); current MEDIUM is that adjudication, not the tick",
+      "act_ref": "spec130-canonical-act-2026-12-10",
+      "producing_run_id": "spec130-phase1-2026-12-10"
+    }
+  ]
+}
