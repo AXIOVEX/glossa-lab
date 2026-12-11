@@ -102,6 +102,51 @@ ANCHORS_REL = "backend/reports/INDUS_FINAL_ANCHORS.json"
 ANCHORS_SHA256 = "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8"
 ANCHORS_CENSUS = {"HIGH": 45, "MEDIUM": 69, "LOW": 60, "CANDIDATE": 113}
 ANCHORS_TOTAL = 287
+ANCHORS_STRICT_CENSUS = {"HIGH": 43, "MEDIUM": 30}  # strict_set, 73 total
+# Correction of record for the three pins above: Spec 130 canonical act,
+# specs/130-dedr-citation-correction/records/canonical-act.json
+# (2026-12-10; tiers revoked where a defective dictionary condition was
+# necessary, strict 94 -> 73). A future canonical act updates the pins
+# here, in this one place, and every live identity check follows.
+
+
+def check_canonical_anchors(data: dict, raw: bytes) -> tuple[bool, str]:
+    """Identity check for the live anchors register: exact, not a floor.
+
+    The deployed foundation check once gated on ``HIGH >= 50`` (and
+    H+M >= 100) -- an arbitrary bar fitted to a pre-Spec-130 table, so
+    the corrected canonical file (45 HIGH) failed its own foundation
+    check on 2026-12-11. Lowering the bar to 45 would only refit the
+    same defect: a floor can neither detect drift above it nor survive
+    a legitimate correction below it. This checks identity instead:
+    the raw bytes against the SHA-256 pin, and the partition computed
+    from the entries (total, tiers, strict_set tiers) against the
+    census pins above, so a mismatch names which quantity drifted.
+    """
+    from collections import Counter
+
+    anchors = data.get("anchors", {})
+    tiers = dict(Counter(v.get("confidence", "?") for v in anchors.values()))
+    strict = dict(Counter(v.get("confidence", "?") for v in anchors.values()
+                          if v.get("strict_set")))
+    digest = hashlib.sha256(raw).hexdigest()
+    problems = []
+    if digest != ANCHORS_SHA256:
+        problems.append(f"sha256 {digest} != pin {ANCHORS_SHA256}")
+    if len(anchors) != ANCHORS_TOTAL or data.get("total") != ANCHORS_TOTAL:
+        problems.append(f"total field={data.get('total')} entries={len(anchors)}"
+                        f" != {ANCHORS_TOTAL}")
+    if tiers != ANCHORS_CENSUS or data.get("by_confidence") != ANCHORS_CENSUS:
+        problems.append(f"tiers {tiers} (by_confidence"
+                        f" {data.get('by_confidence')}) != {ANCHORS_CENSUS}")
+    if strict != ANCHORS_STRICT_CENSUS:
+        problems.append(f"strict_set {strict} != {ANCHORS_STRICT_CENSUS}")
+    detail = (f"total={len(anchors)}, tiers={tiers}, strict={strict} "
+              f"({sum(strict.values())}), sha256={digest[:12]}... "
+              "(Spec 130 canonical act)")
+    if problems:
+        detail += "; MISMATCH: " + "; ".join(problems)
+    return not problems, detail
 
 # Corpora whose absence from a checkout is by design (Stage 1
 # record): the V3 strict file is placed read-only and never
@@ -194,12 +239,10 @@ def check_anchor_regression(root: Path) -> ComponentResult:
     path = root / ANCHORS_REL
     if not path.is_file():
         return ComponentResult(FAIL, f"anchors register missing: {ANCHORS_REL}")
-    digest = hashlib.sha256(path.read_bytes()).hexdigest()
-    if digest != ANCHORS_SHA256:
-        return ComponentResult(FAIL, f"anchors register hash differs from pin: {digest}")
-    data = json.loads(path.read_text(encoding="utf-8"))
-    if data.get("total") != ANCHORS_TOTAL or data.get("by_confidence") != ANCHORS_CENSUS:
-        return ComponentResult(FAIL, f"anchors census differs: total={data.get('total')} by_confidence={data.get('by_confidence')}")
+    raw = path.read_bytes()
+    ok, detail = check_canonical_anchors(json.loads(raw.decode("utf-8")), raw)
+    if not ok:
+        return ComponentResult(FAIL, f"anchors register identity differs: {detail}")
     return ComponentResult(PASS, f"anchors register at pin, census {ANCHORS_TOTAL} {ANCHORS_CENSUS}")
 
 

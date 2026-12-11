@@ -3,9 +3,9 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "d252005bfdbf79ae5fa3e8e73314edef34770262ee2ab89f7b3a0055a4d38cce",
-  "ledger_lines": 1294,
-  "ledger_date": "2026-12-10",
+  "ledger_sha256": "3bda08ca68957ac96aa4e5486df878d78c35a69511d3279b4f41f0a70ce57d5b",
+  "ledger_lines": 1300,
+  "ledger_date": "2026-12-11",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
  },
@@ -7473,6 +7473,42 @@
    "population": "bundle",
    "status": "draft",
    "stage": "created"
+  },
+  {
+   "id": "131-indus-paper-v15/C131-6",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "131-indus-paper-v15/C131-5",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "131-indus-paper-v15/C131-3",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "131-indus-paper-v15/C131-1",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "131-indus-paper-v15/C131-2",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "131-indus-paper-v15/C131-4",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
   }
  ],
  "columns": [
@@ -7978,6 +8014,10 @@
   },
   {
    "id": "records/execution-2026-11-27.md",
+   "class": "documents"
+  },
+  {
+   "id": "records/registration-record.md",
    "class": "documents"
   },
   {
@@ -29351,6 +29391,72 @@
    ]
   },
   {
+   "row": "131-indus-paper-v15/C131-1",
+   "column": "records/registration-record.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "131-indus-paper-v15/C131-1",
+    "records/registration-record.md"
+   ]
+  },
+  {
+   "row": "131-indus-paper-v15/C131-2",
+   "column": "records/registration-record.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "131-indus-paper-v15/C131-2",
+    "records/registration-record.md"
+   ]
+  },
+  {
+   "row": "131-indus-paper-v15/C131-3",
+   "column": "records/registration-record.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "131-indus-paper-v15/C131-3",
+    "records/registration-record.md"
+   ]
+  },
+  {
+   "row": "131-indus-paper-v15/C131-4",
+   "column": "records/registration-record.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "131-indus-paper-v15/C131-4",
+    "records/registration-record.md"
+   ]
+  },
+  {
+   "row": "131-indus-paper-v15/C131-5",
+   "column": "records/registration-record.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "131-indus-paper-v15/C131-5",
+    "records/registration-record.md"
+   ]
+  },
+  {
+   "row": "131-indus-paper-v15/C131-6",
+   "column": "records/registration-record.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "131-indus-paper-v15/C131-6",
+    "records/registration-record.md"
+   ]
+  },
+  {
    "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "column": "055",
    "column_class": "studies",
@@ -29518,8 +29624,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1244,
-  "rows_with_cells": 1230,
+  "rows_total": 1250,
+  "rows_with_cells": 1236,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -29538,7 +29644,7 @@
   ],
   "columns_by_class": {
    "studies": 10,
-   "documents": 322,
+   "documents": 323,
    "research_checks": 31,
    "anchors": 287,
    "corpus_texts": 0
@@ -29877,30 +29983,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1767,
+  "cells_total": 1773,
   "cells_by_relation": {
-   "supports": 1760,
+   "supports": 1766,
    "opposes": 7,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1760,
+   "documents": 1766,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1235,
-   "total": 1244,
+   "covered": 1241,
+   "total": 1250,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1221,
-     "total": 1221
+     "covered": 1227,
+     "total": 1227
     }
    }
   },

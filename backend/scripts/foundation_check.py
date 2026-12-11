@@ -148,22 +148,29 @@ WARN("Site coverage", "9 sites in Holdat; Gulf/western require ICIT. Phase-46 co
 # ── 2. FINAL ANCHORS ────────────────────────────────────────────────────────
 print("\n── CHECK 2: INDUS_FINAL_ANCHORS Integrity ─────────────────────────────")
 
-fa = json.loads((BKRPT / "INDUS_FINAL_ANCHORS.json").read_text(encoding="utf-8"))
+_anchors_raw = (BKRPT / "INDUS_FINAL_ANCHORS.json").read_bytes()
+fa = json.loads(_anchors_raw.decode("utf-8"))
 anchors = fa["anchors"]
 conf_counts = Counter(v.get("confidence","?") for v in anchors.values())
 
-# fa["total"] = total anchor count (all confidence levels: HIGH+MEDIUM+LOW+CANDIDATE)
-# Updated after Phase-183-214 campaign which expanded from 137 to 410 total anchors.
-# HIGH=76, MEDIUM=88, LOW=243, CANDIDATE=3  (as of Phase-214)
+# fa["total"] = total anchor count (all confidence levels: HIGH+MEDIUM+LOW+CANDIDATE).
+# Current census is pinned once, in glossa_lab.release_gate (Spec 130
+# canonical act); no count is restated here.
 n_hm_confirmed = sum(1 for v in anchors.values() if v.get("confidence") in ("HIGH","MEDIUM"))
 CHECK("Anchor total count", fa["total"] == len(anchors),
       f"total={fa['total']} actual={len(anchors)} (H+M={n_hm_confirmed} LOW+CANDIDATE={len(anchors)-n_hm_confirmed})")
-# Phase-48 promoted 30 MEDIUM → HIGH; original 7 core HIGH anchors must still be present
-CHECK("Core HIGH anchors >= 7", conf_counts.get("HIGH",0) >= 7,
-      f"HIGH={conf_counts.get('HIGH',0)} (core=7, Phase-48 promoted 30 more)")
+# Canonical identity (SHA-256 pin + exact tier/strict partition), not a
+# count floor: floors fitted to an old table fail legitimate corrections
+# and miss drift above them (the API check's HIGH>=50 did exactly that
+# on the Spec 130 file). Pins: glossa_lab.release_gate.
+import sys as _sys
+_sys.path.insert(0, str(REPO / "backend"))
+from glossa_lab.release_gate import check_canonical_anchors as _cca
+_identity_ok, _identity_detail = _cca(fa, _anchors_raw)
+CHECK("Canonical anchors identity", _identity_ok, _identity_detail)
 # M267 was promoted to MEDIUM in Phase-74 (grammar test z=8.04 p<0.0001)
 # The UNCERTAIN=0 check is now correct — M267 is MEDIUM (iN/in, genitive)
-CHECK("M267 resolved", conf_counts.get("UNCERTAIN",0) == 0 or conf_counts.get("MEDIUM",0) >= 50,
+CHECK("M267 resolved", conf_counts.get("UNCERTAIN",0) == 0,
       f"UNCERTAIN={conf_counts.get('UNCERTAIN',0)}, MEDIUM={conf_counts.get('MEDIUM',0)} (M267 promoted Phase-74)")
 print(f"  Confidence: {dict(conf_counts)}")
 

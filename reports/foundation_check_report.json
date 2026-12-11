@@ -10,7 +10,7 @@
     "[OK]   Holdat M-number range: M1-M416",
     "[OK]   Holdat position order: 0 seals with out-of-order positions",
     "[OK]   Anchor total count: total=287 actual=287 (H+M=114 LOW+CANDIDATE=173)",
-    "[OK]   Core HIGH anchors >= 7: HIGH=45 (core=7, Phase-48 promoted 30 more)",
+    "[OK]   Canonical anchors identity: total=287, tiers={'HIGH': 45, 'MEDIUM': 69, 'LOW': 60, 'CANDIDATE': 113}, strict={'HIGH': 43, 'MEDIUM': 30} (73), sha256=58db9baf65cf... (Spec 130 canonical act)",
     "[OK]   M267 resolved: UNCERTAIN=0, MEDIUM=69 (M267 promoted Phase-74)",
     "[OK]   HIGH anchor M342=ay: reading='ay/\u0101' conf=HIGH",
     "[OK]   HIGH anchor M176=an: reading='an/a\u1e47' conf=HIGH",
@@ -54,12 +54,12 @@
     "[WARN] Phase-166 sibilant retired: Spec 130: void self-referential dictionary check; historical output preserved, not certified",
     "[WARN] Phase-169 aggregate confidence: WITHDRAWN 2026-10-23 (preprint v8): the Phase-169 aggregate confidence figure (79.8%) has no recorded weighting rule, so the number carries no meaning; this check does not certify it."
   ],
-  "generated_at": "2026-12-11T04:58:41+00:00",
+  "generated_at": "2026-12-11T13:55:41+00:00",
   "surface": "backend/scripts/foundation_check.py (script surface; canonical report at reports/foundation_check_report.json)",
   "environment": {
     "python": "3.12.3",
     "platform": "Linux-7.2.15-76070215-generic-x86_64-with-glibc2.39",
-    "repo_root": "/home/tpierson/.syncyard/worktrees/glossa/dedr-correction-2026-12-10/tree"
+    "repo_root": "/home/tpierson/.syncyard/worktrees/glossa/indus-paper-v15-2026-12-11/registration/tree"
   },
   "annotations_as_of": "As of 2026-12-11 \u2014 computed at report generation from the canonical anchors file backend/reports/INDUS_FINAL_ANCHORS.json (SHA-256 58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8) and the extracted-claims store glossa-indus/claims/extracted_claims (combined SHA-256 494be38a54a33c5f2b619d3e4c4f71172dd59c072f01d7bfdd07fd08749d5bd7). Figures describe that anchor table; if the anchors file changes, this label's hash no longer matches and the report is stale.",
   "anchors_file": "backend/reports/INDUS_FINAL_ANCHORS.json",

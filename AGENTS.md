@@ -41,6 +41,8 @@ was retired 2026-10-05 and is no longer active tooling.
 
 ## Preprint — Current Version
 
+**Spec 131 status (2026-12-11): v15 is prepared, clean-reviewed, and awaiting owner deposit approval; it is NOT deposited. v14 remains the deposited version (DOI 10.5281/zenodo.24656611).** V15 PDF SHA-256 `511ac65699def7d511c056a9eb199ea19b4ed18f7f6878f0033ea1bf745bf855` (406,656 bytes, 62 pages); living source `glossa-corpus/indus/pierson_2026_indus_decipherment.tex` SHA-256 `e5b9f619b68ae2a1d4d4cfc3b2e58d259a0dfd444183e24608f062095bff63d9`; record `specs/131-indus-paper-v15/` and `glossa-corpus/indus/CHANGELOG-v15.md`. The older v8-era fields below are historical and do not state current status.
+
 **Title:** A Falsifiable Computational Decipherment Hypothesis for the Indus Valley Script:
 161 Candidate Proto-Dravidian Anchors and a Three-Slot Positional Grammar
 

@@ -908,14 +908,31 @@
    },
    "expectations_changed": true,
    "verification": "verify-canonicals before pin moves over the corrected register: 3/6 reproduce. Divergences filed honestly: incumbent-over-subset contexts[0].confidence recomputed MEDIUM vs registered HIGH; full-register-over-subset contexts[0] LOW, contexts[1] MEDIUM, contexts[2] LOW vs registered HIGH; seeded-conflict-over-subset contexts[0] MEDIUM vs HIGH. Mechanism: defective-DEDR-gate tier revocation in the canonical act; scenario inputs unchanged, only those three expected blocks re-derived from the engine over the ruled register; null, untouched-sign and the comparison unchanged. Materialization ran BEFORE the T405 pair (settling-20261211T045759Z-f1ef24; incumbent 73, full-register 286, H003 out of frame) so incumbent is the corrected strict set. T405 verbatim from incumbent run.key.command: incumbent settling-20261211T045759Z-63b822 (assigned/strict/consistent 73, was 94; conflicts 0, forced 0), full-register settling-20261211T045800Z-dbe121 (286 assigned, strict/consistent 73 was 94, non-strict 213 was 192; conflicts 0). Stage 4 dual-run comparison re-filed. verify-canonicals re-run after this pin refresh must be 6/6 (result in cascade record)."
+  },
+  {
+   "date": "2026-12-11",
+   "act": "Spec 131 registration landing (branch spec-131-indus-paper-v15; registration commit 71561cc460bce471462e620e0e1405ca59edb599; record: specs/131-indus-paper-v15/records/registration-cascade-2026-12-11.md). Six claims (C131-1..C131-6) registering the byte-identical Indus paper v15 artifacts (PDF SHA-256 511ac65699def7d511c056a9eb199ea19b4ed18f7f6878f0033ea1bf745bf855, living TeX e5b9f619b68ae2a1d4d4cfc3b2e58d259a0dfd444183e24608f062095bff63d9, version note c104508de4a78ea2d38126db9cad67ff83936f3675a92709b9b621f107989c5e) were intaken through the sanctioned importer. v15 is prepared, clean-reviewed, and awaiting owner deposit approval; it is NOT deposited, and v14 remains deposited (DOI 10.5281/zenodo.24656611). Anchors are unchanged (287 = 45 HIGH / 69 MEDIUM / 60 LOW / 113 CANDIDATE, strict 73); no reading, tier, or standing moved. The same branch carries the foundation canonical-identity fix as its own prior commit.",
+   "reason": "The claims ledger grew by append-only intake: six proposition entries dated 2026-12-11 were appended through tools/ledger/import_bundle.py (specs/131-indus-paper-v15), taking the ledger from 1,294 to 1,300 lines. No other ledger entry changed.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "d252005bfdbf79ae5fa3e8e73314edef34770262ee2ab89f7b3a0055a4d38cce",
+    "lines": 1294
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "3bda08ca68957ac96aa4e5486df878d78c35a69511d3279b4f41f0a70ce57d5b",
+    "lines": 1300
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261211T135605Z-589652, full-register settling-20261211T135605Z-64da96) with the canonical invocations taken verbatim from the incumbent records' run.key.command; both result blocks are equal to the superseded generation's (settling-20261211T045759Z-63b822, settling-20261211T045800Z-dbe121) in every block except run and pins, verified programmatically. The Stage 4 dual-run comparison was re-filed; its diff is exactly the ledger pin. The materialization re-run (settling-20261211T135606Z-13a814) leaves the assignment sets unchanged except the producing run id (incumbent 73, full-register 286, H003 out of frame)."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "d252005bfdbf79ae5fa3e8e73314edef34770262ee2ab89f7b3a0055a4d38cce",
-   "lines": 1294
+   "sha256_canonical": "3bda08ca68957ac96aa4e5486df878d78c35a69511d3279b4f41f0a70ce57d5b",
+   "lines": 1300
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",

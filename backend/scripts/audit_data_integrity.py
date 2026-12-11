@@ -108,7 +108,8 @@ except Exception as e:
 print("\n=== 2. INDUS_FINAL_ANCHORS.json INTEGRITY ===")
 
 try:
-    anchor_data = json.loads(ANCHOR_F.read_text(encoding="utf-8"))
+    _anchors_raw = ANCHOR_F.read_bytes()
+    anchor_data = json.loads(_anchors_raw.decode("utf-8"))
     anchors = anchor_data.get("anchors", {})
     total = anchor_data.get("total", 0)
 
@@ -118,9 +119,12 @@ try:
     conf = Counter(v.get("confidence","?") for v in anchors.values() if isinstance(v, dict))
     print(f"  {INFO} Distribution: HIGH={conf.get('HIGH',0)} MEDIUM={conf.get('MEDIUM',0)} LOW={conf.get('LOW',0)} CANDIDATE={conf.get('CANDIDATE',0)}")
 
-    check("HIGH count ≥ 76", conf.get("HIGH",0) >= 76, f"actual={conf.get('HIGH',0)}")
-    check("MEDIUM count ≥ 88", conf.get("MEDIUM",0) >= 88, f"actual={conf.get('MEDIUM',0)}")
-    check("Total anchors ≥ 400", len(anchors) >= 400, f"actual={len(anchors)}")
+    # Canonical identity, not the old Phase-214 floors (HIGH>=76,
+    # MEDIUM>=88, total>=400), which no corrected table can pass.
+    # Pins and reasoning: glossa_lab.release_gate.check_canonical_anchors.
+    from glossa_lab.release_gate import check_canonical_anchors
+    _ok, _detail = check_canonical_anchors(anchor_data, _anchors_raw)
+    check("Canonical anchors identity (Spec 130 pins)", _ok, _detail)
 
     # No PENDING confidence (those aren't real anchors)
     pending = [k for k,v in anchors.items() if isinstance(v,dict) and v.get("confidence","") == "PENDING"]
@@ -136,7 +140,8 @@ try:
 
     # Key anchor spot-checks
     spot_checks = {
-        "M427": "en", "M342": "ay", "M047": "min", "M099": "kol",
+        # M427 removed 2026-12-11: not an entry in the canonical table.
+        "M342": "ay", "M047": "min", "M099": "kol",
         "M176": "an", "M062": "erutu", "M233": "ūr",
     }
     all_spot = True
@@ -148,11 +153,8 @@ try:
             print(f"  {FAIL} Spot check {sign}: expected prefix '{expected_prefix}', got '{reading}'")
             failures.append(f"Spot check {sign}")
     if all_spot:
-        check("Key anchor spot-checks (M427, M342, M047, M099, M176, M062, M233)", True, "all present with correct readings")
+        check("Key anchor spot-checks (M342, M047, M099, M176, M062, M233)", True, "all present with correct readings")
 
-    # Check M427 is HIGH (our most important anchor)
-    m427 = anchors.get("M427", {})
-    check("M427=en is HIGH confidence", m427.get("confidence","") == "HIGH", f"actual={m427.get('confidence','MISSING')}")
 
     # Check M77 coverage
     if m77_freq:
