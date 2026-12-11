@@ -213,7 +213,7 @@ def test_taxonomy_hygiene_against_live_inputs():
         "Claim families by study line": 40,
         "Contact zone & external corpora": 2,
         "Material context": 1,
-        "Program infrastructure": 51,
+        "Program infrastructure": 52,
         "Sign inventory & corpus": 21,
     }
     program_map = json.loads(pmg.build_artifacts(_REPO)[pmg.MAP_REL])
