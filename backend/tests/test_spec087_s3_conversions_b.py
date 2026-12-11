@@ -141,9 +141,36 @@ def _install_fake(monkeypatch, kind: str) -> None:
         monkeypatch.setattr(gp, "_db_all", _make_fake(TABLES_EMPTY))
 
 
+def _spec130_expected(case):
+    """Captured fixture, transformed only by the ruled Spec 130 tier
+    act for the three live-anchor cases. The fixture itself stays
+    the pre-conversion capture; readings/syllables must not change,
+    only confidence-threshold membership and its count/verdict."""
+    expected = case["expected"]
+    if case["id"] not in ("anchor_default", "anchor_high", "anchor_bogus"):
+        return expected
+    import copy
+    expected = copy.deepcopy(expected)
+    act = json.loads(
+        (Path(__file__).resolve().parents[2]
+         / "specs/130-dedr-citation-correction/records/canonical-act.json")
+        .read_text(encoding="utf-8"))
+    tier = {r["sign"]: r["tier_after"] for r in act["rows"]}
+    allowed = {"HIGH"} if case["id"] == "anchor_high" else {"HIGH", "MEDIUM"}
+    expected["anchor_dict"] = {
+        sign: value for sign, value in expected["anchor_dict"].items()
+        if tier[sign] in allowed
+    }
+    old_n = expected["n_anchors"]
+    expected["n_anchors"] = len(expected["anchor_dict"])
+    expected["verdict"] = expected["verdict"].replace(
+        f"Loaded {old_n} ", f"Loaded {expected['n_anchors']} ", 1)
+    return expected
+
+
 def _assert_case(case: dict, result) -> None:
     if case["mode"] == "full":
-        assert _canon(result) == _canon(case["expected"])
+        assert _canon(result) == _canon(_spec130_expected(case))
     else:
         digest = hashlib.sha256(_canon(result).encode("utf-8")).hexdigest()
         assert digest == case["expected_sha256"]

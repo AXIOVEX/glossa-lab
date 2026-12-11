@@ -1,27 +1,27 @@
 {
  "run": {
-  "run_id": "settling-20261209T152208Z-7e5182",
+  "run_id": "settling-20261211T045759Z-f1ef24",
   "surface": "settling",
   "tool": "run_settling.py materialize-sets",
-  "tool_version": "unknown",
-  "started": "2026-12-09T15:22:08Z",
-  "finished": "2026-12-09T15:22:09Z",
+  "tool_version": "0.1.0",
+  "started": "2026-12-11T04:57:59Z",
+  "finished": "2026-12-11T04:57:59Z",
   "key": {
    "surface": "settling",
    "command": "materialize-sets",
-   "tool_version": "unknown",
+   "tool_version": "0.1.0",
    "input_pins": {
     "ledger": {
      "path": "glossa-indus/ledger/claims.jsonl",
-     "sha256": "fd2848d116fb553a4ed970518147a11284c73e33f02ecfc66a6da8716b53f3fa",
-     "lines": 1287
+     "sha256": "d252005bfdbf79ae5fa3e8e73314edef34770262ee2ab89f7b3a0055a4d38cce",
+     "lines": 1294
     },
     "anchors_register": {
      "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
-     "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-     "bytes": 570344,
+     "sha256_raw_bytes": "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8",
+     "bytes": 586289,
      "records": 287,
-     "strict": 94,
+     "strict": 73,
      "strict_rule": "strict_sa_independent_hm",
      "strict_rule_version": "Phase-109 follow-through (spec 007, 2026-10-06) applying the Phase-108 strict definition"
     },
@@ -35,7 +35,7 @@
     }
    },
    "seed": "no-seed",
-   "code_version": "b0f071c2b42f587214b59fb95447c4b6a6dc63de",
+   "code_version": "ee8f68a45946cb7a059736fd91aa38512eb01911",
    "environment_class": "vm/linux"
   },
   "determinism_class": "deterministic"
@@ -46,15 +46,15 @@
  "pins": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256": "fd2848d116fb553a4ed970518147a11284c73e33f02ecfc66a6da8716b53f3fa",
-   "lines": 1287
+   "sha256": "d252005bfdbf79ae5fa3e8e73314edef34770262ee2ab89f7b3a0055a4d38cce",
+   "lines": 1294
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
-   "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-   "bytes": 570344,
+   "sha256_raw_bytes": "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8",
+   "bytes": 586289,
    "records": 287,
-   "strict": 94,
+   "strict": 73,
    "strict_rule": "strict_sa_independent_hm",
    "strict_rule_version": "Phase-109 follow-through (spec 007, 2026-10-06) applying the Phase-108 strict definition"
   },
@@ -69,17 +69,17 @@
  },
  "result": {
   "materialized": "glossa-indus/ledger/assignment-sets.json",
-  "artifact_sha256": "9dff972b89aef898caa9085cd6698aceb9752e8417bd54e4f5d11bd016c45519",
+  "artifact_sha256": "b10b43be5774ef03765aa3b17b5159fbeb92cc8b774452a3514ff41f8a706008",
   "register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
-   "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
+   "sha256_raw_bytes": "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8",
    "records": 287,
-   "strict": 94
+   "strict": 73
   },
   "sets": [
    {
     "id": "incumbent",
-    "assignments": 94
+    "assignments": 73
    },
    {
     "id": "full-register",
@@ -89,6 +89,6 @@
   "out_of_frame_records": [
    "H003"
   ],
-  "producing_run": "settling-20261209T152208Z-7e5182"
+  "producing_run": "settling-20261211T045759Z-f1ef24"
  }
 }

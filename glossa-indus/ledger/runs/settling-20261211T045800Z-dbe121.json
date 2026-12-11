@@ -1,27 +1,27 @@
 {
  "run": {
-  "run_id": "settling-20261209T152154Z-0d8dda",
+  "run_id": "settling-20261211T045800Z-dbe121",
   "surface": "settling",
   "tool": "run_settling.py run",
-  "tool_version": "unknown",
-  "started": "2026-12-09T15:21:54Z",
-  "finished": "2026-12-09T15:21:54Z",
+  "tool_version": "0.1.0",
+  "started": "2026-12-11T04:58:00Z",
+  "finished": "2026-12-11T04:58:00Z",
   "key": {
    "surface": "settling",
    "command": "run --candidate full-register --scope mahadevan:342,mahadevan:176,mahadevan:267,mahadevan:99,mahadevan:233,mahadevan:391,mahadevan:162,mahadevan:328,mahadevan:59,mahadevan:51,mahadevan:89,mahadevan:48,mahadevan:367,mahadevan:336,mahadevan:12,mahadevan:305,mahadevan:62,mahadevan:73,mahadevan:45,mahadevan:16,mahadevan:13,mahadevan:60,mahadevan:80,mahadevan:57,mahadevan:39,mahadevan:67,mahadevan:68,mahadevan:6,mahadevan:63,mahadevan:77,mahadevan:18,mahadevan:30,mahadevan:17,mahadevan:20,mahadevan:4,mahadevan:14,mahadevan:26,mahadevan:34,mahadevan:27,mahadevan:41,mahadevan:38,mahadevan:10,mahadevan:50,mahadevan:25,mahadevan:70,mahadevan:78,mahadevan:23,mahadevan:66,mahadevan:71,mahadevan:9,mahadevan:69,mahadevan:21,mahadevan:31,mahadevan:2,mahadevan:37,mahadevan:5,mahadevan:11,mahadevan:36,mahadevan:15,mahadevan:1,mahadevan:75,mahadevan:42,mahadevan:40,mahadevan:24,mahadevan:49,mahadevan:81,mahadevan:47,mahadevan:33,mahadevan:74,mahadevan:54,mahadevan:72,mahadevan:55,mahadevan:28,mahadevan:43,mahadevan:29,mahadevan:64,mahadevan:7,mahadevan:46,mahadevan:32,mahadevan:169,mahadevan:237,mahadevan:102,mahadevan:76,mahadevan:272,mahadevan:128,mahadevan:82,mahadevan:235,mahadevan:149,mahadevan:185,mahadevan:383,mahadevan:375,mahadevan:270,mahadevan:401,mahadevan:374,mahadevan:127,mahadevan:252,mahadevan:386,mahadevan:351,mahadevan:198,mahadevan:168,mahadevan:332,mahadevan:183,mahadevan:222,mahadevan:365,mahadevan:412,mahadevan:151,mahadevan:304,mahadevan:355,mahadevan:178,mahadevan:163,mahadevan:108,mahadevan:231,mahadevan:321,mahadevan:153,mahadevan:177,mahadevan:357,mahadevan:137,mahadevan:155,mahadevan:239,mahadevan:223,mahadevan:103,mahadevan:254,mahadevan:262,mahadevan:416,mahadevan:143,mahadevan:345,mahadevan:329,mahadevan:190,mahadevan:295,mahadevan:402,mahadevan:255,mahadevan:251,mahadevan:301,mahadevan:406,mahadevan:387,mahadevan:116,mahadevan:274,mahadevan:87,mahadevan:124,mahadevan:175,mahadevan:261,mahadevan:264,mahadevan:281,mahadevan:311,mahadevan:117,mahadevan:8,mahadevan:100,mahadevan:101,mahadevan:125,mahadevan:202,mahadevan:211,mahadevan:249,mahadevan:293,mahadevan:58,mahadevan:65,mahadevan:220,mahadevan:52,mahadevan:53,mahadevan:61,mahadevan:79,mahadevan:22,mahadevan:19,mahadevan:44,mahadevan:35,mahadevan:3,mahadevan:107,mahadevan:164,mahadevan:56,mahadevan:118,mahadevan:130,mahadevan:221,mahadevan:192,mahadevan:193,mahadevan:194,mahadevan:145,mahadevan:362,mahadevan:398,mahadevan:318,mahadevan:346,mahadevan:312,mahadevan:134,mahadevan:129,mahadevan:120,mahadevan:207,mahadevan:280,mahadevan:309,mahadevan:382,mahadevan:324,mahadevan:370,mahadevan:218,mahadevan:186,mahadevan:307,mahadevan:106,mahadevan:334,mahadevan:245,mahadevan:227,mahadevan:138,mahadevan:243,mahadevan:209,mahadevan:259,mahadevan:278,mahadevan:140,mahadevan:208,mahadevan:109,mahadevan:250,mahadevan:390,mahadevan:277,mahadevan:181,mahadevan:219,mahadevan:379,mahadevan:214,mahadevan:131,mahadevan:380,mahadevan:197,mahadevan:201,mahadevan:413,mahadevan:135,mahadevan:354,mahadevan:341,mahadevan:330,mahadevan:105,mahadevan:146,mahadevan:195,mahadevan:339,mahadevan:359,mahadevan:316,mahadevan:111,mahadevan:224,mahadevan:408,mahadevan:396,mahadevan:170,mahadevan:388,mahadevan:360,mahadevan:320,mahadevan:256,mahadevan:247,mahadevan:381,mahadevan:104,mahadevan:217,mahadevan:356,mahadevan:369,mahadevan:378,mahadevan:226,mahadevan:158,mahadevan:165,mahadevan:123,mahadevan:397,mahadevan:203,mahadevan:405,mahadevan:240,mahadevan:303,mahadevan:363,mahadevan:200,mahadevan:156,mahadevan:157,mahadevan:260,mahadevan:258,mahadevan:392,mahadevan:210,mahadevan:112,mahadevan:286,mahadevan:327,mahadevan:400,mahadevan:242,mahadevan:147,mahadevan:415,mahadevan:389,mahadevan:287,mahadevan:133,mahadevan:126,mahadevan:297,mahadevan:323,mahadevan:213,mahadevan:322,mahadevan:394,mahadevan:115,mahadevan:298,mahadevan:136,mahadevan:364,mahadevan:310,mahadevan:314,mahadevan:230,mahadevan:407,mahadevan:347,mahadevan:350,mahadevan:340 --scenario full-register-over-subset",
-   "tool_version": "unknown",
+   "tool_version": "0.1.0",
    "input_pins": {
     "ledger": {
      "path": "glossa-indus/ledger/claims.jsonl",
-     "sha256": "fd2848d116fb553a4ed970518147a11284c73e33f02ecfc66a6da8716b53f3fa",
-     "lines": 1287
+     "sha256": "d252005bfdbf79ae5fa3e8e73314edef34770262ee2ab89f7b3a0055a4d38cce",
+     "lines": 1294
     },
     "anchors_register": {
      "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
-     "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-     "bytes": 570344,
+     "sha256_raw_bytes": "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8",
+     "bytes": 586289,
      "records": 287,
-     "strict": 94,
+     "strict": 73,
      "strict_rule": "strict_sa_independent_hm",
      "strict_rule_version": "Phase-109 follow-through (spec 007, 2026-10-06) applying the Phase-108 strict definition"
     },
@@ -35,7 +35,7 @@
     }
    },
    "seed": "no-seed",
-   "code_version": "b0f071c2b42f587214b59fb95447c4b6a6dc63de",
+   "code_version": "ee8f68a45946cb7a059736fd91aa38512eb01911",
    "environment_class": "vm/linux"
   },
   "determinism_class": "deterministic"
@@ -48,22 +48,22 @@
  "candidate_provenance": {
   "author": "Spec 086 Stage 4 (T403), materialized by backend/glossa_lab/settling.py",
   "source": "backend/reports/INDUS_FINAL_ANCHORS.json (the canonical anchors register), read as assignments under SETTLING-SEMANTICS.md §3",
-  "register_sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
+  "register_sha256_raw_bytes": "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8",
   "date": "2026-11-01",
   "description": "The full register read as assignments: every record of the settled frame, assigned its recorded reading (§3)."
  },
  "pins": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256": "fd2848d116fb553a4ed970518147a11284c73e33f02ecfc66a6da8716b53f3fa",
-   "lines": 1287
+   "sha256": "d252005bfdbf79ae5fa3e8e73314edef34770262ee2ab89f7b3a0055a4d38cce",
+   "lines": 1294
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
-   "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-   "bytes": 570344,
+   "sha256_raw_bytes": "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8",
+   "bytes": 586289,
    "records": 287,
-   "strict": 94,
+   "strict": 73,
    "strict_rule": "strict_sa_independent_hm",
    "strict_rule_version": "Phase-109 follow-through (spec 007, 2026-10-06) applying the Phase-108 strict definition"
   },
@@ -2036,7 +2036,7 @@
     "anchor": "M067",
     "assigned_value": "kōṭṭāṉ",
     "anchor_reading": "kōṭṭāṉ",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2045,7 +2045,7 @@
     "anchor": "M068",
     "assigned_value": "maṟi",
     "anchor_reading": "maṟi",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2171,7 +2171,7 @@
     "anchor": "M038",
     "assigned_value": "pōr",
     "anchor_reading": "pōr",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2180,7 +2180,7 @@
     "anchor": "M010",
     "assigned_value": "paṭ",
     "anchor_reading": "paṭ",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2189,7 +2189,7 @@
     "anchor": "M050",
     "assigned_value": "pār",
     "anchor_reading": "pār",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2198,7 +2198,7 @@
     "anchor": "M025",
     "assigned_value": "cem",
     "anchor_reading": "cem",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2207,7 +2207,7 @@
     "anchor": "M070",
     "assigned_value": "vēl",
     "anchor_reading": "vēl",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2216,7 +2216,7 @@
     "anchor": "M078",
     "assigned_value": "cēr",
     "anchor_reading": "cēr",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2225,7 +2225,7 @@
     "anchor": "M023",
     "assigned_value": "vaḷ",
     "anchor_reading": "vaḷ",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2234,7 +2234,7 @@
     "anchor": "M066",
     "assigned_value": "cōḻ",
     "anchor_reading": "cōḻ",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2243,7 +2243,7 @@
     "anchor": "M071",
     "assigned_value": "nal",
     "anchor_reading": "nal",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2252,7 +2252,7 @@
     "anchor": "M009",
     "assigned_value": "āṇ",
     "anchor_reading": "āṇ",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2261,7 +2261,7 @@
     "anchor": "M069",
     "assigned_value": "nēr",
     "anchor_reading": "nēr",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2270,7 +2270,7 @@
     "anchor": "M021",
     "assigned_value": "kō",
     "anchor_reading": "kō",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2279,7 +2279,7 @@
     "anchor": "M031",
     "assigned_value": "kai",
     "anchor_reading": "kai",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2288,7 +2288,7 @@
     "anchor": "M002",
     "assigned_value": "kuṉ",
     "anchor_reading": "kuṉ",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2297,7 +2297,7 @@
     "anchor": "M037",
     "assigned_value": "kēḷ",
     "anchor_reading": "kēḷ",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2306,7 +2306,7 @@
     "anchor": "M005",
     "assigned_value": "kōṉ",
     "anchor_reading": "kōṉ",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2315,7 +2315,7 @@
     "anchor": "M011",
     "assigned_value": "kaḷiṟu",
     "anchor_reading": "kaḷiṟu",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2324,7 +2324,7 @@
     "anchor": "M036",
     "assigned_value": "tiru",
     "anchor_reading": "tiru",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2333,7 +2333,7 @@
     "anchor": "M015",
     "assigned_value": "mā",
     "anchor_reading": "mā",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2342,7 +2342,7 @@
     "anchor": "M001",
     "assigned_value": "tōḷ",
     "anchor_reading": "tōḷ",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2351,7 +2351,7 @@
     "anchor": "M075",
     "assigned_value": "māṟ",
     "anchor_reading": "māṟ",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2360,16 +2360,16 @@
     "anchor": "M042",
     "assigned_value": "vaN",
     "anchor_reading": "vaN",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:40",
     "anchor": "M040",
     "assigned_value": "ri",
     "anchor_reading": "ri",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2378,7 +2378,7 @@
     "anchor": "M024",
     "assigned_value": "nē",
     "anchor_reading": "nē",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2387,16 +2387,16 @@
     "anchor": "M049",
     "assigned_value": "pu",
     "anchor_reading": "pu",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:81",
     "anchor": "M081",
     "assigned_value": "ve",
     "anchor_reading": "ve",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2414,7 +2414,7 @@
     "anchor": "M033",
     "assigned_value": "puli",
     "anchor_reading": "puli",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2423,25 +2423,25 @@
     "anchor": "M074",
     "assigned_value": "ker",
     "anchor_reading": "ker",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:54",
     "anchor": "M054",
     "assigned_value": "mi",
     "anchor_reading": "mi",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:72",
     "anchor": "M072",
     "assigned_value": "mā",
     "anchor_reading": "mā",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2450,16 +2450,16 @@
     "anchor": "M055",
     "assigned_value": "miN3",
     "anchor_reading": "miN3",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:28",
     "anchor": "M028",
     "assigned_value": "cōḻ",
     "anchor_reading": "cōḻ",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2468,7 +2468,7 @@
     "anchor": "M043",
     "assigned_value": "mu",
     "anchor_reading": "mu",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2477,7 +2477,7 @@
     "anchor": "M029",
     "assigned_value": "yānai",
     "anchor_reading": "yānai",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2486,7 +2486,7 @@
     "anchor": "M064",
     "assigned_value": "va",
     "anchor_reading": "va",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2495,27 +2495,27 @@
     "anchor": "M007",
     "assigned_value": "aaL",
     "anchor_reading": "aaL",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:46",
     "anchor": "M046",
     "assigned_value": "kaL",
     "anchor_reading": "kaL",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:32",
     "anchor": "M032",
     "assigned_value": "koL",
     "anchor_reading": "koL",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:169",
@@ -2531,7 +2531,7 @@
     "anchor": "M237",
     "assigned_value": "ce",
     "anchor_reading": "ce",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2540,7 +2540,7 @@
     "anchor": "M102",
     "assigned_value": "ni",
     "anchor_reading": "ni",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2549,16 +2549,16 @@
     "anchor": "M076",
     "assigned_value": "naN",
     "anchor_reading": "naN",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:272",
     "anchor": "M272",
     "assigned_value": "ma",
     "anchor_reading": "ma",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2567,7 +2567,7 @@
     "anchor": "M128",
     "assigned_value": "kaṇ",
     "anchor_reading": "kaṇ",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2576,16 +2576,16 @@
     "anchor": "M082",
     "assigned_value": "pa",
     "anchor_reading": "pa",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:235",
     "anchor": "M235",
     "assigned_value": "vē",
     "anchor_reading": "vē",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2594,7 +2594,7 @@
     "anchor": "M149",
     "assigned_value": "or",
     "anchor_reading": "or",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2603,7 +2603,7 @@
     "anchor": "M185",
     "assigned_value": "pul",
     "anchor_reading": "pul",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2612,7 +2612,7 @@
     "anchor": "M383",
     "assigned_value": "kol",
     "anchor_reading": "kol",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2621,7 +2621,7 @@
     "anchor": "M375",
     "assigned_value": "taṇ",
     "anchor_reading": "taṇ",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -2630,7 +2630,7 @@
     "anchor": "M270",
     "assigned_value": "muḷ",
     "anchor_reading": "muḷ",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2639,7 +2639,7 @@
     "anchor": "M401",
     "assigned_value": "vē",
     "anchor_reading": "vē",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2648,16 +2648,16 @@
     "anchor": "M374",
     "assigned_value": "kul",
     "anchor_reading": "kul",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:127",
     "anchor": "M127",
     "assigned_value": "vē",
     "anchor_reading": "vē",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2675,7 +2675,7 @@
     "anchor": "M386",
     "assigned_value": "maṇ",
     "anchor_reading": "maṇ",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2684,16 +2684,16 @@
     "anchor": "M351",
     "assigned_value": "vī",
     "anchor_reading": "vī",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:198",
     "anchor": "M198",
     "assigned_value": "co",
     "anchor_reading": "co",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2702,7 +2702,7 @@
     "anchor": "M168",
     "assigned_value": "inci",
     "anchor_reading": "inci",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2720,7 +2720,7 @@
     "anchor": "M183",
     "assigned_value": "vēḷ",
     "anchor_reading": "vēḷ",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2738,7 +2738,7 @@
     "anchor": "M365",
     "assigned_value": "vāṉ",
     "anchor_reading": "vāṉ",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2747,7 +2747,7 @@
     "anchor": "M412",
     "assigned_value": "cūḷ",
     "anchor_reading": "cūḷ",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2765,7 +2765,7 @@
     "anchor": "M304",
     "assigned_value": "vēṟ",
     "anchor_reading": "vēṟ",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2774,7 +2774,7 @@
     "anchor": "M355",
     "assigned_value": "lu",
     "anchor_reading": "lu",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2783,7 +2783,7 @@
     "anchor": "M178",
     "assigned_value": "i",
     "anchor_reading": "i",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2792,7 +2792,7 @@
     "anchor": "M163",
     "assigned_value": "il",
     "anchor_reading": "il",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2801,9 +2801,9 @@
     "anchor": "M108",
     "assigned_value": "kaL",
     "anchor_reading": "kaL",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:231",
@@ -2819,7 +2819,7 @@
     "anchor": "M321",
     "assigned_value": "kol",
     "anchor_reading": "kol",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2828,7 +2828,7 @@
     "anchor": "M153",
     "assigned_value": "pu",
     "anchor_reading": "pu",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2837,7 +2837,7 @@
     "anchor": "M177",
     "assigned_value": "na",
     "anchor_reading": "na",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2846,7 +2846,7 @@
     "anchor": "M357",
     "assigned_value": "kuḷ",
     "anchor_reading": "kuḷ",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2855,7 +2855,7 @@
     "anchor": "M137",
     "assigned_value": "kuṟ",
     "anchor_reading": "kuṟ",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2864,7 +2864,7 @@
     "anchor": "M155",
     "assigned_value": "ka",
     "anchor_reading": "ka",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2873,7 +2873,7 @@
     "anchor": "M239",
     "assigned_value": "il",
     "anchor_reading": "il",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2882,7 +2882,7 @@
     "anchor": "M223",
     "assigned_value": "muḷ",
     "anchor_reading": "muḷ",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2891,7 +2891,7 @@
     "anchor": "M103",
     "assigned_value": "kol",
     "anchor_reading": "kol",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2900,7 +2900,7 @@
     "anchor": "M254",
     "assigned_value": "tēṉ",
     "anchor_reading": "tēṉ",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2909,7 +2909,7 @@
     "anchor": "M262",
     "assigned_value": "i",
     "anchor_reading": "i",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2918,7 +2918,7 @@
     "anchor": "M416",
     "assigned_value": "na",
     "anchor_reading": "na",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -2927,7 +2927,7 @@
     "anchor": "M143",
     "assigned_value": "maṇ",
     "anchor_reading": "maṇ",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2936,7 +2936,7 @@
     "anchor": "M345",
     "assigned_value": "taṭ",
     "anchor_reading": "taṭ",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2954,7 +2954,7 @@
     "anchor": "M190",
     "assigned_value": "paṉ",
     "anchor_reading": "paṉ",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2963,7 +2963,7 @@
     "anchor": "M295",
     "assigned_value": "paṟ",
     "anchor_reading": "paṟ",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -2972,7 +2972,7 @@
     "anchor": "M402",
     "assigned_value": "vēḷ",
     "anchor_reading": "vēḷ",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -3044,7 +3044,7 @@
     "anchor": "M087",
     "assigned_value": "veL",
     "anchor_reading": "veL",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -3062,7 +3062,7 @@
     "anchor": "M175",
     "assigned_value": "katir",
     "anchor_reading": "katir",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -3071,7 +3071,7 @@
     "anchor": "M261",
     "assigned_value": "muruku",
     "anchor_reading": "muruku",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -3080,7 +3080,7 @@
     "anchor": "M264",
     "assigned_value": "peN",
     "anchor_reading": "peN",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -3089,7 +3089,7 @@
     "anchor": "M281",
     "assigned_value": "piLLai",
     "anchor_reading": "piLLai",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -3098,7 +3098,7 @@
     "anchor": "M311",
     "assigned_value": "vaTamiin",
     "anchor_reading": "vaTamiin",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -3107,7 +3107,7 @@
     "anchor": "M117",
     "assigned_value": "ar",
     "anchor_reading": "ar",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -3116,7 +3116,7 @@
     "anchor": "M008",
     "assigned_value": "erumai",
     "anchor_reading": "erumai",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -3125,7 +3125,7 @@
     "anchor": "M100",
     "assigned_value": "maa",
     "anchor_reading": "maa",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -3143,7 +3143,7 @@
     "anchor": "M125",
     "assigned_value": "vil",
     "anchor_reading": "vil",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -3161,7 +3161,7 @@
     "anchor": "M211",
     "assigned_value": "kol",
     "anchor_reading": "kol",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -3170,7 +3170,7 @@
     "anchor": "M249",
     "assigned_value": "tii",
     "anchor_reading": "tii",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -3188,7 +3188,7 @@
     "anchor": "M058",
     "assigned_value": "ke",
     "anchor_reading": "ke",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -3197,7 +3197,7 @@
     "anchor": "M065",
     "assigned_value": "kuTam",
     "anchor_reading": "kuTam",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -3206,43 +3206,43 @@
     "anchor": "M220",
     "assigned_value": "al",
     "anchor_reading": "al",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:52",
     "anchor": "M052",
     "assigned_value": "ta",
     "anchor_reading": "ta",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:53",
     "anchor": "M053",
     "assigned_value": "mi",
     "anchor_reading": "mi",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:61",
     "anchor": "M061",
     "assigned_value": "ka",
     "anchor_reading": "ka",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:79",
     "anchor": "M079",
     "assigned_value": "ir",
     "anchor_reading": "ir",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -3251,7 +3251,7 @@
     "anchor": "M022",
     "assigned_value": "kalam",
     "anchor_reading": "kalam",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -3260,7 +3260,7 @@
     "anchor": "M019",
     "assigned_value": "ampu",
     "anchor_reading": "ampu",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -3269,16 +3269,16 @@
     "anchor": "M044",
     "assigned_value": "ku",
     "anchor_reading": "ku",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:35",
     "anchor": "M035",
     "assigned_value": "po",
     "anchor_reading": "po",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -3287,7 +3287,7 @@
     "anchor": "M003",
     "assigned_value": "kalam",
     "anchor_reading": "kalam",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -3296,7 +3296,7 @@
     "anchor": "M107",
     "assigned_value": "ko",
     "anchor_reading": "ko",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -3305,7 +3305,7 @@
     "anchor": "M164",
     "assigned_value": "il",
     "anchor_reading": "il",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -3314,7 +3314,7 @@
     "anchor": "M056",
     "assigned_value": "miN4",
     "anchor_reading": "miN4",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -3323,7 +3323,7 @@
     "anchor": "M118",
     "assigned_value": "car",
     "anchor_reading": "car",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -3332,16 +3332,16 @@
     "anchor": "M130",
     "assigned_value": "mui",
     "anchor_reading": "mui",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:221",
     "anchor": "M221",
     "assigned_value": "al",
     "anchor_reading": "al",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -3350,7 +3350,7 @@
     "anchor": "M192",
     "assigned_value": "ṇā",
     "anchor_reading": "ṇā",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -3359,7 +3359,7 @@
     "anchor": "M193",
     "assigned_value": "ḷā",
     "anchor_reading": "ḷā",
-    "confidence": "HIGH",
+    "confidence": "LOW",
     "strict": false,
     "result": "non_strict"
    },
@@ -3368,18 +3368,18 @@
     "anchor": "M194",
     "assigned_value": "kaṭ",
     "anchor_reading": "kaṭ",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:145",
     "anchor": "M145",
     "assigned_value": "miṭ",
     "anchor_reading": "miṭ",
-    "confidence": "HIGH",
-    "strict": true,
-    "result": "consistent"
+    "confidence": "LOW",
+    "strict": false,
+    "result": "non_strict"
    },
    {
     "sign": "mahadevan:362",
@@ -4007,7 +4007,7 @@
     "anchor": "M165",
     "assigned_value": "cul",
     "anchor_reading": "cul",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -4358,7 +4358,7 @@
     "anchor": "M347",
     "assigned_value": "ka",
     "anchor_reading": "ka",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": true,
     "result": "consistent"
    },
@@ -4367,7 +4367,7 @@
     "anchor": "M350",
     "assigned_value": "vē",
     "anchor_reading": "vē",
-    "confidence": "HIGH",
+    "confidence": "MEDIUM",
     "strict": false,
     "result": "non_strict"
    },
@@ -4382,9 +4382,9 @@
    }
   ],
   "contexts_touched": 286,
-  "strict_contexts": 94,
-  "consistent": 94,
-  "non_strict_contexts": 192,
+  "strict_contexts": 73,
+  "consistent": 73,
+  "non_strict_contexts": 213,
   "conflicts": [],
   "strict_agreement_share": 1.0,
   "contexted_share": 1.0,

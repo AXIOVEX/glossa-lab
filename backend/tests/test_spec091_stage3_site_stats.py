@@ -52,6 +52,17 @@ PINS = {
 }
 
 
+
+# Spec 130 named supersession (2026-12-10, owner-ruled canonical
+# DEDR correction; record: specs/130-dedr-citation-correction/
+# records/freeze-amendments.md): the T303 definition pin in PINS
+# is untouched (freeze-time anchors bytes df0cf620... in git
+# history at 94fb49d0); the LIVE anchors register is the corrected
+# file below. Spec 091 has no freeze.json; this is a named live-pin
+# supersession, not a freeze drift.
+SPEC130_ANCHORS_SHA256 = (
+    "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8"
+)
 def _load_module(name: str, path: Path):
     spec = importlib.util.spec_from_file_location(name, path)
     module = importlib.util.module_from_spec(spec)
@@ -180,6 +191,10 @@ def test_single_column_table_is_insufficient_data_not_a_placeholder():
 
 def test_frozen_inputs_match_their_pins():
     for path, expected in PINS.items():
+        if path == ANCHORS:
+            # Spec 130 named supersession: T303 pin df0cf620... stays
+            # in PINS/history; live register is the corrected file.
+            expected = SPEC130_ANCHORS_SHA256
         actual = hashlib.sha256(path.read_bytes()).hexdigest()
         assert actual == expected, f"frozen input changed: {path}"
 

@@ -30,3 +30,15 @@ def test_audit_v2_recomputes_from_named_inputs():
     spec=importlib.util.spec_from_file_location("audit_v2",ROOT/"specs/130-dedr-citation-correction/tools/build_audit_v2.py")
     m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     assert m.build()==json.loads((REC/"anchor-support-audit-v2.json").read_text())
+
+
+def test_signs_api_serves_no_dedr_citation(client):
+    r = client.get("/api/v1/signs?limit=500")
+    assert r.status_code == 200, r.text
+    items = r.json()["items"]
+    assert items
+    for item in items:
+        source = item.get("source") or {}
+        assert not source.get("dedr_ref"), item["sign_id"]
+        assert not source.get("dedr_source"), item["sign_id"]
+        assert not PAT.search(item.get("basis") or ""), item["sign_id"]

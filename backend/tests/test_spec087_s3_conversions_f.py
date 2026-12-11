@@ -286,6 +286,36 @@ def _lm_digest(lm) -> str:
     ).hexdigest()
 
 
+def _spec130_expected(case):
+    """Captured fixture, transformed only by the ruled Spec 130 tier
+    act for f15_kalyan_real: every our_confidence value follows
+    tier_after; readings, membership, and all other fields stay
+    exactly as captured."""
+    expected = case["expected"]
+    if case["id"] != "f15_kalyan_real":
+        return expected
+    import copy
+    expected = copy.deepcopy(expected)
+    act = json.loads(
+        (Path(__file__).resolve().parents[2]
+         / "specs/130-dedr-citation-correction/records/canonical-act.json")
+        .read_text(encoding="utf-8"))
+    tier = {r["sign"]: r["tier_after"] for r in act["rows"]}
+
+    def walk(obj):
+        if isinstance(obj, dict):
+            if "our_confidence" in obj and obj.get("sign") in tier:
+                obj["our_confidence"] = tier[obj["sign"]]
+            for value in obj.values():
+                walk(value)
+        elif isinstance(obj, list):
+            for value in obj:
+                walk(value)
+
+    walk(expected)
+    return expected
+
+
 @pytest.mark.parametrize("case", CASES, ids=[c["id"] for c in CASES])
 def test_converted_node_replays_prechange_output(case, monkeypatch, tmp_path):
     result = _run_case(case, monkeypatch, tmp_path)
@@ -299,7 +329,7 @@ def test_converted_node_replays_prechange_output(case, monkeypatch, tmp_path):
         }
         assert got == case["expected"]
     else:
-        assert _canon(result) == _canon(case["expected"])
+        assert _canon(result) == _canon(_spec130_expected(case))
 
 
 def test_converted_ids_are_legacy_and_keep_their_fn_module():

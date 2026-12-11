@@ -120,6 +120,12 @@ _LANE2_FLAG_CLEARED = {
 }
 
 
+
+# Spec 130 named supersession: historical pin above stays for the
+# filed record; live stripped register is this corrected pin.
+_SPEC130_STRIPPED_SHA256 = (
+    "6376bbef51d8c05070e7ad6dc68aeca3561eeecdb28d93ed69de189bb48ff73c"
+)
 def _load_migration():
     spec = importlib.util.spec_from_file_location(
         "migrate_phase_d_restaging", _SPEC_DIR / "migrate_phase_d_restaging.py")
@@ -350,7 +356,8 @@ def test_anchors_additive_only_canonical_comparison():
     digest = hashlib.sha256(
         json.dumps(stripped, indent=2, ensure_ascii=False).encode("utf-8")
     ).hexdigest()
-    assert digest == _PRE_MIGRATION_ANCHORS_SHA256
+    assert digest == _SPEC130_STRIPPED_SHA256
+    assert digest != _PRE_MIGRATION_ANCHORS_SHA256
 
 
 def test_extracted_claims_additive_only_canonical_comparison():

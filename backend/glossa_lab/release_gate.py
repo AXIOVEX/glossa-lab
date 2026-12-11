@@ -98,8 +98,9 @@ EXCEPTED = "EXCEPTED"
 # Pins and expectations of record.
 
 ANCHORS_REL = "backend/reports/INDUS_FINAL_ANCHORS.json"
-ANCHORS_SHA256 = "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569"
-ANCHORS_CENSUS = {"HIGH": 166, "MEDIUM": 5, "LOW": 3, "CANDIDATE": 113}
+# Spec 130 pin (2026-12-10 canonical DEDR correction; was df0cf620...)
+ANCHORS_SHA256 = "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8"
+ANCHORS_CENSUS = {"HIGH": 45, "MEDIUM": 69, "LOW": 60, "CANDIDATE": 113}
 ANCHORS_TOTAL = 287
 
 # Corpora whose absence from a checkout is by design (Stage 1

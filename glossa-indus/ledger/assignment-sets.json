@@ -4,9 +4,9 @@
  "semantics": "glossa-settle-1",
  "register": {
   "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
-  "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
+  "sha256_raw_bytes": "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8",
   "records": 287,
-  "strict": 94
+  "strict": 73
  },
  "sets": [
   {
@@ -15,7 +15,7 @@
    "provenance": {
     "author": "Spec 086 Stage 4 (T403), materialized by backend/glossa_lab/settling.py",
     "source": "backend/reports/INDUS_FINAL_ANCHORS.json (the canonical anchors register), read as assignments under SETTLING-SEMANTICS.md §3",
-    "register_sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
+    "register_sha256_raw_bytes": "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8",
     "date": "2026-11-01",
     "description": "The incumbent strict set read as assignments: each sign the recomputed strict set holds, assigned its recorded reading (§3)."
    },
@@ -242,68 +242,20 @@
      "value": "māṟ"
     },
     {
-     "sign": "mahadevan:42",
-     "value": "vaN"
-    },
-    {
-     "sign": "mahadevan:49",
-     "value": "pu"
-    },
-    {
      "sign": "mahadevan:47",
      "value": "min/mīn"
-    },
-    {
-     "sign": "mahadevan:74",
-     "value": "ker"
-    },
-    {
-     "sign": "mahadevan:54",
-     "value": "mi"
-    },
-    {
-     "sign": "mahadevan:55",
-     "value": "miN3"
     },
     {
      "sign": "mahadevan:29",
      "value": "yānai"
     },
     {
-     "sign": "mahadevan:7",
-     "value": "aaL"
-    },
-    {
-     "sign": "mahadevan:46",
-     "value": "kaL"
-    },
-    {
-     "sign": "mahadevan:32",
-     "value": "koL"
-    },
-    {
-     "sign": "mahadevan:76",
-     "value": "naN"
-    },
-    {
      "sign": "mahadevan:128",
      "value": "kaṇ"
     },
     {
-     "sign": "mahadevan:82",
-     "value": "pa"
-    },
-    {
      "sign": "mahadevan:375",
      "value": "taṇ"
-    },
-    {
-     "sign": "mahadevan:374",
-     "value": "kul"
-    },
-    {
-     "sign": "mahadevan:351",
-     "value": "vī"
     },
     {
      "sign": "mahadevan:222",
@@ -312,10 +264,6 @@
     {
      "sign": "mahadevan:151",
      "value": "viḷ"
-    },
-    {
-     "sign": "mahadevan:108",
-     "value": "kaL"
     },
     {
      "sign": "mahadevan:329",
@@ -346,38 +294,6 @@
      "value": "kuTam"
     },
     {
-     "sign": "mahadevan:220",
-     "value": "al"
-    },
-    {
-     "sign": "mahadevan:52",
-     "value": "ta"
-    },
-    {
-     "sign": "mahadevan:53",
-     "value": "mi"
-    },
-    {
-     "sign": "mahadevan:61",
-     "value": "ka"
-    },
-    {
-     "sign": "mahadevan:44",
-     "value": "ku"
-    },
-    {
-     "sign": "mahadevan:130",
-     "value": "mui"
-    },
-    {
-     "sign": "mahadevan:194",
-     "value": "kaṭ"
-    },
-    {
-     "sign": "mahadevan:145",
-     "value": "miṭ"
-    },
-    {
      "sign": "mahadevan:362",
      "value": "aṇi"
     },
@@ -405,7 +321,7 @@
    "provenance": {
     "author": "Spec 086 Stage 4 (T403), materialized by backend/glossa_lab/settling.py",
     "source": "backend/reports/INDUS_FINAL_ANCHORS.json (the canonical anchors register), read as assignments under SETTLING-SEMANTICS.md §3",
-    "register_sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
+    "register_sha256_raw_bytes": "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8",
     "date": "2026-11-01",
     "description": "The full register read as assignments: every record of the settled frame, assigned its recorded reading (§3)."
    },
@@ -1563,7 +1479,7 @@
  ],
  "out_of_frame_note": "Register records outside the settled frame (their frame is unnamed in the anchors file — UNMEASURED, SETTLING-SEMANTICS.md §2): counted here, assigned by no set of record in v1.",
  "producing_run": {
-  "run_id": "settling-20261209T152208Z-7e5182",
+  "run_id": "settling-20261211T045759Z-f1ef24",
   "surface": "settling",
   "command": "materialize-sets"
  }

@@ -125,12 +125,25 @@ F3_BASIC = [0.18229651053139323, 0.21036863506165235]
 sys.path.insert(0, str(REPO / "backend"))
 
 
+
+# Spec 130 named supersession (2026-12-10, owner-ruled canonical
+# DEDR correction; record: specs/130-dedr-citation-correction/
+# records/freeze-amendments.md): freeze.json and its definition
+# pins are untouched (freeze-time anchors bytes df0cf620... in git
+# history at 94fb49d0); the LIVE anchors register is the corrected
+# file below. This test file itself is the only named drift.
+SPEC130_ANCHORS_SHA256 = (
+    "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8"
+)
 def test_freeze_record_replays():
     from glossa_lab.framework026 import verify_freeze
 
     record = json.loads(FREEZE_JSON.read_text(encoding="utf-8"))
     assert record["digest"]
-    assert verify_freeze(record, REPO) == []
+    # Named Spec 130 drift only (see SPEC130_ANCHORS_SHA256).
+    assert verify_freeze(record, REPO) == [
+        "frozen source changed: backend/tests/test_spec060_freeze.py"
+    ]
 
 
 def test_freeze_definition_constants():
@@ -353,7 +366,7 @@ def test_cited_records_carry_the_design_facts():
         == SPEC024_SPEC_SHA256
     )
     assert (
-        hashlib.sha256(ANCHORS.read_bytes()).hexdigest() == ANCHORS_SHA256
+        hashlib.sha256(ANCHORS.read_bytes()).hexdigest() == SPEC130_ANCHORS_SHA256
     )
 
 

@@ -101,7 +101,7 @@ def test_committed_report_carries_e6_and_e10_fixes():
     """The committed (regenerated) report: P30-A1 caveated, no 'decoded' solids."""
     report = json.loads((REPO / "reports" / "foundation_check_report.json")
                         .read_text("utf-8"))
-    assert (report["n_ok"], report["n_fail"], report["n_warn"]) == (39, 0, 9)
+    assert (report["n_ok"], report["n_fail"], report["n_warn"]) == (37, 0, 10)  # Spec 130: sibilant check retired
     solid_names = [c["claim"] for c in report["solid_claims"]]
     assert "P30-A1 permutation null" not in solid_names
     p30 = [c for c in report["caveated_claims"]

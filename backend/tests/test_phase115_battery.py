@@ -221,6 +221,19 @@ def test_toy_v2_cross_corpus_contradiction_demotes():
 
 # ── Real set recomputation (spec 014 section 3) ───────────────
 
+
+def _spec130_former(anchors):
+    """Former tiers/statuses from Spec 130 canonical act, so frozen
+    historical battery sets recompute as filed; live strict is 73."""
+    import copy
+    act = json.loads((REPO / "specs/130-dedr-citation-correction"
+                      / "records/canonical-act.json").read_text("utf-8"))
+    out = copy.deepcopy(anchors)
+    for r in act["rows"]:
+        out[r["sign"]]["confidence"] = r["tier_before"]
+        out[r["sign"]]["validation_status"] = r["validation_status_before"]
+    return out
+
 def test_real_sets():
     anchors = json.loads(
         (BACKEND / "reports" / "INDUS_FINAL_ANCHORS.json")
@@ -228,6 +241,8 @@ def test_real_sets():
     register = json.loads(
         (REPO / "reports" / "phase108_provenance_register.json")
         .read_text("utf-8"))
+    assert sum(v["strict_set"] for v in anchors.values()) == 73  # Spec 130
+    anchors = _spec130_former(anchors)
     sets = compute_sets(anchors, register)
     assert len(sets["flagged44"]) == 44
     assert len(sets["strict94"]) == 94

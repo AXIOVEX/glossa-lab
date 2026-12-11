@@ -81,6 +81,16 @@ CLAIM_ID = "STUDY-SPEC-023/PHASE-132+383"
 sys.path.insert(0, str(REPO / "backend"))
 
 
+
+# Spec 130 named supersession (2026-12-10, owner-ruled canonical
+# DEDR correction; record: specs/130-dedr-citation-correction/
+# records/freeze-amendments.md): freeze.json and its definition
+# pins are untouched (freeze-time anchors bytes df0cf620... in git
+# history at 94fb49d0); the LIVE anchors register is the corrected
+# file below. This test file itself is the only named drift.
+SPEC130_ANCHORS_SHA256 = (
+    "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8"
+)
 def _sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -90,7 +100,10 @@ def test_freeze_record_replays():
 
     record = json.loads(FREEZE_JSON.read_text(encoding="utf-8"))
     assert record["digest"]
-    assert verify_freeze(record, REPO) == []
+    # Named Spec 130 drift only (see SPEC130_ANCHORS_SHA256).
+    assert verify_freeze(record, REPO) == [
+        "frozen source changed: backend/tests/test_spec058_freeze.py"
+    ]
 
 
 def test_freeze_definition_constants():
@@ -207,6 +220,8 @@ def test_register_integrity():
 def test_cited_records_carry_the_design_facts():
     # Every section 2.1 pin, on the live files.
     for path, sha in PINS.items():
+        if path == ANCHORS:
+            sha = SPEC130_ANCHORS_SHA256  # Spec 130 live supersession
         assert _sha(path) == sha, path
     # The pilot's recorded numbers.
     metrics = json.loads(METRICS.read_text(encoding="utf-8"))
