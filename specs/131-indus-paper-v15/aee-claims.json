@@ -1,0 +1,148 @@
+{
+ "claims": [
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 131 v15 registration and review records at base d71ff600fce46d6ee1e15f55a7a10814778249b2",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/registration-record.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "One registered file whose SHA-256 or byte count differs from the pinned identity."
+   ],
+   "id": "C131-1",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "Spec 131 registers byte-identical Indus paper v15 artifacts: PDF SHA-256 511ac65699def7d511c056a9eb199ea19b4ed18f7f6878f0033ea1bf745bf855 (406,656 bytes, 62 pages), living source SHA-256 e5b9f619b68ae2a1d4d4cfc3b2e58d259a0dfd444183e24608f062095bff63d9, and packaged version note SHA-256 c104508de4a78ea2d38126db9cad67ff83936f3675a92709b9b621f107989c5e, with no text change including the invisible candidate header comment. Does not establish: That the paper's readings are correct or that it has been deposited.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 131 v15 registration and review records at base d71ff600fce46d6ee1e15f55a7a10814778249b2",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/registration-record.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "One guard-pattern match in the v15 source, or a planted-violation check that fails to fire."
+   ],
+   "id": "C131-2",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "The Spec 131 v15 source carries no DEDR entry number, DEDR tick, or DEDR placeholder matching the Spec 130 guard pattern; generic historical discussion of the withdrawn citations remains. Does not establish: That no dictionary word is mentioned, or that historical records were rewritten.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 131 v15 registration and review records at base d71ff600fce46d6ee1e15f55a7a10814778249b2",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/registration-record.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "A register count, tier count, or strict count different from those values, or the current-standings strings absent from the source."
+   ],
+   "id": "C131-3",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "Spec 131 v15 current standings join the corrected register: 287 readings at 45 HIGH / 69 MEDIUM / 60 LOW / 113 CANDIDATE and a strict core of 73 (43 HIGH, 30 MEDIUM). Does not establish: That preserved tiers or readings are validated; historical 161/157 analyses were not rerun.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 131 v15 registration and review records at base d71ff600fce46d6ee1e15f55a7a10814778249b2",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/registration-record.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "A living Spec 131 record claiming v15 is deposited, published, or assigned a version DOI."
+   ],
+   "id": "C131-4",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "Spec 131 living records state deposit honesty exactly: v15 is prepared, clean-reviewed, and awaiting owner deposit approval; it is NOT deposited. v14 remains the deposited version (DOI 10.5281/zenodo.24656611). The byte-identical version note is packaged deposit text and its prospective deposit wording is not a current status claim. Does not establish: Any future deposit date, DOI, or venue outcome.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 131 v15 registration and review records at base d71ff600fce46d6ee1e15f55a7a10814778249b2",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/registration-record.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "A round-4 record for a different hash, incomplete page coverage, or one numbered finding."
+   ],
+   "id": "C131-5",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "Co-scientist round 4 freshly reviewed all 62 pages of the exact v15 PDF 511ac65699def7d511c056a9eb199ea19b4ed18f7f6878f0033ea1bf745bf855 and returned zero numbered findings and no corrections or recommendations. Does not establish: Independent validation of readings, repository, corpus, primary dictionary, or execution records, which the reviewer did not inspect.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 131 v15 registration and review records at base d71ff600fce46d6ee1e15f55a7a10814778249b2",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/registration-record.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "A different anchors hash or one reading/standing change attributable to Spec 131."
+   ],
+   "id": "C131-6",
+   "kind": "requirement",
+   "source_ref": "spec.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "Spec 131 changes no reading or register standing: backend/reports/INDUS_FINAL_ANCHORS.json remains the Spec 130 corrected register at raw SHA-256 58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8. Does not establish: That Spec 130's correction validates any reading.",
+   "uncertainty": "insufficient_evidence"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+# Spec 131 — Plan
+
+1. Register byte-identical v15 PDF/source/note, changelog, living-record status, claims/falsifiers/test cases, AEE assessment, targeted tests. v15 is prepared, clean-reviewed, and awaiting owner deposit approval; it is NOT deposited. v14 remains the deposited version (DOI 10.5281/zenodo.24656611).
+2. On authorized registration commit only: `tools/ledger/import_bundle.py --spec specs/131-indus-paper-v15 --date <date>`, validate ledger, verify-canonicals before pin moves, re-execute T405 pair from filed commands verbatim, materialize sets, Stage 4 comparison, append next `re_derivations` entry and move ledger provenance, legacy index, departures naming the registration commit, taxonomy tail, regenerated program map/matrix/evidence map, census pins from actuals, closing ledger gates. Anchors are unchanged, so this is a ledger-growth cascade; report actuals, never predicted counts, and file any divergence honestly.
+3. Lane 1 targeted, Lane 2 quick everything, Lane 3 comprehensive on the exact final tree, local only. Actions billing-locked substitution stated on any landing PR; re-run is verification debt only.
+4. Deposit/venues/contributor reply remain separate owner acts. No UI change, so wireframes are not applicable.

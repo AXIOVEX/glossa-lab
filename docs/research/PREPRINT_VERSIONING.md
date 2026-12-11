@@ -105,3 +105,9 @@ finding sustained in narrow form (the §2.1 Zipf exponent ~1.7 is the
 paper's own unreleased-corpus statistic without a checkable
 derivation — flagged for the owner's submission decision).
 **Nothing has been submitted or deposited.**
+
+## v15 prepared (2026-12-11)
+
+**Spec 131 status (2026-12-11): v15 is prepared, clean-reviewed, and awaiting owner deposit approval; it is NOT deposited. v14 remains the deposited version (DOI 10.5281/zenodo.24656611).** V15 PDF SHA-256 `511ac65699def7d511c056a9eb199ea19b4ed18f7f6878f0033ea1bf745bf855` (406,656 bytes, 62 pages); living source `glossa-corpus/indus/pierson_2026_indus_decipherment.tex` SHA-256 `e5b9f619b68ae2a1d4d4cfc3b2e58d259a0dfd444183e24608f062095bff63d9`; record `specs/131-indus-paper-v15/` and `glossa-corpus/indus/CHANGELOG-v15.md`. The older v8-era fields below are historical and do not state current status.
+
+Correction version: delete-only DEDR withdrawal, Spec 130 tiers (287 at 45 HIGH / 69 MEDIUM / 60 LOW / 113 CANDIDATE, strict 73), no reading changed, round-4 clean review with stated limits. Packaged `v15_version_note.md` wording is prospective deposit text, not a status claim. Ledger intake/cascade and lanes are owed after an authorized registration commit; deposit is a separate owner act.

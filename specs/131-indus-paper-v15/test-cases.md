@@ -1,0 +1,3 @@
+# Spec 131 — Test cases
+
+TC-131-01 hash/byte identity of PDF, living .tex, packaged note (executable, `backend/tests/test_spec131_indus_paper_v15.py`). TC-131-02 Spec 130 DEDR guard pattern absent from v15 source and fires on planted number/tick/placeholder. TC-131-03 register joins: 287, 45H/69M/60L/113C, strict 73 (43H/30M), anchors hash, current-standings strings. TC-131-04 living records say prepared/clean/awaiting owner deposit approval, NOT deposited, v14 DOI 10.5281/zenodo.24656611. TC-131-05 review record pins exact PDF hash, 62 pages, zero findings, and reviewer limits. TC-131-06 AEE bundle ids/falsifiers complete. TC-131-07 after authorized registration commit only: intake, cascade, ledger gates, Lane 2/3 (owed, not run here).
