@@ -74,12 +74,16 @@ def test_fold_rule_reproduces_frozen_units():
 
 def test_anchor_freeze_signs_are_strict():
     strict, census = p397.load_strict_signs()
-    assert census == {"anchors_total": 287, "strict": 94}
+    assert census == {"anchors_total": 287, "strict": 73}  # Spec 130; freeze-time 94
     for entry in FREEZE["primary_list"]:
         assert str(entry["sign"]) in strict
+    exited = {"145", "351"}  # Spec 130 strict exits
     for family in ("dravidian", "sanskrit", "munda"):
         for entry in FREEZE["robustness_lists"][family]["signs"]:
-            assert str(entry["sign"]) in strict
+            if str(entry["sign"]) in exited:
+                assert str(entry["sign"]) not in strict
+            else:
+                assert str(entry["sign"]) in strict
 
 
 def test_primary_order_and_random_pool():

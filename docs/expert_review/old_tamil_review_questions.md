@@ -1,3 +1,6 @@
+
+> **Spec 130 pointer (2026-12-10):** dated May packet, preserved below. Its DEDR citations/support and 161/tiers are withdrawn/superseded; do not send or cite it as current. Canonical act and audit v2 in `specs/130-dedr-citation-correction/records/` (19 rows to R, strict 73).
+
 \newpage
 
 # Section 7: Review Questions for Dravidianist / Old Tamil Specialists

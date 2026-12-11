@@ -240,7 +240,7 @@ def test_evaluation_is_deterministic(state, canonical):
 def test_assignment_sets_of_record(state):
     artifact = st.build_assignment_sets(state)
     sets = {record["id"]: record for record in artifact["sets"]}
-    assert len(sets["incumbent"]["assignments"]) == 94
+    assert len(sets["incumbent"]["assignments"]) == 73  # Spec 130
     assert len(sets["full-register"]["assignments"]) == 286
     # The register's 287th record is out of frame and out of
     # every set — counted in the artifact, never dropped.

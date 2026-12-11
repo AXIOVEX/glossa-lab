@@ -37,9 +37,9 @@ def _ledger_claims() -> list[dict]:
 def test_home_census_is_the_records_census(client):
     body = client.get(f"{BASE}/home").json()
     claims = _ledger_claims()
-    assert body["census"]["claims"] == len(claims) == 1237
-    assert body["census"]["ledger_lines"] == 1287
-    assert body["census"]["studies"] == 130
+    assert body["census"]["claims"] == len(claims) == 1244
+    assert body["census"]["ledger_lines"] == 1294
+    assert body["census"]["studies"] == 131
     anchors = json.loads(
         (REPO / "backend" / "reports" / "INDUS_FINAL_ANCHORS.json")
         .read_text(encoding="utf-8")
@@ -79,7 +79,7 @@ def test_falsifier_absent_class_is_exactly_the_gap(client):
         body["falsifier_census"]["gap_claims"]
     )
     present = client.get(f"{BASE}/claims", params={"falsifier": "present"}).json()
-    assert present["total"] == 1228
+    assert present["total"] == 1235
 
 
 def test_sign_filter_matches_both_record_name_forms(client):
@@ -116,9 +116,9 @@ def test_claim_export_is_the_records(client):
 
 def test_matrix_overview_matches_the_map(client):
     body = client.get(f"{BASE}/matrix").json()
-    assert body["rows_total"] == 1237
+    assert body["rows_total"] == 1244
     assert body["columns_by_class"] == {
-        "studies": 10, "documents": 321, "research_checks": 31, "anchors": 287,
+        "studies": 10, "documents": 322, "research_checks": 31, "anchors": 287,
     }
 
 
@@ -190,10 +190,10 @@ def test_results_legacy_runs_named_not_reproducible(client):
     assert body["settling_runs"]
     t405 = next(
         r for r in body["settling_runs"]
-        if r["record"] == "settling-20261209T152153Z-c0dff8"
+        if r["record"] == "settling-20261211T045759Z-63b822"
     )
-    assert t405["assigned_count"] == 94
-    assert t405["consistent"] == 94
+    assert t405["assigned_count"] == 73
+    assert t405["consistent"] == 73
 
 
 def test_rerun_of_incomplete_record_is_refused(client):
@@ -215,13 +215,13 @@ def test_rerun_reproduces_the_t405_quantities(client):
         ["git", "-C", str(REPO), "checkout", "--", "glossa-indus/claims/extracted_claims"],
         check=False, capture_output=True,
     )
-    r = client.post(f"{BASE}/results/settling-20261209T152153Z-c0dff8/rerun")
+    r = client.post(f"{BASE}/results/settling-20261211T045759Z-63b822/rerun")
     assert r.status_code == 200, r.text
     body = r.json()
     assert body["corpus_identity"] == "verified"
-    assert body["quantities"]["recorded"]["assigned_count"] == 94
-    assert body["quantities"]["rerun"]["assigned_count"] == 94
-    assert body["quantities"]["rerun"]["consistent"] == 94
+    assert body["quantities"]["recorded"]["assigned_count"] == 73
+    assert body["quantities"]["rerun"]["assigned_count"] == 73
+    assert body["quantities"]["rerun"]["consistent"] == 73
     assert "never written into a standing" in body["standing_effect"]
 
 

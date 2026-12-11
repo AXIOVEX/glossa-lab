@@ -891,19 +891,36 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261209T152153Z-c0dff8, full-register settling-20261209T152154Z-0d8dda) with the canonical invocations taken verbatim from the incumbent records’ run.key.command; both result blocks are equal to the superseded generation’s (settling-20261209T112759Z-010eae, settling-20261209T112759Z-f1db65) in every block except run and pins, verified programmatically. The Stage 4 dual-run comparison was re-filed; its diff is exactly the ledger pin. The materialization re-run (settling-20261209T152208Z-7e5182) leaves the assignment sets unchanged (incumbent 94, full-register 286, H003 out of frame)."
+  },
+  {
+   "date": "2026-12-10",
+   "act": "Spec 130 DEDR citation correction (branch spec-130-dedr-correction; canonical act commits 0f3ca4c7c49f92f192e114d0eb7526ea666e8f2d and 0d4e6eb8df650b6e9c394bf18ca0a29bc79a7dfd; registration commit ee8f68a45946cb7a059736fd91aa38512eb01911; record: specs/130-dedr-citation-correction/records/registration-cascade-2026-12-10.md). Owner rulings 2026-12-10: correct canonical live fields delete-only and pay the pin cascade; all 19 named rows to class R pending real re-derivation; revoke tiers earned solely through defective DEDR gates and recompute membership in one act; audit v2. Tiers 166H/5M/3L/113C to 45H/69M/60L/113C (121 changes), strict 94 to 73 (43H/30M), readings unchanged. Anchors register pin df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569 (570344 bytes, strict 94) to 58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8 (586289 bytes, strict 73). Seven claims C130-1..C130-7 intaken.",
+   "reason": "The claims ledger grew by append-only intake (seven proposition entries dated 2026-12-10 through tools/ledger/import_bundle.py, 1,287 to 1,294 lines) AND the canonical anchors register itself was corrected by the owner-ruled Spec 130 act, so provenance.ledger and provenance.anchors_register move in the same motion, unlike ledger-growth-only cascades.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "fd2848d116fb553a4ed970518147a11284c73e33f02ecfc66a6da8716b53f3fa",
+    "lines": 1287
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "d252005bfdbf79ae5fa3e8e73314edef34770262ee2ab89f7b3a0055a4d38cce",
+    "lines": 1294
+   },
+   "expectations_changed": true,
+   "verification": "verify-canonicals before pin moves over the corrected register: 3/6 reproduce. Divergences filed honestly: incumbent-over-subset contexts[0].confidence recomputed MEDIUM vs registered HIGH; full-register-over-subset contexts[0] LOW, contexts[1] MEDIUM, contexts[2] LOW vs registered HIGH; seeded-conflict-over-subset contexts[0] MEDIUM vs HIGH. Mechanism: defective-DEDR-gate tier revocation in the canonical act; scenario inputs unchanged, only those three expected blocks re-derived from the engine over the ruled register; null, untouched-sign and the comparison unchanged. Materialization ran BEFORE the T405 pair (settling-20261211T045759Z-f1ef24; incumbent 73, full-register 286, H003 out of frame) so incumbent is the corrected strict set. T405 verbatim from incumbent run.key.command: incumbent settling-20261211T045759Z-63b822 (assigned/strict/consistent 73, was 94; conflicts 0, forced 0), full-register settling-20261211T045800Z-dbe121 (286 assigned, strict/consistent 73 was 94, non-strict 213 was 192; conflicts 0). Stage 4 dual-run comparison re-filed. verify-canonicals re-run after this pin refresh must be 6/6 (result in cascade record)."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "fd2848d116fb553a4ed970518147a11284c73e33f02ecfc66a6da8716b53f3fa",
-   "lines": 1287
+   "sha256_canonical": "d252005bfdbf79ae5fa3e8e73314edef34770262ee2ab89f7b3a0055a4d38cce",
+   "lines": 1294
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
-   "sha256_raw_bytes": "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569",
-   "bytes": 570344,
+   "sha256_raw_bytes": "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8",
+   "bytes": 586289,
    "records": 287,
    "frame_inventory": {
     "mahadevan": 286
@@ -911,10 +928,10 @@
    "other_keys": [
     "H003"
    ],
-   "strict": 94,
+   "strict": 73,
    "strict_by_confidence": {
-    "HIGH": 90,
-    "MEDIUM": 4
+    "HIGH": 43,
+    "MEDIUM": 30
    }
   },
   "strict_rule": {
@@ -1058,7 +1075,7 @@
       "anchor": "M070",
       "assigned_value": "vēl",
       "anchor_reading": "vēl",
-      "confidence": "HIGH",
+      "confidence": "MEDIUM",
       "strict": true,
       "result": "consistent"
      },
@@ -1174,7 +1191,7 @@
       "anchor": "M064",
       "assigned_value": "va",
       "anchor_reading": "va",
-      "confidence": "HIGH",
+      "confidence": "LOW",
       "strict": false,
       "result": "non_strict"
      },
@@ -1183,7 +1200,7 @@
       "anchor": "M070",
       "assigned_value": "vēl",
       "anchor_reading": "vēl",
-      "confidence": "HIGH",
+      "confidence": "MEDIUM",
       "strict": true,
       "result": "consistent"
      },
@@ -1192,7 +1209,7 @@
       "anchor": "M072",
       "assigned_value": "mā",
       "anchor_reading": "mā",
-      "confidence": "HIGH",
+      "confidence": "LOW",
       "strict": false,
       "result": "non_strict"
      },
@@ -1289,7 +1306,7 @@
       "anchor": "M070",
       "assigned_value": "ka",
       "anchor_reading": "vēl",
-      "confidence": "HIGH",
+      "confidence": "MEDIUM",
       "strict": true,
       "result": "conflict"
      }

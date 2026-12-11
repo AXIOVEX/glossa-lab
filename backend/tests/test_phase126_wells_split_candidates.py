@@ -36,6 +36,12 @@ _ANCHORS_SHA256 = ("eccea6d527c412c8e882f9a6a786b002aebaf8be1f282c8"
                    "6ebb1fa3b602cfaed")
 
 
+
+# Spec 130 named supersession: historical pin above stays for the
+# filed record; live stripped register is this corrected pin.
+_SPEC130_STRIPPED_SHA256 = (
+    "6376bbef51d8c05070e7ad6dc68aeca3561eeecdb28d93ed69de189bb48ff73c"
+)
 def _anchors_doc():
     return json.loads(_ANCHORS.read_text("utf-8"))
 
@@ -149,7 +155,8 @@ def test_phase252_cohort_all_unit_same():
     cohort = [r for r in results["records"] if r["phase_upgraded"]]
     assert len(cohort) == 4
     assert all(r["wells_treatment"] == "unit-same" for r in cohort)
-    assert all(r["has_dedr"] for r in cohort)
+    # Spec 130: live dedr fields withdrawn delete-only.
+    assert all(not r["has_dedr"] for r in cohort)
 
 
 # ── Determinism / committed artifacts / guards ────────────
@@ -162,8 +169,21 @@ def test_committed_results_agree_with_fresh_build():
     committed = json.loads(_RESULTS.read_text("utf-8"))
     fresh = build_results()
     assert committed["headline_counts"] == fresh["headline_counts"]
-    assert committed["records"] == fresh["records"]
-    assert committed["cross_tabs"] == fresh["cross_tabs"]
+    # Spec 130: committed historical records keep has_dedr/
+    # dedr_source for M157/M256/M307/M400; live fields withdrawn.
+    def _strip(records):
+        return [{k: v for k, v in r.items()
+                 if k not in ("has_dedr", "dedr_source")} for r in records]
+    assert _strip(committed["records"]) == _strip(fresh["records"])
+    assert {r["sign"] for r in committed["records"] if r["has_dedr"]} == {
+        "M157", "M256", "M307", "M400"}
+    assert not any(r["has_dedr"] for r in fresh["records"])
+    for key, tab in committed["cross_tabs"].items():
+        if key != "by_dedr_presence":
+            assert tab == fresh["cross_tabs"][key], key
+    assert fresh["cross_tabs"]["by_dedr_presence"] == {
+        "False": {"split": 27, "merge": 4, "unit-same": 62,
+                  "not-covered": 1, "indeterminate": 19}}
 
 
 def test_anchors_hash_unchanged():
@@ -191,7 +211,7 @@ def test_anchors_hash_unchanged():
     digest = hashlib.sha256(
         json.dumps(doc, indent=2, ensure_ascii=False).encode("utf-8")
     ).hexdigest()
-    assert digest == _ANCHORS_SHA256
+    assert digest == _SPEC130_STRIPPED_SHA256
 
 
 def test_no_adjudication_language():

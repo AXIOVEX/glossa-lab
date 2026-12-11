@@ -668,6 +668,8 @@ NOT yet in the discovery database — add manually via Settings → Discovery �
 > Burrow, Thomas & M. B. Emeneau. 1984. *A Dravidian Etymological Dictionary*
 > (DEDR), 2nd edition. Oxford: Clarendon Press.
 
+Digital source actually consulted for Spec 130 (2026-12-10): DSAL, dsal.uchicago.edu/dictionaries/burrow, data updated Feb 2021; restored Jambu tree pin `d5050e5a…` as recorded in Spec 091. Reference use only, no entry text reproduced. The May-2026 anchor numbers were not derived from DEDR, DSAL, or the restored tree; see Spec 130.
+
 ### E.2 Krishnamurti 2003 — *The Dravidian Languages*
 
 > Krishnamurti, Bhadriraju. 2003. *The Dravidian Languages.* Cambridge: Cambridge

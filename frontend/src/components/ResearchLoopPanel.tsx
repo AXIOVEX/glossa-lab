@@ -1915,9 +1915,7 @@ function CandidatesTable({
               </span>
               <span style={{ color: "#6b7280", overflow: "hidden",
                               textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
-                {c.dedr_support
-                  ? `DEDR: ${c.dedr_support.slice(0, 40)}`
-                  : c.evidence_type.replace(/_/g, " ")}
+                {c.evidence_type.replace(/_/g, " ")}
               </span>
               <span style={{ fontSize: 10, color: "#6b7280",
                               overflow: "hidden", textOverflow: "ellipsis",
@@ -2474,11 +2472,6 @@ function StagingReview({
                 )}
               </div>
               <div>
-                {c.dedr_support && (
-                  <div style={{ fontSize: 11, color: "#374151" }}>
-                    ◆ DEDR: <em>{c.dedr_support}</em>
-                  </div>
-                )}
                 <div style={{
                   fontSize: 10, color: "#6b7280", marginTop: 2,
                   display: "flex", gap: 6, flexWrap: "wrap", alignItems: "center",
@@ -2565,7 +2558,7 @@ function StagingReview({
                     if (e.key === "Enter")  void doOne(c.sign, c.proposed_reading, "reject", rejectReason);
                     if (e.key === "Escape") { setRejectingKey(null); setRejectReason(""); }
                   }}
-                  placeholder="e.g. conflicts with M42=kal, insufficient DEDR support"
+                  placeholder="e.g. conflicts with M42=kal, insufficient support"
                   style={{
                     flex: 1, minWidth: 180, padding: "4px 8px",
                     border: "1px solid #d1d5db", borderRadius: 4, fontSize: 11,
@@ -2638,9 +2631,7 @@ function StagingReview({
                 {c.proposed_reading}
               </span>
               <span style={{ flex: 1, fontSize: 11, color: "#374151" }}>
-                {c.dedr_support
-                  ? <>◆ DEDR: <em>{c.dedr_support}</em></>
-                  : c.evidence_type.replace(/_/g, " ")}
+                {c.evidence_type.replace(/_/g, " ")}
                 {c.conflict && (
                   <span style={{ marginLeft: 6, color: "#dc2626", fontWeight: 600 }}>
                     ⚠ {c.conflict}
@@ -2749,7 +2740,7 @@ function StagingReview({
                 {c.proposed_reading}
               </span>
               <span style={{ flex: 1, fontSize: 10, color: "#9ca3af" }}>
-                {c.dedr_support || c.evidence_type.replace(/_/g, " ")}
+                {c.evidence_type.replace(/_/g, " ")}
               </span>
               <button
                 disabled={isBusy}

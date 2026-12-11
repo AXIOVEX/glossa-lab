@@ -325,7 +325,7 @@ def _run_checks() -> list[dict[str, Any]]:
             checks.append(_check(
                 f"Dravidian Tamil LM (clean): {n_bi} bigrams, verdict={verdict}",
                 "pass" if n_bi >= 400 and verdict == "CLEAN" else "warn",
-                f"Built from dravidian.py (DEDR + Sangam, E.1-E.3). "
+                f"Built from dravidian.py (unsourced internal vocab + Sangam; Spec 130). "
                 f"Citation={'✓' if has_cit else '✗'}. "
                 "Replaces noisy Mahadevan 2003 epub LM for Phase-32 T4.",
                 action_type="run_script" if not drav_lm.exists() else "no_op",

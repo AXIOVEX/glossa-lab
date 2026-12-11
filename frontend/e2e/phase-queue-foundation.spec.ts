@@ -282,6 +282,17 @@ test.describe("Signs API", () => {
     expect(data.total).toBeGreaterThan(0);
   });
 
+  test("GET /signs serves no DEDR citation (Spec 130)", async ({ request }) => {
+    const resp = await request.get(`${BASE}/signs?limit=500`);
+    expect(resp.ok()).toBeTruthy();
+    const data = await resp.json();
+    for (const item of data.items) {
+      expect(item.source?.dedr_ref ?? "").toBe("");
+      expect(item.source?.dedr_source ?? "").toBe("");
+      expect(item.basis ?? "").not.toMatch(/DEDR\s*(?:entry\s*)?:?\s*\d+|DEDR\s*✓|DEDR\s*:\s*\./);
+    }
+  });
+
   test("GET /signs/summary returns counts", async ({ request }) => {
     const resp = await request.get(`${BASE}/signs/summary`);
     expect(resp.ok()).toBeTruthy();

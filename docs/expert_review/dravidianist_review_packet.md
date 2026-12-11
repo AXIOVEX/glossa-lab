@@ -5,6 +5,8 @@ date: "May 2026"
 geometry: "margin=1in"
 fontsize: 11pt
 ---
+> **Spec 130 pointer (2026-12-10):** dated May packet, preserved below. Its DEDR citations/support and 161/tiers are withdrawn/superseded; do not send or cite it as current. Canonical act and audit v2 in `specs/130-dedr-citation-correction/records/` (19 rows to R, strict 73).
+
 
 **Preprint DOI:** [10.5281/zenodo.20414696](https://doi.org/10.5281/zenodo.20414696) | **Repository:** github.com/BitConcepts/glossa-lab
 

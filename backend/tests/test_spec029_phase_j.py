@@ -83,18 +83,18 @@ def test_computed_figures_match_canonical_stores():
     anchors = doc["anchors"]
     assert snap["anchors_total"] == len(anchors) == 287
     assert snap["tier_counts"] == {
-        "CANDIDATE": 113, "HIGH": 166, "LOW": 3, "MEDIUM": 5,
+        "CANDIDATE": 113, "HIGH": 45, "LOW": 60, "MEDIUM": 69,
     }
-    assert snap["hm_count"] == 171
-    assert snap["strict_count"] == 94
-    assert snap["strict_composition"] == {"HIGH": 90, "MEDIUM": 4}
+    assert snap["hm_count"] == 114
+    assert snap["strict_count"] == 73
+    assert snap["strict_composition"] == {"HIGH": 43, "MEDIUM": 30}
     assert snap["pending_count"] == 44
     assert snap["validation_status_counts"] == {
-        "no_validation_record": 3,
+        "no_validation_record": 24,
         "pending_non_sa_validation": 44,
         "premise_superseded": 113,
         "sa_in_provenance_chain": 33,
-        "strict_sa_independent": 94,
+        "strict_sa_independent": 73,
     }
     assert snap["claims_total"] == 31
     assert snap["m267"]["confidence"] == "MEDIUM"
@@ -108,7 +108,7 @@ def test_hash_stamp_is_the_anchors_file_sha256():
     assert anchors_file_sha256(ANCHORS_PATH) == expected
     # The stamp Phase H recorded for this file at this main head.
     assert expected == (
-        "df0cf620a0d66b71d778300b93a91d96b2f30f23580088e6086592b32d34f569"
+        "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8"
     )
 
 
@@ -116,13 +116,13 @@ def test_computed_annotations_carry_computed_figures():
     snap = _live_snapshot()
     solid, caveated = computed_annotation_entries(snap)
     assert solid[0] == "Canonical anchor table (computed)"
-    for figure in ("287 anchors", "166 HIGH", "5 MEDIUM", "3 LOW",
-                   "113 CANDIDATE", "Strict core", "94 anchors "
-                   "(90 HIGH + 4 MEDIUM)", "Pending validation: 44",
+    for figure in ("287 anchors", "45 HIGH", "69 MEDIUM", "60 LOW",
+                   "113 CANDIDATE", "Strict core", "73 anchors "
+                   "(43 HIGH + 30 MEDIUM)", "Pending validation: 44",
                    "31 claims in 10 files"):
         assert figure in solid[1], figure
     assert caveated[0] == "signs assigned"
-    for figure in ("171 signs (166 HIGH + 5 MEDIUM)",
+    for figure in ("114 signs (45 HIGH + 69 MEDIUM)",
                    "M267 is MEDIUM", "not UNCERTAIN"):
         assert figure in caveated[1], figure
 
@@ -185,7 +185,7 @@ def test_regeneration_mutated_input_tracks_and_restamps(tmp_path):
     solid_before, _ = computed_annotation_entries(before)
     solid_after, _ = computed_annotation_entries(after)
     assert solid_after[1] != solid_before[1]
-    assert "93 anchors (89 HIGH + 4 MEDIUM)" in solid_after[1]
+    assert "72 anchors (42 HIGH + 30 MEDIUM)" in solid_after[1]
     assert after["as_of_label"] != before["as_of_label"]
 
 
@@ -264,7 +264,7 @@ def test_disk_report_counts_unchanged():
     # counts are 39/0/9 where they were 40/0/8. Nothing else moved:
     # the regeneration that set this baseline differs from the
     # previous one by exactly that one item.
-    assert (report["n_ok"], report["n_fail"], report["n_warn"]) == (39, 0, 9)
+    assert (report["n_ok"], report["n_fail"], report["n_warn"]) == (37, 0, 10)  # Spec 130
     assert report["verdict"] == "READY WITH CAVEATS"
 
 
@@ -369,7 +369,7 @@ def test_script_regeneration_reproduces_annotations(tmp_path):
     )
     assert proc.returncode == 0, proc.stderr[-500:]
     report = _report()
-    assert (report["n_ok"], report["n_fail"], report["n_warn"]) == (39, 0, 9)
+    assert (report["n_ok"], report["n_fail"], report["n_warn"]) == (37, 0, 10)  # Spec 130
     snap = compute_canonical_snapshot(
         REPO,
         as_of=report["annotations_as_of"].split(" — ")[0].removeprefix("As of "),

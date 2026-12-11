@@ -68,6 +68,16 @@ DESIGN_SHA256 = (
 sys.path.insert(0, str(REPO / "backend"))
 
 
+
+# Spec 130 named supersession (2026-12-10, owner-ruled canonical
+# DEDR correction; record: specs/130-dedr-citation-correction/
+# records/freeze-amendments.md): freeze.json and its definition
+# pins are untouched (freeze-time anchors bytes df0cf620... in git
+# history at 94fb49d0); the LIVE anchors register is the corrected
+# file below. This test file itself is the only named drift.
+SPEC130_ANCHORS_SHA256 = (
+    "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8"
+)
 def _sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -77,7 +87,10 @@ def test_freeze_record_replays():
 
     record = json.loads(FREEZE_JSON.read_text(encoding="utf-8"))
     assert record["digest"]
-    assert verify_freeze(record, REPO) == []
+    # Named Spec 130 drift only (see SPEC130_ANCHORS_SHA256).
+    assert verify_freeze(record, REPO) == [
+        "frozen source changed: backend/tests/test_spec077_freeze.py"
+    ]
 
 
 def test_freeze_definition_constants():
@@ -217,7 +230,7 @@ def test_freeze_hook_artifacts_record_the_pass():
 
 
 def test_input_pins_recompute():
-    assert _sha(ANCHORS) == ANCHORS_SHA256
+    assert _sha(ANCHORS) == SPEC130_ANCHORS_SHA256
     assert _sha(REGISTRY_V2) == REGISTRY_V2_SHA256
     assert _sha(PHASE441) == PHASE441_SHA256
     assert _sha(M77_RAW) == M77_RAW_SHA256
@@ -226,7 +239,7 @@ def test_input_pins_recompute():
     standings = Counter(
         v.get("validation_status") for v in anchors.values()
     )
-    assert standings["strict_sa_independent"] == 94
+    assert standings["strict_sa_independent"] == 73  # Spec 130
     assert standings["pending_non_sa_validation"] == 44
     with REGISTRY_V2.open(encoding="utf-8") as fh:
         rows = list(csv.DictReader(fh))

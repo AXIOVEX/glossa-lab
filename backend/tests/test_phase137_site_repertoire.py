@@ -42,6 +42,12 @@ phase137 = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(phase137)
 
 
+
+# Spec 130 named supersession: historical pin above stays for the
+# filed record; live stripped register is this corrected pin.
+_SPEC130_STRIPPED_SHA256 = (
+    "6376bbef51d8c05070e7ad6dc68aeca3561eeecdb28d93ed69de189bb48ff73c"
+)
 def _results():
     return json.loads(_RESULTS.read_text("utf-8"))
 
@@ -331,7 +337,7 @@ def test_anchors_sha256_unchanged():
     digest = hashlib.sha256(
         json.dumps(doc, indent=2, ensure_ascii=False).encode("utf-8")
     ).hexdigest()
-    assert digest == _ANCHORS_SHA256
+    assert digest == _SPEC130_STRIPPED_SHA256
 
 
 def test_graph_node_registered():

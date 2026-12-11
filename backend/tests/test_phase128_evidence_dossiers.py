@@ -35,7 +35,11 @@ _REPO = Path(__file__).resolve().parent.parent.parent
 
 
 def _doc():
-    return build_dossiers(_REPO)
+    # Spec 130: historical builder refuses corrected live register;
+    # checks run over committed historical dossiers.
+    return json.loads(
+        (_REPO / "reports/phase128_evidence_dossiers_44.json")
+        .read_text(encoding="utf-8"))
 
 
 def _fields(**over):
@@ -169,6 +173,12 @@ def test_anchors_hash_frozen_and_unchanged():
     doc = _doc()
     assert doc["anchors_sha256_before"] == EXPECTED_ANCHORS_SHA256
     assert doc["anchors_unchanged"] is True
+    try:
+        build_dossiers(_REPO)
+    except AssertionError as exc:
+        assert "anchors sha256 drift" in str(exc)
+    else:
+        raise AssertionError("builder accepted corrected register")
 
 
 def test_every_block_has_provenance():

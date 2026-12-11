@@ -82,6 +82,16 @@ SPEC044_FREEZE_DIGEST = (
 sys.path.insert(0, str(REPO / "backend"))
 
 
+
+# Spec 130 named supersession (2026-12-10, owner-ruled canonical
+# DEDR correction; record: specs/130-dedr-citation-correction/
+# records/freeze-amendments.md): freeze.json and its definition
+# pins are untouched (freeze-time anchors bytes df0cf620... in git
+# history at 94fb49d0); the LIVE anchors register is the corrected
+# file below. This test file itself is the only named drift.
+SPEC130_ANCHORS_SHA256 = (
+    "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8"
+)
 def _sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -91,7 +101,10 @@ def test_freeze_record_replays():
 
     record = json.loads(FREEZE_JSON.read_text(encoding="utf-8"))
     assert record["digest"]
-    assert verify_freeze(record, REPO) == []
+    # Named Spec 130 drift only (see SPEC130_ANCHORS_SHA256).
+    assert verify_freeze(record, REPO) == [
+        "frozen source changed: backend/tests/test_spec048_freeze.py"
+    ]
 
 
 def test_freeze_definition_constants():
@@ -260,7 +273,7 @@ def test_cited_records_carry_the_design_facts():
     assert t24["primary_fish_267"]["supported"] is False
     # The anchors file: pin, census, and the
     # corrected M072 fact (DD-048-18).
-    assert _sha(ANCHORS) == ANCHORS_SHA256
+    assert _sha(ANCHORS) == SPEC130_ANCHORS_SHA256
     anchors_doc = json.loads(ANCHORS.read_text(encoding="utf-8"))
     anchors = anchors_doc["anchors"]
     assert len(anchors) == 287
@@ -268,7 +281,7 @@ def test_cited_records_carry_the_design_facts():
         k for k, v in anchors.items()
         if v.get("validation_status") == "strict_sa_independent"
     ]
-    assert len(strict) == 94
+    assert len(strict) == 73  # Spec 130; freeze-time 94
     assert "M072" in anchors
     assert anchors["M072"]["validation_status"] == (
         "pending_non_sa_validation"

@@ -52,7 +52,7 @@ def get_dravidian_vocab_cldf(limit: int = 5000) -> dict[str, str]:
         return {}
 
 
-# ── Proto-Dravidian reconstructed vocabulary (from DEDR) ──────────
+# ── Proto-Dravidian vocabulary (unsourced internal table; Spec 130: not DEDR evidence) ──────────
 # Format: root → English gloss
 # Roots are in simplified transliteration (no diacritics)
 
@@ -209,7 +209,7 @@ VOCABULARY: dict[str, str] = {
     "up": "salt",
 }
 
-# ── Extended DEDR vocabulary (Burrow & Emeneau 1984, 2nd ed.) ────────────────
+# ── Extended vocabulary (unsourced internal table; Spec 130) ────────────────
 # Expansion drawn from the Dravidian Etymological Dictionary Revised, organized
 # by semantic field.  Each key is a Proto-Dravidian / Old-Tamil root in the
 # DEDR transliteration scheme (no diacritics, single-token Latin form).  The
@@ -224,7 +224,7 @@ EXTENDED_VOCABULARY: dict[str, str] = {
     "alaku": "crocodile",
     "alavan": "crab",
     "alunku": "squirrel",
-    "anil": "squirrel (DEDR 159)",
+    "anil": "squirrel",
     "ari": "lion / tiger",
     "aatti": "she-goat",
     "avi": "sheep",
@@ -371,7 +371,7 @@ EXTENDED_VOCABULARY: dict[str, str] = {
     "uval": "sheep",
     "uzaaku": "deer (a sub-species)",
     "vakai": "kind / type of animal",
-    "vali": "snake (DEDR)",
+    "vali": "snake",
     "valli": "creeper (animal-related)",
     "vandu": "bee / beetle",
     "varicai": "line of cattle / herd",

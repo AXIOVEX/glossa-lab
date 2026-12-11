@@ -41,7 +41,7 @@ _INDUS_CONTEXT_BLOCK = """\
 CURRENT RESEARCH STATE (key findings):
 - Dravidian phonotactics: SA 0.8166 vs Sanskrit 0.5602 (+25.64pp) on CISI bigrams [VERIFIED]
 - Optimal anchor set: P385=n, P324=k, P122=a, P086=m, P060=i, P332=o (peak HCI 88.4%)
-- CV pair structure: P324(/k/) + P332(/o/) = 'ko' (king/chief, DEDR 2147)
+- CV pair structure: P324(/k/) + P332(/o/) = 'ko' (king/chief; dictionary citation withdrawn, Spec 130)
 - M-148A = royal title formula: 'ko-n' = 'of the king'
 - 179 CISI Mohenjo-daro inscriptions available; need 3,000+ for full decipherment"""
 
