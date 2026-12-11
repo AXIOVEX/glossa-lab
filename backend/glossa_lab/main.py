@@ -343,6 +343,13 @@ async def lifespan(app: FastAPI):
     # Runs in the background after a 30 s settle delay so the server is fully
     # ready before hitting external APIs.  Non-blocking and non-critical.
     async def _auto_startup_fetch() -> None:
+        # Respect the discovery opt-in (GLOSSA_DISCOVERY_DAILY /
+        # discovery_daily setting): no unattended external fetching,
+        # keyless OpenAlex included, when the user never enabled it.
+        from glossa_lab.discovery.scheduler import discovery_auto_enabled  # noqa: PLC0415
+        if not discovery_auto_enabled():
+            _log.info("Auto-fetch skipped: discovery auto-start not enabled")
+            return
         await asyncio.sleep(30)
         try:
             _fdb = get_db()

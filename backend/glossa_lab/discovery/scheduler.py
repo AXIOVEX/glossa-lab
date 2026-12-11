@@ -53,6 +53,19 @@ def _enabled() -> bool:
     return val in ("1", "true", "yes", "on")
 
 
+def discovery_auto_enabled() -> bool:
+    """The one opt-in for unattended discovery fetching.
+
+    Every automatic fetch path (the scheduler loop and the lifespan
+    startup auto-fetch) must ask here. The startup path once bypassed
+    it and hit external APIs -- including keyless OpenAlex, which
+    answered 429 on the 2026-12-11 backend deploy -- on every restart
+    with stale data, whatever the user had toggled. Manual fetches
+    through the API are unaffected.
+    """
+    return _enabled()
+
+
 def is_running() -> bool:
     """True iff the in-process scheduler task is alive."""
     return _running_task is not None and not _running_task.done()

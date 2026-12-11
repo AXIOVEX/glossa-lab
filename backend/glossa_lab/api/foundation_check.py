@@ -9,7 +9,7 @@ Runs all foundation checks and returns structured JSON with:
 
 Checks cover:
   1. Holdat corpus integrity (seal count, tokens, signs, positions)
-  2. INDUS_FINAL_ANCHORS (7 HIGH, M267 UNCERTAIN, M047 miin)
+  2. INDUS_FINAL_ANCHORS (canonical identity, M267, M047 miin)
   3. Parpola phonemes (entry count, citations)
   4. Iconographic anchors (12 anchors, P47 fish)
   5. Phase-29d Enmenanak live grounding
@@ -115,14 +115,21 @@ def _run_checks() -> list[dict[str, Any]]:
 
     # ── 2. INDUS_FINAL_ANCHORS ────────────────────────────────────────────────
     try:
-        fa = json.loads((BKRPT / "INDUS_FINAL_ANCHORS.json").read_text(encoding="utf-8"))
+        _raw = (BKRPT / "INDUS_FINAL_ANCHORS.json").read_bytes()
+        fa = json.loads(_raw.decode("utf-8"))
         anchors = fa["anchors"]
         conf = Counter(v.get("confidence","?") for v in anchors.values())
         has_citation = "_citation" in fa
+        # Identity, not a count floor: the old HIGH>=50 / H+M>=100 bar was
+        # fitted to the pre-Spec-130 table and failed the corrected
+        # canonical file (45 HIGH) when it deployed. Pins and reasoning:
+        # glossa_lab.release_gate.check_canonical_anchors.
+        from glossa_lab.release_gate import check_canonical_anchors
+        _identity_ok, _identity_detail = check_canonical_anchors(fa, _raw)
         checks.append(_check(
             f"INDUS_FINAL_ANCHORS: H:{conf.get('HIGH',0)} M:{conf.get('MEDIUM',0)} L:{conf.get('LOW',0)} U:{conf.get('UNCERTAIN',0)}",
-            "pass" if conf.get("HIGH",0) >= 50 and conf.get("HIGH",0) + conf.get("MEDIUM",0) >= 100 else "fail",
-            f"Total={fa['total']}. Citation={'✓' if has_citation else '✗'}",
+            "pass" if _identity_ok else "fail",
+            f"{_identity_detail}. Citation={'✓' if has_citation else '✗'}",
             action_type="run_script" if not has_citation else "no_op",
             action_label="" if has_citation else "Add _citation metadata",
             citations=["A.1", "A.10", "C.1", "C.2"],
