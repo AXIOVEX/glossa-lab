@@ -35,7 +35,8 @@ alters a pre-existing field:
   shape is undeclared under the schema, any missing or
   out-of-vocabulary ``validation_status``, any ``strict_set`` that
   disagrees with its recomputation, and any strict count other
-  than 94 (90 HIGH + 4 MEDIUM), matching the audit exactly.
+  than 73 (43 HIGH + 30 MEDIUM) after the Spec 130 canonical
+  correction (2026-12-10; formerly 94, 90 HIGH + 4 MEDIUM).
 
 Additive only, asserted before writing: removing exactly the
 Phase H annotation (``strict_set`` on every record, the
@@ -89,12 +90,12 @@ VOCABULARY = NEW_VALUES + PRE_EXISTING_VALUES
 #: H2 reconciliation (audit §2/§3, tasks H2): strict count and
 #: composition must match the audit exactly, or the phase stops.
 EXPECTED_TOTAL = 287
-EXPECTED_STRICT_COUNT = 94
-EXPECTED_STRICT_COMPOSITION = {"HIGH": 90, "MEDIUM": 4}
+EXPECTED_STRICT_COUNT = 73  # Spec 130 amendment; was 94
+EXPECTED_STRICT_COMPOSITION = {"HIGH": 43, "MEDIUM": 30}
 EXPECTED_VALUE_COUNTS = {
-    "strict_sa_independent": 94,
+    "strict_sa_independent": 73,
     "sa_in_provenance_chain": 33,
-    "no_validation_record": 3,
+    "no_validation_record": 24,  # Spec 130; was 3
     "pending_non_sa_validation": 44,
     "premise_superseded": 113,
 }

@@ -7,7 +7,10 @@
    "evidence": [
     {
      "description": "Spec 130 census and correction records at base 94fb49d0636121e4c2f3c72c0f0694195fab42d4",
-     "source_ref": "records/census-summary.md"
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/census-summary.md",
+     "source_quality": "unknown"
     }
    ],
    "falsification_tests": [
@@ -28,7 +31,10 @@
    "evidence": [
     {
      "description": "Spec 130 census and correction records at base 94fb49d0636121e4c2f3c72c0f0694195fab42d4",
-     "source_ref": "records/census-summary.md"
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/census-summary.md",
+     "source_quality": "unknown"
     }
    ],
    "falsification_tests": [
@@ -49,7 +55,10 @@
    "evidence": [
     {
      "description": "Spec 130 census and correction records at base 94fb49d0636121e4c2f3c72c0f0694195fab42d4",
-     "source_ref": "records/census-summary.md"
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/census-summary.md",
+     "source_quality": "unknown"
     }
    ],
    "falsification_tests": [
@@ -60,7 +69,7 @@
    "source_ref": "spec.md",
    "stage": "created",
    "status": "draft",
-   "text": "No named live surface in the guard list carries an unverified DEDR number, tick or placeholder after the Spec 130 canonical act, canonical anchors included. Does not establish: That frozen historical records are rewritten (they carry pointers).",
+   "text": "No named live surface in the guard list carries any DEDR number, tick, placeholder, dedr field or DEDR support wording as evidence after the owner-ruled Spec 130 delete-only canonical act, canonical anchors included; census-correct numbers are also withdrawn live, the 74 correct relations living only in the verified allowlist pending real re-derivation. Does not establish: That frozen historical records are rewritten (they carry pointers), or that any reading is correct.",
    "uncertainty": "insufficient_evidence"
   },
   {
@@ -70,18 +79,21 @@
    "evidence": [
     {
      "description": "Spec 130 census and correction records at base 94fb49d0636121e4c2f3c72c0f0694195fab42d4",
-     "source_ref": "records/census-summary.md"
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/census-summary.md",
+     "source_quality": "unknown"
     }
    ],
    "falsification_tests": [
-    "One reading changed, or a class/tier/count other than the canonical act records."
+    "One reading changed, one of the 19 rows not in R, or a class/tier/count other than the canonical act records."
    ],
    "id": "C130-4",
    "kind": "requirement",
    "source_ref": "spec.md",
    "stage": "created",
    "status": "draft",
-   "text": "Standings move only by filed owner adjudication acts; no reading changes here. Does not establish: What the owner will rule for the 19 rows.",
+   "text": "The owner-ruled canonical act (2026-12-10) moves the 19 named rows to class R, revokes tiers only where code or the filed record proves a defective DEDR condition was necessary (121 tier changes; 166H/5M/3L/113C to 45H/69M/60L/113C), recomputes strict membership in the same act (94 to 73, 43H/30M), and changes no reading; audit v2 records the former 94 at 3E/47I/23R/3P/18U. Does not establish: That preserved tiers or readings are validated, or the outcome of real re-derivation.",
    "uncertainty": "insufficient_evidence"
   },
   {
@@ -91,7 +103,10 @@
    "evidence": [
     {
      "description": "Spec 130 census and correction records at base 94fb49d0636121e4c2f3c72c0f0694195fab42d4",
-     "source_ref": "records/census-summary.md"
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/census-summary.md",
+     "source_quality": "unknown"
     }
    ],
    "falsification_tests": [
@@ -112,7 +127,10 @@
    "evidence": [
     {
      "description": "Spec 130 census and correction records at base 94fb49d0636121e4c2f3c72c0f0694195fab42d4",
-     "source_ref": "records/census-summary.md"
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/census-summary.md",
+     "source_quality": "unknown"
     }
    ],
    "falsification_tests": [
@@ -133,7 +151,10 @@
    "evidence": [
     {
      "description": "Spec 130 census and correction records at base 94fb49d0636121e4c2f3c72c0f0694195fab42d4",
-     "source_ref": "records/census-summary.md"
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/census-summary.md",
+     "source_quality": "unknown"
     }
    ],
    "falsification_tests": [
@@ -144,7 +165,7 @@
    "source_ref": "spec.md",
    "stage": "created",
    "status": "draft",
-   "text": "No ledger verdict, Spec 098 outcome or corpus statistic changes except as itemized. Does not establish: That ledger intake or the pin cascade has been executed.",
+   "text": "No ledger verdict, Spec 098 outcome or corpus statistic changes except as itemized in the Spec 130 canonical act, claims intake and governed pin cascade (settling re-derivation, regenerated layers and census pins), with changed settling expectations filed honestly if the corrected register changes them. Does not establish: Paper v15, venue updates, or PR #919 disposition, which are separate owner acts.",
    "uncertainty": "insufficient_evidence"
   }
  ]

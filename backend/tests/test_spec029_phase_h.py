@@ -31,6 +31,11 @@ pin the Phase H annotation of
   document (missing field, out-of-vocabulary value, flipped
   flag, undeclared field, missing metadata block) must fail.
 
+Spec 130 amendment (2026-12-10): live counts above are now
+73 strict (43H/30M), validation 73/44/33/113/24, and stripped
+pins are the named corrected-register pins; historical 94-era
+pins are kept as constants, bytes in git history at 94fb49d0.
+
 The annotation script lives in the spec directory (house style
 for spec tooling); it is loaded by path.
 """
@@ -53,6 +58,20 @@ _PHASE_D_ANCHORS_SHA256 = (
     "18e6f4b2caa7bc9ae1f5cc92dd96f95ce191a77c56144b95820a368d75a316d6")
 _PRE_MIGRATION_ANCHORS_SHA256 = (
     "eccea6d527c412c8e882f9a6a786b002aebaf8be1f282c86ebb1fa3b602cfaed")
+# Spec 130 amendment (2026-12-10, owner-ruled canonical DEDR
+# correction): the live register was corrected delete-only, tiers
+# revoked where a defective DEDR gate was necessary, strict
+# 94 -> 73. The two hashes above remain the historical Phase-D /
+# pre-migration pins (bytes in git history at 94fb49d0); stripping
+# the corrected live file yields these named supersession pins.
+_SPEC130_STRIP_H_SHA256 = (
+    "e25c18740b1adfd8386ebee603763c5fd0f9de97d5c0c7d6d9de429eac43bf32")
+_SPEC130_STRIP_DH_SHA256 = (
+    "6376bbef51d8c05070e7ad6dc68aeca3561eeecdb28d93ed69de189bb48ff73c")
+_SPEC130_STRICT_EXITS = {
+    "M007", "M032", "M042", "M044", "M046", "M049", "M052", "M053",
+    "M054", "M055", "M061", "M074", "M076", "M082", "M108", "M130",
+    "M145", "M194", "M220", "M351", "M374"}
 _PHASE_D_KEYS = ("stage", "stage_source", "stage_as_of", "stage_history",
                  "verified_unexplained")
 
@@ -140,11 +159,14 @@ def test_assigned_values_match_provenance_derivation():
     chained = {s for s, r in _ANCHORS.items()
                if r["validation_status"] == "sa_in_provenance_chain"}
     assert len(chained) == 33
-    assert all(_ANCHORS[s]["confidence"] == "HIGH"
+    # Spec 130: chained rows are now 10 MEDIUM / 23 LOW.
+    assert Counter(_ANCHORS[s]["confidence"] for s in chained) == \
+        Counter({"MEDIUM": 10, "LOW": 23})
+    assert all(_ANCHORS[s]["confidence"] in ("MEDIUM", "LOW")
                and _RECORDS[s]["sa_in_chain"] for s in chained)
     unvalidated = {s for s, r in _ANCHORS.items()
                    if r["validation_status"] == "no_validation_record"}
-    assert len(unvalidated) == 3
+    assert len(unvalidated) == 24  # Spec 130; was 3
     assert all(_ANCHORS[s]["confidence"] == "LOW" for s in unvalidated)
 
 
@@ -166,7 +188,7 @@ def test_derive_validation_status_rules():
         == "no_validation_record"
 
 
-# ── H2: strict_set is the computed rule join, reconciled to 94 ───────────
+# ── H2: strict_set is the computed rule join, reconciled to 73 (Spec 130; was 94) ───────────
 
 def test_strict_set_matches_rule_join_for_every_record():
     from glossa_lab.pipelines.phase109_followthrough import (  # noqa: PLC0415
@@ -178,11 +200,11 @@ def test_strict_set_matches_rule_join_for_every_record():
         assert record["strict_set"] is (sign in strict)
 
 
-def test_strict_set_reconciles_to_94_with_canonical_membership():
+def test_strict_set_reconciles_to_73_with_canonical_membership():
     strict = {s for s, r in _ANCHORS.items() if r["strict_set"]}
-    assert len(strict) == 94
+    assert len(strict) == 73
     assert Counter(_ANCHORS[s]["confidence"] for s in strict) == \
-        Counter({"HIGH": 90, "MEDIUM": 4})
+        Counter({"HIGH": 43, "MEDIUM": 30})
     # Canonical membership, three independent ways: the audit
     # ledger's checked anchors, an inline recomputation from the
     # register fields, and the battery-style register computation.
@@ -190,7 +212,10 @@ def test_strict_set_reconciles_to_94_with_canonical_membership():
                       for e in _LEDGER["entries"]
                       if e["class"] == "anchor_reading"
                       and e["honest_stage"] == "checked"}
-    assert strict == ledger_checked
+    # Historical audit ledger checked set is the former 94;
+    # Spec 130 named exits leave it, no entries.
+    assert len(ledger_checked) == 94
+    assert strict == ledger_checked - _SPEC130_STRICT_EXITS
     inline = {s for s, e in _ANCHORS.items()
               if (e.get("confidence") or "").upper() in ("HIGH", "MEDIUM")
               and _RECORDS[s].get("category")
@@ -210,7 +235,7 @@ def test_strict_rule_recorded_in_file_metadata():
     declared = _SCHEMA["strict_set_rule"]
     for key in ("rule_id", "rule_source", "rule_version", "register"):
         assert rule[key] == declared[key]
-    assert rule["strict_count"] == 94
+    assert rule["strict_count"] == 73
     assert set(block["validation_status_vocabulary"]) == \
         set(_SCHEMA["validation_status_vocabulary"])
 
@@ -218,9 +243,12 @@ def test_strict_rule_recorded_in_file_metadata():
 # ── Additive only: canonical comparisons ────────────────────────────────
 
 def test_strip_phase_h_reproduces_phase_d_bytes():
+    # Named Spec 130 supersession: live corrected register, not the
+    # historical Phase-D bytes (preserved in git history).
     digest = hashlib.sha256(
         _canonical(ann.strip_phase_h(_DOC)).encode("utf-8")).hexdigest()
-    assert digest == _PHASE_D_ANCHORS_SHA256
+    assert digest == _SPEC130_STRIP_H_SHA256
+    assert digest != _PHASE_D_ANCHORS_SHA256
 
 
 def test_strip_phase_d_and_h_reproduces_pre_migration_bytes():
@@ -229,7 +257,8 @@ def test_strip_phase_d_and_h_reproduces_pre_migration_bytes():
         for key in _PHASE_D_KEYS:
             rec.pop(key, None)
     digest = hashlib.sha256(_canonical(stripped).encode("utf-8")).hexdigest()
-    assert digest == _PRE_MIGRATION_ANCHORS_SHA256
+    assert digest == _SPEC130_STRIP_DH_SHA256
+    assert digest != _PRE_MIGRATION_ANCHORS_SHA256
 
 
 # ── Script contract: states, idempotency, no smoothing ──────────────────

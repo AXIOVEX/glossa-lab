@@ -1,6 +1,6 @@
 # Spec 130 — Claims
 
-All draft, not intaken in this preparation (see spec.md owner rulings).
+Rewritten to the owner-ruled act before phase-2 intake (2026-12-10); see spec.md owner rulings.
 
 **C130-1.** Census totality: every DEDR number, tick and placeholder in the named surfaces at base 94fb49d0 is dispositioned in the filed sanitized census.
 
@@ -14,17 +14,17 @@ All draft, not intaken in this preparation (see spec.md owner rulings).
 
 *Does not establish:* The model or version that generated them.
 
-**C130-3.** No named live surface in the guard list carries an unverified DEDR number, tick or placeholder after the canonical act, canonical anchors included.
+**C130-3.** No named live surface in the guard list carries any DEDR number, tick, placeholder, dedr field or DEDR support wording as evidence after the owner-ruled Spec 130 delete-only canonical act, canonical anchors included; census-correct numbers are also withdrawn live, the 74 correct relations living only in the verified allowlist pending real re-derivation.
 
 *Falsifier:* The guard test red, or one surviving string in a named live surface.
 
-*Does not establish:* That frozen historical records are rewritten (pointers instead).
+*Does not establish:* That frozen historical records are rewritten (they carry pointers), or that any reading is correct.
 
-**C130-4.** Standings move only by filed owner adjudication acts; no reading changes here.
+**C130-4.** The owner-ruled canonical act (2026-12-10) moves the 19 named rows to class R, revokes tiers only where code or the filed record proves a defective DEDR condition was necessary (121 tier changes; 166H/5M/3L/113C to 45H/69M/60L/113C), recomputes strict membership in the same act (94 to 73, 43H/30M), and changes no reading; audit v2 records the former 94 at 3E/47I/23R/3P/18U.
 
-*Falsifier:* One reading changed, or a class/tier/count other than the canonical act records.
+*Falsifier:* One reading changed, one of the 19 rows not in R, or a class/tier/count other than the canonical act records.
 
-*Does not establish:* What the owner will rule for the 19 rows.
+*Does not establish:* That preserved tiers or readings are validated, or the outcome of real re-derivation.
 
 **C130-5.** Historical records named in the exemption list are byte-unchanged by this branch.
 
@@ -38,11 +38,11 @@ All draft, not intaken in this preparation (see spec.md owner rulings).
 
 *Does not establish:* Any sign value; a dictionary attests a word, not a reading.
 
-**C130-7.** No ledger verdict, Spec 098 outcome or corpus statistic changes except as itemized.
+**C130-7.** No ledger verdict, Spec 098 outcome or corpus statistic changes except as itemized in the Spec 130 canonical act, claims intake and governed pin cascade (settling re-derivation, regenerated layers and census pins), with changed settling expectations filed honestly if the corrected register changes them.
 
 *Falsifier:* One unitemized change.
 
-*Does not establish:* That ledger intake or the pin cascade has been executed.
+*Does not establish:* Paper v15, venue updates, or PR #919 disposition, which are separate owner acts.
 
 ## Phase 1 execution (2026-12-10)
 
@@ -59,4 +59,4 @@ merge, paper v14: NOT done. T401-T403/T501 remain uncommissioned.
 Credit: shivaraj-arch exposed six genuinely wrong upstream numbers in
 PR #919; PR not merged and not endorsed.
 
-Claims remain draft and NOT intaken until phase 2.
+Claims were rewritten above before phase-2 intake; intake and cascade are recorded in records/registration-cascade-2026-12-10.md.
