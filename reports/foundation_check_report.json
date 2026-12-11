@@ -54,7 +54,7 @@
     "[WARN] Phase-166 sibilant retired: Spec 130: void self-referential dictionary check; historical output preserved, not certified",
     "[WARN] Phase-169 aggregate confidence: WITHDRAWN 2026-10-23 (preprint v8): the Phase-169 aggregate confidence figure (79.8%) has no recorded weighting rule, so the number carries no meaning; this check does not certify it."
   ],
-  "generated_at": "2026-12-11T04:46:45+00:00",
+  "generated_at": "2026-12-11T04:58:41+00:00",
   "surface": "backend/scripts/foundation_check.py (script surface; canonical report at reports/foundation_check_report.json)",
   "environment": {
     "python": "3.12.3",

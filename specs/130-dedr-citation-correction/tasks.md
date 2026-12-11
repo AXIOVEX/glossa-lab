@@ -24,4 +24,6 @@ Credit: shivaraj-arch exposed six genuinely wrong upstream numbers in
 PR #919; PR not merged and not endorsed.
 
 - [x] Canonical act, 19 to R, tier revocation, strict recomputation, audit v2, pointers (phase 1)
-- [ ] Phase 2: claims intake/cascade/pins/foundation regeneration/Lane 2+3/landing (see records/phase2-cascade-owed.md)
+- [x] Phase 2: claims intake/cascade/pins/foundation regeneration/Lane 1+2+3 locally (records/registration-cascade-2026-12-10.md, records/freeze-amendments.md)
+- [x] AEE evidence-field defect fixed in registration source; intake/cascade/pins rebuilt cleanly; AEE after-plan iterate filed
+- [x] Landing PR on the exact-tree local verdict (Actions billing-locked; Actions re-run tracked as verification debt only)

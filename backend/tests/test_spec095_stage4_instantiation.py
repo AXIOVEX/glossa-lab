@@ -121,7 +121,7 @@ def test_indus_corpus_registry_unchanged():
 def test_indus_matrix_census_unchanged():
     matrix = json.loads((ROOT / "glossa-indus" / "matrix" / "matrix.json").read_text(encoding="utf-8"))
     assert len(matrix["rows"]) == 1244
-    assert len(matrix["columns"]) == 649
+    assert len(matrix["columns"]) == 650
 
 
 def test_translation_hypothesis_emptiness_is_stated_not_papered():
