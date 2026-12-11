@@ -4,14 +4,14 @@
    "by_class": {
     "closed_other": 2,
     "negative": 7,
-    "open": 1225,
+    "open": 1231,
     "positive": 10
    },
    "by_population": {
-    "bundle": 1221,
+    "bundle": 1227,
     "extracted": 23
    },
-   "total": 1244
+   "total": 1250
   },
   "domains": {
    "Anchors & readings": {
@@ -87,19 +87,19 @@
     }
    },
    "Program infrastructure": {
-    "claims": 456,
+    "claims": 462,
     "claims_by_class": {
      "closed_other": 1,
      "negative": 1,
-     "open": 454,
+     "open": 460,
      "positive": 0
     },
     "restricted_studies": 0,
-    "studies": 51,
+    "studies": 52,
     "studies_by_class": {
      "closed_other": 0,
      "negative": 1,
-     "open": 43,
+     "open": 44,
      "positive": 0,
      "unjudged": 7
     }
@@ -135,8 +135,8 @@
     "the_archaeology_and_epigraphy_of_indus_w_27f45a68_sign_val_0002",
     "without_kings_or_conquests_the_indus_scr_ce9d98cc_language_0001"
    ],
-   "present": 1235,
-   "total": 1244
+   "present": 1241,
+   "total": 1250
   },
   "judgment_call_studies": [],
   "multi_spec_claims": [
@@ -189,12 +189,12 @@
    "by_class": {
     "closed_other": 0,
     "negative": 1,
-    "open": 99,
+    "open": 100,
     "positive": 1,
     "unjudged": 29
    },
    "restricted": 1,
-   "total": 131
+   "total": 132
   },
   "unjudged_studies": [
    "001-glossa-lab-baseline",
@@ -17327,6 +17327,90 @@
    },
    {
     "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "131-indus-paper-v15/C131-1",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "131-indus-paper-v15",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "131-indus-paper-v15/C131-2",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "131-indus-paper-v15",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "131-indus-paper-v15/C131-3",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "131-indus-paper-v15",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "131-indus-paper-v15/C131-4",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "131-indus-paper-v15",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "131-indus-paper-v15/C131-5",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "131-indus-paper-v15",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "131-indus-paper-v15/C131-6",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "131-indus-paper-v15",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
     "document": "ancient_writing_and_modern_technologies_51831ac9",
     "domain": "Claim families by study line",
     "falsifier_present": false,
@@ -19737,14 +19821,30 @@
     },
     "restricted": false,
     "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "domain": "Program infrastructure",
+    "id": "131-indus-paper-v15",
+    "judgment_call": false,
+    "kind": "study",
+    "member_counts": {
+     "closed_other": 0,
+     "negative": 0,
+     "open": 6,
+     "positive": 0,
+     "total": 6
+    },
+    "restricted": false,
+    "subdomain": "Governance, lifecycle & generated layers"
    }
   ]
  },
  "stamp": {
-  "ledger_latest_entry_date": "2026-12-10",
-  "ledger_lines": 1294,
+  "ledger_latest_entry_date": "2026-12-11",
+  "ledger_lines": 1300,
   "ledger_schema": "ledger-schema v1",
-  "ledger_sha256": "d252005bfdbf79ae5fa3e8e73314edef34770262ee2ab89f7b3a0055a4d38cce",
+  "ledger_sha256": "3bda08ca68957ac96aa4e5486df878d78c35a69511d3279b4f41f0a70ce57d5b",
   "program_map_defs": "program-map-defs v1",
   "program_map_taxonomy": "program-map-taxonomy v2"
  },
