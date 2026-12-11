@@ -9,7 +9,7 @@ LIVE=json.loads((REC/"historical-exemptions.json").read_text())["live_surfaces"]
 ALLOW={x["number"] for x in json.loads((REC/"verified-allowlist.json").read_text())}
 PAT=re.compile(r"DEDR\s*(?:entry\s*)?:?\s*(\d+)|DEDR\s*\u2713|DEDR\s*:\s*\.")
 def violations(text):
-    return [m.group(0) for m in PAT.finditer(text) if not (m.group(1) and int(m.group(1)) in ALLOW)]
+    return [m.group(0) for m in PAT.finditer(text)]  # delete-only: no live-number exception
 def test_live_surfaces_have_no_unverified_dedr():
     bad={p:violations((ROOT/p).read_text(encoding="utf-8",errors="ignore")) for p in LIVE}
     assert not {k:v for k,v in bad.items() if v}
