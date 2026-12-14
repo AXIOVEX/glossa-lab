@@ -6,4 +6,4 @@
 - [x] Change gate and fixture tests
 - [x] CI governance job, permissions, strict installs/evidence
 - [x] CODEOWNERS, pull-request template, CONTRIBUTING, licensing files
-- [ ] Lanes 1/2/3 local, patch exported, not landed
+- [x] Lanes 1/2/3 local, patch exported, not landed
