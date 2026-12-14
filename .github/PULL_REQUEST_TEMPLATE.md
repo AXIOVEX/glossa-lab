@@ -1,21 +1,37 @@
-## Description
+## What this changes
 
-<!-- Brief description of what this PR does -->
+<!-- One small, sourced piece. Write "none" where a section does not apply. -->
 
-Closes #
+## Governing spec
 
-## Changes
+<!-- specs/NNN-name/ touched in this PR, or "exempt: docs/lockfile-only",
+     or "invited contribution: maintainer to register the bundle". -->
 
-- 
+## Provenance
 
-## Governance Checklist
+<!-- Where every fact, row, and citation came from, and confirmation you
+     opened the sources yourself. -->
 
-- [ ] Read `AGENTS.md` and followed the workflow
-- [ ] Changes proposed in `LEDGER.md` before implementation
-- [ ] `docs/REQUIREMENTS.md` updated (if new/changed requirements)
-- [ ] `docs/TEST_SPEC.md` updated (if new/changed tests)
-- [ ] Lint passes: `ruff check`
-- [ ] Type check passes: `mypy`
-- [ ] Tests pass: `pytest`
-- [ ] Security scan passes: `pip-audit`
-- [ ] `LEDGER.md` entry recorded
+## AI assistance and human check
+
+<!-- Tool, what it did, what you verified by hand. "None" if none. -->
+
+## Sealed, restricted, and third-party material
+
+- [ ] No sealed, restricted, pirated, or private material, and nothing I do
+      not have the right to redistribute.
+- [ ] Third-party material, if any, is named here with its license:
+
+## Licensing
+
+- [ ] I submit this under the license in `LICENSING.md` for this kind of
+      material (software Apache-2.0, papers/curated research CC BY 4.0,
+      narrow metadata CC0) and it is mine to submit.
+
+## Tests run
+
+<!-- Exact commands and counts, including failures. A zero-step Actions run
+     (billing lock) is no verdict, not green. -->
+
+- [ ] Change gate / targeted tests:
+- [ ] Full backend or ledger gate, if touched:
