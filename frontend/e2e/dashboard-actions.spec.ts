@@ -10,10 +10,10 @@ import { expect, test } from "./fixtures";
  * describes below test backend endpoints that remain live and stay.
  * The new home surface is covered by e2e/program-home.spec.ts.
  *
- * Requires backend running on localhost:8001.
+ * Backend URL comes from PLAYWRIGHT_BACKEND_URL (default http://127.0.0.1:8001).
  */
 
-const BACKEND = "http://localhost:8001";
+const BACKEND = process.env.PLAYWRIGHT_BACKEND_URL || "http://127.0.0.1:8001";
 
 async function backendUp(request: import("@playwright/test").APIRequestContext): Promise<boolean> {
   try {

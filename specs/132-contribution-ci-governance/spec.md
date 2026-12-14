@@ -63,3 +63,5 @@ of co-authorship or access, and the local-CI billing-lock substitution.
 
 No DCO or CLA is required or adopted. Owner clarification 2026-12-14 supersedes the earlier same-day MIT/lawyer notes: no lawyer gate, Axiovex steward, Apache-2.0 for software going forward from this change, MIT preserved for prior versions and for contributions that came in under MIT (no retroactive relicensing of anyone's work), papers and curated research CC BY 4.0, narrowly defined project metadata CC0, third-party terms untouched, sealed/restricted closed, Glossa-Lab name stewarded by Axiovex with no registered mark or title transfer beyond the ruling claimed. Scopes are defined in LICENSING.md; canonical license texts are copied from the operating system's common-licenses, never retyped. Branch protection is not verified
 and no check is claimed host-required. No GitHub write of any kind.
+
+Playwright harness isolation: every e2e/config/test file that addresses the backend reads PLAYWRIGHT_BACKEND_URL (default http://127.0.0.1:8001), so local lanes can run an isolated throwaway backend without hitting another service on 8001.

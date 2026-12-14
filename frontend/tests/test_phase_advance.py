@@ -3,10 +3,11 @@
 Clicks the Advance button repeatedly until the phase shows 'complete'.
 Verifies each click advances to the next action (no infinite loops).
 """
+import os
 import sys
 from playwright.sync_api import sync_playwright, expect
 
-BASE_URL = "http://127.0.0.1:8001"
+BASE_URL = os.environ.get("PLAYWRIGHT_BACKEND_URL", "http://127.0.0.1:8001")
 MAX_ADVANCES = 8  # safety: abort if more clicks than expected actions
 
 

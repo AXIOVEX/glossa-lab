@@ -258,3 +258,16 @@ def test_licensing_files_and_non_retroactivity():
     # Vendored third-party licenses untouched.
     assert "ElectroHire Inc." in (ROOT / ".specify/extensions/aee/LICENSE").read_text()
     assert "MIT License" in (ROOT / ".specify/extensions/evaluator/LICENSE").read_text()
+
+
+def test_playwright_harness_uses_configured_backend():
+    for rel in (
+        "frontend/e2e/dashboard-actions.spec.ts",
+        "frontend/e2e/projects-goals.spec.ts",
+        "frontend/playwright.backend.config.ts",
+        "frontend/tests/test_phase_advance.py",
+    ):
+        text = (ROOT / rel).read_text()
+        assert "PLAYWRIGHT_BACKEND_URL" in text, rel
+        assert "= \"http://localhost:8001\"" not in text, rel
+        assert "baseURL: \"http://localhost:8001\"" not in text, rel

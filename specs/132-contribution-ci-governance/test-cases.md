@@ -14,5 +14,5 @@ the pre-merge base passes; a same-file conflict is a git conflict, not a gate
 pass, and ledger/AEE regeneration after a merge is the ledger gate's job.
 TC-132-14 this repository's own Spec 132 diff passes the gate; CI and
 contributor files carry the required strings and none of the banned ones.
-TC-132-15 LICENSE is canonical Apache-2.0 (pinned hash), prior MIT text preserved byte-for-byte, CC0 text pinned, NOTICE and LICENSING state prospective-only, CC BY, narrow CC0, third-party, sealed closed, and name stewardship without a registered-mark claim; vendored third-party licenses unchanged. Executable: `backend/tests/test_spec132_change_gate.py` with temporary git
+TC-132-15 LICENSE is canonical Apache-2.0 (pinned hash), prior MIT text preserved byte-for-byte, CC0 text pinned, NOTICE and LICENSING state prospective-only, CC BY, narrow CC0, third-party, sealed closed, and name stewardship without a registered-mark claim; vendored third-party licenses unchanged. TC-132-16 Playwright harness files read PLAYWRIGHT_BACKEND_URL, so an isolated backend on another port is the only backend hit. Executable: `backend/tests/test_spec132_change_gate.py` with temporary git
 fixture repositories.
