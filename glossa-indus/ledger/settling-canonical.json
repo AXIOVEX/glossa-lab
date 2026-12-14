@@ -925,14 +925,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261211T135605Z-589652, full-register settling-20261211T135605Z-64da96) with the canonical invocations taken verbatim from the incumbent records' run.key.command; both result blocks are equal to the superseded generation's (settling-20261211T045759Z-63b822, settling-20261211T045800Z-dbe121) in every block except run and pins, verified programmatically. The Stage 4 dual-run comparison was re-filed; its diff is exactly the ledger pin. The materialization re-run (settling-20261211T135606Z-13a814) leaves the assignment sets unchanged except the producing run id (incumbent 73, full-register 286, H003 out of frame)."
+  },
+  {
+   "date": "2026-12-14",
+   "act": "Spec 132 registration (local branch spec-132-contribution-ci-governance; registration commit 16d0715f69277bc5cec5746c7d80831a1462ef3b; record: specs/132-contribution-ci-governance/records/registration-cascade-2026-12-14.md). Seven claims (C132-1..C132-7) registering contribution and CI governance and prospective Apache-2.0 software licensing were intaken through the sanctioned importer. Local only, not landed. Anchors are unchanged (287 = 45 HIGH / 69 MEDIUM / 60 LOW / 113 CANDIDATE, strict 73); no reading, tier, or standing moved.",
+   "reason": "The claims ledger grew by append-only intake: seven proposition entries dated 2026-12-14 were appended through tools/ledger/import_bundle.py (specs/132-contribution-ci-governance), taking the ledger from 1,300 to 1,307 lines. No other ledger entry changed.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "3bda08ca68957ac96aa4e5486df878d78c35a69511d3279b4f41f0a70ce57d5b",
+    "lines": 1300
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "63d6b60f6f2c4af13518b5b42a0b47064c3bc7cd277059d98852557107e9fc05",
+    "lines": 1307
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261214T124851Z-c262d5, full-register settling-20261214T124851Z-24f3cc) with the canonical invocations taken verbatim from the incumbent records' run.key.command; both records are equal to the superseded generation's (settling-20261211T135605Z-589652, settling-20261211T135605Z-64da96) in every block except run and pins, verified programmatically. The Stage 4 dual-run comparison was re-filed; its diff is exactly the ledger pin. The materialization re-run (settling-20261214T124851Z-69a4f3) leaves the assignment sets unchanged except the producing run id (incumbent 73, full-register 286, H003 out of frame)."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "3bda08ca68957ac96aa4e5486df878d78c35a69511d3279b4f41f0a70ce57d5b",
-   "lines": 1300
+   "sha256_canonical": "63d6b60f6f2c4af13518b5b42a0b47064c3bc7cd277059d98852557107e9fc05",
+   "lines": 1307
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
