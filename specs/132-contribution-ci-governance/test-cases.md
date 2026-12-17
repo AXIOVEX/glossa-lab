@@ -16,3 +16,16 @@ TC-132-14 this repository's own Spec 132 diff passes the gate; CI and
 contributor files carry the required strings and none of the banned ones.
 TC-132-15 LICENSE is canonical Apache-2.0 (pinned hash), prior MIT text preserved byte-for-byte, CC0 text pinned, NOTICE and LICENSING state prospective-only, CC BY, narrow CC0, third-party, sealed closed, and name stewardship without a registered-mark claim; vendored third-party licenses unchanged. TC-132-16 Playwright harness files read PLAYWRIGHT_BACKEND_URL, so an isolated backend on another port is the only backend hit. Executable: `backend/tests/test_spec132_change_gate.py` with temporary git
 fixture repositories.
+
+TC-132-17 (amendment 2026-12-17) the tree carries no gitlinks: no
+mode-160000 entry in `git ls-files -s`, nothing tracked at or under
+`external/decipher-ivc`, `reports/holdat-indus`, or `reports/jambu-dedr`,
+the three anchored `.gitignore` entries present and effective under
+`git check-ignore`, the amendment record carrying every upstream URL,
+exact pin, and licensing caveat, and `restore_jambu_dedr.py` keeping its
+URL and pin without claiming the gitlink stays. Falsifier: one gitlink
+back in the index, one placed path tracked or unignored, or one pin
+missing from the record. Executable: `backend/tests/test_spec132_gitlinks.py`.
+Hosted proof is the pull request Actions run: checkout, including auth
+removal under `persist-credentials: false`, must pass in every acquired
+job; a job that never acquires a runner is no verdict.

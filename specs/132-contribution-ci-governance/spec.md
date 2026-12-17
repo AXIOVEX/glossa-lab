@@ -65,3 +65,26 @@ No DCO or CLA is required or adopted. Owner clarification 2026-12-14 supersedes 
 and no check is claimed host-required. No GitHub write of any kind.
 
 Playwright harness isolation: every e2e/config/test file that addresses the backend reads PLAYWRIGHT_BACKEND_URL (default http://127.0.0.1:8001), so local lanes can run an isolated throwaway backend without hitting another service on 8001.
+
+## Amendment 2026-12-17 — orphan gitlinks and hosted checkout
+
+The status line at the top is the 2026-12-14 record. Spec 132 has since
+landed (pull request #922, merge `d14a3a3f25f166d4188c368a09927c048ad658b6`),
+and hosted CI run 50061406926 on that merge exposed a defect the local
+lanes could not: with `persist-credentials: false`, `actions/checkout`
+runs `git submodule foreach --recursive` while removing its auth header,
+and three orphan gitlinks (mode 160000, no `.gitmodules`) made that fatal
+in every acquired job. Record: `records/gitlink-ci-fix-2026-12-17.md`.
+
+The tree carries no gitlinks. `external/decipher-ivc`,
+`reports/holdat-indus`, and `reports/jambu-dedr` are removed as gitlinks
+and gitignored as local placed paths; placed content is never committed.
+No submodule is registered for them: one upstream carries no license, one
+is recorded in this program as proprietary and not redistributed, and one
+is reference use only. Their upstream URLs, exact pins, and licensing
+caveats live in the amendment record, and the DEDR pin also stays in
+`backend/scripts/restore_jambu_dedr.py`. A future submodule needs a spec
+amendment in the same change, with its license recorded, because
+TC-132-17 forbids every mode-160000 entry. No new AEE claim: C132-3 and
+C132-7 already govern this. Hosted CI green is proved by the pull request
+Actions run job by job, never claimed from local lanes alone.
