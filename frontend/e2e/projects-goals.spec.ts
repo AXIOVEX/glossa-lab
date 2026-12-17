@@ -9,10 +9,10 @@ import { expect, test } from "./fixtures";
  * - Dashboard highlights include n_hypotheses
  * - Dashboard insight impact/next_actions with open_view carry experiment_id
  *
- * Requires backend running on localhost:8001.
+ * Backend URL comes from PLAYWRIGHT_BACKEND_URL (default http://127.0.0.1:8001).
  */
 
-const BACKEND = "http://localhost:8001";
+const BACKEND = process.env.PLAYWRIGHT_BACKEND_URL || "http://127.0.0.1:8001";
 
 async function backendUp(request: import("@playwright/test").APIRequestContext): Promise<boolean> {
   try {

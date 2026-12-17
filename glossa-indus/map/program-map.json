@@ -4,14 +4,14 @@
    "by_class": {
     "closed_other": 2,
     "negative": 7,
-    "open": 1231,
+    "open": 1238,
     "positive": 10
    },
    "by_population": {
-    "bundle": 1227,
+    "bundle": 1234,
     "extracted": 23
    },
-   "total": 1250
+   "total": 1257
   },
   "domains": {
    "Anchors & readings": {
@@ -87,19 +87,19 @@
     }
    },
    "Program infrastructure": {
-    "claims": 462,
+    "claims": 469,
     "claims_by_class": {
      "closed_other": 1,
      "negative": 1,
-     "open": 460,
+     "open": 467,
      "positive": 0
     },
     "restricted_studies": 0,
-    "studies": 52,
+    "studies": 53,
     "studies_by_class": {
      "closed_other": 0,
      "negative": 1,
-     "open": 44,
+     "open": 45,
      "positive": 0,
      "unjudged": 7
     }
@@ -135,8 +135,8 @@
     "the_archaeology_and_epigraphy_of_indus_w_27f45a68_sign_val_0002",
     "without_kings_or_conquests_the_indus_scr_ce9d98cc_language_0001"
    ],
-   "present": 1241,
-   "total": 1250
+   "present": 1248,
+   "total": 1257
   },
   "judgment_call_studies": [],
   "multi_spec_claims": [
@@ -189,12 +189,12 @@
    "by_class": {
     "closed_other": 0,
     "negative": 1,
-    "open": 100,
+    "open": 101,
     "positive": 1,
     "unjudged": 29
    },
    "restricted": 1,
-   "total": 132
+   "total": 133
   },
   "unjudged_studies": [
    "001-glossa-lab-baseline",
@@ -17411,6 +17411,104 @@
    },
    {
     "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "132-contribution-ci-governance/C132-1",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "132-contribution-ci-governance",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "132-contribution-ci-governance/C132-2",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "132-contribution-ci-governance",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "132-contribution-ci-governance/C132-3",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "132-contribution-ci-governance",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "132-contribution-ci-governance/C132-4",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "132-contribution-ci-governance",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "132-contribution-ci-governance/C132-5",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "132-contribution-ci-governance",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "132-contribution-ci-governance/C132-6",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "132-contribution-ci-governance",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "132-contribution-ci-governance/C132-7",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "132-contribution-ci-governance",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
     "document": "ancient_writing_and_modern_technologies_51831ac9",
     "domain": "Claim families by study line",
     "falsifier_present": false,
@@ -19837,14 +19935,30 @@
     },
     "restricted": false,
     "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "domain": "Program infrastructure",
+    "id": "132-contribution-ci-governance",
+    "judgment_call": false,
+    "kind": "study",
+    "member_counts": {
+     "closed_other": 0,
+     "negative": 0,
+     "open": 7,
+     "positive": 0,
+     "total": 7
+    },
+    "restricted": false,
+    "subdomain": "Governance, lifecycle & generated layers"
    }
   ]
  },
  "stamp": {
-  "ledger_latest_entry_date": "2026-12-11",
-  "ledger_lines": 1300,
+  "ledger_latest_entry_date": "2026-12-14",
+  "ledger_lines": 1307,
   "ledger_schema": "ledger-schema v1",
-  "ledger_sha256": "3bda08ca68957ac96aa4e5486df878d78c35a69511d3279b4f41f0a70ce57d5b",
+  "ledger_sha256": "63d6b60f6f2c4af13518b5b42a0b47064c3bc7cd277059d98852557107e9fc05",
   "program_map_defs": "program-map-defs v1",
   "program_map_taxonomy": "program-map-taxonomy v2"
  },

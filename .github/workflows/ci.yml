@@ -11,6 +11,11 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+# Spec 132: read-only token for every job; fork pull requests get no
+# secrets and no write access. Deploys live in deploy-cloud.yml.
+permissions:
+  contents: read
+
 defaults:
   run:
     shell: bash
@@ -24,6 +29,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v7
@@ -36,9 +43,9 @@ jobs:
         working-directory: backend
         run: |
           python -m pip install --upgrade pip
-          pip install -e ".[dev]" || pip install -e "." || pip install -r requirements.txt || true
-          # Fallback: install via pyproject.toml extras if available
-          pip install pytest httpx anyio pytest-anyio 2>/dev/null || true
+          # Spec 132: strict. The dev extra carries pytest/httpx/anyio;
+          # a failed install is a red job, never a silent fallback.
+          pip install -e ".[dev]"
 
       # No -x flag: failure counts must be real counts, not floors (owner ruling, 2026-11-05).
       - name: Run pytest (all tests, short tracebacks)
@@ -77,6 +84,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v7
@@ -89,7 +98,7 @@ jobs:
         working-directory: backend
         run: |
           python -m pip install --upgrade pip
-          pip install -e ".[dev]" || pip install -e "." || true
+          pip install -e ".[dev]"
 
       # Build the frontend FIRST so the backend can mount dist/ via StaticFiles
       # when it starts.  If the frontend is built after the backend starts, the
@@ -137,9 +146,9 @@ jobs:
             fi
             sleep 1
           done
-          curl -sf http://127.0.0.1:8001/api/v1/health || echo "Backend may not be running"
+          curl -sf http://127.0.0.1:8001/api/v1/health
           # Verify frontend is served
-          curl -sf http://127.0.0.1:8001/ > /dev/null && echo "Frontend OK" || echo "Frontend not served"
+          curl -sf http://127.0.0.1:8001/ > /dev/null && echo "Frontend OK"
 
       - name: Install Playwright browsers (Chromium only)
         working-directory: frontend
@@ -191,6 +200,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v7
@@ -224,6 +235,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v7
@@ -329,6 +342,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v7
@@ -337,16 +352,16 @@ jobs:
           cache: pip
           cache-dependency-path: backend/pyproject.toml
 
-      - name: Install pypdf for intake script
-        run: pip install pypdf 2>/dev/null || true
+      - name: Install pypdf and PyYAML for intake script
+        run: pip install pypdf pyyaml
 
       - name: Test indus_intake.py --status exits cleanly
         working-directory: glossa-indus
-        run: python scripts/indus_intake.py --status || true
+        run: python scripts/indus_intake.py --status
 
       - name: Test indus_claims.py exits cleanly
         working-directory: glossa-indus
-        run: python scripts/indus_claims.py || true
+        run: python scripts/indus_claims.py
 
       - name: Verify sweep.yaml is valid YAML
         run: |
@@ -358,13 +373,6 @@ jobs:
           assert 'keywords' in cfg['sweep'], 'Missing keywords key'
           assert 'sources' in cfg['sweep'], 'Missing sources key'
           print('sweep.yaml OK:', cfg['sweep']['name'])
-          " || python -c "
-          # Fallback without PyYAML
-          with open('glossa-indus/config/sweep.yaml') as f:
-              content = f.read()
-          assert 'schema_version' in content
-          assert 'keywords' in content
-          print('sweep.yaml basic check OK')
           "
 
       - name: Verify claim extraction output exists
@@ -393,6 +401,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          persist-credentials: false
           fetch-depth: 0
 
       - name: Set up Python 3.12
@@ -430,6 +439,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          persist-credentials: false
           fetch-depth: 0
 
       - name: Set up Python 3.12
@@ -443,7 +453,7 @@ jobs:
         working-directory: backend
         run: |
           python -m pip install --upgrade pip
-          pip install -e ".[dev]" || pip install -e "."
+          pip install -e ".[dev]"
 
       - name: Ledger-gate machinery tests (teeth battery)
         working-directory: backend
@@ -478,6 +488,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Build the cloud image (tag = git SHA)
         run: |
@@ -503,3 +515,44 @@ jobs:
           assert '/api/v1/health' in paths
           print('cloud switch OK: env + shutdown routers absent, health present')
           "
+
+  # ── Spec 132 governance gate: spec-kit + AEE bundle required ───────────────
+  # Standard library only, no secrets, read-only token: safe on forks.
+  # Branch protection / required-check state is not claimed here.
+  governance-gate:
+    name: Governance gate (Spec 132)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    needs: []
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Change gate
+        env:
+          EVENT: ${{ github.event_name }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+          PUSH_BEFORE: ${{ github.event.before }}
+          PUSH_HEAD: ${{ github.sha }}
+        run: |
+          if [ "$EVENT" = "pull_request" ]; then
+            base="$PR_BASE"; head="$PR_HEAD"
+          else
+            head="$PUSH_HEAD"; base="$PUSH_BEFORE"
+            # First push or a before-SHA this clone does not carry:
+            # fall back to the head parent, then the empty tree.
+            if [ -z "$base" ] || ! git cat-file -e "$base^{commit}" 2>/dev/null; then
+              base=$(git rev-parse "$head^" 2>/dev/null || echo 4b825dc642cb6eb9a060e54bf8d69288fbee4904)
+            fi
+          fi
+          python tools/governance/check_change_gate.py --base "$base" --head "$head"

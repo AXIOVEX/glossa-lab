@@ -17,7 +17,7 @@ export default defineConfig({
   workers: 1,
   reporter: "list",
   use: {
-    baseURL: "http://localhost:8001",
+    baseURL: process.env.PLAYWRIGHT_BACKEND_URL || "http://127.0.0.1:8001",
     trace: "on-first-retry",
     screenshot: "only-on-failure",
     actionTimeout: 20_000,

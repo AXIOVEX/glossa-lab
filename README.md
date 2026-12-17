@@ -3,7 +3,7 @@
 [![CI](https://github.com/AXIOVEX/glossa-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/AXIOVEX/glossa-lab/actions/workflows/ci.yml)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20379070-blue)](https://doi.org/10.5281/zenodo.20379070)
 [![paper](https://img.shields.io/badge/paper-Academia.edu-blue)](https://www.academia.edu)
-[![code](https://img.shields.io/badge/code-MIT-green)](LICENSE)
+[![code](https://img.shields.io/badge/code-Apache--2.0-green)](LICENSE)
 [![version](https://img.shields.io/badge/version-1.0.0-orange)](CHANGELOG.md)
 
 **Author:** Tristen Pierson, BitConcepts Research \
@@ -137,7 +137,7 @@ research/indus/
 
 ```text
 glossa-lab/
-├─ LICENSE              ← MIT (source code)
+├─ LICENSE              ← Apache-2.0 (source code; MIT history in LICENSES/)
 ├─ AGENTS.md            ← agent operating rules (read first, every session)
 ├─ LEDGER.md            ← session ledger (sole continuity authority)
 ├─ README.md

@@ -101,7 +101,7 @@ TIFR (Rao, Yadav, Vahia, Joglekar, Adhikari) · Tamburini (Frontiers AI)
             for statistical analysis and decipherment of ancient writing systems},
   year   = {2026},
   url    = {https://github.com/BitConcepts/glossa-lab},
-  note   = {BitConcepts LLC. MIT licence (source); CC BY 4.0 (research outputs).}
+  note   = {BitConcepts LLC. Apache-2.0 licence (source, MIT for prior versions); CC BY 4.0 (research outputs).}
 }
 ```
 
