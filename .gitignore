@@ -244,3 +244,14 @@ outputs/phase*_bulk_mine_*.json
 !glossa-corpus/indus/pierson_2026_indus_decipherment_preprint_v4.pdf
 !glossa-corpus/indus/pierson_2026_indus_decipherment_preprint_v15.pdf
 
+# ---- Spec 132 amendment 2026-12-17: former orphan gitlinks, local only ----
+# These three paths were bare gitlinks (mode 160000, no .gitmodules) and
+# broke hosted checkout auth removal under persist-credentials: false.
+# They are not submodules and must not become ones without a spec
+# amendment recording the license: no license upstream, proprietary and
+# not redistributed, and reference use only, respectively. Upstream URLs
+# and exact pins: specs/132-contribution-ci-governance/records/gitlink-ci-fix-2026-12-17.md
+# Anything placed here stays local and is never committed.
+/external/decipher-ivc/
+/reports/holdat-indus/
+/reports/jambu-dedr/

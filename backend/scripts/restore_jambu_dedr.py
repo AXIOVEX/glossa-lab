@@ -20,9 +20,15 @@ SHA-1 against the pinned table before copying it.  The upstream
 tree's other subtrees (CDIAL, Munda, other forms, model code) are
 not DEDR dataset content and are not placed.
 
-The dataset bytes are placed, never committed: the gitlink stays
-the tree's only entry for ``reports/jambu-dedr``, exactly as the
-program always held it.
+The dataset bytes are placed, never committed.  Since the Spec 132
+amendment of 2026-12-17 the bare gitlink is gone from the tree (it
+broke hosted checkout, and DEDR is reference use only, so no
+submodule was registered in its place) and ``reports/jambu-dedr/``
+is gitignored local content.  The upstream URL and exact pin live
+in this script and in
+``specs/132-contribution-ci-governance/records/gitlink-ci-fix-2026-12-17.md``.
+The historical acceptance record that kept the gitlink stands
+unrewritten as the record of its date.
 
 Usage:
     python restore_jambu_dedr.py             # fetch, verify, place
