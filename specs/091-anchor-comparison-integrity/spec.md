@@ -360,3 +360,41 @@ executed partition as amended is **3 E + 66 I + 4 R +
 (`records/m048-readjudication-2026-11-22.md`; the
 standings record as amended by its M048 re-adjudication
 amendment).
+
+---
+
+## Records note (2026-12-17) — C-M-23 CODECHECK #255 obligation
+
+This dated note governs one records-only change under the Spec 132
+change gate: a dated in-cell append to row C-M-23 of
+`records/coscientist-recommendations-ledger.md`, the canonical
+Co-scientist recommendations ledger that lives in this spec's
+records. Prior row text is preserved verbatim and the row status
+stays exactly `accepted`.
+
+The append records, from the public register issue read live on
+2026-12-17: CODECHECK #255
+(https://github.com/codecheckers/register/issues/255) is open with
+no labels, no assignee, and no certificate; the editor reported
+the Propylaeum URN unregistered (comment 7802658151); the same-day
+reply stated Propylaeum-DOK eprint 7162 was deposited 2026-12-04,
+is in review and not yet public, with the same PDF on Zenodo
+(https://doi.org/10.5281/zenodo.24450095), and promised a Heidelberg
+follow-up and an issue update (comment 7807016170); the editor then
+asked to be notified on #255 when the document is out, before
+starting their process (comment 7808500731,
+2026-12-17T14:05:47Z).
+
+Obligation of record: when the Propylaeum-DOK eprint 7162 record is
+verified public, notify CODECHECK #255, subject to the owner's
+approval of the exact notification text before it is posted.
+
+Boundaries: no verdict, standing, count, claim, corpus, code, or
+generated layer changes; no new AEE claim is minted for a clerical
+notification obligation, so the existing claims in `aee-claims.json`
+(each with falsification tests and a `source_ref`) stand unchanged
+and no ledger intake or cascade is triggered; no sealed or
+restricted material; C-M-23 closes only on a CODECHECK certificate.
+`test-cases.md` is added in the same change to complete this spec's
+governing bundle under Spec 132; it states the checks for this
+records change and does not rewrite the spec's historical tests.
