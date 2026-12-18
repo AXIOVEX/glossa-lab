@@ -1,0 +1,1256 @@
+{
+  "schema_version": "1.0",
+  "evaluator": {
+    "id": "aee",
+    "version": "1.0.0",
+    "name": "Applied Epistemic Engineering",
+    "url": "https://github.com/electrohire/spec-kit-aee"
+  },
+  "phase": "after_plan",
+  "outcome": "iterate",
+  "summary": "Assessed 5 claim(s); found 21 failure mode(s); 5 claim(s) below the 0.70 confidence threshold. Shared evidence: 1 supporting source(s) shared across 5 of 5 claim(s); the same evidence set supports multiple claims (FR-2.8, reporting only, no outcome effect in this phase). Draft cap: 5 draft claim(s) capped at gather_evidence/iterate (FR-2.3). Stage cap: 5 claim(s) below stage 'explained'; the outcome cannot be 'pass' (Spec 004 R1.4). Not understood: 10 residual unknown(s) are recorded on this ass",
+  "findings": [
+    {
+      "id": "AEE-C133-1-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "research/indus/kannada_cognates_strict5.csv",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/kannada_cognates_strict5.csv"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C133-1-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "research/indus/kannada_cognates_strict5.csv",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/kannada_cognates_strict5.csv"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C133-1-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "research/indus/kannada_cognates_strict5.csv",
+      "description": "Supporting evidence 'records/audit-2026-12-18.md' (ref(s): records/audit-2026-12-18.md) is shared with claim(s) C133-2, C133-3, C133-4, C133-5 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/kannada_cognates_strict5.csv"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C133-1-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "research/indus/kannada_cognates_strict5.csv",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/kannada_cognates_strict5.csv"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    },
+    {
+      "id": "AEE-C133-2-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "research/indus/anchor_table.csv",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/anchor_table.csv"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C133-2-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "research/indus/anchor_table.csv",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/anchor_table.csv"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C133-2-COUNTEREXAMPLE-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "research/indus/anchor_table.csv",
+      "description": "Absolute language is used without a bounded domain",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/anchor_table.csv"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Counterexample challenge"
+    },
+    {
+      "id": "AEE-C133-2-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "research/indus/anchor_table.csv",
+      "description": "Supporting evidence 'records/audit-2026-12-18.md' (ref(s): records/audit-2026-12-18.md) is shared with claim(s) C133-1, C133-3, C133-4, C133-5 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/anchor_table.csv"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C133-2-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "research/indus/anchor_table.csv",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/anchor_table.csv"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    },
+    {
+      "id": "AEE-C133-3-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "research/indus/kannada_cognates_strict5.csv",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/kannada_cognates_strict5.csv"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C133-3-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "research/indus/kannada_cognates_strict5.csv",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/kannada_cognates_strict5.csv"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C133-3-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "research/indus/kannada_cognates_strict5.csv",
+      "description": "Supporting evidence 'records/audit-2026-12-18.md' (ref(s): records/audit-2026-12-18.md) is shared with claim(s) C133-1, C133-2, C133-4, C133-5 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/kannada_cognates_strict5.csv"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C133-3-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "research/indus/kannada_cognates_strict5.csv",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/kannada_cognates_strict5.csv"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    },
+    {
+      "id": "AEE-C133-4-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "spec.md",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C133-4-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "spec.md",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C133-4-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Supporting evidence 'records/audit-2026-12-18.md' (ref(s): records/audit-2026-12-18.md) is shared with claim(s) C133-1, C133-2, C133-3, C133-5 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C133-4-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "spec.md",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "spec.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    },
+    {
+      "id": "AEE-C133-5-BOUNDARY-CHALLENGE",
+      "severity": "high",
+      "kind": "assumption_unvalidated",
+      "subject": "research/indus/DATA_LICENSES.md",
+      "description": "Scope and operating assumptions are not explicit",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/DATA_LICENSES.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Boundary challenge"
+    },
+    {
+      "id": "AEE-C133-5-IRREDUCIBILITY-CHALLENGE",
+      "severity": "medium",
+      "kind": "coverage_gap",
+      "subject": "research/indus/DATA_LICENSES.md",
+      "description": "Claim may contain multiple independently falsifiable propositions",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/DATA_LICENSES.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "revise",
+      "rationale": "Irreducibility challenge"
+    },
+    {
+      "id": "AEE-C133-5-INDEPENDENCE-UNMODELED",
+      "severity": "medium",
+      "kind": "other",
+      "subject": "research/indus/DATA_LICENSES.md",
+      "description": "Supporting evidence 'records/audit-2026-12-18.md' (ref(s): records/audit-2026-12-18.md) is shared with claim(s) C133-1, C133-2, C133-3, C133-4 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/DATA_LICENSES.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Shared-evidence independence challenge"
+    },
+    {
+      "id": "AEE-C133-5-DRAFT-CAP",
+      "severity": "low",
+      "kind": "other",
+      "subject": "research/indus/DATA_LICENSES.md",
+      "description": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+      "evidence_refs": [
+        {
+          "ref": "records/audit-2026-12-18.md",
+          "kind": "asserted",
+          "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f"
+        }
+      ],
+      "provenance_refs": [
+        "research/indus/DATA_LICENSES.md"
+      ],
+      "uncertainty": "insufficient_evidence",
+      "recommended_action": "iterate",
+      "rationale": "Draft outcome cap"
+    }
+  ],
+  "next_action": {
+    "kind": "iterate",
+    "target_phase": "plan",
+    "message": "Revise the current phase to address 21 finding(s)."
+  },
+  "metadata": {
+    "timestamp": "2026-12-18T12:17:47.310860Z",
+    "artifacts_evaluated": [
+      "specs/133-kannada-cognate-strict5/aee-claims.json"
+    ],
+    "model": null,
+    "deterministic": true,
+    "engine_version": "1.5.3",
+    "aee_methodology_version": "2.0",
+    "lanes": {
+      "lane_1": {
+        "label": "machine verification",
+        "outcome": "iterate",
+        "threshold": 0.7,
+        "claims_at_or_above_threshold": 0,
+        "claims_below_threshold": 5
+      },
+      "lane_2": {
+        "label": "human acceptance",
+        "stage_counts": {
+          "created": 5,
+          "checked": 0,
+          "explained": 0,
+          "accepted": 0,
+          "digested": 0
+        },
+        "claims_below_explained": 5,
+        "exposition_covered_claims": 0,
+        "exposition_missing_claims": 5,
+        "verified_unexplained_claims": 0,
+        "stage_capped_claims": 0,
+        "attribution_contested_claims": 0
+      }
+    },
+    "not_understood": [
+      "C133-1: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C133-1: propagated score 0.089 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+      "C133-2: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C133-2: propagated score 0.089 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+      "C133-3: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C133-3: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+      "C133-4: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C133-4: propagated score 0.089 is below the 0.70 threshold - the claim is not established by its evidence as recorded.",
+      "C133-5: open challenges this assessment does not resolve: assumption_unvalidated, coverage_gap, independence_unmodeled.",
+      "C133-5: propagated score 0.164 is below the 0.70 threshold - the claim is not established by its evidence as recorded."
+    ],
+    "reported_statuses": {
+      "C133-1": "draft",
+      "C133-2": "draft",
+      "C133-3": "draft",
+      "C133-4": "draft",
+      "C133-5": "draft"
+    }
+  },
+  "state": {
+    "aee": {
+      "project": "repo",
+      "claims": [
+        {
+          "id": "C133-1",
+          "text": "The five rows of research/indus/kannada_cognates_strict5.csv record the source forms, Kittel pages and entries, and DEDR numbers exactly as the DSAL primary pages show them: M017 kai, Kittel kei p.511 (entry 1, cross-reference to key 3, full entry p.502), DEDR 2023 with Kannada kay, kayi, kayyi, key; M018 and M069 n\u0113r, Kittel p.963 entry 3, DEDR 3772; M029 y\u0101nai, Kittel ane 2 p.161, DEDR 5161; M065 kuTam, Kittel koda p.515 in the unnumbered entry (p.514 carries 1, 2, and 3), DEDR 1651. Does not establish: That any Kannada form is the source of a sign reading, or that the DEDR Kannada forms listed for an entry are exhaustive for that entry.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "records/audit-2026-12-18.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "One row whose headword form, transliteration, Kittel page or entry, or DEDR number differs from the DSAL page it cites."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "research/indus/kannada_cognates_strict5.csv",
+          "domain": "",
+          "confidence": 0.08875000000000002,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C133-1-BOUNDARY-CHALLENGE",
+              "claim_id": "C133-1",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-1-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C133-1",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-1-INDEPENDENCE-UNMODELED",
+              "claim_id": "C133-1",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'records/audit-2026-12-18.md' (ref(s): records/audit-2026-12-18.md) is shared with claim(s) C133-2, C133-3, C133-4, C133-5 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-1-DRAFT-CAP",
+              "claim_id": "C133-1",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        },
+        {
+          "id": "C133-2",
+          "text": "Every reading in the CSV equals the reading for the same sign in research/indus/anchor_table.csv (M017 kai HIGH, M018 n\u0113r HIGH, M069 n\u0113r MEDIUM, M029 y\u0101nai MEDIUM, M065 kuTam MEDIUM), all five stay class I, and nothing in the change presents a checked cognate as validating a sign reading. Does not establish: That any of the five readings is correct; a dictionary attests a word, not a reading.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "records/audit-2026-12-18.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "One CSV reading that differs from the anchor table, one of the five signs promoted out of class I by this change, or validation wording in the CSV or this bundle."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "research/indus/anchor_table.csv",
+          "domain": "",
+          "confidence": 0.08875000000000002,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C133-2-BOUNDARY-CHALLENGE",
+              "claim_id": "C133-2",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-2-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C133-2",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-2-COUNTEREXAMPLE-CHALLENGE",
+              "claim_id": "C133-2",
+              "challenge": "Counterexample challenge",
+              "breakpoint": "Absolute language is used without a bounded domain",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Narrow the claim or document evidence covering the entire domain.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-2-INDEPENDENCE-UNMODELED",
+              "claim_id": "C133-2",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'records/audit-2026-12-18.md' (ref(s): records/audit-2026-12-18.md) is shared with claim(s) C133-1, C133-3, C133-4, C133-5 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-2-DRAFT-CAP",
+              "claim_id": "C133-2",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        },
+        {
+          "id": "C133-3",
+          "text": "The CSV reproduces no DSAL entry text beyond headword forms, short glosses, and the two M065 source notes, and those two notes are kept separate: Kittel records a tadbhava of the KuTa form, and DEDR 1651 compares Sanskrit k\u016b\u1e6da- (Turner, CDIAL 3227); the water sense in DEDR 1651 is not added to the Kannada gloss, which is Kittel's only (an earthen pitcher or pot, also one of metal). Does not establish: A licence to reproduce DSAL text, or that either source note is the correct etymology of the Kannada word.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "records/audit-2026-12-18.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "DSAL entry text beyond headwords and short glosses in the CSV, water in the M065 Kittel gloss, or the two M065 notes merged into a single derivation claim."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "research/indus/kannada_cognates_strict5.csv",
+          "domain": "",
+          "confidence": 0.16375000000000003,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C133-3-BOUNDARY-CHALLENGE",
+              "claim_id": "C133-3",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-3-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C133-3",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-3-INDEPENDENCE-UNMODELED",
+              "claim_id": "C133-3",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'records/audit-2026-12-18.md' (ref(s): records/audit-2026-12-18.md) is shared with claim(s) C133-1, C133-2, C133-4, C133-5 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-3-DRAFT-CAP",
+              "claim_id": "C133-3",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        },
+        {
+          "id": "C133-4",
+          "text": "This change alters no existing anchor, tier, or verdict: against main 22dcaf87580d35b8c9ffae093efff21c94777e2f the touched paths are only the contributor's new CSV, this Spec 133 bundle, the CITATIONS.md and research/indus/DATA_LICENSES.md entries, and the Spec 133 backend test; anchor_table.csv, anchor_table.json, and backend/reports/INDUS_FINAL_ANCHORS.json are untouched, and the ledger is untouched in this prep leg. Does not establish: That the register the change leaves untouched is itself correct.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "records/audit-2026-12-18.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "One of the named register files in the diff against main, a ledger change in this leg, or a touched path outside the listed set."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "spec.md",
+          "domain": "",
+          "confidence": 0.08875000000000002,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C133-4-BOUNDARY-CHALLENGE",
+              "claim_id": "C133-4",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-4-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C133-4",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-4-INDEPENDENCE-UNMODELED",
+              "claim_id": "C133-4",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'records/audit-2026-12-18.md' (ref(s): records/audit-2026-12-18.md) is shared with claim(s) C133-1, C133-2, C133-3, C133-5 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-4-DRAFT-CAP",
+              "claim_id": "C133-4",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        },
+        {
+          "id": "C133-5",
+          "text": "Provenance for the new file is recorded in the tree: root CITATIONS.md entry E.6 cites Kittel, A Kannada-English Dictionary, revised edition, University of Madras, 1968-1971, as consulted through DSAL, and research/indus/DATA_LICENSES.md carries a DSAL Kittel row (no-reproduction notice, reference use only, entry and page facts and short glosses only), beside the existing DEDR entry E.1 and DSAL Burrow row. The owner's 2026-12-18 waiver of the AI disclosure for this contribution is recorded in spec.md; no disclosure is required or recorded for PR #925. Does not establish: That the CC BY 4.0 license on research/indus/ licenses any DSAL or dictionary text, or that the waiver changes the general disclosure rule for other contributions.",
+          "kind": "requirement",
+          "status": "draft",
+          "boundary": [],
+          "depends_on": [],
+          "conflicts_with": [],
+          "evidence": [
+            {
+              "ref": "records/audit-2026-12-18.md",
+              "kind": "asserted",
+              "direction": "supports",
+              "source_quality": "unknown",
+              "description": "Spec 133 maintainer audit of PR #925 against DSAL primary pages, 2026-12-14 audit with DEDR page 151 re-read 2026-12-18, at base 22dcaf87580d35b8c9ffae093efff21c94777e2f",
+              "source_id": "",
+              "independent_of": [],
+              "observed_at": null,
+              "content_hash": null
+            }
+          ],
+          "assumptions": [],
+          "alternatives": [],
+          "falsification_tests": [
+            "A missing E.6 entry or DSAL Kittel row, a Kittel citation naming a different edition, or a record in this bundle requiring an AI disclosure from the contributor for this contribution."
+          ],
+          "uncertainty": "insufficient_evidence",
+          "severity": "medium",
+          "source_ref": "research/indus/DATA_LICENSES.md",
+          "domain": "",
+          "confidence": 0.16375000000000003,
+          "confidence_band": "low",
+          "failures": [
+            {
+              "id": "AEE-C133-5-BOUNDARY-CHALLENGE",
+              "claim_id": "C133-5",
+              "challenge": "Boundary challenge",
+              "breakpoint": "Scope and operating assumptions are not explicit",
+              "severity": "high",
+              "category": "assumption_unvalidated",
+              "recovery_hint": "Declare where, when, and under which assumptions the claim holds.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-5-IRREDUCIBILITY-CHALLENGE",
+              "claim_id": "C133-5",
+              "challenge": "Irreducibility challenge",
+              "breakpoint": "Claim may contain multiple independently falsifiable propositions",
+              "severity": "medium",
+              "category": "coverage_gap",
+              "recovery_hint": "Split the claim into atomic propositions and link them explicitly.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-5-INDEPENDENCE-UNMODELED",
+              "claim_id": "C133-5",
+              "challenge": "Shared-evidence independence challenge",
+              "breakpoint": "Supporting evidence 'records/audit-2026-12-18.md' (ref(s): records/audit-2026-12-18.md) is shared with claim(s) C133-1, C133-2, C133-3, C133-4 and no independence is declared for it; the same evidence may be counted as independent corroboration in each claim",
+              "severity": "medium",
+              "category": "independence_unmodeled",
+              "recovery_hint": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+              "resolved": false,
+              "disposition": null
+            },
+            {
+              "id": "AEE-C133-5-DRAFT-CAP",
+              "claim_id": "C133-5",
+              "challenge": "Draft outcome cap",
+              "breakpoint": "Claim status is draft: the assessment outcome is capped at gather_evidence/iterate and policy verdicts below accept regardless of score (Spec 003 FR-2.3); a human ratification (status change) lifts the cap",
+              "severity": "low",
+              "category": "draft_cap",
+              "recovery_hint": "Ratify the claim (change its status from draft) to lift the cap.",
+              "resolved": false,
+              "disposition": null
+            }
+          ],
+          "metadata": {},
+          "dispositions": [],
+          "stage": "created",
+          "stage_events": [],
+          "headline": false,
+          "role": null
+        }
+      ],
+      "scores": {
+        "C133-1": {
+          "claim_id": "C133-1",
+          "direct_score": 0.08875000000000002,
+          "propagated_score": 0.08875000000000002,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 0.5,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Falsification test 'One row whose headword form, transliteration, Kittel page or entry, or DEDR number differs from the DSAL page it cites.' earns partial credit (FR-8.7): failed criteria: no checkable condition (no numeric bound, comparator, or observation/action term)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        },
+        "C133-2": {
+          "claim_id": "C133-2",
+          "direct_score": 0.08875000000000002,
+          "propagated_score": 0.08875000000000002,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 0.5,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Falsification test 'One CSV reading that differs from the anchor table, one of the five signs promoted out of class I by this change, or validation wording in the CSV or this bundle.' earns partial credit (FR-8.7): failed criteria: no checkable condition (no numeric bound, comparator, or observation/action term)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        },
+        "C133-3": {
+          "claim_id": "C133-3",
+          "direct_score": 0.16375000000000003,
+          "propagated_score": 0.16375000000000003,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 1.0,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        },
+        "C133-4": {
+          "claim_id": "C133-4",
+          "direct_score": 0.08875000000000002,
+          "propagated_score": 0.08875000000000002,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 0.5,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Falsification test 'One of the named register files in the diff against main, a ledger change in this leg, or a touched path outside the listed set.' earns partial credit (FR-8.7): failed criteria: no checkable condition (no numeric bound, comparator, or observation/action term)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        },
+        "C133-5": {
+          "claim_id": "C133-5",
+          "direct_score": 0.16375000000000003,
+          "propagated_score": 0.16375000000000003,
+          "band": "low",
+          "components": {
+            "evidence": 0.025000000000000022,
+            "independence": 0.5,
+            "falsifiability": 1.0,
+            "boundary": 0.0,
+            "contradiction_penalty": 0
+          },
+          "declared_state": {
+            "status": "draft",
+            "uncertainty": "insufficient_evidence",
+            "severity": "medium",
+            "conflicts_with": []
+          },
+          "propagation": {
+            "status": "propagated",
+            "cycle_component": []
+          },
+          "notes": [
+            "No observed supporting evidence",
+            "Fewer than two independent supporting sources",
+            "Independence basis: inferred-from-references (distinct references counted as independent; may overstate independence when references share an origin)",
+            "Freshness penalty 0.100 on the supporting set: 0 fresh, 0 recent, 0 stale, 1 unknown of 1 item(s); unknown freshness counts as stale (FR-8.6)"
+          ]
+        }
+      },
+      "recoveries": [
+        {
+          "failure_id": "AEE-C133-1-BOUNDARY-CHALLENGE",
+          "claim_id": "C133-1",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C133-2-BOUNDARY-CHALLENGE",
+          "claim_id": "C133-2",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C133-2-COUNTEREXAMPLE-CHALLENGE",
+          "claim_id": "C133-2",
+          "strategy": "narrow_boundary",
+          "action": "Narrow the claim or document evidence covering the entire domain.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C133-3-BOUNDARY-CHALLENGE",
+          "claim_id": "C133-3",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C133-4-BOUNDARY-CHALLENGE",
+          "claim_id": "C133-4",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C133-5-BOUNDARY-CHALLENGE",
+          "claim_id": "C133-5",
+          "strategy": "narrow_boundary",
+          "action": "Declare where, when, and under which assumptions the claim holds.",
+          "priority": 2,
+          "verification": "The claim identifies its applicable system, population, time, and conditions."
+        },
+        {
+          "failure_id": "AEE-C133-1-INDEPENDENCE-UNMODELED",
+          "claim_id": "C133-1",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C133-1-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C133-1",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C133-2-INDEPENDENCE-UNMODELED",
+          "claim_id": "C133-2",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C133-2-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C133-2",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C133-3-INDEPENDENCE-UNMODELED",
+          "claim_id": "C133-3",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C133-3-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C133-3",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C133-4-INDEPENDENCE-UNMODELED",
+          "claim_id": "C133-4",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C133-4-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C133-4",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C133-5-INDEPENDENCE-UNMODELED",
+          "claim_id": "C133-5",
+          "strategy": "clarify",
+          "action": "Declare independent_of between the evidence items, or record that the corroboration is shared.",
+          "priority": 3,
+          "verification": "Independence between the shared evidence items is declared, or the shared corroboration is recorded as shared."
+        },
+        {
+          "failure_id": "AEE-C133-5-IRREDUCIBILITY-CHALLENGE",
+          "claim_id": "C133-5",
+          "strategy": "decompose",
+          "action": "Split the claim into atomic propositions and link them explicitly.",
+          "priority": 3,
+          "verification": "Every resulting claim contains one independently falsifiable proposition."
+        },
+        {
+          "failure_id": "AEE-C133-1-DRAFT-CAP",
+          "claim_id": "C133-1",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        },
+        {
+          "failure_id": "AEE-C133-2-DRAFT-CAP",
+          "claim_id": "C133-2",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        },
+        {
+          "failure_id": "AEE-C133-3-DRAFT-CAP",
+          "claim_id": "C133-3",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        },
+        {
+          "failure_id": "AEE-C133-4-DRAFT-CAP",
+          "claim_id": "C133-4",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        },
+        {
+          "failure_id": "AEE-C133-5-DRAFT-CAP",
+          "claim_id": "C133-5",
+          "strategy": "define_falsifier",
+          "action": "Ratify the claim (change its status from draft) to lift the cap.",
+          "priority": 4,
+          "verification": "A concrete observation that would refute the claim is documented."
+        }
+      ]
+    }
+  }
+}
