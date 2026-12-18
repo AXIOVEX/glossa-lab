@@ -269,7 +269,7 @@ actual text; nothing is deposited on this round alone.
 | C-E-16 | Rank 2: specify correct-versus-confusable-name discrimination for any future E1-form test; controls must reproduce the full selection process and preserve name dependencies; register before any confirmatory result | done | APPLY; filed verbatim in the Round C assessment adjudication (`records/coscientist-release-round-c-assessment-adjudication-2026-11-23.md`) as a binding amendment to v2 §5.2's conditions on any future registration of an E1-form test. The filing was the act; verified at the 2026-11-27 Co-scientist plans census and closed done on that verification |
 | C-E-17 | Rank 3 (adjudication half): adjudicate finding F-2 — whether C096-4's narrowed scope sentence is amended to state the executed-bytes condition (OD-C-2) | done | OWNER-ADJUDICATED 2026-11-23 (OD-C-2): the owner amended the scope sentence; F-2 closed in `specs/096-eteocypriot-program/records/f2-adjudication-record-2026-11-23.md` |
 | C-E-18 | Rank 4: make Spec 101 uncertainty-aware and selection-transparent before execution (candidate list, variants, positional rules, denominators, damaged/restored treatment; exposure recorded; postdictive label retained) | done | APPLY WITH MODIFICATION; candidate set, positions, floors, tables, and the exposure statement are already registered (P-2, P-3, C101-2); the surviving gap — damaged/restored treatment at counting — was closed by Spec 101's freeze addendum (`specs/101-eteocypriot-next-claim/records/freeze-addendum-2026-11-27.md`, Table 3) before execution; execution landed PR #770. Verified at the 2026-11-27 Co-scientist plans census and closed done on that verification |
-| C-E-19 | Rank 5: an independent epigraphic check of the consequential inputs (ICS 196 against the pending edition material; a different reader for the Androkles A intake) (OD-C-3) | accepted | OWNER DECISION OD-C-3 DECIDED and COMMISSIONED by the owner 2026-11-23: the Androkles second reader is Professor Philippa Steele (Cambridge, Faculty of Classics; public contact verified from her faculty profile); packet assembled and letter drafted, both filed at the goal hidden_files/od-c3-second-reader-2026-11-23/, the letter awaiting the owner approval of its exact text before any send (`specs/096-eteocypriot-program/records/od-c3-second-reader-commission-2026-11-23.md`); the ICS 196 half is already in motion through the interlibrary route (`ics196-ill-request-2026-11-22.md`) and is not new; CLASSIFICATION CORRECTION 2026-11-29: the Steele-letter half is NOT awaiting approval — the letter was approved by the owner and SENT on 2026-11-23 08:45 ET (Gmail sent id `1a208a7c1359beeb`; the draft file header at the goal hidden_files/od-c3-second-reader-2026-11-23/DRAFT-to-steele.md records the approval and the send, and the hourly reply watch watches for her reply), so the send half stands DONE on that evidence; the row's remainder is only its ICS 196 half, externally gated on the Natalie Smith interlibrary-loan portion copy; the row therefore stands accepted on the remainder only and is not closed |
+| C-E-19 | Rank 5: an independent epigraphic check of the consequential inputs (ICS 196 against the pending edition material; a different reader for the Androkles A intake) (OD-C-3) | accepted | OWNER DECISION OD-C-3 DECIDED and COMMISSIONED by the owner 2026-11-23: the Androkles second reader is Professor Philippa Steele (Cambridge, Faculty of Classics; public contact verified from her faculty profile); packet assembled and letter drafted, both filed at the goal hidden_files/od-c3-second-reader-2026-11-23/, the letter awaiting the owner approval of its exact text before any send (`specs/096-eteocypriot-program/records/od-c3-second-reader-commission-2026-11-23.md`); the ICS 196 half is already in motion through the interlibrary route (`ics196-ill-request-2026-11-22.md`) and is not new; CLASSIFICATION CORRECTION 2026-11-29: the Steele-letter half is NOT awaiting approval — the letter was approved by the owner and SENT on 2026-11-23 08:45 ET (Gmail sent id `1a208a7c1359beeb`; the draft file header at the goal hidden_files/od-c3-second-reader-2026-11-23/DRAFT-to-steele.md records the approval and the send, and the hourly reply watch watches for her reply), so the send half stands DONE on that evidence; the row's remainder is only its ICS 196 half, externally gated on the Natalie Smith interlibrary-loan portion copy; the row therefore stands accepted on the remainder only and is not closed; HALF-DISCHARGE UPDATE 2026-12-18: the ICS 196 half is DISCHARGED — the Natalie Smith interlibrary-loan portion copy (Masson, Les inscriptions chypriotes syllabiques, pp. 206-209, inscription no. 196) arrived in program custody on 2026-12-01 (`glossa-custody/spec096/ics196-masson-ill-2026-12-01/masson-ics-pp206-209.pdf`, SHA-256 `629d6829234b6c3b2bc0ef28c30e63e0515147275f3e401866389cd24809d72f`), and the independent edition check it gated was executed as Spec 117 (registered 2026-12-01 on that trigger; two independent execution passes ran 2026-12-04), so the external gate named in this row no longer stands; the Steele half stands as recorded above for its commissioning and send (letter approved and sent 2026-11-23 08:45 ET, Gmail `1a208a7c1359beeb`), but Professor Steele's reply, and with it the second reading of the Androkles A intake itself, remains outstanding at this update; the row therefore stands accepted on the Steele remainder only and is not closed |
 | C-E-20 | Overall verdict and proposed replacement public summary (moderate weight as a corrected account; low as method validation; none as decipherment) | rejected | DO NOT APPLY: no separate act; its actionable content is C-E-2 / OD-C-1; the canonical wording remains OD-12's until the owner amends it |
 
 ### Round D — sweep (2026-11-23)
@@ -1702,8 +1702,9 @@ published text (deposit record:
 `specs/106-elsewhere-world-model-templates/records/deposit-record-v3-2026-11-30.md`).
 
 Totals after the post-publication cycle, recounted
-from the data rows: 253 rows — 223 done, 8 accepted,
-0 open, 22 rejected.
+from the data rows: 253 rows — 222 done, 9 accepted,
+0 open, 22 rejected (restated 2026-12-18, see the
+restatement note below).
 
 Closure note (2026-11-30): the fresh round on
 Meroitic v9 (Meroitic session, after the 1 hour wait
@@ -1711,8 +1712,77 @@ from publication) authenticated the deposited PDF
 and returned no new suggestions; L-M-8 was confirmed
 discharged. The Meroitic post-publication cycle
 closes on v9. No row's disposition changed in the
-round; totals stand at 253 rows — 223 done,
-8 accepted, 0 open, 22 rejected.
+round; totals stand at 253 rows — 222 done,
+9 accepted, 0 open, 22 rejected (restated
+2026-12-18, see the restatement note below).
+
+**Restatement note (2026-12-18).** The totals in
+this section were printed on 2026-11-30 as 223 done
+and 8 accepted. That printing carried forward the
+2026-11-29 closure of row C-M-23, which was
+withdrawn on 2026-12-04 when the row reopened to
+accepted; the printed totals were never restated
+after the reopening. A direct recount of the status
+cells (check of 2026-12-18, filed at the goal's
+`hidden_files/coscientist-check-2026-12-18/report.md`)
+gives 253 rows — 222 done, 9 accepted, 0 open,
+22 rejected, and the two totals lines above are
+corrected in place on that recount, on the L-M-6
+precedent (in-place correction with a dated note).
+No data-row status changed in this restatement.
+
+## Round T — nightly suggestion cards (2026-12-12 to 2026-12-17), dispositioned 2026-12-18
+
+Nine suggestion cards from the Co-scientist account
+Suggestions feed, three per front, dated 2026-12-12,
+2026-12-14, and 2026-12-16. The nightly research
+check ran each card through the UI flow to completion
+(the 2026-12-16 cards were run on 2026-12-17) and
+saved each output verbatim at the goal's
+`hidden_files/nightly-research-check/outputs/`. The
+nightly reports filed all nine as leads only and
+entered no ledger rows. On the owner's approval of
+2026-12-18 ("Disposition the 9 cards and C-E-19 in
+the ledger"), the nine are logged once here, each
+done on its completed run with the saved output as
+the evidence pointer, following this ledger's
+precedent for a completed suggestion run. Every run
+is an exploratory lead, not a registered study and
+not a program finding; no standing, verdict, score,
+or tally moved in any of them. The 2026-12-18 check
+that surfaced the omission is filed at the goal's
+`hidden_files/coscientist-check-2026-12-18/report.md`.
+
+### Indus rows
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| T-I-1 | Measure transcription-error tolerance of the Indus grammar test (card of 2026-12-12) | done | Suggestion executed as a lead by the nightly research check on 2026-12-12; output saved verbatim at the goal's `hidden_files/nightly-research-check/outputs/coscientist-indus-transcription-error-tolerance-2026-12-12.txt`. Frozen 16-condition synthetic study: in the highlighted scenario, test-position misreads drove most of the power loss while specificity stayed high. Conditional synthetic scenarios only: not measured error rates and not a registered outcome; no standing moved. Filed as a lead for any future registered transcription-error study |
+| T-I-2 | Allocate blind double transcription across Indus annotation blocks (card of 2026-12-14) | done | Suggestion executed as a lead by the nightly research check on 2026-12-14; output saved verbatim at the goal's `hidden_files/nightly-research-check/outputs/coscientist-indus-blind-double-transcription-2026-12-14.txt`. Eight fixed allocation plans across five synthetic reader scenarios: at budget 150 the power-guided single reading led the declared mean-power ranking, and checking improved synthetic label accuracy at the cost of coverage. Synthetic planning only; historical scores unopened; no standing moved. Filed as a lead for transcription-allocation design |
+| T-I-3 | Measure how Indus grammar changes under sign merges (card of 2026-12-16) | done | Suggestion executed as a lead by the nightly research check on 2026-12-17; output saved verbatim at the goal's `hidden_files/nightly-research-check/outputs/coscientist-indus-sign-merges-2026-12-17.txt`. 206 hypothetical merge scenarios from documented ambiguous families, labelled sensitivity constructions; largest single-pair effect M026/M072 (weighted TV 0.00199, one of 372 predecessor top predictions changed). Whole-family stress tests are not evidence for merging; historical and reserve outcomes unopened; no standing moved |
+
+### Meroitic rows
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| T-M-1 | Build held-object predictions for Meroitic formula frames (card of 2026-12-12) | done | Suggestion executed as a lead by the nightly research check on 2026-12-12; output saved verbatim at the goal's `hidden_files/nightly-research-check/outputs/coscientist-meroitic-held-object-predictions-2026-12-12.txt`. All 13 recurrent frames are single-edition, so cross-edition comparison is not estimable; the checks are retrospective within-pin; no source-page-robust prediction advantage shown; no meaning assignments made; no standing moved |
+| T-M-2 | Choose independent Meroitic sources for a frame-transfer test (card of 2026-12-14) | done | Suggestion executed as a lead by the nightly research check on 2026-12-14; output saved verbatim at the goal's `hidden_files/nightly-research-check/outputs/coscientist-meroitic-independent-sources-2026-12-14.txt`. 13 frame specifications grouped into 12 unique queries over 185 genre/length scenarios, with page-block versus independent-lineage requirements stated. No new sources or evidence claimed; campaign standings unchanged. The query set stands as the input to any future registered frame-transfer test |
+| T-M-3 | Identify usable independent Meroitic frame opportunities (card of 2026-12-16) | done | Suggestion executed as a lead by the nightly research check on 2026-12-17; output saved verbatim at the goal's `hidden_files/nightly-research-check/outputs/coscientist-meroitic-frame-opportunities-2026-12-17.txt`. Five supplied sources screened against all twelve frozen queries: zero admitted independent query-bearing source blocks; REM0094 already in inventory; nine legacy objects conservatively purged as Millet matches; Hallof samples showed no exact frozen-query opportunities. No source counts as an unseen held-out source; standings unchanged |
+
+### Eteocypriot rows
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| T-E-1 | Map sequence dependence among Eteocypriot ending candidates (card of 2026-12-12) | done | Suggestion executed as a lead by the nightly research check on 2026-12-12; output saved verbatim at the goal's `hidden_files/nightly-research-check/outputs/coscientist-eteocypriot-sequence-dependence-2026-12-12.txt`. Six baseline adjacent candidate-pair windows across seven boundary policies; no contrast survives the exploratory multiplicity adjustment; registered outcomes unchanged |
+| T-E-2 | Map sign neighborhoods around Eteocypriot ending candidates (card of 2026-12-14) | done | Suggestion executed as a lead by the nightly research check on 2026-12-14; output saved verbatim at the goal's `hidden_files/nightly-research-check/outputs/coscientist-eteocypriot-sign-neighborhoods-2026-12-14.txt`. Atlas across policies P0-P6 preserving source locators, uncertain readings, repeated-string groups and unmatched-control gaps; absent -se finals and the single -i occurrence explicit. Exploratory, already-exposed material only; registered verdicts unchanged |
+| T-E-3 | Build an Eteocypriot ending census beyond ICS 194/195 (card of 2026-12-16) | done | Suggestion executed as a lead by the nightly research check on 2026-12-17; output saved verbatim at the goal's `hidden_files/nightly-research-check/outputs/coscientist-eteocypriot-ending-census-2026-12-17.txt`. All 178 pinned IG records checked against upstream TEI titles; 21 entries carry Eteocypriot labels, five with uncertain attribution kept separate; IG 5-7 treated as alternative editions of already-studied units, not new objects. Descriptive and post-exposure only; no verdict change |
+
+Totals after Round T and the C-E-19 half-discharge
+update, recounted from the data rows: 262 rows —
+231 done, 9 accepted, 0 open, 22 rejected. Row
+C-E-19 stays accepted (ICS 196 half discharged,
+Steele remainder outstanding, per its in-cell update
+above); the nine Round T rows stand done.
 
 **AI disclosure:** this ledger was compiled by an AI agent
 (Muse, via Muse) at the direction of Tristen Pierson,

@@ -26,3 +26,36 @@ records change governed by the dated note in `spec.md`.
 - TC-091-R5: `python3 tools/governance/check_change_gate.py --base
   <main-sha>` passes with this spec as the governing bundle, and the
   Spec 132 gate tests pass locally. Hosted CI is not claimed.
+
+The cases below cover the 2026-12-18 records change governed by
+the dated 2026-12-18 note in `spec.md` (Round T dispositions,
+C-E-19 half-discharge, totals restatement).
+
+- TC-091-R6: the ledger carries exactly nine new data rows, T-I-1
+  to T-I-3, T-M-1 to T-M-3, and T-E-1 to T-E-3, in a single Round T
+  section; each row's status cell is exactly `done`, names its
+  card's date and title, points at the verbatim saved output under
+  the goal's `hidden_files/nightly-research-check/outputs/`, and
+  records that no standing, verdict, score, or tally moved.
+- TC-091-R7: row C-E-19 keeps its prior text verbatim as a prefix,
+  gains exactly one dated 2026-12-18 in-cell append, and its status
+  cell stays exactly `accepted`; the append names the custody path
+  and SHA-256 of the Masson portion copy (arrived 2026-12-01),
+  Spec 117 and its two 2026-12-04 execution passes as the
+  discharge of the ICS 196 half, and the Steele remainder (letter
+  sent 2026-11-23, Gmail `1a208a7c1359beeb`, reply outstanding) as
+  the reason the row is not closed.
+- TC-091-R8: the post-publication totals lines read 253 rows —
+  222 done, 9 accepted, 0 open, 22 rejected, with a dated
+  restatement note naming the C-M-23 reopening as the cause; a
+  recount of all data-row status cells in the landed ledger gives
+  262 rows — 231 done, 9 accepted, 0 open, 22 rejected, matching
+  the Round T totals statement.
+- TC-091-R9: the diff touches no code, corpus, claim, or generated
+  layer; `aee-claims.json` and the epistemic claims ledger are
+  unchanged, so no intake or cascade is triggered; no sealed or
+  restricted material is present.
+- TC-091-R10: `python3 tools/governance/check_change_gate.py
+  --base <main-sha>` passes with this spec as the governing
+  bundle, and the Spec 132 gate tests pass locally. Hosted CI is
+  read per job and claimed only as it reports.

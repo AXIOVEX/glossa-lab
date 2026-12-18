@@ -398,3 +398,62 @@ restricted material; C-M-23 closes only on a CODECHECK certificate.
 `test-cases.md` is added in the same change to complete this spec's
 governing bundle under Spec 132; it states the checks for this
 records change and does not rewrite the spec's historical tests.
+
+---
+
+## Records note (2026-12-18) — Round T dispositions, C-E-19 half-discharge, totals restatement
+
+This dated note governs one records-only change under the Spec 132
+change gate, in `records/coscientist-recommendations-ledger.md`,
+the canonical Co-scientist recommendations ledger that lives in
+this spec's records. It carries three parts, all approved by the
+owner on 2026-12-18 ("Disposition the 9 cards and C-E-19 in the
+ledger") after the read-only check filed at the goal's
+`hidden_files/coscientist-check-2026-12-18/report.md`:
+
+1. **Round T rows.** Nine Co-scientist suggestion cards (three per
+   front, dated 2026-12-12, 2026-12-14, and 2026-12-16) were run
+   to completion by the nightly research check and filed as leads
+   only, with no ledger rows entered. They are now logged once as
+   rows T-I-1 to T-I-3, T-M-1 to T-M-3, and T-E-1 to T-E-3, each
+   standing `done` on its completed run with the verbatim saved
+   output as the evidence pointer, and each recording that the run
+   is an exploratory lead and that no standing, verdict, score, or
+   tally moved.
+2. **C-E-19 half-discharge.** A dated in-cell append to row C-E-19
+   only; prior row text is preserved verbatim as a prefix and the
+   row status stays exactly `accepted`. The append records that
+   the ICS 196 half is discharged: the Natalie Smith
+   interlibrary-loan portion copy arrived in program custody on
+   2026-12-01 (`glossa-custody/spec096/ics196-masson-ill-2026-12-01/masson-ics-pp206-209.pdf`,
+   SHA-256 `629d6829234b6c3b2bc0ef28c30e63e0515147275f3e401866389cd24809d72f`)
+   and the independent edition check it gated was executed as
+   Spec 117 (registered 2026-12-01; two independent execution
+   passes ran 2026-12-04). The Steele second-reader remainder
+   (letter approved and sent 2026-11-23, Gmail
+   `1a208a7c1359beeb`; reply outstanding) keeps the row accepted
+   and open on that remainder only. The ledger's status vocabulary
+   has no half-done status and the row's halves are recorded in one
+   cell, so `accepted` on the named remainder is the honest state,
+   on the same pattern as the row's 2026-11-29 classification
+   correction.
+3. **Totals restatement.** The post-publication cycle totals
+   printed on 2026-11-30 (223 done / 8 accepted) carried forward
+   the 2026-11-29 closure of C-M-23, withdrawn when the row
+   reopened on 2026-12-04, and were never restated. They are
+   corrected in place to 222 done / 9 accepted on the 2026-12-18
+   recount, with a dated restatement note, on the L-M-6 precedent.
+   After Round T, the ledger's totals, recounted from the data
+   rows, stand at 262 rows — 231 done, 9 accepted, 0 open,
+   22 rejected.
+
+Boundaries: no verdict, standing, count (beyond the totals
+restatement itself), claim, corpus, code, or generated layer
+changes; the epistemic claims ledger (`claims.jsonl`) is
+untouched and no claim standing changes. No new AEE claim is
+minted for records-only ledger dispositions, so the existing
+claims in `aee-claims.json` (each with falsification tests and a
+`source_ref`) stand unchanged and no ledger intake or cascade is
+triggered; no sealed or restricted material. The checks for this
+records change are stated in `test-cases.md` (TC-091-R6 to
+TC-091-R10), which does not rewrite the spec's historical tests.
