@@ -695,6 +695,22 @@ Digital source actually consulted for Spec 130 (2026-12-10): DSAL, dsal.uchicago
 > Nadu - A Morphological Study.* Chennai: Tamil Nadu State Department of
 > Archaeology.
 
+### E.6 Kittel — *A Kannada-English Dictionary*, revised edition
+
+**Used in:** Spec 133 — the five source-checked Kannada cognate rows of
+`research/indus/kannada_cognates_strict5.csv` (PR #925).
+
+> Kittel, Ferdinand. *A Kannada-English Dictionary.* Revised edition.
+> Mangalore / Madras: University of Madras, 1968–1971 (the revised
+> edition issued in parts, 1968–1971; the original edition is 1894).
+
+Digital source actually consulted for Spec 133 (audit 2026-12-14, DEDR
+page re-read 2026-12-18): DSAL, dsal.uchicago.edu/dictionaries/kittel.
+Reference use only: headword forms, entry numbers, page numbers, and
+short glosses are recorded in the CSV; no DSAL entry text is
+reproduced. Entry and page facts for the five rows are pinned in
+`specs/133-kannada-cognate-strict5/records/audit-2026-12-18.md`.
+
 ---
 
 ## F. Bahrain / Dilmun / Persian Gulf contact zone
