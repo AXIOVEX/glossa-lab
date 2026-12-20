@@ -59,3 +59,32 @@ C-E-19 half-discharge, totals restatement).
   --base <main-sha>` passes with this spec as the governing
   bundle, and the Spec 132 gate tests pass locally. Hosted CI is
   read per job and claimed only as it reports.
+
+The cases below cover the 2026-12-20 records change governed by
+the dated 2026-12-20 note in `spec.md` (Round U dispositions).
+
+- TC-091-R11: the ledger carries exactly ten new data rows,
+  U-I-1 to U-I-3, U-E-1 to U-E-6, and U-W-1, in a single Round U
+  section; each row's status cell is exactly `done`, names its
+  card's date and title, points at the verbatim saved output (the
+  four 2026-12-18 cards under the goal's
+  `hidden_files/nightly-research-check/outputs/`, the six
+  2026-12-19 cards under the goal's
+  `hidden_files/coscientist-run-2026-12-19/outputs/`), and records
+  that no standing, verdict, score, or tally moved.
+- TC-091-R12: a recount of all data-row status cells in the
+  landed ledger gives 272 rows — 241 done, 9 accepted, 0 open,
+  22 rejected, matching the Round U totals statement; no other
+  row's text or status changed, and the two Indus merge-control
+  cards (2026-12-18 matched controls; 2026-12-19 fixed anchors)
+  are logged as two distinct rows, not one card counted twice.
+- TC-091-R13: the diff touches no code, corpus, claim, or
+  generated layer; `aee-claims.json` and the epistemic claims
+  ledger are unchanged, so no intake or cascade is triggered; no
+  sealed or restricted material is present; the 2026-12-19
+  iteration outputs (the program's own follow-up briefs) carry no
+  ledger rows.
+- TC-091-R14: `python3 tools/governance/check_change_gate.py
+  --base <main-sha>` passes with this spec as the governing
+  bundle, and the Spec 132 gate tests pass locally. Hosted CI is
+  read per job and claimed only as it reports.

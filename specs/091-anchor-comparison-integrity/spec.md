@@ -457,3 +457,43 @@ claims in `aee-claims.json` (each with falsification tests and a
 triggered; no sealed or restricted material. The checks for this
 records change are stated in `test-cases.md` (TC-091-R6 to
 TC-091-R10), which does not rewrite the spec's historical tests.
+
+---
+
+## Records note (2026-12-20) — Round U dispositions
+
+This dated note governs one records-only change under the Spec 132
+change gate, in `records/coscientist-recommendations-ledger.md`,
+the canonical Co-scientist recommendations ledger that lives in
+this spec's records. Ten Co-scientist suggestion cards that were
+run to completion and filed as leads only, with no ledger rows
+entered, are now logged once as rows U-I-1 to U-I-3, U-E-1 to
+U-E-6, and U-W-1: four cards dated 2026-12-18, run by the nightly
+research check that night (recorded at the goal's
+`hidden_files/nightly-research-check/2026-12-18.md`), and six
+cards dated 2026-12-19, run the same morning on the owner's order
+(recorded at the goal's
+`hidden_files/coscientist-run-2026-12-19/record.md`). The change
+is made on the owner's order of 2026-12-20 ("Fix all blockers and
+get back to progress"). Each row stands `done` on its completed
+run with the verbatim saved output as the evidence pointer, and
+each records that the run is an exploratory lead and that no
+standing, verdict, score, or tally moved. Two of the ten are
+companion Indus merge-control designs (matched controls, card of
+2026-12-18; fixed anchors, card of 2026-12-19); they are logged
+as the distinct cards they are, not as one card run twice. After
+Round U, the ledger's totals, recounted from the data rows, stand
+at 272 rows — 241 done, 9 accepted, 0 open, 22 rejected.
+
+Boundaries: no verdict, standing, count (beyond the totals
+statement itself), claim, corpus, code, or generated layer
+changes; the epistemic claims ledger (`claims.jsonl`) is
+untouched and no claim standing changes. No new AEE claim is
+minted for records-only ledger dispositions, so the existing
+claims in `aee-claims.json` (each with falsification tests and a
+`source_ref`) stand unchanged and no ledger intake or cascade is
+triggered; no sealed or restricted material. The follow-up
+iteration briefs the program itself sent on 2026-12-19 are not
+suggestion cards and are not dispositioned here. The checks for
+this records change are stated in `test-cases.md` (TC-091-R11 to
+TC-091-R14), which does not rewrite the spec's historical tests.
