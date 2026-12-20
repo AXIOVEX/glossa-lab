@@ -155,3 +155,13 @@ is reported exactly as its criteria read: REPRODUCED, DIVERGED
   owner's approval, design only (4.5). Claims C097-7..C097-11.
   The benchmark's verdicts (Stages 1–3) stand as scoped and are
   not reopened by the campaign.
+
+- **Development-only export (2026-12-20).** A dated record
+  under this spec, `records/development-export-2026-12-20.md`,
+  files a development-only export of the nonfunerary
+  pattern-occurrence census under the Stage 4 freeze v2
+  split (271 rows; claims C097-DE-1..5; test cases
+  TC-097-DE-01..06, filed in this spec's `test-cases.md`,
+  created with that landing). It changes no benchmark or
+  campaign verdict and consumes no held-out, sealed, or
+  reserve material.
