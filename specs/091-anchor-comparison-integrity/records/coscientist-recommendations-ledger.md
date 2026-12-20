@@ -1784,6 +1784,71 @@ C-E-19 stays accepted (ICS 196 half discharged,
 Steele remainder outstanding, per its in-cell update
 above); the nine Round T rows stand done.
 
+## Round U — suggestion cards of 2026-12-18 and 2026-12-19, dispositioned 2026-12-20
+
+Ten suggestion cards from the Co-scientist account
+Suggestions feed: four dated 2026-12-18, run to
+completion by the nightly research check that night,
+and six dated 2026-12-19, run to completion the same
+morning on the owner's order ("Do this (see
+attached), and all others"). The four nightly outputs
+are saved verbatim at the goal's
+`hidden_files/nightly-research-check/outputs/`, and
+the run is recorded in the goal's
+`hidden_files/nightly-research-check/2026-12-18.md`;
+the six morning outputs are saved verbatim at the
+goal's `hidden_files/coscientist-run-2026-12-19/outputs/`,
+and the run is recorded in the goal's
+`hidden_files/coscientist-run-2026-12-19/record.md`.
+Both runs filed all ten as leads only and entered no
+ledger rows. On the owner's order of 2026-12-20
+("Fix all blockers and get back to progress"), the
+ten are logged once here, each done on its completed
+run with the saved output as the evidence pointer,
+following this ledger's precedent for a completed
+suggestion run. Every run is an exploratory lead, not
+a registered study and not a program finding; no
+standing, verdict, score, or tally moved in any of
+them. Two of the ten are companion Indus
+merge-control designs and are logged as the distinct
+cards they are: U-I-1 (card of 2026-12-18) calibrates
+the M026/M072 merge impact against matched controls,
+and U-I-2 (card of 2026-12-19) scores the merges
+against fixed anchors; neither is a re-run of the
+other. The follow-up iteration briefs the program
+itself sent on 2026-12-19 are not suggestion cards
+and carry no rows here.
+
+### Indus rows
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| U-I-1 | Calibrate Indus sign-merge impacts against matched controls (card of 2026-12-18) | done | Suggestion executed as a lead by the nightly research check on 2026-12-18; output saved verbatim at the goal's `hidden_files/nightly-research-check/outputs/coscientist-indus-sign-merge-controls-2026-12-18.txt`. M026/M072 falls at the 47.0th TV percentile among 1,540 primary matched controls, so its leading raw impact is not unusual under this matching design; the selected M222 pairs fall at the 63.8th-76.3rd percentiles; exact-bin matching leaves only 40 control pairs built from 14 labels, a narrower dependent reference set the memo makes explicit. Descriptive and aggregate-only (the output labels its rows conditional descriptive only); not evidence for merging; no standing moved |
+| U-I-2 | Compare fixed-anchor controls for your Indus sign merges (card of 2026-12-19) | done | Suggestion executed as a lead on the owner's order on 2026-12-19; output saved verbatim at the goal's `hidden_files/coscientist-run-2026-12-19/outputs/fixed-anchor-controls.txt`. All 538 fixed-anchor merge scores completed and validated: M222 has 17 exact-match partners and 42 binary/wide-bin partners; M026 has 4 exact, 56 binary, and 60 wide-bin partners. Both exact strata are sparse and the output retains its warnings. A fixed-anchor control design distinct from the matched-controls design of U-I-1; no standing moved |
+| U-I-3 | Map 179 Mohenjo-Daro seals into your sign inventory (card of 2026-12-19) | done | Suggestion executed as a lead on the owner's order on 2026-12-19; output saved verbatim at the goal's `hidden_files/coscientist-run-2026-12-19/outputs/mohenjo-daro-seal-mapping.txt`. The run reproduced the 768 clean / 202 ambiguous / 33 unmapped token counts; the conservative comparison retains 678 tokens and 384 adjacent pairs across 172 single-line sides, covering 130 of 372 Stage 2/3 labels; all 179 objects already occur in the program archive; legacy canonical-label discrepancies are documented, not silently repaired. Descriptive coverage only; no standing moved |
+
+### Eteocypriot rows
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| U-E-1 | Align IG 5 and 6 with the frozen Amathus transcription (card of 2026-12-18) | done | Suggestion executed as a lead by the nightly research check on 2026-12-18; output saved verbatim at the goal's `hidden_files/nightly-research-check/outputs/coscientist-eteocypriot-ig5-ig6-amathus-2026-12-18.txt`. Sign-by-sign edition concordance saved once in the "Amathus IG5-6 edition concordance" folder: Perna P0 and IG G segmentations retained separately and never summed; unit-cost global edit alignment with no alternative optimal paths under the declared cost; the frozen ICS 195 l.2 4:1 representation block retained explicitly; IG 5 = ICS 194 and IG 6 = ICS 195 are two catalogue units, not four witnesses, and physical independence is not asserted. All material already exposed (Perna chapter read 2026-11-22); no holdout or prospective test; no standing moved |
+| U-E-2 | Measure source-cluster concentration of Eteocypriot ending neighborhoods (card of 2026-12-18) | done | Suggestion executed as a lead by the nightly research check on 2026-12-18; output saved verbatim at the goal's `hidden_files/nightly-research-check/outputs/coscientist-eteocypriot-cluster-concentration-2026-12-18.txt`. Cluster-level incidence of the frozen -se/-na/-i/-ti endings across 13 additional unqualified-label and 5 uncertain-language catalogue units, with IG 5/6/7 kept as baseline alternate editions and ICS 194/195 tested both separately and as a possible common-source cluster; per-unit multiplicities, G/L/P boundary sensitivity, and leave-one-unit-out rows computed with no formula errors. Descriptive and post-exposure only, with no new significance tests; no standing moved |
+| U-E-3 | Build an edition-stable Eteocypriot ending-context table (card of 2026-12-19) | done | Suggestion executed as a lead on the owner's order on 2026-12-19; output saved verbatim at the goal's `hidden_files/coscientist-run-2026-12-19/outputs/edition-stable-ending-context-table.txt`. Locus-linked comparison with the strict label-and-status and label-only intersections kept separate: three immediate-left contexts survive across multiple catalogue units; no fully observed two- or three-left context does; the possible common ICS 194/195 cluster remains explicit. Descriptive and post-exposure only; no standing moved |
+| U-E-4 | Calibrate Eteocypriot candidate contexts against other endings (card of 2026-12-19) | done | Suggestion executed as a lead on the owner's order on 2026-12-19; output saved verbatim at the goal's `hidden_files/coscientist-run-2026-12-19/outputs/calibrate-candidate-contexts.txt`. Primary comparison completed with the evidence layers kept separate (G/L/P retained separately; the FROZEN_COMMON scenario collapses the possible ICS 194/195 cluster while FROZEN_SEPARATE does not assert independence; no joint evidence-total scenario); formula validation passed with zero errors. Post-exposure calibration on already-exposed material (Perna chapter read in full 2026-11-22); no standing moved |
+| U-E-5 | Build a source-cluster map for Amathus inscriptions (card of 2026-12-19) | done | Suggestion executed as a lead on the owner's order on 2026-12-19; output saved verbatim at the goal's `hidden_files/coscientist-run-2026-12-19/outputs/source-cluster-map-amathus.txt`. Source map completed without new image reading or physical-object assertions; no physical same-object or fragment-join link established; 6,696 spreadsheet formulas recalculated without errors. Descriptive only; no standing moved |
+| U-E-6 | Measure out-of-unit prediction for Eteocypriot endings (card of 2026-12-19) | done | Suggestion executed as a lead on the owner's order on 2026-12-19; output saved verbatim at the goal's `hidden_files/coscientist-run-2026-12-19/outputs/out-of-unit-prediction.txt`. All 13 whole-unit folds completed: candidate-only prediction improves slightly over the frequency baseline, all-ending prediction does not; only four held units have eligible candidate terminals. Exploratory and post-exposure; no verdict change |
+
+### ELSEWHERE rows
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| U-W-1 | Build a worked evidential-independence case for Elsewhere (card of 2026-12-18) | done | Suggestion executed as a lead by the nightly research check on 2026-12-18; output saved verbatim at the goal's `hidden_files/nightly-research-check/outputs/coscientist-elsewhere-evidential-independence-2026-12-18.txt`. A worked case built on the already-documented Amathus same-object editions, distinguishing a checker outside the sandbox from evidence that is actually independent; counts re-enumerated from the 54 aligned rows matched all 20 supplied ending-count records, which the output itself notes was one calculation implementation, not a test of code independence. Post-exposure analysis; no candidate, registration, or historical verdict changed |
+
+Totals after Round U, recounted from the data
+rows: 272 rows — 241 done, 9 accepted, 0 open,
+22 rejected. The ten Round U rows stand done; no
+other row's disposition changed in this round.
+
 **AI disclosure:** this ledger was compiled by an AI agent
 (Muse, via Muse) at the direction of Tristen Pierson,
 per constitution sec. VI. It compiles dispositions of
