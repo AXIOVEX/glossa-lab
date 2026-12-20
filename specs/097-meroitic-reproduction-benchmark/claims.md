@@ -198,3 +198,87 @@ record that treats a specialist's silence as assent.
 *Does not establish:* that expert confirmation would substitute
 for the registered tests — it is an independent check layered
 on them, and challenges enter the record as evidence.
+
+
+## Development-only export claims (2026-12-20)
+
+Filed with `records/development-export-2026-12-20.md`, the
+development-only Meroitic frame-occurrence export built
+under this spec's campaign freeze v2.
+
+**C097-DE-1.** The export at
+`records/meroitic-dev-frame-occurrences-v1.csv` contains
+exactly 271 data rows: the nonfunerary, development-partition
+rows of the pinned source workbook
+(`pattern_occurrences.csv`, SHA-256 feb7178701…), over 78
+text groups, 93 patterns, and 54 REM inscriptions
+(royal-temple 98, document 96, graffito 62, other 15).
+
+*Falsifier:* A rebuild with the filed builder
+(`tools/build_meroitic_dev_export.py`) from the pinned
+inputs producing any other count, or one exported row that
+is funerary or held out under the freeze rule.
+
+*Does not establish:* That the 271 rows are the whole
+development corpus, or that any pattern in them is a frame
+of any particular inventory; the export is the workbook's
+occurrence census filtered by partition, nothing more.
+
+**C097-DE-2.** No exported row belongs to a held-out,
+sealed, reserve, or outside-basis text: on every row,
+`text_sha256` is the SHA-256 of the row's `open_text`, the
+text is one of the freeze basis's 368 distinct texts, and
+SHA-256(text) mod 10 is not 0.
+
+*Falsifier:* One exported row whose `text_sha256` differs
+from the SHA-256 of its `open_text`, whose hash is 0 mod
+10, or whose text is absent from the basis of the pinned
+corpus.
+
+*Does not establish:* That development texts are
+unpublished or unexposed; they are the program's working
+partition and were previously exposed, which is the
+export's premise.
+
+**C097-DE-3.** The campaign freeze v2 split reproduces on
+the pinned corpus exactly as filed: 368 distinct texts,
+335 development / 33 held out, and the strata table
+funerary 223/16, royal-temple 41/10, document 42/5,
+graffito 22/2, other 7/0.
+
+*Falsifier:* A recomputation from the pinned
+`inscriptions.jsonl` yielding any other census or strata
+count.
+
+*Does not establish:* That the freeze's split is a good
+split; only that the definition this export consumes is
+the definition that was frozen.
+
+**C097-DE-4.** The exclusion accounting closes: the source
+workbook's 3,443 rows are exactly the 271 exported rows,
+plus 40 nonfunerary held-out rows, plus 106 nonfunerary
+outside-basis rows, plus 3,026 funerary rows (themselves
+2,788 development / 188 held out / 50 outside basis), with
+no row unaccounted and no row counted twice.
+
+*Falsifier:* A recount of the pinned workbook under the
+filed classification producing any other split, or one row
+in two classes.
+
+*Does not establish:* That the outside-basis rows are
+unimportant; it establishes only that the freeze assigns
+them no partition and they are therefore withheld.
+
+**C097-DE-5.** The export carries no meaning assignments,
+no affiliation content, no standings, and no verdict
+language: its fields are the workbook's occurrence,
+source, and context fields plus `partition` and
+`text_sha256`.
+
+*Falsifier:* A field or row of the export assigning a
+meaning, an affiliation, or a standing to any pattern or
+text.
+
+*Does not establish:* Anything about what the two unlocked
+iterations will find; their outputs are leads under their
+own briefs, not findings of this spec.

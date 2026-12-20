@@ -1,0 +1,46 @@
+{
+ "exclusions": {
+  "funerary_scope": {
+   "development": 2788,
+   "held_out": 188,
+   "no_corpus_row": 0,
+   "outside_basis": 50
+  },
+  "nonfunerary_held_out": 40,
+  "nonfunerary_no_corpus_row": 0,
+  "nonfunerary_outside_basis": 106
+ },
+ "exported_inscriptions_rem": 54,
+ "exported_patterns": 93,
+ "exported_rows": 271,
+ "exported_text_groups": 78,
+ "freeze_census_reproduced": {
+  "development": 335,
+  "distinct": 368,
+  "held_out": 33
+ },
+ "freeze_strata_reproduced": {
+  "document": [
+   42,
+   5
+  ],
+  "funerary": [
+   223,
+   16
+  ],
+  "graffito": [
+   22,
+   2
+  ],
+  "other": [
+   7,
+   0
+  ],
+  "royal_temple": [
+   41,
+   10
+  ]
+ },
+ "genre_stratum_disagreements": 0,
+ "source_workbook_rows": 3443
+}
