@@ -12,7 +12,9 @@
       DSAL-verified numbers and pages
 - [x] AEE after-plan assessment filed; change gate against main;
       ledger gate in PR scope; ruff on changed Python
-- [ ] Landing leg (separate owner decision): push bundle to the
+- [x] Landing leg (separate owner decision): push bundle to the
       contributor branch, fork CI approval, ledger intake and full
       cascade over the registration commit, full local lanes, merge
-      decision
+      decision. Landed 2026-12-18 via PR #925 (merge 4ccffc33);
+      fork CI run 50318860319 approved, success; intake and cascade
+      commit 2b769e63; lanes in records/landing-lanes-2026-12-18.md
