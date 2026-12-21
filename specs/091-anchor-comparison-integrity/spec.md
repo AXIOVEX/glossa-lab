@@ -497,3 +497,39 @@ iteration briefs the program itself sent on 2026-12-19 are not
 suggestion cards and are not dispositioned here. The checks for
 this records change are stated in `test-cases.md` (TC-091-R11 to
 TC-091-R14), which does not rewrite the spec's historical tests.
+
+---
+
+## Records note (2026-12-21) — GitHub issue #930 suggestion entered as row X-1
+
+This dated note governs one records-only change under the Spec 132
+change gate, in `records/coscientist-recommendations-ledger.md`,
+the canonical Co-scientist recommendations ledger that lives in
+this spec's records. One outside suggestion is logged once as row
+X-1: the audit question posed in GitHub issue #930 (opened by
+Mqrius on 2026-12-20, a methodology note on falsifier-first agent
+loops), namely what non-crashing assumptions baked into the
+program's still-passing checks, in their representation choices
+(canonicalization, pooling, anchoring, phonetic framing), a
+claim-scoped pass would not surface. The entry is made on the
+maintainer's public commitment in the reply to that issue on
+2026-12-21
+(https://github.com/AXIOVEX/glossa-lab/issues/930#issuecomment-7922794190).
+The row stands `open`, awaiting a disposition, under the ledger's
+own rule for a row whose disposition could not be established
+from the record; no disposition is made by this change. After
+this entry, the ledger's totals, recounted from the data rows,
+stand at 273 rows — 241 done, 9 accepted, 1 open, 22 rejected.
+
+Boundaries: no verdict, standing, count (beyond the totals
+statement itself), claim, corpus, code, or generated layer
+changes; the epistemic claims ledger (`claims.jsonl`) is
+untouched and no claim standing changes. No new AEE claim is
+minted for a records-only ledger entry, so the existing claims in
+`aee-claims.json` (each with falsification tests and a
+`source_ref`) stand unchanged and no ledger intake or cascade is
+triggered; no sealed or restricted material. The issue's
+remaining material carries no rows and is not dispositioned here.
+The checks for this records change are stated in `test-cases.md`
+(TC-091-R15 to TC-091-R18), which does not rewrite the spec's
+historical tests.
