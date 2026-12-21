@@ -88,3 +88,27 @@ the dated 2026-12-20 note in `spec.md` (Round U dispositions).
   --base <main-sha>` passes with this spec as the governing
   bundle, and the Spec 132 gate tests pass locally. Hosted CI is
   read per job and claimed only as it reports.
+
+The cases below cover the 2026-12-21 records change governed by
+the dated 2026-12-21 note in `spec.md` (GitHub issue #930
+suggestion entered as row X-1).
+
+- TC-091-R15: the ledger carries exactly one new data row, X-1,
+  in a single outside-suggestion section for GitHub issue #930;
+  its status cell is exactly `open`, the row names its source
+  (Mqrius, issue #930 of 2026-12-20) and the maintainer
+  commitment it discharges (the reply of 2026-12-21, comment
+  7922794190), and records that it awaits disposition and that
+  no standing, verdict, score, or tally moved.
+- TC-091-R16: a recount of all data-row status cells in the
+  landed ledger gives 273 rows — 241 done, 9 accepted, 1 open,
+  22 rejected, matching the entry's totals statement; no other
+  row's text or status changed.
+- TC-091-R17: the diff touches no code, corpus, claim, or
+  generated layer; `aee-claims.json` and the epistemic claims
+  ledger are unchanged, so no intake or cascade is triggered;
+  no sealed or restricted material is present.
+- TC-091-R18: `python3 tools/governance/check_change_gate.py
+  --base <main-sha>` passes with this spec as the governing
+  bundle, and the Spec 132 gate tests pass locally. Hosted CI is
+  read per job and claimed only as it reports.

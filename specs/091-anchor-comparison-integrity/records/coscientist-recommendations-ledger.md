@@ -1854,3 +1854,39 @@ other row's disposition changed in this round.
 per constitution sec. VI. It compiles dispositions of
 record; it adjudicates nothing and changes no standing,
 class, verdict, or tally.
+
+## Outside suggestion — GitHub issue #930 (2026-12-20), entered 2026-12-21
+
+One suggestion from outside the Co-scientist loop: GitHub
+issue #930, opened by Mqrius on 2026-12-20, a methodology
+note on falsifier-first agent loops, filed with an
+AI-assistance disclosure and stated by its author as not a
+spec submission or feature request. Among its sparks for
+this repo, the issue poses one question as an audit
+prompt: what non-crashing assumptions baked into the
+program's still-passing checks (representation choices in
+canonicalization, pooling, anchoring, and phonetic
+framing) would a claim-scoped pass not surface. In the
+maintainer's reply of 2026-12-21
+(https://github.com/AXIOVEX/glossa-lab/issues/930#issuecomment-7922794190),
+the program committed to entering that question in this
+ledger for a disposition rather than leaving it as a
+remark; this entry discharges that commitment. The row
+stands open under this ledger's rule that a row whose
+disposition could not be established from the record is
+left open and says so: no disposition has been made, and
+none is recorded or implied by the entry. The issue's
+remaining material (the warm-forking suggestion and the
+joint non-linguistic encoding spark) carries no row here;
+the reply invited the encoding idea through the intake
+path if its author wants it tested, and no such intake
+has been made.
+
+| ID | Recommendation (one line) | Status | Evidence / reason |
+|---|---|---|---|
+| X-1 | Audit the still-passing checks for non-crashing assumptions baked into their representation choices (canonicalization, pooling, anchoring, phonetic framing) that a claim-scoped pass would not surface (GitHub issue #930) | open | Entered 2026-12-21 on the maintainer's commitment in the reply to GitHub issue #930 (opened by Mqrius, 2026-12-20): https://github.com/AXIOVEX/glossa-lab/issues/930#issuecomment-7922794190. Awaiting disposition; no disposition is recorded or implied by this entry; no standing, verdict, score, or tally moved |
+
+Totals after the issue #930 entry, recounted from the
+data rows: 273 rows — 241 done, 9 accepted, 1 open,
+22 rejected. The one new row stands open; no other
+row's disposition changed in this entry.
