@@ -7,3 +7,5 @@
 - [x] CI governance job, permissions, strict installs/evidence
 - [x] CODEOWNERS, pull-request template, CONTRIBUTING, licensing files
 - [x] Lanes 1/2/3 local, patch exported, not landed
+- [x] CONTRIBUTORS.md published at repository root, 2026-12-26, with README
+  and CONTRIBUTING links (records/contributors-publication-2026-12-26.md)

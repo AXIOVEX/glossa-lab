@@ -294,6 +294,7 @@ The programme's provenance registry is indexed publicly on the Open Science Fram
 | `AGENTS.md` | Agent operating rules — read first every session |
 | `LEDGER.md` | Append-only session ledger — the sole continuity authority |
 | `CITATIONS.md` | Research data citation registry |
+| `CONTRIBUTORS.md` | Who contributed code, research, corrections, data, checking, or material assistance |
 | `docs/governance/` | Hard rules, session protocol, roles, verification |
 | `docs/USER_GUIDE.md` | Full user guide (all panels) |
 | `docs/architecture.md` | System architecture |
