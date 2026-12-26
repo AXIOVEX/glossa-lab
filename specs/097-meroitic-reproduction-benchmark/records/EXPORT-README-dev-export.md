@@ -54,6 +54,12 @@ partition), and 3,026 funerary rows as a scope exclusion
 (2,788 development / 188 held out / 50 outside basis).
 3,443 = 271 + 40 + 106 + 3,026.
 
+**Correction (2026-12-26):** the export contains 53 REM
+inscriptions, not 54. The 54 above counts the distinct
+raw values of the `rem` column, which include the blank
+carried by the 99 non-REM rows. See
+`records/development-export-rem-count-correction-2026-12-26.md`.
+
 ## Reading the rows
 
 Each row is one pattern occurrence in one development

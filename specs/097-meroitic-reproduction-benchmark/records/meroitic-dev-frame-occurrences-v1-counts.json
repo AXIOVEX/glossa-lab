@@ -11,6 +11,7 @@
   "nonfunerary_outside_basis": 106
  },
  "exported_inscriptions_rem": 54,
+ "exported_inscriptions_rem_correction_2026_12_26": "Correction 2026-12-26: the value 54 counts the distinct raw values of the rem column, including the empty string carried by the 99 non-REM rows (53 numbers + 1 blank). The export contains 53 REM inscriptions. See records/development-export-rem-count-correction-2026-12-26.md.",
  "exported_patterns": 93,
  "exported_rows": 271,
  "exported_text_groups": 78,
