@@ -1882,11 +1882,23 @@ the reply invited the encoding idea through the intake
 path if its author wants it tested, and no such intake
 has been made.
 
+Disposition, 2026-12-26: row X-1 is accepted as a
+standing audit practice, already instantiated, on the
+basis recorded in the row. Warm forking as a named
+mechanism remains unsettled, exactly as the maintainer's
+reply of 2026-12-21 left it.
+
 | ID | Recommendation (one line) | Status | Evidence / reason |
 |---|---|---|---|
-| X-1 | Audit the still-passing checks for non-crashing assumptions baked into their representation choices (canonicalization, pooling, anchoring, phonetic framing) that a claim-scoped pass would not surface (GitHub issue #930) | open | Entered 2026-12-21 on the maintainer's commitment in the reply to GitHub issue #930 (opened by Mqrius, 2026-12-20): https://github.com/AXIOVEX/glossa-lab/issues/930#issuecomment-7922794190. Awaiting disposition; no disposition is recorded or implied by this entry; no standing, verdict, score, or tally moved |
+| X-1 | Audit the still-passing checks for non-crashing assumptions baked into their representation choices (canonicalization, pooling, anchoring, phonetic framing) that a claim-scoped pass would not surface (GitHub issue #930) | accepted | Entered 2026-12-21 on the maintainer's commitment in the reply to GitHub issue #930 (opened by Mqrius, 2026-12-20): https://github.com/AXIOVEX/glossa-lab/issues/930#issuecomment-7922794190. DISPOSITION 2026-12-26: ACCEPTED as a standing audit practice, already instantiated. The frame-questioning mechanisms the maintainer's reply named are the operating instances of the audit this row asks for: this recommendations ledger itself, the contributor merge path, and the expert-letter route; the program-wide audit of 2026-12-04/05 and the Spec 130 DEDR correction (PR #920), in which an outside contributor (shivaraj-arch, Spec 133, PR #925) caught hardcoded dictionary values that every internal check had passed, are the practice in action. The audit question is therefore answered by the program's standing machinery rather than by a one-off pass. Warm forking as a named mechanism remains unsettled, exactly as the maintainer's reply left it. No standing, verdict, or score beyond this row's own status moved |
 
 Totals after the issue #930 entry, recounted from the
 data rows: 273 rows — 241 done, 9 accepted, 1 open,
 22 rejected. The one new row stands open; no other
 row's disposition changed in this entry.
+
+Totals after the X-1 disposition of 2026-12-26,
+recounted from the data rows: 273 rows — 241 done,
+10 accepted, 0 open, 22 rejected. Only row X-1 moved
+(open to accepted); no other row's disposition
+changed.
