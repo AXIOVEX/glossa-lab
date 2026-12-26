@@ -26,7 +26,8 @@ issue or a small pull request with the sourced change and its evidence. If the
 maintainer invites the change in, the maintainer registers the spec bundle
 (`specs/NNN-name/` with claims, falsifiers, and test cases) and adds it to
 your branch or pull request before merge, and runs the ledger intake. Your
-commits stay yours and your credit stays on them.
+commits stay yours and your credit stays on them. Contributors are credited
+in `CONTRIBUTORS.md`.
 
 If you already work in the spec flow, include the bundle yourself:
 `specs/NNN-name/spec.md`, `test-cases.md`, and `aee-claims.json` where every
