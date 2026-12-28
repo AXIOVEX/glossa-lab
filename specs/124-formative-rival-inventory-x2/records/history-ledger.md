@@ -76,3 +76,43 @@
   commissionable as a separate follow-up and is not executed
   or commissioned by this amendment. No claim standing
   changes.
+- 2026-12-28 — X2 execution landing (T011), on the
+  owner's commission of the same day ("I want the
+  follow-up now") and under the owner's processing
+  approval for the custody trees and this spec's
+  tooling (records/execution-2026-12-28.py,
+  records/execution-results-2026-12-28.json,
+  records/execution-outcome-2026-12-28.md). The test
+  ran exactly as registered over the amended
+  inventory: templates fitted on development (pooled
+  R-LEX 643, R-FORM 199, R-NAME 200, R-FORMULA 6), the
+  §5 self-check passed for every applicable template
+  (R-LEX, R-FORM, R-NAME; R-FORMULA not applicable at
+  pooled held 0 and therefore not a validated
+  template), and the six candidates were scored on
+  held under the pinned null (one Random(12401)
+  stream, B = 999, nearest-rank 99th percentile). No
+  candidate meets the bar; all six file UNRESOLVED.
+  soreyi, the only scoreable candidate, is best fit
+  by the unvalidated formula template and files
+  UNRESOLVED under the F-9 rule — and its margin
+  (9.52 nats against a null p99 of 10.38) fails bar
+  legs (ii) and (iii) on its face besides; the other
+  five file on insufficient held data (2, 1, 0, 2, 0
+  held occurrences; the two zero-held candidates file
+  best and second rivals as none under F-7). The
+  outcome record discharges RD-1..RD-6 item by item;
+  TC-124-05 executed, ALL PASS. The §4 falsifiers are
+  evaluated on the record: the
+  discriminable-from-the-formative-rival claim is
+  falsified for asoreyi, xolkete and xolkte (R-FORM
+  within the bar of best), does not fire for soreyi,
+  and cannot be evaluated for pxolkete and wisi; the
+  content-lexeme claim is falsified for all six; the
+  test itself is not falsified as a discriminator
+  (the self-check passed). No standing moves anywhere
+  (spec.md §8): Spec 097 and Spec 120 stand exactly
+  as filed, no claim standing changes, and no AEE
+  ledger entry is made. With this landing every task
+  of this spec (T001..T011) stands executed and the
+  study is complete on its registration.
