@@ -41,3 +41,17 @@
   Registration only, as filed: no candidate scored, the
   X2 execution gate (KC-1) remains closed, and formative
   gap G-124-1 stands with its three closers.
+- 2026-12-28 — G-124-1 reassessed on the Spec 102
+  source-basis freeze (record
+  `records/g124-1-reassessment-2026-12-28.md`). The
+  acquisition closer's precondition is now met in full
+  (book in custody 2026-12-16; capture complete
+  2026-12-27; basis frozen 2026-12-28), but no closer
+  has landed: no formative has been certified from the
+  book into the gold files, the expert letter of
+  2026-11-22 stands unanswered, and the nomination
+  experiment has not run. The counted formative
+  inventory remains 8, gap G-124-1 remains open, KC-1
+  remains closed, the X2 execution does not open, and
+  T010 is not triggered. No inventory, gold file, or
+  claim changed.
