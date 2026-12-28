@@ -55,3 +55,24 @@
   remains closed, the X2 execution does not open, and
   T010 is not triggered. No inventory, gold file, or
   claim changed.
+- 2026-12-28 — G-124-1 closed by closer 1 (acquisition) under
+  T010 (records/gap-closure-amendment-2026-12-28.md), on the
+  owner's commission of the same day and the owner's express
+  processing approval for the custody trees and this spec's
+  tooling. Three tier-2 entries certified at certain confidence
+  from Rilly 2010's published morphology by gold-file amendment
+  under the custody discipline: -ḫ(e) (sec. 5.4.5, pp. 395-398),
+  -kete (pp. 394-395, 397) and kelw (p. 86 n. 151; p. 398).
+  Every other candidate was tested and failed on a named clause
+  (-bḫ(e) E-6; -w E-5; m-, -ke, -yte, p- E-2; the rest as
+  registered). Gold pins move to lexicon 783273c3...2835 and
+  morphology a9759ef2...7af7; the corpus pin is unchanged. The
+  inventory is re-filed by amendment (records/
+  control-inventory-amendment-2026-12-28.md and .json): counted
+  formatives 11 (pooled development 199, held 33), tier-2
+  empty, all other sections identical to the 2026-12-07 filing;
+  TC-124-02 re-executed in both directions (parsed-equal).
+  KC-1 clears; the X2 execution landing (T011) is now
+  commissionable as a separate follow-up and is not executed
+  or commissioned by this amendment. No claim standing
+  changes.
