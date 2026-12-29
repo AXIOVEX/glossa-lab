@@ -207,6 +207,19 @@ hypothesis, on which m- failed clause E-2 in the
 G-124-1 certification) is carried in the claim's
 evidence list.
 
+*Study note — 2026-12-29.* The re-execution this
+claim's falsifier names has been performed under a
+registered study record
+(`records/a5-m-negation-correspondence-study-2026-12-29.md`):
+the reflex set passes the program's correspondence
+criteria for a majority of the cited reflexes (4 of
+5), so the falsifier's condition is not met and the
+review this claim asks for is merited on its stated
+ground. The outcome is filed for adjudication of
+this claim; the study performs no review and sets
+no standing, and the gold morphology is
+unmodified.
+
 **C102-8 — the SPNN substrate is a contact-layer
 variable the affiliation test's nulls do not carry
 (candidate A-6).** The book's SPNN construct
@@ -223,6 +236,18 @@ the test's own statistics.
 *Does not establish:* that carrying the variable
 would change any test outcome; adopting it into a
 test design is a separate registered act.
+
+*Design note — 2026-12-29.* The study design for
+this variable is registered in this package
+(`records/a6-spnn-variable-design-2026-12-29.md`):
+identification rule and attribution grades,
+exposure over scored concepts, the stratified-null
+arm, the falsifier's deciding statistic, and the
+four dependency gates (checked transcription,
+Stage 2 build, Stage 3 freeze, Leg A
+administration). The design executes nothing; its
+adoption into the test design remains the Stage 3
+freeze's act, as the design record states.
 
 **C102-9 — the 24 corpus-absent REM texts move at
 least one gold lexeme's counts (candidate A-4;
