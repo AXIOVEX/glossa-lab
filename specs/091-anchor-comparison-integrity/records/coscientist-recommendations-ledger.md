@@ -1902,3 +1902,21 @@ recounted from the data rows: 273 rows — 241 done,
 10 accepted, 0 open, 22 rejected. Only row X-1 moved
 (open to accepted); no other row's disposition
 changed.
+
+Amendment to row X-1, 2026-12-29 (append-only; the row and
+its disposition above stand as filed): the disposition's
+evidence cell cites the DEDR catch to PR #925. That citation
+is wrong, and this amendment corrects it. The catch was
+PR #919 (shivaraj-arch, opened 2026-12-10, closed unmerged
+2026-12-11), in which the inherited DEDR numbers were checked
+against the source and five wrong ones named. PR #925
+(Spec 133) is a different act: it adopted five of his
+source-checked replacement rows. README's Spec 130 paragraph
+and CONTRIBUTORS.md state this correctly; the cell above, and
+PR #932's body which repeats it, do not. Nothing else in the
+row changes: the disposition (ACCEPTED as a standing audit
+practice) and the totals stand. The amendment also records,
+for hygiene, what the closing comment on issue #930 states
+publicly: no dedicated representation-assumption audit of
+the still-passing checks has yet been run under this row;
+the row stands accepted on the standing machinery it names.
