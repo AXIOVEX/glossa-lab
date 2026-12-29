@@ -102,3 +102,21 @@ NEITHER 0; the falsifier-condition outcome string
 unchanged. Any other result fails this case and is
 reported, not reconciled silently.
 
+
+**TC-102-09 — A-5 study reproduction (C102-7;
+added by amendment 2026-12-29).** Re-run
+`records/a5_m_negation_run.py` against the custody
+extraction files at their filed `SHA256SUMS.txt`
+pins (correspondence_series.jsonl `19a914d1…32f`,
+morphology54_records.jsonl `2c5d1cea…366`,
+annexe_series.jsonl `21f2f99c…41d`).
+*Pass:* the run reproduces the outcome filed in
+`records/a5-m-negation-correspondence-study-2026-12-29.md`
+§6 exactly — population R1–R5; R1–R4 PASS, R5 FAIL
+(C-a); scored 5, fails 1, majority 3; the
+falsifier-condition outcome string unchanged; and
+the emitted `a5_result.json` is byte-identical
+across two consecutive executions (SHA-256
+`3ae739e7b0c6cce660c6b14b2ed32463a19c80171a0d5742185f48dd07278e74`
+as first filed). Any other result fails this case
+and is reported, not reconciled silently.

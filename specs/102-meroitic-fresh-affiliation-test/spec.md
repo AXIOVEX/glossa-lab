@@ -568,3 +568,35 @@ executed under its own registered study record
 its outcome is filed there for adjudication and
 moves nothing by itself.
 
+
+**Amendment — 2026-12-29 (A-5 study executed; A-6
+design registered; no design change).** Two of the
+Phase C2 candidates registered in the amendment
+above were carried forward under the owner's act of
+2026-12-29. The re-execution candidate A-5's
+falsifier names was performed under its own
+registered study record
+(`records/a5-m-negation-correspondence-study-2026-12-29.md`):
+the §5.4.6 reflex set for proto-SON *m(a)-, scored
+under the correspondence criteria of §4.2.5.3 /
+§4.2.8.2, passes for a majority of the cited
+reflexes (4 of 5; the Nyima reflex fá fails the
+initial-consonant check under the apparatus's stated
+conditioning), so the falsifier's condition is not
+met and the confidence review C102-7 asks for is
+merited on the claim's stated ground — reported for
+adjudication of C102-7, which alone can order the
+review; the gold morphology is unmodified. The A-6
+contact-layer variable is designed and registered
+in `records/a6-spnn-variable-design-2026-12-29.md`
+(identification rule and grades, exposure over
+scored concepts, the stratified-null arm A-6a, the
+falsifier statistic A-6b, and four dependency
+gates); its adoption into this test's design
+remains a separate registered act — the Stage 3
+freeze's, prepared by that design — and its
+execution is gated on the checked transcription,
+the Stage 2 build, and the freeze, as the design
+record states. Neither act alters any gate,
+threshold, definition, denominator, seed, or stage
+of this study, and no standing is set by either.
