@@ -94,3 +94,55 @@ falsifier's condition is met, the residual basis for distinctness —
 the Kharamadoye derived forms alone — is named in the outcome, not
 hidden; what adjudication makes of that residue is adjudication's,
 not this study's.
+
+## 6. Outcome (appended after the run, 2026-12-28)
+
+Executed exactly as registered in §§1–5 (script
+`a2_run.py`, filed with the Phase C2 working papers in the Spec 102
+custody extraction tree, `checks-c2/`, with its machine-readable
+result `a2_result.json`). The corpus pin verified before counting
+(SHA-256 `1e91e3a0…c4`); basis 368 distinct texts.
+
+**Population.** 5 occurrences in total, all of them the bare token
+**xr**. The fully written forms occur zero times as exact tokens:
+xre 0, xrw 0. All 5 occurrences sit in the development partition; the
+held partition contributes none.
+
+**Classification.** All 5 occurrences are FOOD-classified; there are
+no DIRECTIONAL, BOTH, or NEITHER occurrences.
+
+| text | site / kind | position | cues |
+|---|---|---|---|
+| F.O. 14 | Faras, Western Palace — document (ostracon) | token 3 of 8, preceded by the numeral "3" | FOOD-A |
+| F.O. 9 | Faras, Western Palace — document (ostracon) | token 5 of 7, preceded by the numeral "7" | FOOD-A |
+| REM 0508 | Faras — funerary | final token (17 of 17) | FOOD-B (ato in text) |
+| REM 0536 | Faras — funerary | final token (14 of 14) | FOOD-B (ato in text) |
+| Sh. 2 | Shablul — funerary | token 16 of 19 | FOOD-B (at in text) |
+
+The two ostracon occurrences are counted commodities in account
+lists ("3 xr", "7 xr" among other quantified items): the directional
+reading is impossible there. The three funerary occurrences close
+benediction texts in the offering environment (ato « water » / at
+« bread » present in each), in the recurring closing sequence
+"… mXe p. xr".
+
+**Outcome under the §5 rule.** Zero DIRECTIONAL occurrences and every
+occurrence FOOD-classified: **the falsifier's condition is met on
+this basis. Candidate A-2 is falsified as a distributional claim over
+the program corpus.** The corpus distribution does not separate the
+folded tokens into two context classes; on the registered basis the
+bare form patterns only with the food/commodity side. This outcome is
+reported for adjudication of claim C102-6 through the normal path;
+this record itself changes no standing, and the gold lexicon is not
+modified.
+
+**The residue, named as registered in §5.** The directional reading's
+own attestation was never in this test's population: the Kharamadoye
+passage (REM 1061) carries no open text in the corpus file, and its
+derived forms (xrw « northward », xres) are not exact tokens anywhere
+in the basis. What this outcome decides is the question C-1 named —
+the bare-token distribution. What it does not decide is whether the
+Kharamadoye derived forms justify two lexemes on their own; that
+question, and the disposition of the shared xr fold in the two gold
+entries' counting forms (each entry's filed count of 5 is this same
+5-token population), are for adjudication.
