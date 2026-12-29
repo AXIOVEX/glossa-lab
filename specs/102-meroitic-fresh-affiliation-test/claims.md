@@ -189,6 +189,15 @@ the registered basis — is filed there for
 adjudication of this claim. The registration itself
 sets no standing, and the study record changes none.
 
+*Standing:* adjudicated 2026-12-29 —
+**FALSIFIED as a distributional claim over the
+program corpus** (ledger status `contradicted`,
+class negative), with the REM 1061 residue carried
+on the verdict's face: the claim is not tested
+against the Kharamadoye passage, which lies outside
+the basis. Record:
+`records/adjudications-2026-12-29.md`.
+
 **C102-7 — the gold morphology's m- negation merits
 a confidence review (candidate A-5).** Rilly 2010,
 §5.4.6 (pp. 398-404), derives the negation m- from
