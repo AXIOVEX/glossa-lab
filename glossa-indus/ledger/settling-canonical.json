@@ -976,14 +976,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261229T020041Z-93f757, full-register settling-20261229T020041Z-43d002; code_version names the registration head bf355dd56b5e19cce3563289c95bd6454f8ab6c2) and each equals its superseded Spec 133 generation in every block except run and pins (programmatic diff); materialization settling-20261229T020042Z-9139e3 (73/286, H003 out of frame). Stage 4 comparison re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json, diff exactly the ledger pin."
+  },
+  {
+   "date": "2026-12-29",
+   "act": "Spec 102 adjudications of 2026-12-29 (branch spec102-adjudications-2026-12-29; adjudication commit f8e71a94f3831b327f64b9dd0dcd0f20c69fcb64; record: specs/102-meroitic-fresh-affiliation-test/records/adjudications-2026-12-29.md), under the owner order of 2026-12-29 07:46 EST (\"Yes do open items now, all of them\"), the two adjudications being named open follow-ons in the program status approved that morning. Claim C102-6 (candidate A-2: hr « nord » a lexeme distinct from *hre « repas ») was adjudicated FALSIFIED as a distributional claim over the program corpus — its registered falsifier condition met on the registered A-2 study (records/a2-hr-distribution-study-2026-12-28.md; population 5 occurrences, all the bare token xr, all in food/offering contexts, DIRECTIONAL 0) — with the REM 1061 residue carried on the verdict face: the claim is not tested against the Kharamadoye passage (Griffith 1912, pp. 12-13), which lies outside the basis (REM 1061 corpus row text=null; its only reading not open), and if the corpus ever lawfully absorbs REM 1061 into the basis the question may be re-put. The same landing closed the yirege/yireqe correction candidate with the gold reading retained (the book prints yirege and Lipinski 2011 prints yireqe under one transliteration convention, cf. gore/qore; no gold file modified, gold pins unchanged, no count moved). Anchors are unchanged (287 = 45 HIGH / 69 MEDIUM / 60 LOW / 113 CANDIDATE, strict 73); no other claim standing moved.",
+   "reason": "The claims ledger grew by append-only standing change: one reclassification entry dated 2026-12-29 was appended through glossa_lab.ledger_intake.append_entry (102-meroitic-fresh-affiliation-test/C102-6/reclassification-2026-12-29; status draft -> contradicted; superseding the C102-6 claim entry), taking the ledger from 1,316 to 1,317 lines and the reclassification count from 19 to 20. The claim count is unchanged (1,266). No existing entry was modified.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "b37ca937c750c02bc6e0a058d9894fbf698b228be7fa39e6f1eafd1a097f16aa",
+    "lines": 1316
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "526a3e82b754f0a742135ae7a6ff438abdcba1b71bce28ca247bc7a9bee416d4",
+    "lines": 1317
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261229T125740Z-229644, full-register settling-20261229T125741Z-e50fca; code_version names the adjudication head f8e71a94f3831b327f64b9dd0dcd0f20c69fcb64) and each equals its superseded Phase C2 generation in every block except run and pins (programmatic diff); materialization settling-20261229T125927Z-9e37d9 (73/286, H003 out of frame). Stage 4 comparison re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json, diff exactly the ledger pin."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "b37ca937c750c02bc6e0a058d9894fbf698b228be7fa39e6f1eafd1a097f16aa",
-   "lines": 1316
+   "sha256_canonical": "526a3e82b754f0a742135ae7a6ff438abdcba1b71bce28ca247bc7a9bee416d4",
+   "lines": 1317
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",

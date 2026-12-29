@@ -3,7 +3,7 @@
 Generated from `glossa-indus/ledger/claims.jsonl` by `tools/ledger/generate_matrix.py`. Do not hand-edit; regenerate.
 
 Definitions: matrix-defs v1 (`glossa-indus/matrix/DEFINITIONS.md`). Ledger schema: ledger-schema v1.
-As-of: ledger sha256 `b37ca937c750c02bc6e0a058d9894fbf698b228be7fa39e6f1eafd1a097f16aa`; 1316 ledger lines; ledger date 2026-12-28.
+As-of: ledger sha256 `526a3e82b754f0a742135ae7a6ff438abdcba1b71bce28ca247bc7a9bee416d4`; 1317 ledger lines; ledger date 2026-12-29.
 
 Rows: 1266 claims. Cells: 1791 (supports 1782, opposes 9, constrains 0).
 
@@ -366,8 +366,8 @@ Rows: 1266 claims. Cells: 1791 (supports 1782, opposes 9, constrains 0).
 ```text
 Matrix generation — glossa-indus/matrix/ (matrix-defs v1; ledger-schema v1)
 generated from: glossa-indus/ledger/claims.jsonl
-ledger sha256: b37ca937c750c02bc6e0a058d9894fbf698b228be7fa39e6f1eafd1a097f16aa
-ledger lines: 1316; ledger date: 2026-12-28
+ledger sha256: 526a3e82b754f0a742135ae7a6ff438abdcba1b71bce28ca247bc7a9bee416d4
+ledger lines: 1317; ledger date: 2026-12-29
 rows: 1266 claims (1252 with at least one cell; 14 empty)
 columns: studies 10, documents 328, research_checks 31, anchors 287, corpus_texts 0
 cells: 1791 (supports 1782, opposes 9, constrains 0)
