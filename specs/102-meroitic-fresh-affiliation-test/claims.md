@@ -1,8 +1,18 @@
 # Spec 102 — Claims
 
-Five claims, C102-1..C102-5, each with its falsifier
+Nine claims, C102-1..C102-9, each with its falsifier
 and its does-not-establish line, in the program's
-claim form. The claims are intaken at registration
+claim form. C102-1..C102-5 are carried in
+`aee-claims.json`, intaken 2026-11-22. C102-6..C102-9
+are candidates registered 2026-12-28 from the Phase A
+Rilly 2010 extraction (Phase C2 of the
+source-expansion program), carried in the further
+bundle file `claims-phase-c2.json` (a bundle once
+intaken is never amended; Spec 107's
+claims-m2-reregistration.json is the first instance);
+a registration sets no standing, and C102-9 is held
+behind a corpus-governance proposal, as its entry
+states. The claims are intaken at registration
 through the sanctioned importer (spec.md, D-102-2);
 intake sets no standing, and no claim in this package
 carries a result: the study has not executed.
@@ -152,3 +162,83 @@ The analogy to the gold lexicon's position in
 spec.md §3.1 as originally filed is superseded as
 S-1's basis (see the §3.1 amendment of the same
 date).
+
+## Candidates registered 2026-12-28 (Phase A extraction, Phase C2)
+
+**C102-6 — hr « nord » is a lexeme distinct from
+*hre « repas » (candidate A-2; conflict C-1).**
+Rilly 2010, §3.3 fiche 14 (p. 126; sense established
+by Griffith 1912, pp. 12-13), treats hr « nord » as a
+lexeme separate from fiche 13 *hre « repas /
+nourriture » (p. 125), while the gold lexicon's
+counting forms fold the bare form (norm xr) under
+both entries — each entry's filed corpus count of 5
+is the same 5-token population.
+
+*Falsifier:* every corpus token folded to hr occurs
+where the food/offering reading is required or the
+directional reading is impossible.
+
+*Does not establish:* which gold entry, if either,
+the bare form belongs to; it states only that the
+two are distinct lexemes. The deciding test named
+in C-1 has been executed under a registered study
+record (`records/a2-hr-distribution-study-2026-12-28.md`)
+and its outcome — the falsifier's condition met on
+the registered basis — is filed there for
+adjudication of this claim. The registration itself
+sets no standing, and the study record changes none.
+
+**C102-7 — the gold morphology's m- negation merits
+a confidence review (candidate A-5).** Rilly 2010,
+§5.4.6 (pp. 398-404), derives the negation m- from
+proto-SON with a family-wide reflex set; the gold
+morphology currently rates m- probable.
+
+*Falsifier:* re-execution of that reflex set under
+the program's own sound-correspondence criteria
+fails for a majority of the cited reflexes.
+
+*Does not establish:* that m- is certain. The claim
+states that the review is merited, not what it must
+conclude; the countervailing evidence (the book's
+« vraisemblable » endorsement of Millet's
+hypothesis, on which m- failed clause E-2 in the
+G-124-1 certification) is carried in the claim's
+evidence list.
+
+**C102-8 — the SPNN substrate is a contact-layer
+variable the affiliation test's nulls do not carry
+(candidate A-6).** The book's SPNN construct
+(§4.2.8.1 preamble; a pre-Nubian Nile substrate,
+tentatively tied to the archaeological C-Group)
+appears as a row in 51 of the 200 extracted Annexe
+series, and the Phase A extraction makes those
+attributions countable.
+
+*Falsifier:* SPNN-attributed forms distribute no
+differently from inherited proto-Nubian forms under
+the test's own statistics.
+
+*Does not establish:* that carrying the variable
+would change any test outcome; adopting it into a
+test design is a separate registered act.
+
+**C102-9 — the 24 corpus-absent REM texts move at
+least one gold lexeme's counts (candidate A-4;
+HELD behind proposal P-3).** The texts are REM
+0070, 0386, 0425, 0440, 0444, 0451, 0551, 0610,
+0809, 0847, 1001, 1038, 1041, 1088, 1116, 1151,
+1164, 1180, 1183, 1195, 1197, 1198, 1319, 1361
+(conflict C-8).
+
+*Falsifier:* ingestion through the program's corpus
+route finds zero gold-form tokens in all 24.
+
+*Does not establish:* anything yet. This candidate
+cannot be tested, and no count under it may be
+quoted, until the corpus-ingestion governance act
+named P-3 in the Phase A record admits the 24 texts
+to the corpus; the dependency stands on the face of
+this registration.
+

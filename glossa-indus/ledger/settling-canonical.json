@@ -959,14 +959,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261218T142028Z-b9f407, full-register settling-20261218T142029Z-062fff) with the canonical invocations taken verbatim from the incumbent records' run.key.command; both records are equal to the superseded generation's (settling-20261214T124851Z-c262d5, settling-20261214T124851Z-24f3cc) in every block except run and pins, verified programmatically; their code_version names the tree HEAD at execution, 661172c2171f06983ff9ee67ad497a15098887ae, the pushed PR #925 head containing the registration commit. The Stage 4 dual-run comparison was re-filed; its diff is exactly the ledger pin. The materialization re-run (settling-20261218T142035Z-389519) leaves the assignment sets unchanged except the producing run id (incumbent 73, full-register 286, H003 out of frame)."
+  },
+  {
+   "date": "2026-12-28",
+   "act": "Spec 102 Phase C2 registration (branch spec102-phase-c2-2026-12-28 on PR #939; registration commit bf355dd56b5e19cce3563289c95bd6454f8ab6c2; record: specs/102-meroitic-fresh-affiliation-test/records/phase-c2-registration-2026-12-28.md). Four candidate claims (C102-6..C102-9) from the Phase A Rilly 2010 extraction were registered in the further bundle file specs/102-meroitic-fresh-affiliation-test/claims-phase-c2.json (a bundle once intaken is never amended; the original bundle aee-claims.json stands byte-untouched at its intaken pin) and intaken through the sanctioned importer, under the owner's source-expansion commission of 2026-12-28 20:16 EST and his same-day processing approval for this program's repo and custody trees. Anchors are unchanged (287 = 45 HIGH / 69 MEDIUM / 60 LOW / 113 CANDIDATE, strict 73); no reading, tier, or standing moved; the four are draft candidates at stage created, and C102-9 is held behind the corpus-ingestion proposal P-3 on its face.",
+   "reason": "The claims ledger grew by append-only intake: four proposition entries dated 2026-12-28 were appended through tools/ledger/import_bundle.py (specs/102-meroitic-fresh-affiliation-test, further bundle claims-phase-c2.json), taking the ledger from 1,312 to 1,316 lines and the claim count from 1,262 to 1,266. No existing entry was modified.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "63ef5b8bcfdebc875f478e941c13ef9b2f4f8707f84b04c6ee15c918b9e1259f",
+    "lines": 1312
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "b37ca937c750c02bc6e0a058d9894fbf698b228be7fa39e6f1eafd1a097f16aa",
+    "lines": 1316
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261229T020041Z-93f757, full-register settling-20261229T020041Z-43d002; code_version names the registration head bf355dd56b5e19cce3563289c95bd6454f8ab6c2) and each equals its superseded Spec 133 generation in every block except run and pins (programmatic diff); materialization settling-20261229T020042Z-9139e3 (73/286, H003 out of frame). Stage 4 comparison re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json, diff exactly the ledger pin."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "63ef5b8bcfdebc875f478e941c13ef9b2f4f8707f84b04c6ee15c918b9e1259f",
-   "lines": 1312
+   "sha256_canonical": "b37ca937c750c02bc6e0a058d9894fbf698b228be7fa39e6f1eafd1a097f16aa",
+   "lines": 1316
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
