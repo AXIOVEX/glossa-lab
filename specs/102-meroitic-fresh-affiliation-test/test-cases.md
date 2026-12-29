@@ -87,3 +87,18 @@ equals the table, and no text appears on both sides.
 The computation as executed at this amendment is
 filed at
 `records/split-construction-execution-note-2026-11-22.md`.
+
+**TC-102-08 — A-2 study reproduction (C102-6;
+added by amendment 2026-12-28).** Re-run
+`records/a2_hr_distribution_run.py` against the
+custody corpus file at its pinned SHA-256
+(`1e91e3a0c52626482bc4015b597df862e7818602dab48a7e870240ab2e567bc4`).
+*Pass:* the run reproduces the outcome filed in
+`records/a2-hr-distribution-study-2026-12-28.md`
+§6 exactly — 368 basis texts; population {xr, xre,
+xrw}; 5 occurrences, all xr; classification FOOD 5
+(FOOD-A 2, FOOD-B 3), DIRECTIONAL 0, BOTH 0,
+NEITHER 0; the falsifier-condition outcome string
+unchanged. Any other result fails this case and is
+reported, not reconciled silently.
+

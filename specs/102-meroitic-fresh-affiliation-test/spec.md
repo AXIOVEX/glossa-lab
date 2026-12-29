@@ -548,3 +548,23 @@ as supported (freeze v2 §5 carries over).
 
 **AI disclosure:** executed by an AI agent (Muse, via Muse)
 at the direction of Tristen Pierson, per constitution sec. VI.
+
+**Amendment — 2026-12-28 (Phase C2 candidate
+registrations; no design change).** Four candidate
+claims from the Phase A Rilly 2010 extraction are
+registered in this package as C102-6..C102-9
+(`records/phase-c2-registration-2026-12-28.md`):
+A-2 (the hr / *hre lexeme-identity conflict, C-1),
+A-5 (an m- confidence review), A-6 (the SPNN
+contact-layer variable, depending on C102-1 and
+C102-2), and A-4 (the 24 corpus-absent REM texts),
+the last held behind the corpus-ingestion proposal
+P-3. Registration is intake only, in the sense of
+§6: it sets no standing, and it alters no gate,
+threshold, definition, denominator, or stage of
+this study. The deciding test C-1 named for A-2 was
+executed under its own registered study record
+(`records/a2-hr-distribution-study-2026-12-28.md`);
+its outcome is filed there for adjudication and
+moves nothing by itself.
+
