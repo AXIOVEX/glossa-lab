@@ -552,7 +552,7 @@ at the direction of Tristen Pierson, per constitution sec. VI.
 **Amendment — 2026-12-28 (Phase C2 candidate
 registrations; no design change).** Four candidate
 claims from the Phase A Rilly 2010 extraction are
-registered in this package as C102-6..C102-9
+registered in this package as C102-6..C102-9 (carried in the further bundle file claims-phase-c2.json)
 (`records/phase-c2-registration-2026-12-28.md`):
 A-2 (the hr / *hre lexeme-identity conflict, C-1),
 A-5 (an m- confidence review), A-6 (the SPNN

@@ -1,6 +1,20 @@
 # Phase C2 registration record — extraction candidates intaken, 2026-12-28
 
 This record is the in-package provenance for claims C102-6..C102-9,
+carried in the further bundle file `claims-phase-c2.json` in this
+package. A bundle once intaken is never amended (the intake tooling
+states the rule, and Spec 107's `claims-m2-reregistration.json` of
+2026-11-27 is the first instance of the route), so the original
+bundle `aee-claims.json` (intaken 2026-11-22, SHA-256
+20211fc758983b2ac2d6021bdd0afbd76f6f29433cdaa2b30e4d91137823ae88)
+stands byte-untouched by this registration. Disclosure: the
+registration was first executed by appending the four claims to
+`aee-claims.json` itself; the settling source verification refused
+the amended bundle (its recorded pin no longer matched the file),
+the four appended ledger lines were removed on this unmerged
+branch, restoring the ledger byte-exact, and the registration was
+re-executed through the further-bundle route before any merge. No
+merged record carries the first attempt.
 registered 2026-12-28 under Phase C2 of the source-expansion program
 (owner commission, Glossa-Lab chat, 2026-12-28 20:16 ET: extract the
 captured book's data into the corpus and experiments, analyze the

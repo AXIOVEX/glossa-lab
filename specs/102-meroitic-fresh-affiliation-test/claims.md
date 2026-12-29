@@ -2,10 +2,15 @@
 
 Nine claims, C102-1..C102-9, each with its falsifier
 and its does-not-establish line, in the program's
-claim form. C102-6..C102-9 are candidates registered
-2026-12-28 from the Phase A Rilly 2010 extraction
-(Phase C2 of the source-expansion program); a
-registration sets no standing, and C102-9 is held
+claim form. C102-1..C102-5 are carried in
+`aee-claims.json`, intaken 2026-11-22. C102-6..C102-9
+are candidates registered 2026-12-28 from the Phase A
+Rilly 2010 extraction (Phase C2 of the
+source-expansion program), carried in the further
+bundle file `claims-phase-c2.json` (a bundle once
+intaken is never amended; Spec 107's
+claims-m2-reregistration.json is the first instance);
+a registration sets no standing, and C102-9 is held
 behind a corpus-governance proposal, as its entry
 states. The claims are intaken at registration
 through the sanctioned importer (spec.md, D-102-2);
