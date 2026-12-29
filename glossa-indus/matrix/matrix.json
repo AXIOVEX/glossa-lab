@@ -3,9 +3,9 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "63ef5b8bcfdebc875f478e941c13ef9b2f4f8707f84b04c6ee15c918b9e1259f",
-  "ledger_lines": 1312,
-  "ledger_date": "2026-12-18",
+  "ledger_sha256": "b37ca937c750c02bc6e0a058d9894fbf698b228be7fa39e6f1eafd1a097f16aa",
+  "ledger_lines": 1316,
+  "ledger_date": "2026-12-28",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
  },
@@ -7581,6 +7581,30 @@
    "population": "bundle",
    "status": "draft",
    "stage": "created"
+  },
+  {
+   "id": "102-meroitic-fresh-affiliation-test/C102-6",
+   "population": "bundle",
+   "status": "draft",
+   "stage": null
+  },
+  {
+   "id": "102-meroitic-fresh-affiliation-test/C102-8",
+   "population": "bundle",
+   "status": "draft",
+   "stage": null
+  },
+  {
+   "id": "102-meroitic-fresh-affiliation-test/C102-7",
+   "population": "bundle",
+   "status": "draft",
+   "stage": null
+  },
+  {
+   "id": "102-meroitic-fresh-affiliation-test/C102-9",
+   "population": "bundle",
+   "status": "draft",
+   "stage": null
   }
  ],
  "columns": [
@@ -7666,6 +7690,10 @@
   },
   {
    "id": "2026-10-26-spec-draft-m13-projected-constraint-bridge-redesign.md (programme goal record, files/)",
+   "class": "documents"
+  },
+  {
+   "id": "Phase A extraction record",
    "class": "documents"
   },
   {
@@ -8078,6 +8106,10 @@
   },
   {
    "id": "programme goal record (owner order, 2026-10-26)",
+   "class": "documents"
+  },
+  {
+   "id": "records/a2-hr-distribution-study-2026-12-28.md",
    "class": "documents"
   },
   {
@@ -8902,6 +8934,10 @@
   },
   {
    "id": "specs/078-projected-constraint-bridge-redesign/spec.md sections 5-6; specs/076-projected-constraint-corpus-model pilot record steps 0-1 (programme record)",
+   "class": "documents"
+  },
+  {
+   "id": "specs/124-formative-rival-inventory-x2/records/gap-closure-amendment-2026-12-28.md",
    "class": "documents"
   },
   {
@@ -27238,6 +27274,72 @@
    ]
   },
   {
+   "row": "102-meroitic-fresh-affiliation-test/C102-6",
+   "column": "Phase A extraction record",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "102-meroitic-fresh-affiliation-test/C102-6",
+    "Phase A extraction record"
+   ]
+  },
+  {
+   "row": "102-meroitic-fresh-affiliation-test/C102-6",
+   "column": "records/a2-hr-distribution-study-2026-12-28.md",
+   "column_class": "documents",
+   "relation": "opposes",
+   "rule": "R2",
+   "citations": [
+    "102-meroitic-fresh-affiliation-test/C102-6",
+    "records/a2-hr-distribution-study-2026-12-28.md"
+   ]
+  },
+  {
+   "row": "102-meroitic-fresh-affiliation-test/C102-7",
+   "column": "Phase A extraction record",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "102-meroitic-fresh-affiliation-test/C102-7",
+    "Phase A extraction record"
+   ]
+  },
+  {
+   "row": "102-meroitic-fresh-affiliation-test/C102-7",
+   "column": "specs/124-formative-rival-inventory-x2/records/gap-closure-amendment-2026-12-28.md",
+   "column_class": "documents",
+   "relation": "opposes",
+   "rule": "R2",
+   "citations": [
+    "102-meroitic-fresh-affiliation-test/C102-7",
+    "specs/124-formative-rival-inventory-x2/records/gap-closure-amendment-2026-12-28.md"
+   ]
+  },
+  {
+   "row": "102-meroitic-fresh-affiliation-test/C102-8",
+   "column": "Phase A extraction record",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "102-meroitic-fresh-affiliation-test/C102-8",
+    "Phase A extraction record"
+   ]
+  },
+  {
+   "row": "102-meroitic-fresh-affiliation-test/C102-9",
+   "column": "Phase A extraction record",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "102-meroitic-fresh-affiliation-test/C102-9",
+    "Phase A extraction record"
+   ]
+  },
+  {
    "row": "103-meroitic-source-witness-check/C103-1",
    "column": "spec.md",
    "column_class": "documents",
@@ -29836,8 +29938,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1262,
-  "rows_with_cells": 1248,
+  "rows_total": 1266,
+  "rows_with_cells": 1252,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -29856,7 +29958,7 @@
   ],
   "columns_by_class": {
    "studies": 10,
-   "documents": 325,
+   "documents": 328,
    "research_checks": 31,
    "anchors": 287,
    "corpus_texts": 0
@@ -30195,30 +30297,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1785,
+  "cells_total": 1791,
   "cells_by_relation": {
-   "supports": 1778,
-   "opposes": 7,
+   "supports": 1782,
+   "opposes": 9,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1778,
+   "documents": 1784,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1253,
-   "total": 1262,
+   "covered": 1257,
+   "total": 1266,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1239,
-     "total": 1239
+     "covered": 1243,
+     "total": 1243
     }
    }
   },
@@ -33541,6 +33643,14 @@
    {
     "from": "087-node-system-tightening/C087-8",
     "to": "087-node-system-tightening/C087-4"
+   },
+   {
+    "from": "102-meroitic-fresh-affiliation-test/C102-8",
+    "to": "102-meroitic-fresh-affiliation-test/C102-1"
+   },
+   {
+    "from": "102-meroitic-fresh-affiliation-test/C102-8",
+    "to": "102-meroitic-fresh-affiliation-test/C102-2"
    },
    {
     "from": "112-meroitic-structure-induction/C112-10",
