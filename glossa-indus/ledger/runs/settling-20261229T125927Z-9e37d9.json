@@ -1,11 +1,11 @@
 {
  "run": {
-  "run_id": "settling-20261229T020042Z-9139e3",
+  "run_id": "settling-20261229T125927Z-9e37d9",
   "surface": "settling",
   "tool": "run_settling.py materialize-sets",
   "tool_version": "0.1.0",
-  "started": "2026-12-29T02:00:42Z",
-  "finished": "2026-12-29T02:00:42Z",
+  "started": "2026-12-29T12:59:27Z",
+  "finished": "2026-12-29T12:59:27Z",
   "key": {
    "surface": "settling",
    "command": "materialize-sets",
@@ -13,8 +13,8 @@
    "input_pins": {
     "ledger": {
      "path": "glossa-indus/ledger/claims.jsonl",
-     "sha256": "b37ca937c750c02bc6e0a058d9894fbf698b228be7fa39e6f1eafd1a097f16aa",
-     "lines": 1316
+     "sha256": "526a3e82b754f0a742135ae7a6ff438abdcba1b71bce28ca247bc7a9bee416d4",
+     "lines": 1317
     },
     "anchors_register": {
      "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -35,7 +35,7 @@
     }
    },
    "seed": "no-seed",
-   "code_version": "bf355dd56b5e19cce3563289c95bd6454f8ab6c2",
+   "code_version": "f8e71a94f3831b327f64b9dd0dcd0f20c69fcb64",
    "environment_class": "vm/linux"
   },
   "determinism_class": "deterministic"
@@ -46,8 +46,8 @@
  "pins": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256": "b37ca937c750c02bc6e0a058d9894fbf698b228be7fa39e6f1eafd1a097f16aa",
-   "lines": 1316
+   "sha256": "526a3e82b754f0a742135ae7a6ff438abdcba1b71bce28ca247bc7a9bee416d4",
+   "lines": 1317
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -69,7 +69,7 @@
  },
  "result": {
   "materialized": "glossa-indus/ledger/assignment-sets.json",
-  "artifact_sha256": "98c175d153f3109fe98a2ae970b37090ec18d13158f21a16b1361d067237136f",
+  "artifact_sha256": "9e3608bb3d1731c905c1a82d6e5b4edc2f012ef08aa0d31e35d53a3894e2d9cc",
   "register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
    "sha256_raw_bytes": "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8",
@@ -89,6 +89,6 @@
   "out_of_frame_records": [
    "H003"
   ],
-  "producing_run": "settling-20261229T020042Z-9139e3"
+  "producing_run": "settling-20261229T125927Z-9e37d9"
  }
 }
