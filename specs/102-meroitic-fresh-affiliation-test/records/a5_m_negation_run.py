@@ -47,7 +47,10 @@ def verify_pins() -> dict:
     for line in (EXTRACT / "SHA256SUMS.txt").read_text().splitlines():
         parts = line.split()
         if len(parts) == 2:
-            sums[parts[1].lstrip("*")] = parts[0]
+            key = parts[1].lstrip("*")
+            if key.startswith("./"):
+                key = key[2:]
+            sums[key] = parts[0]
     pins = {}
     for name in FILES:
         rel = f"data/{name}"

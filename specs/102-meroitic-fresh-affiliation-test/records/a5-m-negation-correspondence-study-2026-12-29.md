@@ -181,3 +181,80 @@ is merited on the claim's stated ground — reported for
 adjudication, which alone can order the review and decide
 what it concludes. Either way this study modifies no gold
 file and sets no standing.
+
+## 6. Outcome (appended after the run, 2026-12-29)
+
+Executed exactly as registered in §§1–5 (script
+`a5_m_negation_run.py`, filed in this records folder; its
+machine-readable result `a5_result.json` is in the Spec 102
+custody extraction tree, `checks-a5a6/`, SHA-256
+`3ae739e7b0c6cce660c6b14b2ed32463a19c80171a0d5742185f48dd07278e74`).
+All three input pins verified against the extraction tree's
+filed `SHA256SUMS.txt` before scoring (the run's first
+execution read the sums file's `./`-prefixed paths as
+unfiled and reported `matches_filed_sum: false`; the parser
+was corrected and the run re-executed, so the filed result
+carries the true verification — the tally was identical in
+both executions, and two consecutive executions of the final
+script produce a byte-identical result file, which is test
+case TC-102-09's pass condition). Every textual fact §4's
+rule applies was asserted present in the extracted records
+by the script before scoring.
+
+**The set as scored.**
+
+| # | reflex | C-a | C-b | C-c | verdict |
+|---|---|---|---|---|---|
+| R1 | Meroitic m- | pass | pass | pass | **PASS** |
+| R2 | Nara mà- | pass | pass | pass | **PASS** |
+| R3 | Nubian *m(a)- | pass | pass | pass | **PASS** |
+| R4 | Taman mV- | pass | pass | pass | **PASS** |
+| R5 | Nyima fá | **fail** | pass | pass | **FAIL** |
+
+R1: §5.4.6 states the particle corresponds exactly, in form
+and prefixed position, to proto-SON *m(a); initial m is the
+set's stated outcome, and the parenthesised *(a) covers the
+unwritten vowel. R2: initial m, the branch's stated outcome;
+the cited vowel is the proto-form's own a. R3: proto-Nubian
+*m is the stated outcome, and the §4.2.5.2 attestation layer
+conforms to that section's stated sets including their
+stated conditioning (NK *b blocked by a second nasal in the
+word; Midob /p/ by the stated chain *m > *b > /p/); the book
+states the reflexes present « une belle régularité », and
+the active attestation ma-bara-t is on the record. R4:
+initial m, the branch's stated outcome; the vowel cited as
+variable V is covered by the *(a) parenthesis; Mararit is
+recorded under this branch citation per §4. R5: initial f
+is not Nyima's stated outcome for *m (the header row gives
+m, as exemple 1 confirms), and the only *m > /f/
+development the apparatus states is conditioned on internal
+position (« généralement attesté en position interne »),
+while this reflex is an independent particle placed before
+the verb — word-initial — so the stated conditioning does
+not cover its environment, and C-a fails under the rule as
+fixed in §4. The mitigation stands on the record in full:
+the development is real in Nyimang, and the book itself
+files fá as the branch's reflex; the failure is a failure
+of the stated correspondence under the stated conditioning,
+not a claim that the book's etymology is wrong.
+
+**Outcome under the §5 rule.** Fails: 1 of 5 scored
+reflexes; a majority is 3. **The falsifier's condition is
+NOT met. The reflex set passes the program's own
+sound-correspondence criteria for a majority of the cited
+reflexes (4 of 5), and the confidence review claim C102-7
+asks for is therefore merited on the claim's stated
+ground.** This outcome is reported for adjudication of
+C102-7 through the normal path. It does not perform the
+review, does not state what the review must conclude, and
+does not touch the countervailing evidence carried on the
+claim's face: the Meroitic attestation itself remains the
+thin, « vraisemblable »-endorsed Millet analysis on which
+m- failed clause E-2 in the G-124-1 certification, and a
+review that weighs both sides may still leave the rating
+where it stands. The gold morphology is not modified by
+this study, and no standing changes.
+
+**AI disclosure:** executed by an AI agent (Muse, via
+Muse) at the direction of Tristen Pierson, per
+constitution sec. VI.
