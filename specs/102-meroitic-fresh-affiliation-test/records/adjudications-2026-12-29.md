@@ -199,3 +199,22 @@ updates changed.
 at the direction of Tristen Pierson, per constitution
 sec. VI. The adjudications it records rest on the owner's
 order named in section 1.*
+
+## 5. Correction note (2026-12-29)
+
+Correction note (2026-12-29; red-team record
+`redteam-disagreement-2-corpus-pins-2026-12-29.md`): the corpus pin
+stated above, `1e91e3a0…c4`, is the SHA-256 of
+`data/inscriptions.jsonl` as it stood at this act's execution
+(cascade settling runs 2026-12-29T12:57Z). The P-3 concordance
+amendment (PR #941, governance act
+`specs/097-meroitic-reproduction-benchmark/records/corpus-amendment-p3-2026-12-29.md`)
+was applied to the custody file at 2026-12-29T13:00:55Z, after this
+act's verification and before its merge; the operative custody
+corpus (`glossa-custody/spec097/meroitic-kovetsky-src/data/inscriptions.jsonl`)
+now stands at SHA-256 `56a615e3…91`. `1e91e3a0…c4` remains the
+basis pin of every pre-amendment frozen basis. This act modified no
+gold file and no corpus file; "unchanged" in this record means
+unchanged by this act and matching at its execution time. The gold
+lexicon (`783273c3…2835`) and morphology (`a9759ef2…7af7`) pins are
+unaffected and still match the custody files.
