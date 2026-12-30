@@ -65,3 +65,24 @@ TC-097-DE-05 when GLOSSA_CORPUS_PATH and
 GLOSSA_OCCURRENCES_PATH name the pinned inputs), and
 `backend/tests/test_spec097_meroitic_dev_export.py` for
 the in-suite subset.
+
+TC-097-R1-01 (custody inputs required; NOT-RUN when they
+are absent) re-running `records/r1_rem1003_analysis.py`
+against the Spec 097 custody files at their pinned
+SHA-256 (`griffith_jea4.jsonl`
+da998b5333bf9381b264e20b799336b8cc94322b4f938fb2182067bd1e7e4bef;
+`sayce_rem1003.json`
+35fab4c5efcd742c7969c7282ef4a422ce21c6be127dc66efad04539b2baaa93)
+reproduces the filed outcome of
+`records/r1-rem1003-benchmark-results-2026-12-30.md`
+exactly: coverage 42 of 42 lines; 378 loci with class
+counts 177 label match / 75 label difference / 51
+boundary + label difference / 17 gap extent or
+representation / 24 Griffith-only / 34 Sayce-only;
+disagreement rate 201/378; uniformity rejections on the
+doubt, kind, and gap-adjacency dimensions and not on line
+third; label-stable windows 90/44/18 at depths 2/3/4; and
+the alignment CSV's SHA-256 is
+1b42a2f5c7563c1718429fe6a96882924ec8e95204fc4674b01ae35fa72da50a.
+Falsifier: any differing count, verdict input, or CSV
+hash on the re-run.

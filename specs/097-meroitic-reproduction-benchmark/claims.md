@@ -282,3 +282,50 @@ text.
 *Does not establish:* Anything about what the two unlocked
 iterations will find; their outputs are leads under their
 own briefs, not findings of this spec.
+
+## Study R-1 — the REM 1003 edition-disagreement benchmark (added 2026-12-30)
+
+**C097-12 — At aligned loci, the Griffith and Sayce readings
+of REM 1003 disagree on token identity or boundary at a
+tabulated rate, and the disagreements concentrate in
+identifiable context classes rather than distributing
+uniformly.** Registered as study R-1 claim R1-1
+(Co-scientist card 1, dispositions of 2026-12-29, section 6),
+on the two pinned custody files (Griffith `text_std`; the
+Sayce file's `griffith` field), under the execution design
+at `records/r1-rem1003-benchmark-design-2026-12-30.md`.
+Executed outcome, filed as evidence in
+`records/r1-rem1003-benchmark-results-2026-12-30.md`:
+coverage 42 of 42 lines (100%); 201 disagreement loci of 378
+(53.2%); uniformity rejected on the doubt, kind, and
+gap-adjacency dimensions. The claim stands not falsified on
+the executed test; no standing is set.
+*Falsifier:* the aligned table shows disagreement
+distributed uniformly across the table's context classes,
+or alignment completes for under 90% of the two files'
+lines.
+*Does not establish:* anything about any other text, or
+about which reading is correct at any locus — only the
+rate and distribution of disagreement between the two
+published readings of REM 1003.
+
+**C097-13 — A stated set of short contexts (4 signs or
+fewer) persists identically at aligned loci in both
+readings of REM 1003.** Registered as study R-1 claim R1-2
+(Co-scientist card 1, dispositions of 2026-12-29,
+section 6), under the execution design's window rule
+(paired loci only, within lines, only-slots breaking
+windows; depths 2, 3, 4; the filed threshold is the union
+of the persistent sets over depths 2–4). Executed outcome,
+filed as evidence in
+`records/r1-rem1003-benchmark-results-2026-12-30.md`:
+label-stable windows 90/44/18 at depths 2/3/4; distinct
+persistent contexts 77/41/18 in all forms and 62/30/12 in
+the both-sides-unmarked subset. The claim stands not
+falsified on the executed test; no standing is set.
+*Falsifier:* no context of length 2 or more persists
+identically at aligned loci in both readings, or the
+persistent set is empty at the filed threshold.
+*Does not establish:* that the persistent contexts are
+linguistically meaningful units — only that the two
+published readings carry them identically at aligned loci.
