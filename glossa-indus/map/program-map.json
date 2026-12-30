@@ -4,14 +4,14 @@
    "by_class": {
     "closed_other": 2,
     "negative": 9,
-    "open": 1246,
+    "open": 1248,
     "positive": 11
    },
    "by_population": {
-    "bundle": 1245,
+    "bundle": 1247,
     "extracted": 23
    },
-   "total": 1268
+   "total": 1270
   },
   "domains": {
    "Anchors & readings": {
@@ -105,11 +105,11 @@
     }
    },
    "Sign inventory & corpus": {
-    "claims": 156,
+    "claims": 158,
     "claims_by_class": {
      "closed_other": 0,
      "negative": 2,
-     "open": 153,
+     "open": 155,
      "positive": 1
     },
     "restricted_studies": 0,
@@ -135,8 +135,8 @@
     "the_archaeology_and_epigraphy_of_indus_w_27f45a68_sign_val_0002",
     "without_kings_or_conquests_the_indus_scr_ce9d98cc_language_0001"
    ],
-   "present": 1259,
-   "total": 1268
+   "present": 1261,
+   "total": 1270
   },
   "judgment_call_studies": [
    "102-meroitic-fresh-affiliation-test"
@@ -13958,6 +13958,34 @@
     "document": null,
     "domain": "Sign inventory & corpus",
     "falsifier_present": true,
+    "id": "097-meroitic-reproduction-benchmark/C097-14",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": null,
+    "standing": "Ledger standing: status draft · stage none · falsifier present",
+    "status": "draft",
+    "study": "097-meroitic-reproduction-benchmark",
+    "subdomain": "Signary & corpus models"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Sign inventory & corpus",
+    "falsifier_present": true,
+    "id": "097-meroitic-reproduction-benchmark/C097-15",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": null,
+    "standing": "Ledger standing: status draft · stage none · falsifier present",
+    "status": "draft",
+    "study": "097-meroitic-reproduction-benchmark",
+    "subdomain": "Signary & corpus models"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Sign inventory & corpus",
+    "falsifier_present": true,
     "id": "097-meroitic-reproduction-benchmark/C097-2",
     "kind": "claim",
     "population": "bundle",
@@ -19541,9 +19569,9 @@
     "member_counts": {
      "closed_other": 0,
      "negative": 0,
-     "open": 13,
+     "open": 15,
      "positive": 0,
-     "total": 13
+     "total": 15
     },
     "restricted": false,
     "subdomain": "Signary & corpus models"
@@ -20128,9 +20156,9 @@
  },
  "stamp": {
   "ledger_latest_entry_date": "2026-12-30",
-  "ledger_lines": 1321,
+  "ledger_lines": 1323,
   "ledger_schema": "ledger-schema v1",
-  "ledger_sha256": "86203644a1d111882f79d48fe4d1f7e9fc6f8f020f542446c981594f37bcd00d",
+  "ledger_sha256": "b2514fa1d3e77d583b0938f4e4d10e153f4127cf5609d6a9a60a72713b9e287a",
   "program_map_defs": "program-map-defs v1",
   "program_map_taxonomy": "program-map-taxonomy v2"
  },
