@@ -1,0 +1,379 @@
+locus_id,line,position_in_line,griffith_printed,griffith_label,sayce_printed,sayce_label,locus_class,griffith_doubt,sayce_doubt,griffith_kind,sayce_kind,ctx_line_third,ctx_doubt,ctx_kind,ctx_gap_adjacent
+1.1,1,1,Amnirens,amnirens,A-m-n-i-r-e-n-s,amnirens,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+1.2,1,2,qêreli,qêreli,k'-r-e-l-i,qêreli,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+1.3,1,3,kzweli,kzweli,g-rh-e-l-i,kzeli,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+1.4,1,4,yitnizebḫel,yitnizebḫel,y-i-th-n-e,yitne,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+1.5,1,5,,,rh-e-b-ḥ-e-l,zebḫel,Sayce-only slot,,no,,word,lines 1-14,unmarked,word-only,not gap-adjacent
+1.6,1,6,qêre-yi,qêreyi,k'-r-e-y-i,qêreyi,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+1.7,1,7,Akinizz,akinizz,A-g-i-n-i-rhe-rhe,akinizz,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+2.1,2,1,pqr-ñyi,pqrñyi,p-k'-r-ṇ-y-i,pqêrñyi,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+2.2,2,2,peštê-ñyi,peštêñyi,p-e-sh-t-ṇ-y-i,peštêñyi,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+2.3,2,3,pqr,pqr,p-k'-r,pqêr,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+2.4,2,4,qêrisl,qêrisl,k'-r-e-s-l,qêresl,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+2.5,2,5,qêr,qêr,k'-r,qêr,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+2.6,2,6,ḫrpḫelw,ḫrpḫelw,ḥ-r-p-ḥ-e-l-u,ḫrpḫelw,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+2.7,2,7,Qeš,qeš,K-e-sh,qeš,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+2.8,2,8,,,A-r-'-m-e-y-s-l,arêmeysl,Sayce-only slot,,no,,word,lines 1-14,unmarked,word-only,not gap-adjacent
+3.1,3,1,Armeyêsli,armeyêsli,,,Griffith-only slot,yes,,word,,lines 1-14,doubt-marked,word-only,not gap-adjacent
+3.2,3,2,qêr,qêr,k'-r,qêr,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+3.3,3,3,ḫrpḫel,ḫrpḫel,ḥ-r-p-ḥ-e-l,ḫrpḫel,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+3.4,3,4,aḫrêsl,aḫrêsl,A-ḥ-r-',aḫrê,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+3.5,3,5,,,K-m-s-l,qmsl,Sayce-only slot,,no,,word,lines 1-14,unmarked,word-only,not gap-adjacent
+3.6,3,6,atbe,atbe,A-th-b-e,atbe,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+3.7,3,7,tmêt,tmêt,th-m-'-th,tmêt,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+3.8,3,8,ḫrpḫl,ḫrpḫl,ḥ-r-p-ḥ-l,ḫrpḫl,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+3.9,3,9,Armil,armil,A-r-m-i-l,armil,label match,yes,no,word,word,lines 1-14,doubt-marked,word-only,not gap-adjacent
+4.1,4,1,Qeštê,qeštê,K-e-sh-t,qeštê,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+4.2,4,2,abrsl,abrsl,a-b-r-s-l,abrsl,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+4.3,4,3,yekezi,yekezi,y-e-g-i-rh-i,yekizi,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+4.4,4,4,kzisl,kzisl,g-rh-i-s-l,kzisl,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+4.5,4,5,arsli,arsli,a-r-s-l-i,arsli,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+4.6,4,6,tkk,tkk,th-g-g,tkk,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+4.7,4,7,yemêqe,yemêqe,y-e-m'-k-e,yemêqe,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+4.8,4,8,qebeswi,qebeswi,k-e-b-e-s-u-i,qebeswi,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+5.1,5,1,yerki,yerki,y-e-r-g-i,yerki,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+5.2,5,2,Armeyslḫe,armeyslḫe,A-r-m'-e-y-s-l-ḥ-e,armêeyslḫe,label difference,yes,no,word,word,lines 1-14,doubt-marked,word-only,not gap-adjacent
+5.3,5,3,azḫite,azḫite,A-rh-ḥ-i-toh,azḫite,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+5.4,5,4,Qeper,qeper,K-e-p-e-r,qeper,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+5.5,5,5,abr,abr,a-b-r,abr,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+5.6,5,6,32,32,XII,xii,label difference,yes,no,numeral,numeral,lines 1-14,doubt-marked,numeral-involved,not gap-adjacent
+5.7,5,7,kzi,kzi,g-rh-i,kzi,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+5.8,5,8,135,135,CXV,cxv,label difference,yes,no,numeral,numeral,lines 1-14,doubt-marked,numeral-involved,not gap-adjacent
+5.9,5,9,qêleb,qêleb,k'-l-e-b,qêleb,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+5.10,5,10,,,N'-l-rh'-ḥ-e,nêlzêḫe,Sayce-only slot,,no,,word,lines 1-14,unmarked,word-only,not gap-adjacent
+6.1,6,1,yezḫi,yezḫi,,,Griffith-only slot,no,,word,,lines 1-14,unmarked,word-only,not gap-adjacent
+6.2,6,2,arbḫteke,arbḫteke,a-r-b-ḥ-toh-g-e,arbḫteke,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+6.3,6,3,pqrli,pqrli,p-k'-r-l-i,pqêrli,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+6.4,6,4,yezê,yezê,y-e-rh',yezê,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+6.5,6,5,Qešli,qešli,K-e-sh-l-i,qešli,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+6.6,6,6,imlêke,imlêke,I-m-l'-a,imlêa,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+6.7,6,7,trêzeb,trêzeb,th-r-rh-e-b,trzeb,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+6.8,6,8,abekb,abekb,a-b-e-p-b,abepb,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+6.9,6,9,mszetz,mszetz,M-s-rh-e,msze,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+6.10,6,10,,,Th-ṇ-n-r,tñnr,Sayce-only slot,,no,,word,lines 1-14,unmarked,word-only,not gap-adjacent
+7.1,7,1,ñrê,ñrê,,,Griffith-only slot,no,,word,,lines 1-14,unmarked,word-only,not gap-adjacent
+7.2,7,2,ezeteq,ezeteq,E-rh-e-toh-k,ezeteq,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+7.3,7,3,trêñl,trêñl,th-r'-[rh]-e,trêze,label difference,no,yes,word,word,lines 1-14,doubt-marked,word-only,not gap-adjacent
+7.4,7,4,trêzebkte,trêzebkte,th-r'-rh-e-b-g-toh,trêzebkte,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+7.5,7,5,eqelbḫe,eqelbḫe,e-k-e-l-b-ḥ-e,eqelbḫe,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+7.6,7,6,yezk,yezk,y-e-g,yek,label difference,yes,no,word,word,lines 1-14,doubt-marked,word-only,not gap-adjacent
+7.7,7,7,arêbel,arêbel,A-r'-b-e-l,arêbel,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+7.8,7,8,š?kte,škte,sh-e-toh,šete,label difference,yes,no,word,word,lines 1-14,doubt-marked,word-only,not gap-adjacent
+7.9,7,9,Qeštê,qeštê,K-e-sh-t,qeštê,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+7.10,7,10,,,k'-r,qêr,Sayce-only slot,,no,,word,lines 1-14,unmarked,word-only,not gap-adjacent
+8.1,8,1,qêr,qêr,,,Griffith-only slot,no,,word,,lines 1-14,unmarked,word-only,not gap-adjacent
+8.2,8,2,ḫrpḫel,ḫrpḫel,ḥ-r-p-ḥ-e-l,ḫrpḫel,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+8.3,8,3,aḫrêqesl,aḫrêqesl,A-ḥ-r',aḫrê,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+8.4,8,4,,,K-m-s-l,qmsl,Sayce-only slot,,no,,word,lines 1-14,unmarked,word-only,not gap-adjacent
+8.5,8,5,atbe,atbe,A-th-b-e,atbe,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+8.6,8,6,tmêt,tmêt,th-m'-th,tmêt,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+8.7,8,7,ḫrpḫel,ḫrpḫel,h-r-p-ḥ-l,ḫrpḫl,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+8.8,8,8,Qeš,qeš,K-e-sh,qeš,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+8.9,8,9,nktê,nktê,N-p-t,nptê,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+8.10,8,10,arêbel,arêbel,a-r'-s-e-l,arêsel,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+8.11,8,11,abrsl,abrsl,a-b-r-s-l,abrsl,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+9.1,9,1,yekezi,yekezi,y-e-g,yek,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+9.2,9,2,kzisl,kzisl,rh-i,zi,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+9.3,9,3,,,g-rh-e-s-l,kzesl,Sayce-only slot,,no,,word,lines 1-14,unmarked,word-only,not gap-adjacent
+9.4,9,4,arsli,arsli,a-r-s-l-i,arsli,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+9.5,9,5,tkk,tkk,th-g-g,tkk,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+9.6,9,6,emêqe,emêqe,e-m'-k-e,emêqe,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+9.7,9,7,qebeswi,qebeswi,k-e-b-e-s-u-e,qebeswe,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+9.8,9,8,erk,erk,e-r-g,erk,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+9.9,9,9,škte,škte,sh-ă-toh,šate,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+9.10,9,10,arêbe,arêbe,A-r'-b-l,arêbl,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+10.1,10,1,azḫite,azḫite,A-rh-ḥ-i-toh,azḫite,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+10.2,10,2,perite,perite,P-e-r-i-toh,perite,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+10.3,10,3,abr,abr,a-b-r,abr,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+10.4,10,4,100,100,C,c,label difference,no,no,numeral,numeral,lines 1-14,unmarked,numeral-involved,not gap-adjacent
+10.5,10,5,kzi,kzi,g-rh-i,kzi,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+10.6,10,6,1·2,1·2,CVII,cvii,label difference,yes,no,numeral,numeral,lines 1-14,doubt-marked,numeral-involved,not gap-adjacent
+10.7,10,7,qêleb,qêleb,k-e-l-e-b,qeleb,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+10.8,10,8,apêtebes,apêtebes,A-p'-toh-b-e-s,apêtebes,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+10.9,10,9,tkk,tkk,th-g-g,tkk,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+10.10,10,10,mkiñ,mkiñ,m-g-i-u,mkiw,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+11.1,11,1,ytes,ytes,Y-k'-l,yqêl,boundary + label difference,yes,no,word,word,lines 1-14,doubt-marked,word-only,not gap-adjacent
+11.2,11,2,mki,mki,m-g-i-sh-e-sh-toh-l,mkišeštel,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+11.3,11,3,weštel,weštel,,,Griffith-only slot,yes,,word,,lines 1-14,doubt-marked,word-only,not gap-adjacent
+11.4,11,4,abrsl,abrsl,a-b-r-s-l,abrsl,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+11.5,11,5,yekez,yekez,y-e-g-e-rh,yekez,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+11.6,11,6,kzisl,kzisl,g-rh-i-s-l,kzisl,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+11.7,11,7,are?sli,aresli,a-r-e-s-l-i,aresli,label match,yes,no,word,word,lines 1-14,doubt-marked,word-only,not gap-adjacent
+11.8,11,8,tkk,tkk,th-g-g,tkk,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+11.9,11,9,emêqe,emêqe,e-m'-a-k-e,emêaqe,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+11.10,11,10,qebeswi,qebeswi,k-e-b-e-s-u-e,qebeswe,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+12.1,12,1,yerki,yerki,y-e-r-g-i,yerki,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+12.2,12,2,apes,apes,A-p-e-s,apes,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+12.3,12,3,mki,mki,m-g-i,mki,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+12.4,12,4,wete?tḫe,wetetḫe,u-e-toh-l-h-e,wetelḫe,label difference,yes,no,word,word,lines 1-14,doubt-marked,word-only,not gap-adjacent
+12.5,12,5,azḫite,azḫite,A-rh-ḥ-e-toh,azḫete,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+12.6,12,6,prite,prite,P-r-i-toh,prite,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+12.7,12,7,abr,abr,a-b-r,abr,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+12.8,12,8,58,58,L,l,boundary + label difference,yes,yes,numeral,numeral,lines 1-14,doubt-marked,numeral-involved,not gap-adjacent
+12.9,12,9,,,V,v,Sayce-only slot,,no,,numeral,lines 1-14,unmarked,numeral-involved,not gap-adjacent
+12.10,12,10,kzi,kzi,g-rh-i,kzi,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+12.11,12,11,223,223,CCL,ccl,boundary + label difference,yes,yes,numeral,numeral,lines 1-14,doubt-marked,numeral-involved,not gap-adjacent
+12.12,12,12,qêleb,qêleb,III,iii,boundary + label difference,no,no,word,numeral,lines 1-14,unmarked,numeral-involved,not gap-adjacent
+12.13,12,13,,,k'-e-l-e-b,qêeleb,Sayce-only slot,,no,,word,lines 1-14,unmarked,word-only,not gap-adjacent
+13.1,13,1,apête,apête,a-toh-toh,atete,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+13.2,13,2,qebes,qebes,k-e-b-e-s,qebes,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+13.3,13,3,yetkbḫi,yetkbḫi,y-e-th-g-b(?)-ḥ-e,yetkbḫe,boundary + label difference,no,yes,word,word,lines 1-14,doubt-marked,word-only,not gap-adjacent
+13.4,13,4,yqêt,yqêt,Y-ka'-l,yqaêl,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+13.5,13,5,meẖ,meẖ,M-e-m,mem,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+13.6,13,6,ale,ale,a-l-e-k-l,aleql,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,gap-adjacent
+13.7,13,7,.,.,,,Griffith-only slot,no,,gap,,lines 1-14,unmarked,gap-involved,gap-adjacent
+13.8,13,8,l,l,,,Griffith-only slot,no,,word,,lines 1-14,unmarked,word-only,gap-adjacent
+13.9,13,9,Qeštê,qeštê,K-e-sh-t,qeštê,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+13.10,13,10,alleleb,alleleb,a-th-l-e-l-e-b,atleleb,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+13.11,13,11,abrsl,abrsl,a-b-r-[s]-l,abrsl,label match,no,yes,word,word,lines 1-14,doubt-marked,word-only,not gap-adjacent
+14.1,14,1,yekez,yekez,y-e-g-e-rh,yekez,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+14.2,14,2,kzisl,kzisl,g-rh-i-s-l,kzisl,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+14.3,14,3,arsli,arsli,a-r'-s-l-i,arêsli,label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+14.4,14,4,tkk,tkk,th-g-g,tkk,label match,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+14.5,14,5,zqebeswi,zqebeswi,rh-k-e-b-e-s-u-e,zqebeswe,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+14.6,14,6,awete,awete,A-p-e,ape,boundary + label difference,yes,no,word,word,lines 1-14,doubt-marked,word-only,not gap-adjacent
+14.7,14,7,etkb?ḫi,etkbḫi,toh-[b]-i,tebi,boundary + label difference,yes,yes,word,word,lines 1-14,doubt-marked,word-only,not gap-adjacent
+14.8,14,8,arkezni,arkezni,N-ḥ-i,nḫi,boundary + label difference,no,no,word,word,lines 1-14,unmarked,word-only,not gap-adjacent
+14.9,14,9,,,a-r-g-e-rh-n-i-y-e,arkezniye,Sayce-only slot,,no,,word,lines 1-14,unmarked,word-only,not gap-adjacent
+15.1,15,1,eqebesw?i,eqebeswi,k-e-b-e-s-u-e,qebeswe,label difference,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+15.2,15,2,ḫ?rbḫi,ḫrbḫi,s-b-ḥ-i,sbḫi,label difference,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+15.3,15,3,all?ebšê,allebšê,a-l-e-p-b-k',alepbqê,label difference,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+15.4,15,4,pertes,pertes,p-e-r-toh-s,pertes,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+15.5,15,5,Qeš,qeš,K-e-sh,qeš,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+15.6,15,6,qêleb,qêleb,k'-l-e-b-u-e,qêlebwe,boundary + label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+15.7,15,7,wi,wi,h-r-p-h-ṇ-m-l-e-g-s,ḫrpḫñmleks,boundary + label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+15.8,15,8,ḫrpḫ.,ḫrpḫ.,I-p-i-a-l-i,ipiali,gap extent or representation,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+15.9,15,9,mlewslke,mlewslke,,,Griffith-only slot,yes,,word,,lines 15-28,doubt-marked,word-only,not gap-adjacent
+16.1,16,1,aleqes,aleqes,k-e-s-u-e-rh-e-ḥ-i,qeswezeḫi,boundary + label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+16.2,16,2,wi,wi,e-k-e-toh-rh-e-b-ḥ-i,eqetezebḫi,boundary + label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+16.3,16,3,zeli,zeli,s-b-k-l-e-b-u-i-toh-s,sbqlebwites,boundary + label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+16.4,16,4,eqetezebḫe,eqetezebḫe,,,Griffith-only slot,no,,word,,lines 15-28,unmarked,word-only,not gap-adjacent
+16.5,16,5,sb,sb,,,Griffith-only slot,no,,word,,lines 15-28,unmarked,word-only,not gap-adjacent
+16.6,16,6,q(ê)leb,qêleb,,,Griffith-only slot,no,,word,,lines 15-28,unmarked,word-only,not gap-adjacent
+16.7,16,7,wites,wites,,,Griffith-only slot,no,,word,,lines 15-28,unmarked,word-only,not gap-adjacent
+16.8,16,8,yesbe,yesbe,Y-e-s-b-e,yesbe,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+16.9,16,9,nš,nš,N-sh,nš,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+16.10,16,10,nši,nši,N-sh-l,nšl,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+16.11,16,11,qêr,qêr,k'-r,qêr,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+16.12,16,12,a,a,,,Griffith-only slot,no,,word,,lines 15-28,unmarked,word-only,not gap-adjacent
+17.1,17,1,...eqepi,...eqepi,a-to-[to],atêtê,gap extent or representation,no,yes,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+17.2,17,2,Mezewitel,mezewitel,e-k-e-p-i,eqepi,boundary + label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+17.3,17,3,ayêẖ..ešêbe,ayêẖ..ešêbe,M-e-rh-e-u-e-toh-l,mezewetel,gap extent or representation,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+17.4,17,4,,,a-...-m(?)-rh-e,a...mze,Sayce-only slot,,yes,,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+17.5,17,5,,,Gh'-b-i,ẖêbi,Sayce-only slot,,no,,word,lines 15-28,unmarked,word-only,not gap-adjacent
+17.6,17,6,tkk,tkk,th-g-g,tkk,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+17.7,17,7,zz,zz,Rhe-rhe,zz,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+17.8,17,8,[sb,sb,[s-b],sb,label match,yes,yes,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+17.9,17,9,qêleb,qêleb,k-l-e-b,qleb,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+17.10,17,10,wites,wites,u-i-toh-s,wites,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+17.11,17,11,yesbe,yesbe,Y-e-s-b-i,yesbi,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+18.1,18,1,qebeslil?i,qebeslili,k-e-b-s-l-i-l-i,qebslili,label difference,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+18.2,18,2,šbl,šbl,Gh-b-i,ẖbi,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+18.3,18,3,Mezewiteli,mezewiteli,M-e-rh-e-u-i-toh-l-i,mezewiteli,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+18.4,18,4,qêr,qêr,k'-r,qêr,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+18.5,18,5,nl,nl,N-l,nl,label match,no,no,word,word,lines 15-28,unmarked,word-only,gap-adjacent
+18.6,18,6,......,......,.,.,gap extent or representation,no,no,gap,gap,lines 15-28,unmarked,gap-involved,gap-adjacent
+18.7,18,7,ye...tê,ye...tê,.,.,gap extent or representation,no,no,word,gap,lines 15-28,unmarked,gap-involved,gap-adjacent
+18.8,18,8,Amn.(?),amn.,.,.,gap extent or representation,yes,no,word,gap,lines 15-28,doubt-marked,gap-involved,gap-adjacent
+18.9,18,9,,,.,.,Sayce-only slot,,no,,gap,lines 15-28,unmarked,gap-involved,gap-adjacent
+18.10,18,10,,,.,.,Sayce-only slot,,no,,gap,lines 15-28,unmarked,gap-involved,gap-adjacent
+18.11,18,11,,,l,l,Sayce-only slot,,no,,word,lines 15-28,unmarked,word-only,gap-adjacent
+18.12,18,12,,,Y-e-k(?)-ḥ(?)-b-t,yeqḫbtê,Sayce-only slot,,yes,,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+18.13,18,13,,,a-u(?)-g,awk,Sayce-only slot,,yes,,word,lines 15-28,doubt-marked,word-only,gap-adjacent
+18.14,18,14,,,.,.,Sayce-only slot,,no,,gap,lines 15-28,unmarked,gap-involved,gap-adjacent
+18.15,18,15,,,.,.,Sayce-only slot,,no,,gap,lines 15-28,unmarked,gap-involved,gap-adjacent
+18.16,18,16,,,.,.,Sayce-only slot,,no,,gap,lines 15-28,unmarked,gap-involved,gap-adjacent
+18.17,18,17,,,ṇ,ñ,Sayce-only slot,,no,,word,lines 15-28,unmarked,word-only,gap-adjacent
+19.1,19,1,.,.,k-s,qs,gap extent or representation,no,no,gap,word,lines 15-28,unmarked,gap-involved,gap-adjacent
+19.2,19,2,qêr,qêr,M-e',meê,label difference,yes,no,word,word,lines 15-28,doubt-marked,word-only,gap-adjacent
+19.3,19,3,mlêlḫ,mlêlḫ,l-gh,lẖ,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+19.4,19,4,Amnp,amnp,A-m-n-p,amnp,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+19.5,19,5,pnkk,pnkk,p-n-p-g,pnpk,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+19.6,19,6,aḫrê,aḫrê,A-ḥ-r',aḫrê,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+19.7,19,7,.ḫrpḫi,.ḫrpḫi,p-ḥ-r-p-ḥ-toh,pḫrpḫte,gap extent or representation,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+19.8,19,8,bt.k.,bt.k.,B-e-u-[i-]g-[e],bewike,gap extent or representation,no,yes,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+19.9,19,9,(?)..kwizê,..kwizê,sh(?)-u(?)-i-rh',šwizê,gap extent or representation,yes,yes,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+19.10,19,10,qêleb,qêleb,k'-l-e-b,qêleb,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+19.11,19,11,ye..,ye..,,,Griffith-only slot,no,,word,,lines 15-28,unmarked,word-only,not gap-adjacent
+20.1,20,1,l?,l,y-e-b-e,yebe,boundary + label difference,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+20.2,20,2,yesbe,yesbe,Y-e-s-b-e-u-i-toh-s,yesbewites,boundary + label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+20.3,20,3,wites,wites,,,Griffith-only slot,no,,word,,lines 15-28,unmarked,word-only,not gap-adjacent
+20.4,20,4,nš,nš,N-sh,nš,label match,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+20.5,20,5,nšlw,nšlw,N-sh-l,nšl,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+20.6,20,6,Amnp,amnp,A-m-n-p,amnp,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+20.7,20,7,yirêẖ,yirêẖ,y-i-r'-gh,yirêẖ,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+20.8,20,8,Mzewi,mzewi,M-rh-e-u-i,mzewi,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+20.9,20,9,nš,nš,a-.-,a.,gap extent or representation,yes,yes,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+20.10,20,10,sb,sb,s-b,sb,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+20.11,20,11,krteli,krteli,G-r-toh-l-i,krteli,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+20.12,20,12,artḫn[ê]ki,artḫnêki,a-r-th-ḥ-n'-g-i,artḫnêki,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+21.1,21,1,teñkel,teñkel,toh-ṇ-g-e-l,teñkel,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+21.2,21,2,tewwibḫt,tewwibḫt,toh-ṇ-u(?)-i-b-ḥ-e,teñwibḫe,boundary + label difference,yes,yes,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+21.3,21,3,sb,sb,s-b-m-e-g-e,sbmeke,boundary + label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+21.4,21,4,meke,meke,,,Griffith-only slot,no,,word,,lines 15-28,unmarked,word-only,not gap-adjacent
+21.5,21,5,azblelḫe,azblelḫe,A-rh-b-l-e-l-ḥ-e,azblelḫe,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+21.6,21,6,e?nêqe,enêqe,E-n'-k-e,enêqe,label match,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+21.7,21,7,sb,sb,s-b,sb,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+21.8,21,8,mzeybeli,mzeybeli,M-toh-y-b-e-l-i,mteybeli,boundary + label difference,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+21.9,21,9,šqtesñli,šqtesñli,,,Griffith-only slot,no,,word,,lines 15-28,unmarked,word-only,not gap-adjacent
+22.1,22,1,,,u(?)-k-ṇ-l-i,wqñli,Sayce-only slot,,yes,,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+22.2,22,2,azblelḫ,azblelḫ,A-rh-b-l-e-l-ḥ,azblelḫ,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+22.3,22,3,tbrete,tbrete,Th-b-r-e-toh,tbrete,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+22.4,22,4,Qešli,qešli,K-e-sh-l-i,qešli,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+22.5,22,5,lêlitike,lêlitike,M(?)-l-i-l-g-e,mlilke,label difference,no,yes,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+22.6,22,6,sb,sb,s-b,sb,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+22.7,22,7,sblḫe,sblḫe,s-b-l-ḥ-e,sblḫe,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+22.8,22,8,enêwilê,enêwilê,E-n'-u-i-toh,enêwite,boundary + label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+22.9,22,9,wlbrt[e,wlbrte,U-e-b-r-toh,webrte,boundary + label difference,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+22.10,22,10,ḫr]pḫlke,ḫrpḫlke,,,Griffith-only slot,no,,word,,lines 15-28,unmarked,word-only,not gap-adjacent
+23.1,23,1,,,[ḥ-r-]p-ḥ-e-g-e,ḫrpḫeke,Sayce-only slot,,yes,,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+23.2,23,2,šwizê[,šwizê,sh-u-i-rh',šwizê,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+23.3,23,3,]irḫḫi,irḫḫi,I-r-ḥ-ḥ-i,irḫḫi,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+23.4,23,4,sbwi,sbwi,s-b-u-i,sbwi,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+23.5,23,5,eqeswit,eqeswit,e-k-e-s-u-i-l,eqeswil,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+23.6,23,6,ekte,ekte,e-g-toh,ekte,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+23.7,23,7,kzislw,kzislw,g-rh-i-s-l-u,kzislw,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+23.8,23,8,abrslw,abrslw,a-b-r-l-u,abrlw,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+23.9,23,9,yemêqee?qebeswit,yemêqeeqebeswit,y-e-m'-k-e,yemêqe,label difference,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+24.1,24,1,wkbte,wkbte,k-e-b-e-s-u-i-l,qebeswil,boundary + label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+24.2,24,2,,,u-ă-b-toh,wabte,Sayce-only slot,,no,,word,lines 15-28,unmarked,word-only,not gap-adjacent
+24.3,24,3,teñkelḫe,teñkelḫe,toh-ṇ-g-e-l-ḥ-e,teñkelḫe,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+24.4,24,4,etewwite,etewwite,E-toh-ṇ-u-i-toh,eteñwite,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+24.5,24,5,mm?êli,mmêli,K-m'-l-i,qmêli,label difference,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+24.6,24,6,zẖbeli,zẖbeli,rh-m-b-e-l-i,zmbeli,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+24.7,24,7,Mzeweye,mzeweye,M-rh-e-u-e-y-i,mzeweyi,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+24.8,24,8,mkze,mkze,m-g-rh-e-y-i,mkzeyi,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+25.1,25,1,.....,.....,To-i-ă,têia,gap extent or representation,yes,no,gap,word,lines 15-28,doubt-marked,gap-involved,gap-adjacent
+25.2,25,2,wwikewi,wwikewi,sh-u-i-a-h-i,šwiaḫi,label difference,yes,no,word,word,lines 15-28,doubt-marked,word-only,gap-adjacent
+25.3,25,3,kzeylk,kzeylk,g-rh-e-y-i-p,kzeyip,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+25.4,25,4,abrike,abrike,a-b-r-i-g,abrik,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+25.5,25,5,wi,wi,u-i,wi,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+25.6,25,6,3348,3348,MMMCCCC,mmmcccc,label difference,yes,no,numeral,numeral,lines 15-28,doubt-marked,numeral-involved,not gap-adjacent
+25.7,25,7,wwikewi,wwikewi,ă-u-u-i-a-u-i,awwiawi,label difference,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+25.8,25,8,erête,erête,e-r'-toh,erête,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+25.9,25,9,tinñke,tinñke,th-i-n-ṇ-g-e,tinñke,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+26.1,26,1,wlikizbte,wlikizbte,m(?)-l-i,mli,boundary + label difference,no,yes,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+26.2,26,2,asnte,asnte,p-i-rh-b-toh,pizbte,boundary + label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+26.3,26,3,qerl?islw,qerlislw,a-s-ă-toh,asate,boundary + label difference,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+26.4,26,4,,,toh-e-r-l-i-s-l,teerlisl,Sayce-only slot,,no,,word,lines 15-28,unmarked,word-only,not gap-adjacent
+26.5,26,5,ašr,ašr,A-sh-r,ašr,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+26.6,26,6,aḫizebḫe,aḫizebḫe,a-ḥ-i-rh-e-b-l-e,aḫizeble,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+26.7,26,7,wi,wi,u-i,wi,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+26.8,26,8,1626,1626,CCL,ccl,boundary + label difference,no,yes,numeral,numeral,lines 15-28,doubt-marked,numeral-involved,not gap-adjacent
+26.9,26,9,,,VII,vii,Sayce-only slot,,no,,numeral,lines 15-28,unmarked,numeral-involved,not gap-adjacent
+26.10,26,10,Akinizz,akinizz,A-g-i-n-i-rhe-rhe,akinizz,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+27.1,27,1,qê,qê,k',qê,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+27.2,27,2,pqrlê,pqrlê,p-k-r-l',pqrlê,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+27.3,27,3,peštêlê,peštêlê,p-e-sh-t-l',peštêlê,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+27.4,27,4,pqrilke,pqrilke,p-k-r-i-l-g-e,pqrilke,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+27.5,27,5,mnê,mnê,M-n',mnê,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+27.6,27,6,nli,nli,N-l-i,nli,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+27.7,27,7,eqetḫñ,eqetḫñ,e-k-e-th-ḥ-n,eqetḫn,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+27.8,27,8,ant,ant,a-n-th,ant,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+27.9,27,9,,,M-n'-toh-s-l-g-e,mnêteslke,Sayce-only slot,,no,,word,lines 15-28,unmarked,word-only,not gap-adjacent
+28.1,28,1,Mnê,mnê,,,Griffith-only slot,yes,,word,,lines 15-28,doubt-marked,word-only,not gap-adjacent
+28.2,28,2,teslke,teslke,,,Griffith-only slot,yes,,word,,lines 15-28,doubt-marked,word-only,not gap-adjacent
+28.3,28,3,mnê,mnê,M-n',mnê,label match,yes,no,word,word,lines 15-28,doubt-marked,word-only,not gap-adjacent
+28.4,28,4,nli,nli,N-l-i,nli,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+28.5,28,5,eqetḫñ,eqetḫñ,e-k-e-th-ḥ-n,eqetḫn,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+28.6,28,6,pqrili,pqrili,p-k-r-i-l-i,pqrili,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+28.7,28,7,peštili,peštili,p-e-sh-t-l-i,peštêli,label difference,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+28.8,28,8,tbitnizebḫe,tbitnizebḫe,th-b-i-th-n-i-rh-e-b-ḥ-e,tbitnizebḫe,label match,no,no,word,word,lines 15-28,unmarked,word-only,not gap-adjacent
+29.1,29,1,qêrebk?i,qêrebki,k'-r-e-b-l-i,qêrebli,label difference,yes,no,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+29.2,29,2,Nptbiḫ,nptbiḫ,N-p-th-b-i-ḥ,nptbiḫ,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+29.3,29,3,Atre,atre,a-m-r-e,amre,label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+29.4,29,4,mḫrlêsñ,mḫrlêsñ,M-h-r-toh-s-n,mḫrtesn,label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+29.5,29,5,Amni,amni,A-m-n-i,amni,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+29.6,29,6,Arress,arress,a-r-r-e-s-s,arress,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+30.1,30,1,krtez?s,krtezs,G-r-toh-rh-s,krtezs,label match,yes,no,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+30.2,30,2,ḫrpḫe,ḫrpḫe,ḥ-r-p-ḥ-e,ḫrpḫe,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+30.3,30,3,wsl,wsl,u-s-l,wsl,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+30.4,30,4,tkt,tkt,th-g-th,tkt,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+30.5,30,5,sb,sb,s-b,sb,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+30.6,30,6,krteli,krteli,G-r-toh-l-i,krteli,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+30.7,30,7,artḫnêkewi,artḫnêkewi,a-r-th-ḥ-n'-g-e-u-i,artḫnêkewi,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+31.1,31,1,teñkel,teñkel,toh-ṇ-g-e-l,teñkel,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+31.2,31,2,tewwibḫe,tewwibḫe,toh-ṇ-u-i-b-ḥ-e,teñwibḫe,label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+31.3,31,3,sb,sb,s-b,sb,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+31.4,31,4,meke,meke,M-e-g-e,meke,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+31.5,31,5,azblelḫe,azblelḫe,A-rh-b-l-e-l-ḥ-e,azblelḫe,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+31.6,31,6,enêqe,enêqe,E-n'-k-e,enêqe,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+31.7,31,7,sb,sb,s-b,sb,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+31.8,31,8,mteybeli,mteybeli,M-toh-y-b-e-l-i,mteybeli,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+32.1,32,1,šqtesñli,šqtesñli,Sh-m-e-toh-s-ṇ-l-i,šmetesñli,label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+32.2,32,2,azblelḫ,azblelḫ,A-rh-b-l-e-l-ḥ,azblelḫ,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+32.3,32,3,tbrete,tbrete,Th-b-r-e-toh,tbrete,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+32.4,32,4,Qešli,qešli,K-e-sh-l-i,qešli,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+32.5,32,5,ẖêlitike,ẖêlitike,M'-l-e-l-e-g-e,mêleleke,label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+33.1,33,1,sb,sb,s-b,sb,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+33.2,33,2,sblḫ,sblḫ,s-b-l(?)-ḥ,sblḫ,label match,no,yes,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+33.3,33,3,enêwite,enêwite,E-n'-u-i-toh,enêwite,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+33.4,33,4,wlbrte,wlbrte,U-e-b-r-toh,webrte,label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+33.5,33,5,ḫrpḫlke,ḫrpḫlke,ḥ-r-p-ḥ-e-g-e,ḫrpḫeke,label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+33.6,33,6,šwizê,šwizê,sh-u-i-rh',šwizê,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+33.7,33,7,irḫḫi,irḫḫi,I-r-ḥ-ḥ-i,irḫḫi,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+33.8,33,8,sbwi,sbwi,s-b-u-i,sbwi,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+34.1,34,1,eqeswit,eqeswit,e-k-e-s-u-i-l,eqeswil,label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+34.2,34,2,ekte,ekte,e-g-toh,ekte,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+34.3,34,3,kzislw,kzislw,g-rh-i-s-l-u,kzislw,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+34.4,34,4,abrslw,abrslw,a-b-r-s-l-u,abrslw,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+34.5,34,5,emêqeqebeswit,emêqeqebeswit,e-m'-k-e,emêqe,boundary + label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+34.6,34,6,,,k-e-b-e-s-u-i-l,qebeswil,Sayce-only slot,,no,,word,lines 29-42,unmarked,word-only,not gap-adjacent
+35.1,35,1,wkbte,wkbte,u-ă-b-toh,wabte,label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+35.2,35,2,p?ezekeslke,pezekeslke,p-e-rh-e-g-e-s-l-g-e,pezekeslke,label match,yes,no,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+35.3,35,3,ḫrpḫlke,ḫrpḫlke,ḥ-r-p-ḥ-l-g-e,ḫrpḫlke,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+35.4,35,4,qêleb,qêleb,k'-l-e-b,qêleb,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+35.5,35,5,wtezete,wtezete,u(?)-toh-rh-e-toh,wtezete,label match,no,yes,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+35.6,35,6,mk,mk,m-g,mk,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+35.7,35,7,wite,wite,u-i-toh-pi-i-rh-i-l-g-e,witepiizilke,boundary + label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+35.8,35,8,pizelke,pizelke,,,Griffith-only slot,no,,word,,lines 29-42,unmarked,word-only,not gap-adjacent
+36.1,36,1,qê,qê,k',qê,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+36.2,36,2,l?ḫrpḫe,lḫrpḫe,e-ḥ-r-p-ḥ-e,eḫrpḫe,boundary + label difference,yes,no,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+36.3,36,3,pbêli,pbêli,p-y-l-i,pyli,boundary + label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+36.4,36,4,ekk,ekk,e-p-p,epp,boundary + label difference,no,no,word,word,lines 29-42,unmarked,word-only,gap-adjacent
+36.5,36,5,...,...,.,.,gap extent or representation,no,no,gap,gap,lines 29-42,unmarked,gap-involved,gap-adjacent
+36.6,36,6,,,.,.,Sayce-only slot,,no,,gap,lines 29-42,unmarked,gap-involved,gap-adjacent
+36.7,36,7,,,.,.,Sayce-only slot,,no,,gap,lines 29-42,unmarked,gap-involved,gap-adjacent
+36.8,36,8,,,[l-]i,li,Sayce-only slot,,yes,,word,lines 29-42,doubt-marked,word-only,gap-adjacent
+36.9,36,9,w?tezetelebk,wtezetelebk,[u(?)-toh-]rh-e-toh-l-e-b-g,wtezetelebk,label match,yes,yes,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+36.10,36,10,aḫil,aḫil,a-t-i-l,atêil,label difference,no,yes,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+36.11,36,11,pl?ke,plke,p-e-g-e,peke,label difference,yes,no,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+37.1,37,1,wtezete,wtezete,u(?)-toh-rh-e-toh,wtezete,label match,no,yes,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+37.2,37,2,Amnpte,amnpte,A-m-n-p-toh,amnpte,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+37.3,37,3,pizelke,pizelke,p-i-rh-e-l-g-e,pizelke,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+37.4,37,4,sb,sb,r-b,rb,label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+37.5,37,5,w(?)re-wḫeli(?),wrewḫeli,u(?)-r-e-u-ḥ-e-l-i,wrewḫeli,label match,yes,yes,word,word,lines 29-42,doubt-marked,word-only,gap-adjacent
+37.6,37,6,.,.,.,.,label match,no,no,gap,gap,lines 29-42,unmarked,gap-involved,gap-adjacent
+37.7,37,7,pe?t?,pet,.,.,gap extent or representation,yes,no,word,gap,lines 29-42,doubt-marked,gap-involved,gap-adjacent
+37.8,37,8,,,.,.,Sayce-only slot,,no,,gap,lines 29-42,unmarked,gap-involved,gap-adjacent
+38.1,38,1,mkenêwi,mkenêwi,m-g-e-n'-u-i,mkenêwi,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+38.2,38,2,teñkel,teñkel,toh-ṇ-g-e-l,teñkel,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+38.3,38,3,tbrke,tbrke,Th-b-r-g-[e],tbrke,label match,no,yes,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+38.4,38,4,qêrteb?,qêrteb,k'-r-toh-[s-l],qêrtesl,boundary + label difference,yes,yes,word,word,lines 29-42,doubt-marked,word-only,gap-adjacent
+38.5,38,5,.,.,E-th-g-b-ḥ-l,etkbḫl,gap extent or representation,no,no,gap,word,lines 29-42,unmarked,gap-involved,gap-adjacent
+38.6,38,6,.,.,ḥ-r-[p]-ḥ-[e]-s-l,ḫrpḫesl,gap extent or representation,no,yes,gap,word,lines 29-42,doubt-marked,gap-involved,gap-adjacent
+38.7,38,7,etkbḫt,etkbḫt,,,Griffith-only slot,no,,word,,lines 29-42,unmarked,word-only,gap-adjacent
+38.8,38,8,ḫr[pḫ]e,ḫrpḫe,,,Griffith-only slot,no,,word,,lines 29-42,unmarked,word-only,not gap-adjacent
+38.9,38,9,wsl,wsl,,,Griffith-only slot,no,,word,,lines 29-42,unmarked,word-only,not gap-adjacent
+39.1,39,1,tkt,tkt,th-g-th,tkt,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+39.2,39,2,Amni,amni,A-m-n-i,amni,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+39.3,39,3,Arress,arress,a-r-r-e-s-s,arress,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+39.4,39,4,Amnp,amnp,A-m-n-p,amnp,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+39.5,39,5,ñtesl?i?,ñtesli,Ṇ-toh-s-l,ñtesl,label difference,yes,no,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+39.6,39,6,[A]mnp,amnp,[A-m-n-]p,amnp,label match,no,yes,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+40.1,40,1,p?izelke,pizelke,p-i-rh-e-l-g-e,pizelke,label match,yes,no,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+40.2,40,2,qêleb,qêleb,k'-l-e-b,qêleb,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+40.3,40,3,štezebte,štezebte,u(?)-toh-rh-e-b-toh,wtezebte,label difference,no,yes,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+40.4,40,4,sb,sb,s-b,sb,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+40.5,40,5,teñ-kelḫe,teñkelḫe,[toh-]-ṇ-g-e-l-ḥ-e,teñkelḫe,label match,no,yes,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+40.6,40,6,wwikewi,wwikewi,ă-u-u-[i-a-u]-i,awwiawi,label difference,no,yes,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+41.1,41,1,erête,erête,e-r'-toh,erête,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+41.2,41,2,tinnki,tinnki,th-n-n-g-i,tnnki,boundary + label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+41.3,41,3,wlikizbte,wlikizbte,a-rh-b-toh,azbte,boundary + label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+41.4,41,4,asnte,asnte,a-s-[ă-]toh,asate,boundary + label difference,no,yes,word,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+41.5,41,5,qer[l]islw,qerlislw,k',qê,boundary + label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+41.6,41,6,,,[A-p-i-]toh-b-s-l-ḥ,apitebslḫ,Sayce-only slot,,yes,,word,lines 29-42,doubt-marked,word-only,not gap-adjacent
+42.1,42,1,ašr,ašr,A-sh-r,ašr,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+42.2,42,2,aḫizebḫe,aḫizebḫe,a-ḥ-i-rh-e-b-l-i,aḫizebli,label difference,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+42.3,42,3,wi,wi,u-i,wi,label match,no,no,word,word,lines 29-42,unmarked,word-only,not gap-adjacent
+42.4,42,4,1032.,1032.,CCLII,cclii,gap extent or representation,yes,no,word,numeral,lines 29-42,doubt-marked,numeral-involved,not gap-adjacent
