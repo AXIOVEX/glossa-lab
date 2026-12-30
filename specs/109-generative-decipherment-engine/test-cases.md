@@ -163,3 +163,53 @@ named, or gated) is stated.
 *Pass:* all five evaluations are present, each is
 traceable to the filed outcomes, and every part's
 state follows from them.
+
+**TC-109-R6-01 — R-6 re-execution reproduction
+(C109-10, C109-11; custody inputs required; NOT-RUN
+when they are absent).** Re-running
+`records/stage1_gate.py` and `records/stage2_join.py`
+(standard library only, with `records/xlsx_reader.py`)
+against the four ledgers in Spec 109 custody at their
+pinned SHA-256 (`indus-pair-crosswalk-envelope.xlsx`
+8e4cd1f7246ef3c5e08762bbcf6b93da22da988f716a15152bf6173065b67dd5;
+`indus-pair-extreme-witnesses.xlsx`
+8bbf0e6c78764f88dda39caf2924282cc53b42150ab328c3e147612e8feb5fba;
+`indus-pair-template-dependence.xlsx`
+551ba51f4714d68131e05b8b5eb359057ddbd7b9f141b7b05c87f63395fa21da;
+`seal_inventory_coverage.xlsx`
+915c518345159c6c783dc694159a0e87181e5c0572137d372dda2a74c12cb798)
+reproduces the filed outcome of
+`records/r6-indus-priority-reexecution-2026-12-30.md`
+exactly: the gate figures (G1 filtered frame 678 /
+130 / 384 / 263 / 139 and the nine counts 10, 9, 8, 8,
+6, 5, 5, 5, 5 totalling 61; G2 772 edges, 294 runs of
+which 118 singletons; G3 167 RUN_EXACT and 166
+RUN_NEAR templates; G5 six impact signs with edge
+impacts P060 14, P147 15, P013 8, P050 8, P145 8,
+P120 6; G6 witness set 61, set-identical); the
+ranking in design section 7 order (P060, P147, P013,
+P050, P145, P120); the queue of 7 objects (M-38, M-5,
+M-26, M-22, M-24, M-64, M-86) and 13 token requests
+meeting all 12 context targets; R6-1 union share
+51/51 = 1.000; R6-2 verification 13/13; and the filed
+outputs' SHA-256 are
+45f58e106b8d555b6ec5f835ac47d718a77c57d95eb1fde617190e84babb6f35
+(gate JSON), 2261367e3190582848fb40fd39d9a3a322a4aabdaf360edac6db07db20ca4d8e
+(join JSON), fd75ce7c1fef65afdd6aedb6cb2aa4e8f2a7269b939809cc93ed866e16fba10b
+(sign ranking CSV), cdce645f69cd65ef479babaff946532b7b23c6db38e1a95265013b8f67d0433a
+(queue CSV). The two CSV hashes are those of the
+outputs as filed in this repository (LF line endings
+under the repo .gitattributes); the executed
+originals, written with CRLF endings by the Python
+csv module, hash to
+fd75ce7c1fef65afdd6aedb6cb2aa4e8f2a7269b939809cc93ed866e16fba10b
+(sign ranking) and
+531d5aab26e837d27518f43b946966520dc4b0e3257d1c941f541ce62b212c98
+(queue), and differ from the filed copies in line
+endings only (verified by CR-stripping). A re-run
+reproduces the filed hashes after the same
+normalization.
+*Pass:* every figure, ranking row, queue row, and
+output hash reproduces on the re-run.
+*Falsifier:* any differing figure, ranking row, queue
+row, or output hash on the re-run.

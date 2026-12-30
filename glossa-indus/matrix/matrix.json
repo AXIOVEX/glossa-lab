@@ -3,8 +3,8 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "b2514fa1d3e77d583b0938f4e4d10e153f4127cf5609d6a9a60a72713b9e287a",
-  "ledger_lines": 1323,
+  "ledger_sha256": "8971f358396200626d7aadeb73d1ec4c18a8f355528718f9881ecd633280ea65",
+  "ledger_lines": 1325,
   "ledger_date": "2026-12-30",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
@@ -7629,6 +7629,18 @@
    "population": "bundle",
    "status": "draft",
    "stage": null
+  },
+  {
+   "id": "109-generative-decipherment-engine/C109-11",
+   "population": "bundle",
+   "status": "draft",
+   "stage": null
+  },
+  {
+   "id": "109-generative-decipherment-engine/C109-10",
+   "population": "bundle",
+   "status": "draft",
+   "stage": null
   }
  ],
  "columns": [
@@ -8166,6 +8178,10 @@
   },
   {
    "id": "records/r2-error-attribution-results-2026-12-30.md",
+   "class": "documents"
+  },
+  {
+   "id": "records/r6-indus-priority-reexecution-2026-12-30.md",
    "class": "documents"
   },
   {
@@ -27897,6 +27913,28 @@
    ]
   },
   {
+   "row": "109-generative-decipherment-engine/C109-10",
+   "column": "records/r6-indus-priority-reexecution-2026-12-30.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "109-generative-decipherment-engine/C109-10",
+    "records/r6-indus-priority-reexecution-2026-12-30.md"
+   ]
+  },
+  {
+   "row": "109-generative-decipherment-engine/C109-11",
+   "column": "records/r6-indus-priority-reexecution-2026-12-30.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "109-generative-decipherment-engine/C109-11",
+    "records/r6-indus-priority-reexecution-2026-12-30.md"
+   ]
+  },
+  {
    "row": "109-generative-decipherment-engine/C109-2",
    "column": "spec.md",
    "column_class": "documents",
@@ -30066,8 +30104,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1270,
-  "rows_with_cells": 1256,
+  "rows_total": 1272,
+  "rows_with_cells": 1258,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -30086,7 +30124,7 @@
   ],
   "columns_by_class": {
    "studies": 10,
-   "documents": 332,
+   "documents": 333,
    "research_checks": 31,
    "anchors": 287,
    "corpus_texts": 0
@@ -30425,30 +30463,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1799,
+  "cells_total": 1801,
   "cells_by_relation": {
-   "supports": 1790,
+   "supports": 1792,
    "opposes": 9,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1792,
+   "documents": 1794,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1261,
-   "total": 1270,
+   "covered": 1263,
+   "total": 1272,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1247,
-     "total": 1247
+     "covered": 1249,
+     "total": 1249
     }
    }
   },

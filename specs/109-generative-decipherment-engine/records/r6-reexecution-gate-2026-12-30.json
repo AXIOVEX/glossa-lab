@@ -1,0 +1,215 @@
+{
+ "summary_rows": [
+  {
+   "scenario": "CORE_RTL",
+   "tokens_in_frame": "944",
+   "usable_tokens": "678",
+   "usable_adjacencies": "384",
+   "usable_pair_types": "263",
+   "pair_bearing_sides": "139",
+   "matched_signs": "130"
+  },
+  {
+   "scenario": "CORE_STORED",
+   "tokens_in_frame": "944",
+   "usable_tokens": "678",
+   "usable_adjacencies": "384",
+   "usable_pair_types": "263",
+   "pair_bearing_sides": "139",
+   "matched_signs": "130"
+  },
+  {
+   "scenario": "CONFLICT_FREE_RTL",
+   "tokens_in_frame": "944",
+   "usable_tokens": "181",
+   "usable_adjacencies": "24",
+   "usable_pair_types": "20",
+   "pair_bearing_sides": "20",
+   "matched_signs": "55"
+  },
+  {
+   "scenario": "CORE_CLEAR_RTL",
+   "tokens_in_frame": "944",
+   "usable_tokens": "577",
+   "usable_adjacencies": "295",
+   "usable_pair_types": "217",
+   "pair_bearing_sides": "129",
+   "matched_signs": "123"
+  },
+  {
+   "scenario": "CORE_LINES_RTL",
+   "tokens_in_frame": "1003",
+   "usable_tokens": "723",
+   "usable_adjacencies": "410",
+   "usable_pair_types": "280",
+   "pair_bearing_sides": "146",
+   "matched_signs": "138"
+  },
+  {
+   "scenario": "ALL_ADMITTED_RTL",
+   "tokens_in_frame": "944",
+   "usable_tokens": "405",
+   "usable_adjacencies": "103",
+   "usable_pair_types": "81",
+   "pair_bearing_sides": "74",
+   "matched_signs": "74"
+  }
+ ],
+ "G1_filtered": {
+  "tokens": "678",
+  "labels": "130",
+  "pairs": "384",
+  "types": "263",
+  "sides": "139"
+ },
+ "G1_frozen_counts": {
+  "M336→M089": 10,
+  "M065→M067": 9,
+  "M087→M059": 8,
+  "M342→M001": 8,
+  "M150→M123": 6,
+  "M067→M216": 5,
+  "M089→M211": 5,
+  "M296→M342": 5,
+  "M387→M065": 5
+ },
+ "G1_frozen_sum": 61,
+ "G2_edge_rows": 772,
+ "G2_sides": 171,
+ "G2_segments": 294,
+ "G2_singleton_runs": 118,
+ "G2_pairbearing_runs": 176,
+ "G3_pairbearing_runs": 176,
+ "G3_run_exact_templates": 167,
+ "G3_run_near_templates": 166,
+ "G3_pairbearing_sides": 139,
+ "G3_distinct_side_sequences": 139,
+ "G3_catalogue_counts": {
+  "SIDE_EXACT": 139,
+  "SIDE_NEAR": 139,
+  "RUN_EXACT": 167,
+  "RUN_NEAR": 166
+ },
+ "G3_catalogue_near_counts": {
+  "SIDE_NEAR": 139,
+  "RUN_NEAR": 166
+ },
+ "G4_ALL_ADMITTED": {
+  "M336→M089": [
+   0,
+   10,
+   10
+  ],
+  "M065→M067": [
+   0,
+   9,
+   9
+  ],
+  "M087→M059": [
+   0,
+   8,
+   8
+  ],
+  "M342→M001": [
+   0,
+   8,
+   8
+  ],
+  "M150→M123": [
+   0,
+   6,
+   6
+  ],
+  "M067→M216": [
+   5,
+   5,
+   5
+  ],
+  "M089→M211": [
+   0,
+   5,
+   5
+  ],
+  "M296→M342": [
+   5,
+   5,
+   5
+  ],
+  "M387→M065": [
+   0,
+   5,
+   5
+  ]
+ },
+ "G4_WITH_CANDIDATES_min": {
+  "M336→M089": 0,
+  "M065→M067": 0,
+  "M087→M059": 0,
+  "M342→M001": 0,
+  "M150→M123": 0,
+  "M067→M216": 0,
+  "M089→M211": 0,
+  "M296→M342": 0,
+  "M387→M065": 0
+ },
+ "G4_CORE_invariant": {
+  "M336→M089": true,
+  "M065→M067": true,
+  "M087→M059": true,
+  "M342→M001": true,
+  "M150→M123": true,
+  "M067→M216": true,
+  "M089→M211": true,
+  "M296→M342": true,
+  "M387→M065": true
+ },
+ "G4_AA_min0_count": 7,
+ "G4_AA_max_eq_frozen": {
+  "M336→M089": true,
+  "M065→M067": true,
+  "M087→M059": true,
+  "M342→M001": true,
+  "M150→M123": true,
+  "M067→M216": true,
+  "M089→M211": true,
+  "M296→M342": true,
+  "M387→M065": true
+ },
+ "G4_AA_invariant_pairs": {
+  "M336→M089": false,
+  "M065→M067": false,
+  "M087→M059": false,
+  "M342→M001": false,
+  "M150→M123": false,
+  "M067→M216": true,
+  "M089→M211": false,
+  "M296→M342": true,
+  "M387→M065": false
+ },
+ "tokens": 1003,
+ "signs_with_per_token_variance": {},
+ "edges": 772,
+ "G6_witness_count_pertoken": 61,
+ "G6_filed_sheet_rows": 61,
+ "G6_filed_vs_computed": {
+  "filed": 61,
+  "computed": 61,
+  "filed_minus_computed": [],
+  "computed_minus_filed": []
+ },
+ "G6_core_carried": 61,
+ "G6_gain_only": [],
+ "forced_witnesses": [
+  "M-124A:2 -> M-124A:1",
+  "M-128A:2 -> M-128A:1",
+  "M-133A:3 -> M-133A:2",
+  "M-170A:2 -> M-170A:1",
+  "M-171A:4 -> M-171A:3",
+  "M-174A:2 -> M-174A:1",
+  "M-42A:3 -> M-42A:2",
+  "M-46A:3 -> M-46A:2",
+  "M-49A:3 -> M-49A:2",
+  "M-81A:3 -> M-81A:2"
+ ],
+ "at_risk_count": 51
+}

@@ -283,3 +283,55 @@ machinery acting on a filed gate outcome.
 study's stages are correct — only that they are exactly
 the standings the licensed outcomes produce, no more
 and no less.
+
+## Study R-6 — the Indus transcription priority table (added 2026-12-30)
+
+**C109-10 — Ranking signs by the number of pair labels
+their re-transcription could change, discounted by
+template repetition, concentrates the risk: the top 10
+signs account for a majority of at-risk pair-label
+instances.** Registered as study R-6 claim R6-1
+(Co-scientist card 6, dispositions of 2026-12-29,
+section 6), over the four held ledgers in Spec 109
+custody, executed as the direct records join after
+the identification gate over the ledgers' own figures
+identified exactly on every figure. Executed outcome,
+filed as evidence in
+`records/r6-indus-priority-reexecution-2026-12-30.md`:
+at-risk set 51 edges (61 witnesses less the 10
+status-forced edges of the two invariant pairs); the
+six impact signs P060, P147, P013, P050, P145, P120
+are the top 10's only impact carriers; their union
+share of at-risk instances is 51/51 = 1.000. The
+claim stands SUPPORTED on the executed test; no
+standing is set.
+*Falsifier:* the top 10 signs account for under 25%
+of at-risk instances (the impact distribution is
+flat).
+*Does not establish:* anything about the aggregate
+product — the ranking is built entirely inside the
+object product, and the two products are discordant
+on the record; no transcription was performed and no
+reader was engaged.
+
+**C109-11 — Every queued item is source-linked to
+its object witnesses in the held ledgers.** Registered
+as study R-6 claim R6-2 (Co-scientist card 6,
+dispositions of 2026-12-29, section 6), over the
+same held ledgers as C109-10. Executed outcome, filed
+as evidence in
+`records/r6-indus-priority-reexecution-2026-12-30.md`:
+the queue of 7 objects and 13 token requests meets
+all 12 context targets, and every one of the 13 token
+requests verifies mechanically against the held slots
+ledger (side exists, token key at its stored
+position, sign at that position the request's stated
+P sign). The claim stands not falsified (PASS) on
+the executed test; no standing is set.
+*Falsifier:* any queued item lacks a witness link in
+the held records.
+*Does not establish:* that the queued witnesses are
+legible, that any image is authentic, or that
+re-transcription would change any pair label — only
+that every queued item carries its witness link in
+the held ledgers.
