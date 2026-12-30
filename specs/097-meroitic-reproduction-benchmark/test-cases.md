@@ -86,3 +86,36 @@ the alignment CSV's SHA-256 is
 1b42a2f5c7563c1718429fe6a96882924ec8e95204fc4674b01ae35fa72da50a.
 Falsifier: any differing count, verdict input, or CSV
 hash on the re-run.
+
+TC-097-R2-01 (custody inputs required; NOT-RUN when they
+are absent) re-running `records/r2_attribution_analysis.py`
+against the Round D frozen workbook in Spec 097 custody at
+its pinned SHA-256
+(`meroitic-frame-out-of-unit-prediction.xlsx`
+d2ed9e80eb522423155117f09e1e8a8571c9e1ac13f72c393df8f7305bce1bb2;
+protocol
+251961bce200bf3b115b6f2f4e962fac763fcde3ddf9e6981f48a3f8b7c1013c)
+reproduces the filed outcome of
+`records/r2-error-attribution-results-2026-12-30.md`
+exactly: per-target contributions reproduce the frozen
+macro deltas (+0.337421 C1, +0.339524 C2/C3 log loss;
++0.059122 / +0.083577 Brier improvement, LOTO_PURGED);
+C2 and C3 identical per target; the prefix `li` subset
+share 88.4% / 77.0% and the three-text subset share 60.7% /
+60.3% of the regression; Brier and log-loss driving
+subsets disjoint (Jaccard 0.000); and the six filed CSVs'
+SHA-256 are
+a26ef11c55fbcdd4531c7b1fbf5dc1e227b96bd42dcad7d2bd62dcd1eecbebdd
+(per-target C3),
+ac87d91e558e457a46454b17ac5b69035ad7cea388ae3686b9437dc012580e45
+(per-text C3),
+6b2885e3abcf50682729b41782c1ac4d93119c0f05dc55f22a960d19beba821f
+(per-prefix C3),
+c5f29fdbc0cd30890dbfb2ad40abdb44e82c6c8e6179e004ffc84dfa4c243b6a
+(per-target C1),
+920181d1bb04c6a4c95bc21557dad424f535097b15da0942384bd79d44c45489
+(per-text C1),
+fd406ac4aa27592750efce9af61ee71f14b9dc07e3458f122cadcbe7a6445cf0
+(per-prefix C1).
+Falsifier: any differing figure, subset, or CSV hash on
+the re-run.

@@ -1,0 +1,70 @@
+{
+ "claims": [
+  {
+   "boundary": [
+    "Frozen outputs only: the Round D workbook's frozen per-target probabilities and scores (49 targets, 37 evaluable of 78 held text groups), under the frozen protocol (SHA-256 251961bce200bf3b115b6f2f4e962fac763fcde3ddf9e6981f48a3f8b7c1013c). No new predictions, no refits. The claim is judged on LOTO_PURGED as registered; LOTO is reported separately in the results record and no verdict rests on it. Post-exposure development cross-validation only. The executed outcome is filed as evidence; this registration sets no standing and adjudicates nothing."
+   ],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Executed under the design at records/r2-error-attribution-design-2026-12-30.md (design of record stated in the goal blocked record of 2026-12-30 before execution): under LOTO_PURGED the text-macro log-loss regression is +0.337421 (C1) and +0.339524 (C2/C3, identical per target). The single forward prefix li accounts for +0.298415 (88.4%, C1) / +0.261300 (77.0%, C2/C3) of the regression under the equal-split convention, and the three texts REM 0124, REM 0112, REM 0065 account for +0.204789 (60.7% / 60.3%). Both subsets are far inside the 20% cap under every denominator reading (1 of 10 prefixes; 3 of 78 held texts; 3 of 37 evaluable texts; 1 of 88 combined units). Per-target contributions reproduce the frozen Macro_scores deltas exactly.",
+     "direction": "supports",
+     "kind": "observed",
+     "ref": "records/r2-error-attribution-results-2026-12-30.md",
+     "source_quality": "artifact"
+    },
+    {
+     "description": "Registration of record: Co-scientist card 2, accepted as study R-2 in the 2026-12-29 dispositions record, section 6 (claim R2-1), with the frozen outputs pinned by run identifier and SHA-256 at the execution design.",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/r2-error-attribution-design-2026-12-30.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "No subset of at most 20% of held texts/frames accounts for at least 50% of the regression."
+   ],
+   "id": "C097-14",
+   "kind": "hypothesis",
+   "source_ref": "records/r2-claims-registration-2026-12-30.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "The contextual predictors' text-macro log-loss regression against the dependence-purged folds is attributable: a named subset of frame classes and source texts accounts for a majority of it. Registered as study R-2 claim R2-1 (Co-scientist card 2, dispositions of 2026-12-29, section 6). Registration sets no standing.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [
+    "Frozen outputs only, same workbook, protocol, and weights as C097-14. Carriers are the minimal driving subsets of the attribution accounting (smallest top-positive subset reaching at least 50% of a movement), computed on the text axis and the prefix axis and by the combined greedy cover; the comparison is reported on both axes. Post-exposure development cross-validation only. The executed outcome is filed as evidence; this registration sets no standing and adjudicates nothing."
+   ],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Executed under the design at records/r2-error-attribution-design-2026-12-30.md: under LOTO_PURGED the Brier improvement (+0.059122 C1; +0.083577 C2/C3) is carried by the prefix qo (98.7% C1; 69.8% C2/C3) and the texts F.O. 18, F.O. 14, F.O. 15 (65.5%, C1) / F.O. 10, F.O. 11, F.O. 8 (64.1%, C2/C3), while the log-loss regression is carried by the prefix li and the texts REM 0124, REM 0112, REM 0065. The driving subsets are disjoint on both axes (Jaccard 0.000), and cross-shares are negative (the log-loss carriers contribute -51.9% / -36.7% of the Brier improvement; the Brier carriers contribute -26.7% / -43.1% of the log-loss regression).",
+     "direction": "supports",
+     "kind": "observed",
+     "ref": "records/r2-error-attribution-results-2026-12-30.md",
+     "source_quality": "artifact"
+    },
+    {
+     "description": "Registration of record: Co-scientist card 2, accepted as study R-2 in the 2026-12-29 dispositions record, section 6 (claim R2-2), with the frozen outputs pinned by run identifier and SHA-256 at the execution design.",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/r2-error-attribution-design-2026-12-30.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "The same subset drives both movements in the attribution accounting."
+   ],
+   "id": "C097-15",
+   "kind": "hypothesis",
+   "source_ref": "records/r2-claims-registration-2026-12-30.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "The Brier improvement and the log-loss regression have different carriers. Registered as study R-2 claim R2-2 (Co-scientist card 2, dispositions of 2026-12-29, section 6). Registration sets no standing.",
+   "uncertainty": "insufficient_evidence"
+  }
+ ]
+}

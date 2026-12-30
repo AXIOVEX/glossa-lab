@@ -29,17 +29,17 @@ from glossa_lab.ledger_intake import sha256_file
 _REPO = Path(__file__).resolve().parents[2]
 
 # The census of record (2026-12-29, post-R-1 intake merged ledger).
-PIN_CLAIMS = 1268
-PIN_CLAIMS_BY_POPULATION = {"bundle": 1245, "extracted": 23}
+PIN_CLAIMS = 1270
+PIN_CLAIMS_BY_POPULATION = {"bundle": 1247, "extracted": 23}
 PIN_CLAIMS_BY_CLASS = {
     "closed_other": 2,
     "negative": 9,
-    "open": 1246,
+    "open": 1248,
     "positive": 11,
 }
 PIN_STUDIES = 134
 PIN_UNJUDGED = 29
-PIN_FALSIFIER_PRESENT = 1259
+PIN_FALSIFIER_PRESENT = 1261
 PIN_NULL_FALSIFIER_EXTRACTED = 9
 PIN_MULTI_SPEC = 44
 
