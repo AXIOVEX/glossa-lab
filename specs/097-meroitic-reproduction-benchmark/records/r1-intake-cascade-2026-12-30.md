@@ -105,8 +105,14 @@ Generated in order, never hand-edited:
   supports 1,786; columns 658; documents 330; claims
   untouched by any run 1,267; no-stage-recorded 50; T405
   incumbent of record `settling-20261230T130639Z-21cb03`. The
-  two e2e texts carry no stale census figures and were not
-  touched. No freeze or historical pin touched.
+  two e2e texts each carried one comma-formatted census pin
+  (`1,266` claims in `researcher-dashboard.spec.ts` and
+  `system-graph.spec.ts`), updated to `1,268` in the cascade
+  fix commit after the first hosted Playwright run named
+  them; an earlier draft of this record said the e2e texts
+  were untouched, which was wrong (the first grep missed the
+  comma form) and is corrected here. No freeze or historical
+  pin touched.
 
 ## Closing gates (this tree)
 
