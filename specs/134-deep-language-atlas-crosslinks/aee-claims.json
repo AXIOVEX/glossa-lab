@@ -1,0 +1,7 @@
+{"spec": "134", "claims": [
+ {"id": "C134-1", "kind": "program", "statement": "Canonical graph v0 DLA-R0 integrates WLG-R1, hub graph, claims ledger, and program aggregates in one provenance-wrapped store.", "falsifier": "Any stream record failing schema or provenance checks.", "status": "supported_by_validation_2026-12-30"},
+ {"id": "C134-2", "kind": "program", "statement": "Program languages carry zero descent edges in DLA-R0.", "falsifier": "One descent edge touching a program-language node.", "status": "supported_by_validation_2026-12-30"},
+ {"id": "C134-3", "kind": "program", "statement": "Every DLA-R0 edge resolves and is provenance-wrapped.", "falsifier": "One unresolved or unwrapped edge.", "status": "supported_by_validation_2026-12-30"},
+ {"id": "C134-4", "kind": "measurement", "statement": "Indus bigram type ratio 0.3763 vs within-text permutation null, p=0.002 (500 reps).", "falsifier": "Full-stream re-run at matched scope inside the null.", "status": "measured_2026-12-30"},
+ {"id": "C134-5", "kind": "program", "statement": "Phase 1 changed no AEE claim standing.", "falsifier": "Ledger diff vs canonical SHA-256 8971f358396200626d7aadeb73d1ec4c18a8f355528718f9881ecd633280ea65.", "status": "supported_by_validation_2026-12-30"}
+]}
