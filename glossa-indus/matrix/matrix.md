@@ -3,16 +3,16 @@
 Generated from `glossa-indus/ledger/claims.jsonl` by `tools/ledger/generate_matrix.py`. Do not hand-edit; regenerate.
 
 Definitions: matrix-defs v1 (`glossa-indus/matrix/DEFINITIONS.md`). Ledger schema: ledger-schema v1.
-As-of: ledger sha256 `8971f358396200626d7aadeb73d1ec4c18a8f355528718f9881ecd633280ea65`; 1325 ledger lines; ledger date 2026-12-30.
+As-of: ledger sha256 `39f6621a64e175745a8034fe4316825deeb47e582359e68e4cf12ca5b06e76ae`; 1330 ledger lines; ledger date 2026-12-30.
 
-Rows: 1272 claims. Cells: 1801 (supports 1792, opposes 9, constrains 0).
+Rows: 1277 claims. Cells: 1806 (supports 1797, opposes 9, constrains 0).
 
 ## Cells by column class
 
 | Class | Columns | Borne | Cells | Supports | Opposes | Constrains |
 |---|---|---|---|---|---|---|
 | studies | 10 | 4 | 7 | 0 | 7 | 0 |
-| documents | 333 | 333 | 1794 | 1792 | 2 | 0 |
+| documents | 334 | 334 | 1799 | 1797 | 2 | 0 |
 | research_checks | 31 | 0 | 0 | 0 | 0 | 0 |
 | anchors | 287 | 0 | 0 | 0 | 0 | 0 |
 | corpus_texts | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -360,6 +360,7 @@ Rows: 1272 claims. Cells: 1801 (supports 1792, opposes 9, constrains 0).
 | specs/076-projected-constraint-corpus-model/spec.md sections 7.1-7.4; specs/033 corpus export census (programme record) | 2 | 2 | 0 | 0 |
 | specs/078-projected-constraint-bridge-redesign/spec.md sections 5-6; specs/076-projected-constraint-corpus-model pilot record steps 0-1 (programme record) | 2 | 2 | 0 | 0 |
 | specs/124-formative-rival-inventory-x2/records/gap-closure-amendment-2026-12-28.md | 1 | 0 | 1 | 0 |
+| specs/134-deep-language-atlas-crosslinks/test-cases.md | 5 | 5 | 0 | 0 |
 | the_archaeology_and_epigraphy_of_indus_w_27f45a68 | 1 | 1 | 0 | 0 |
 | without_kings_or_conquests_the_indus_scr_ce9d98cc | 3 | 3 | 0 | 0 |
 | yadav_2010_ngrams | 2 | 2 | 0 | 0 |
@@ -371,20 +372,20 @@ Rows: 1272 claims. Cells: 1801 (supports 1792, opposes 9, constrains 0).
 ```text
 Matrix generation — glossa-indus/matrix/ (matrix-defs v1; ledger-schema v1)
 generated from: glossa-indus/ledger/claims.jsonl
-ledger sha256: 8971f358396200626d7aadeb73d1ec4c18a8f355528718f9881ecd633280ea65
-ledger lines: 1325; ledger date: 2026-12-30
-rows: 1272 claims (1258 with at least one cell; 14 empty)
-columns: studies 10, documents 333, research_checks 31, anchors 287, corpus_texts 0
-cells: 1801 (supports 1792, opposes 9, constrains 0)
-cells by class: studies 7, documents 1794, research_checks 0, anchors 0, corpus_texts 0
-falsifier coverage: 1263 of 1272 claim entries carry a falsifier
-falsifier coverage by population: bundle 1249/1249, extracted 14/23
+ledger sha256: 39f6621a64e175745a8034fe4316825deeb47e582359e68e4cf12ca5b06e76ae
+ledger lines: 1330; ledger date: 2026-12-30
+rows: 1277 claims (1263 with at least one cell; 14 empty)
+columns: studies 10, documents 334, research_checks 31, anchors 287, corpus_texts 0
+cells: 1806 (supports 1797, opposes 9, constrains 0)
+cells by class: studies 7, documents 1799, research_checks 0, anchors 0, corpus_texts 0
+falsifier coverage: 1268 of 1277 claim entries carry a falsifier
+falsifier coverage by population: bundle 1254/1254, extracted 14/23
 Coverage
 empty rows: 14
   ancient_writing_and_modern_technologies_51831ac9_sign_val_0002, ancient_writing_and_modern_technologies_51831ac9_sign_val_0003, indus_valley_script_deciphered_from_myth_65ff0a26_manual_001, indus_valley_script_deciphered_from_myth_65ff0a26_manual_002, indus_valley_script_deciphered_from_myth_65ff0a26_manual_003, indus_valley_script_deciphered_from_myth_65ff0a26_manual_004, parpola_2010_dravidian_solution_manual_001, parpola_2010_dravidian_solution_manual_002, the_archaeology_and_epigraphy_of_indus_w_27f45a68_sign_val_0001, the_archaeology_and_epigraphy_of_indus_w_27f45a68_sign_val_0002, without_kings_or_conquests_the_indus_scr_ce9d98cc_manual_001, without_kings_or_conquests_the_indus_scr_ce9d98cc_manual_002, without_kings_or_conquests_the_indus_scr_ce9d98cc_manual_004, without_kings_or_conquests_the_indus_scr_ce9d98cc_manual_005
 unused columns (studies): 6 of 10
   046, 047, 051, 056, 063, 064
-unused columns (documents): 0 of 333
+unused columns (documents): 0 of 334
 unused columns (research_checks): 31 of 31
   glossa-indus/claims/research_checks/ancient_writing_and_modern_technologies_51831ac9__ancient_writing_and_modern_technologies_51831ac9_sign_val_0001.research_check.json, glossa-indus/claims/research_checks/ancient_writing_and_modern_technologies_51831ac9__ancient_writing_and_modern_technologies_51831ac9_sign_val_0002.research_check.json, glossa-indus/claims/research_checks/ancient_writing_and_modern_technologies_51831ac9__ancient_writing_and_modern_technologies_51831ac9_sign_val_0003.research_check.json, glossa-indus/claims/research_checks/ancient_writing_and_modern_technologies_51831ac9__ancient_writing_and_modern_technologies_51831ac9_statisti_0004.research_check.json, glossa-indus/claims/research_checks/farmer_sproat_witzel_2004__farmer_sproat_witzel_2004_manual_001.research_check.json, glossa-indus/claims/research_checks/fuls2023_catalog_of_indussigns_searchins_1dbdecdb__fuls2023_catalog_of_indussigns_searchins_1dbdecdb_statisti_0001.research_check.json, glossa-indus/claims/research_checks/indus_valley_script_deciphered_from_myth_65ff0a26__indus_valley_script_deciphered_from_myth_65ff0a26_critique_0001.research_check.json, glossa-indus/claims/research_checks/indus_valley_script_deciphered_from_myth_65ff0a26__indus_valley_script_deciphered_from_myth_65ff0a26_critique_0002.research_check.json, glossa-indus/claims/research_checks/indus_valley_script_deciphered_from_myth_65ff0a26__indus_valley_script_deciphered_from_myth_65ff0a26_manual_001.research_check.json, glossa-indus/claims/research_checks/indus_valley_script_deciphered_from_myth_65ff0a26__indus_valley_script_deciphered_from_myth_65ff0a26_manual_002.research_check.json, glossa-indus/claims/research_checks/indus_valley_script_deciphered_from_myth_65ff0a26__indus_valley_script_deciphered_from_myth_65ff0a26_manual_003.research_check.json, glossa-indus/claims/research_checks/indus_valley_script_deciphered_from_myth_65ff0a26__indus_valley_script_deciphered_from_myth_65ff0a26_manual_004.research_check.json, glossa-indus/claims/research_checks/parpola_2010_dravidian_solution__parpola_2010_dravidian_solution_manual_001.research_check.json, glossa-indus/claims/research_checks/parpola_2010_dravidian_solution__parpola_2010_dravidian_solution_manual_002.research_check.json, glossa-indus/claims/research_checks/positional_analysis_of_indus_signs_a2bedc93__positional_analysis_of_indus_signs_a2bedc93_statisti_0001.research_check.json, glossa-indus/claims/research_checks/the_archaeology_and_epigraphy_of_indus_w_27f45a68__the_archaeology_and_epigraphy_of_indus_w_27f45a68_sign_val_0001.research_check.json, glossa-indus/claims/research_checks/the_archaeology_and_epigraphy_of_indus_w_27f45a68__the_archaeology_and_epigraphy_of_indus_w_27f45a68_sign_val_0002.research_check.json, glossa-indus/claims/research_checks/the_archaeology_and_epigraphy_of_indus_w_27f45a68__the_archaeology_and_epigraphy_of_indus_w_27f45a68_statisti_0003.research_check.json, glossa-indus/claims/research_checks/without_kings_or_conquests_the_indus_scr_ce9d98cc__without_kings_or_conquests_the_indus_scr_ce9d98cc_critique_0003.research_check.json, glossa-indus/claims/research_checks/without_kings_or_conquests_the_indus_scr_ce9d98cc__without_kings_or_conquests_the_indus_scr_ce9d98cc_critique_0004.research_check.json, glossa-indus/claims/research_checks/without_kings_or_conquests_the_indus_scr_ce9d98cc__without_kings_or_conquests_the_indus_scr_ce9d98cc_language_0001.research_check.json, glossa-indus/claims/research_checks/without_kings_or_conquests_the_indus_scr_ce9d98cc__without_kings_or_conquests_the_indus_scr_ce9d98cc_manual_001.research_check.json, glossa-indus/claims/research_checks/without_kings_or_conquests_the_indus_scr_ce9d98cc__without_kings_or_conquests_the_indus_scr_ce9d98cc_manual_002.research_check.json, glossa-indus/claims/research_checks/without_kings_or_conquests_the_indus_scr_ce9d98cc__without_kings_or_conquests_the_indus_scr_ce9d98cc_manual_003.research_check.json, glossa-indus/claims/research_checks/without_kings_or_conquests_the_indus_scr_ce9d98cc__without_kings_or_conquests_the_indus_scr_ce9d98cc_manual_004.research_check.json, glossa-indus/claims/research_checks/without_kings_or_conquests_the_indus_scr_ce9d98cc__without_kings_or_conquests_the_indus_scr_ce9d98cc_manual_005.research_check.json, glossa-indus/claims/research_checks/without_kings_or_conquests_the_indus_scr_ce9d98cc__without_kings_or_conquests_the_indus_scr_ce9d98cc_statisti_0002.research_check.json, glossa-indus/claims/research_checks/yadav_2009_arxiv__yadav_2009_arxiv_manual_001.research_check.json, glossa-indus/claims/research_checks/yadav_2009_arxiv__yadav_2009_arxiv_manual_002.research_check.json, glossa-indus/claims/research_checks/yadav_2010_ngrams__yadav_2010_ngrams_manual_001.research_check.json, glossa-indus/claims/research_checks/yadav_2010_ngrams__yadav_2010_ngrams_manual_002.research_check.json
 unused columns (anchors): 287 of 287
