@@ -1,6 +1,6 @@
 # M77 canonical pin — resolution of record (2026-12-29)
 
-Closes the divergence this spec's keying-surface accounting
+Closes the divergence Spec 073's keying-surface accounting
 left registered in the source record. The accounting's
 section C-7 (2026-10-25) designated
 `data/mahadevan_m77_raw.txt`, SHA-256
