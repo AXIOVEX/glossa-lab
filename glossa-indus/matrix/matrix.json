@@ -3,9 +3,9 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "4e6acc445f795156db1455a525ff494b819c952b8a0324ea8b17cbe90804219a",
-  "ledger_lines": 1319,
-  "ledger_date": "2026-12-29",
+  "ledger_sha256": "86203644a1d111882f79d48fe4d1f7e9fc6f8f020f542446c981594f37bcd00d",
+  "ledger_lines": 1321,
+  "ledger_date": "2026-12-30",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
  },
@@ -7605,6 +7605,18 @@
    "population": "bundle",
    "status": "draft",
    "stage": null
+  },
+  {
+   "id": "097-meroitic-reproduction-benchmark/C097-12",
+   "population": "bundle",
+   "status": "draft",
+   "stage": null
+  },
+  {
+   "id": "097-meroitic-reproduction-benchmark/C097-13",
+   "population": "bundle",
+   "status": "draft",
+   "stage": null
   }
  ],
  "columns": [
@@ -8126,6 +8138,14 @@
   },
   {
    "id": "records/execution-2026-11-27.md",
+   "class": "documents"
+  },
+  {
+   "id": "records/r1-rem1003-benchmark-design-2026-12-30.md",
+   "class": "documents"
+  },
+  {
+   "id": "records/r1-rem1003-benchmark-results-2026-12-30.md",
    "class": "documents"
   },
   {
@@ -26834,6 +26854,50 @@
    ]
   },
   {
+   "row": "097-meroitic-reproduction-benchmark/C097-12",
+   "column": "records/r1-rem1003-benchmark-design-2026-12-30.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "097-meroitic-reproduction-benchmark/C097-12",
+    "records/r1-rem1003-benchmark-design-2026-12-30.md"
+   ]
+  },
+  {
+   "row": "097-meroitic-reproduction-benchmark/C097-12",
+   "column": "records/r1-rem1003-benchmark-results-2026-12-30.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "097-meroitic-reproduction-benchmark/C097-12",
+    "records/r1-rem1003-benchmark-results-2026-12-30.md"
+   ]
+  },
+  {
+   "row": "097-meroitic-reproduction-benchmark/C097-13",
+   "column": "records/r1-rem1003-benchmark-design-2026-12-30.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "097-meroitic-reproduction-benchmark/C097-13",
+    "records/r1-rem1003-benchmark-design-2026-12-30.md"
+   ]
+  },
+  {
+   "row": "097-meroitic-reproduction-benchmark/C097-13",
+   "column": "records/r1-rem1003-benchmark-results-2026-12-30.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "097-meroitic-reproduction-benchmark/C097-13",
+    "records/r1-rem1003-benchmark-results-2026-12-30.md"
+   ]
+  },
+  {
    "row": "097-meroitic-reproduction-benchmark/C097-2",
    "column": "spec.md",
    "column_class": "documents",
@@ -29938,8 +30002,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1266,
-  "rows_with_cells": 1252,
+  "rows_total": 1268,
+  "rows_with_cells": 1254,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -29958,7 +30022,7 @@
   ],
   "columns_by_class": {
    "studies": 10,
-   "documents": 328,
+   "documents": 330,
    "research_checks": 31,
    "anchors": 287,
    "corpus_texts": 0
@@ -30297,30 +30361,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1791,
+  "cells_total": 1795,
   "cells_by_relation": {
-   "supports": 1782,
+   "supports": 1786,
    "opposes": 9,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1784,
+   "documents": 1788,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1257,
-   "total": 1266,
+   "covered": 1259,
+   "total": 1268,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1243,
-     "total": 1243
+     "covered": 1245,
+     "total": 1245
     }
    }
   },
