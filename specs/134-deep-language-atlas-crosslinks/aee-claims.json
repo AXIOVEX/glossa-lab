@@ -1,7 +1,124 @@
-{"spec": "134", "claims": [
- {"id": "C134-1", "kind": "program", "statement": "Canonical graph v0 DLA-R0 integrates WLG-R1, hub graph, claims ledger, and program aggregates in one provenance-wrapped store.", "falsifier": "Any stream record failing schema or provenance checks.", "status": "supported_by_validation_2026-12-30"},
- {"id": "C134-2", "kind": "program", "statement": "Program languages carry zero descent edges in DLA-R0.", "falsifier": "One descent edge touching a program-language node.", "status": "supported_by_validation_2026-12-30"},
- {"id": "C134-3", "kind": "program", "statement": "Every DLA-R0 edge resolves and is provenance-wrapped.", "falsifier": "One unresolved or unwrapped edge.", "status": "supported_by_validation_2026-12-30"},
- {"id": "C134-4", "kind": "measurement", "statement": "Indus bigram type ratio 0.3763 vs within-text permutation null, p=0.002 (500 reps).", "falsifier": "Full-stream re-run at matched scope inside the null.", "status": "measured_2026-12-30"},
- {"id": "C134-5", "kind": "program", "statement": "Phase 1 changed no AEE claim standing.", "falsifier": "Ledger diff vs canonical SHA-256 8971f358396200626d7aadeb73d1ec4c18a8f355528718f9881ecd633280ea65.", "status": "supported_by_validation_2026-12-30"}
-]}
+{
+ "claims": [
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 134 Phase 1 build and validation on tower-compute, 2026-12-30, at base 9580759c; record in goal hidden_files/deep-language-atlas-phase1-2026-12-30.md",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "specs/134-deep-language-atlas-crosslinks/test-cases.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "One stream record that fails schema or provenance-wrapper checks in the DLA-R0 validation output."
+   ],
+   "id": "C134-1",
+   "kind": "requirement",
+   "source_ref": "specs/108-world-language-graph/graph/releases.jsonl",
+   "stage": "created",
+   "status": "draft",
+   "text": "Canonical graph v0 (release DLA-R0) integrates the Spec 108 WLG-R1 streams, the 2026-11-22 hub graph, the AEE claims ledger (1,325 lines), and the three programs' held aggregates into one typed, provenance-wrapped JSONL store (2,185 nodes, 778 edges, 2,370 assertions). Does not establish: any linguistic relationship, reading, or affiliation.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 134 Phase 1 build and validation on tower-compute, 2026-12-30, at base 9580759c; record in goal hidden_files/deep-language-atlas-phase1-2026-12-30.md",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "specs/134-deep-language-atlas-crosslinks/test-cases.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "One descent edge touching a program-language node in DLA-R0."
+   ],
+   "id": "C134-2",
+   "kind": "requirement",
+   "source_ref": "specs/108-world-language-graph/graph/edges.jsonl",
+   "stage": "created",
+   "status": "draft",
+   "text": "The three program languages (Indus, Eteocypriot, Meroitic) carry zero descent edges in DLA-R0; their affiliation edges are hypothesised-affiliation only. Does not establish: that any hypothesised affiliation is true.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 134 Phase 1 build and validation on tower-compute, 2026-12-30, at base 9580759c; record in goal hidden_files/deep-language-atlas-phase1-2026-12-30.md",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "specs/134-deep-language-atlas-crosslinks/test-cases.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "One unresolved or unwrapped edge in the DLA-R0 validation output."
+   ],
+   "id": "C134-3",
+   "kind": "requirement",
+   "source_ref": "specs/134-deep-language-atlas-crosslinks/test-cases.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "Every edge in DLA-R0 resolves to real nodes and carries an evidence class (F/K/H), a confidence label, a source locator, a scope, and a review state. Does not establish: that any edge's underlying assertion is correct.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 134 Phase 1 build and validation on tower-compute, 2026-12-30, at base 9580759c; record in goal hidden_files/deep-language-atlas-phase1-2026-12-30.md",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "specs/134-deep-language-atlas-crosslinks/test-cases.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "A re-run on the full canonical sign-instance stream at matched scope whose bigram type ratio falls inside the permutation null."
+   ],
+   "id": "C134-4",
+   "kind": "requirement",
+   "source_ref": "glossa-corpus/indus/canonical/sign_instances.jsonl",
+   "stage": "created",
+   "status": "draft",
+   "text": "Measurement: on the Indus canonical-objects surface (3,033 sequenced texts, 12,877 tokens, 553 types), the bigram type ratio is 0.3763 against a within-text permutation null (500 reps, fixed seed), p = 0.002; end concentration 0.290 vs start concentration 0.111. Does not establish: any reading, sign value, or language affiliation.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 134 Phase 1 build and validation on tower-compute, 2026-12-30, at base 9580759c; record in goal hidden_files/deep-language-atlas-phase1-2026-12-30.md",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "specs/134-deep-language-atlas-crosslinks/test-cases.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "A ledger diff against the canonical SHA-256, or one Phase 1 lead presented as a finding."
+   ],
+   "id": "C134-5",
+   "kind": "requirement",
+   "source_ref": "glossa-indus/ledger/claims.jsonl",
+   "stage": "created",
+   "status": "draft",
+   "text": "Phase 1 of Spec 134 changed no AEE claim standing: the claims ledger recomputes to canonical SHA-256 8971f358396200626d7aadeb73d1ec4c18a8f355528718f9881ecd633280ea65 after the build, and every emergent candidate is a lead in the lead register, not a claim. Does not establish: anything about the ledger's contents.",
+   "uncertainty": "insufficient_evidence"
+  }
+ ]
+}
