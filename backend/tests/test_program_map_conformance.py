@@ -28,14 +28,14 @@ from glossa_lab.ledger_intake import sha256_file
 
 _REPO = Path(__file__).resolve().parents[2]
 
-# The census of record (2026-12-29, post-Spec-102-adjudications merged ledger).
+# The census of record (2026-12-29, post-Spec-102 remaining-items adjudications merged ledger).
 PIN_CLAIMS = 1266
 PIN_CLAIMS_BY_POPULATION = {"bundle": 1243, "extracted": 23}
 PIN_CLAIMS_BY_CLASS = {
     "closed_other": 2,
-    "negative": 8,
-    "open": 1246,
-    "positive": 10,
+    "negative": 9,
+    "open": 1244,
+    "positive": 11,
 }
 PIN_STUDIES = 134
 PIN_UNJUDGED = 29
@@ -118,7 +118,9 @@ def test_real_build_census_matches_independent_recompute():
     assert coverage["studies"]["total"] == PIN_STUDIES == len(_spec_dirs())
     assert len(coverage["unjudged_studies"]) == PIN_UNJUDGED
     assert coverage["studies"]["restricted"] == 1
-    assert coverage["judgment_call_studies"] == []
+    assert coverage["judgment_call_studies"] == [
+        "102-meroitic-fresh-affiliation-test"
+    ]
     assert len(program_map["nodes"]["claims"]) == PIN_CLAIMS
     assert len(program_map["nodes"]["studies"]) == PIN_STUDIES
     stamp = program_map["stamp"]

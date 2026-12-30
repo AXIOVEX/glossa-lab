@@ -163,15 +163,22 @@
    "subject": "without_kings_or_conquests_the_indus_scr_ce9d98cc_language_0001"
   },
   {
+   "kind": "judgment_call",
+   "negative": 2,
+   "positive": 1,
+   "subject": "102-meroitic-fresh-affiliation-test",
+   "total": 9
+  },
+  {
    "kind": "restricted_node",
    "subject": "072-fish-family-profiles-redesign"
   }
  ],
  "stamp": {
   "ledger_latest_entry_date": "2026-12-29",
-  "ledger_lines": 1317,
+  "ledger_lines": 1319,
   "ledger_schema": "ledger-schema v1",
-  "ledger_sha256": "526a3e82b754f0a742135ae7a6ff438abdcba1b71bce28ca247bc7a9bee416d4",
+  "ledger_sha256": "4e6acc445f795156db1455a525ff494b819c952b8a0324ea8b17cbe90804219a",
   "program_map_defs": "program-map-defs v1",
   "program_map_taxonomy": "program-map-taxonomy v2"
  },

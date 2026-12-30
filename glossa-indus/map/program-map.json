@@ -3,9 +3,9 @@
   "claims": {
    "by_class": {
     "closed_other": 2,
-    "negative": 8,
-    "open": 1246,
-    "positive": 10
+    "negative": 9,
+    "open": 1244,
+    "positive": 11
    },
    "by_population": {
     "bundle": 1243,
@@ -108,16 +108,16 @@
     "claims": 154,
     "claims_by_class": {
      "closed_other": 0,
-     "negative": 1,
-     "open": 153,
-     "positive": 0
+     "negative": 2,
+     "open": 151,
+     "positive": 1
     },
     "restricted_studies": 0,
     "studies": 21,
     "studies_by_class": {
      "closed_other": 0,
-     "negative": 1,
-     "open": 13,
+     "negative": 0,
+     "open": 14,
      "positive": 0,
      "unjudged": 7
     }
@@ -138,7 +138,9 @@
    "present": 1257,
    "total": 1266
   },
-  "judgment_call_studies": [],
+  "judgment_call_studies": [
+   "102-meroitic-fresh-affiliation-test"
+  ],
   "multi_spec_claims": [
    "032-pred-2026-006-harappa-breakdown/F032-C09",
    "032-pred-2026-006-harappa-breakdown/F032-C10",
@@ -188,8 +190,8 @@
   "studies": {
    "by_class": {
     "closed_other": 0,
-    "negative": 2,
-    "open": 101,
+    "negative": 1,
+    "open": 102,
     "positive": 1,
     "unjudged": 29
    },
@@ -14498,7 +14500,7 @@
     "subdomain": "Signary & corpus models"
    },
    {
-    "class": "open",
+    "class": "positive",
     "document": null,
     "domain": "Sign inventory & corpus",
     "falsifier_present": true,
@@ -14506,8 +14508,8 @@
     "kind": "claim",
     "population": "bundle",
     "stage": null,
-    "standing": "Ledger standing: status draft · stage none · falsifier present",
-    "status": "draft",
+    "standing": "Ledger standing: status strongly_supported · stage none · falsifier present",
+    "status": "strongly_supported",
     "study": "102-meroitic-fresh-affiliation-test",
     "subdomain": "Signary & corpus models"
    },
@@ -14526,7 +14528,7 @@
     "subdomain": "Signary & corpus models"
    },
    {
-    "class": "open",
+    "class": "negative",
     "document": null,
     "domain": "Sign inventory & corpus",
     "falsifier_present": true,
@@ -14534,8 +14536,8 @@
     "kind": "claim",
     "population": "bundle",
     "stage": null,
-    "standing": "Ledger standing: status draft · stage none · falsifier present",
-    "status": "draft",
+    "standing": "Ledger standing: status partially_falsified · stage none · falsifier present",
+    "status": "partially_falsified",
     "study": "102-meroitic-fresh-affiliation-test",
     "subdomain": "Signary & corpus models"
    },
@@ -19583,16 +19585,16 @@
     "subdomain": "Governance, lifecycle & generated layers"
    },
    {
-    "class": "negative",
+    "class": "open",
     "domain": "Sign inventory & corpus",
     "id": "102-meroitic-fresh-affiliation-test",
-    "judgment_call": false,
+    "judgment_call": true,
     "kind": "study",
     "member_counts": {
      "closed_other": 0,
-     "negative": 1,
-     "open": 8,
-     "positive": 0,
+     "negative": 2,
+     "open": 6,
+     "positive": 1,
      "total": 9
     },
     "restricted": false,
@@ -20098,9 +20100,9 @@
  },
  "stamp": {
   "ledger_latest_entry_date": "2026-12-29",
-  "ledger_lines": 1317,
+  "ledger_lines": 1319,
   "ledger_schema": "ledger-schema v1",
-  "ledger_sha256": "526a3e82b754f0a742135ae7a6ff438abdcba1b71bce28ca247bc7a9bee416d4",
+  "ledger_sha256": "4e6acc445f795156db1455a525ff494b819c952b8a0324ea8b17cbe90804219a",
   "program_map_defs": "program-map-defs v1",
   "program_map_taxonomy": "program-map-taxonomy v2"
  },

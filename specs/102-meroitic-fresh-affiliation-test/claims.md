@@ -229,6 +229,18 @@ this claim; the study performs no review and sets
 no standing, and the gold morphology is
 unmodified.
 
+*Standing:* adjudicated 2026-12-29 —
+**SUPPORTED** (ledger status `strongly_supported`,
+class positive): the falsifier's condition is not
+met on the registered A-5 re-execution (4 of 5
+reflexes pass). The confidence review the claim
+called for was performed in the same adjudication
+and closes without a gold change: the m- entry
+remains rated probable, on the grounds stated in
+the record (the E-2 ground stands; the A-5 outcome
+tests the correspondence side only). Record:
+`records/adjudications-c1027-c1029-2026-12-29.md`.
+
 **C102-8 — the SPNN substrate is a contact-layer
 variable the affiliation test's nulls do not carry
 (candidate A-6).** The book's SPNN construct
@@ -275,4 +287,17 @@ quoted, until the corpus-ingestion governance act
 named P-3 in the Phase A record admits the 24 texts
 to the corpus; the dependency stands on the face of
 this registration.
+
+*Standing:* adjudicated 2026-12-29 —
+**PARTIALLY FALSIFIED** (ledger status
+`partially_falsified`, class negative), with the
+untested residue carried on the verdict's face:
+falsified on the executed portion (the six
+P-3-ingested texts moved zero counts for every
+gold lexeme), untested on the 18 texts that remain
+un-ingestible at the corpus standard, and the
+claim's premise shown partly false (six of the 24
+were never absent from the corpus, only from its
+REM-number index). Record:
+`records/adjudications-c1027-c1029-2026-12-29.md`.
 

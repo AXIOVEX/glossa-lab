@@ -55,18 +55,18 @@
    "reason": "the anchors register records no review dates for the pending validations, so they appear as a count, not as dated items (decision Q4)"
   },
   "as_of": {
-   "ledger_sha256": "526a3e82b754f0a742135ae7a6ff438abdcba1b71bce28ca247bc7a9bee416d4",
-   "ledger_lines": 1317,
+   "ledger_sha256": "4e6acc445f795156db1455a525ff494b819c952b8a0324ea8b17cbe90804219a",
+   "ledger_lines": 1319,
    "ledger_date": "2026-12-29",
    "ledger_schema": "ledger-schema v1",
    "matrix_defs": "matrix-defs v1",
    "map_defs": "map-defs v1",
    "settle_semantics": "glossa-settle-1",
-   "matrix_sha256": "43b242f9bb3f2d874493433026f510d6b9f61f9ed194457fd4d0b5677089122c",
+   "matrix_sha256": "88b5051f3bebceb8c5b29f6c032a425fa4823848faac9e22a5e8711d342e3e93",
    "anchors_register_sha256_raw_bytes": "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8",
-   "assignment_sets_sha256": "9e3608bb3d1731c905c1a82d6e5b4edc2f012ef08aa0d31e35d53a3894e2d9cc",
-   "comparison_sha256": "b1aee9b5f5e00ae24de1ff5f5d84da385e43f901d86ef347c5bf35c8004c8f4e",
-   "settling_canonical_sha256": "35d5b6897c1a7729a973bc5baebf601aeac1fd0e4d90f1804a3a2c58ecbf756c"
+   "assignment_sets_sha256": "19f1ca3cbd38b2af35dfc521fd5e6291b95dc30c99d52624e36ac7d444c021f6",
+   "comparison_sha256": "2131187471b042b8db97ab2d05609af203397ab16e5b02425bd6fcdffcdac24e",
+   "settling_canonical_sha256": "59950e07f012b6790c00f6cc085ef46856d1ee670f6037b0b5910a78cbdaf6e0"
   }
  },
  "elements": [
@@ -76230,7 +76230,7 @@
     "runs": [
      {
       "candidate": "incumbent",
-      "record": "settling-20261229T125740Z-229644",
+      "record": "settling-20261230T032727Z-9ba0a0",
       "via_signs": [
        "mahadevan:70"
       ],
@@ -76244,7 +76244,7 @@
      },
      {
       "candidate": "full-register",
-      "record": "settling-20261229T125741Z-e50fca",
+      "record": "settling-20261230T032727Z-4b16fe",
       "via_signs": [
        "mahadevan:72",
        "mahadevan:64",
@@ -195461,7 +195461,7 @@
   "semantics": "glossa-settle-1",
   "assignment_sets": {
    "record": "glossa-indus/ledger/assignment-sets.json",
-   "sha256": "9e3608bb3d1731c905c1a82d6e5b4edc2f012ef08aa0d31e35d53a3894e2d9cc",
+   "sha256": "19f1ca3cbd38b2af35dfc521fd5e6291b95dc30c99d52624e36ac7d444c021f6",
    "register": {
     "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
     "sha256_raw_bytes": "58db9baf65cfd6ea076af862e70d5185e724283812874cd783212ddeb39abbd8",
@@ -195505,15 +195505,15 @@
   },
   "runs": [
    {
-    "record": "settling-20261229T125740Z-229644",
+    "record": "settling-20261230T032727Z-9ba0a0",
     "scenario": "incumbent-over-subset",
     "candidate": "incumbent",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "526a3e82b754f0a742135ae7a6ff438abdcba1b71bce28ca247bc7a9bee416d4",
-      "lines": 1317
+      "sha256": "4e6acc445f795156db1455a525ff494b819c952b8a0324ea8b17cbe90804219a",
+      "lines": 1319
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -195564,15 +195564,15 @@
     }
    },
    {
-    "record": "settling-20261229T125741Z-e50fca",
+    "record": "settling-20261230T032727Z-4b16fe",
     "scenario": "full-register-over-subset",
     "candidate": "full-register",
     "semantics": "glossa-settle-1",
     "pins": {
      "ledger": {
       "path": "glossa-indus/ledger/claims.jsonl",
-      "sha256": "526a3e82b754f0a742135ae7a6ff438abdcba1b71bce28ca247bc7a9bee416d4",
-      "lines": 1317
+      "sha256": "4e6acc445f795156db1455a525ff494b819c952b8a0324ea8b17cbe90804219a",
+      "lines": 1319
      },
      "anchors_register": {
       "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
@@ -195627,7 +195627,7 @@
   ],
   "comparison": {
    "record": "specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json",
-   "sha256": "b1aee9b5f5e00ae24de1ff5f5d84da385e43f901d86ef347c5bf35c8004c8f4e",
+   "sha256": "2131187471b042b8db97ab2d05609af203397ab16e5b02425bd6fcdffcdac24e",
    "result": {
     "claims_compared": [
      {
@@ -195896,7 +195896,7 @@
   },
   "canonicals": {
    "record": "glossa-indus/ledger/settling-canonical.json",
-   "sha256": "35d5b6897c1a7729a973bc5baebf601aeac1fd0e4d90f1804a3a2c58ecbf756c",
+   "sha256": "59950e07f012b6790c00f6cc085ef46856d1ee670f6037b0b5910a78cbdaf6e0",
    "scenarios": [
     {
      "id": "null-over-subset",
