@@ -3,8 +3,8 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "8971f358396200626d7aadeb73d1ec4c18a8f355528718f9881ecd633280ea65",
-  "ledger_lines": 1325,
+  "ledger_sha256": "39f6621a64e175745a8034fe4316825deeb47e582359e68e4cf12ca5b06e76ae",
+  "ledger_lines": 1330,
   "ledger_date": "2026-12-30",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
@@ -7641,6 +7641,36 @@
    "population": "bundle",
    "status": "draft",
    "stage": null
+  },
+  {
+   "id": "134-deep-language-atlas-crosslinks/C134-5",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "134-deep-language-atlas-crosslinks/C134-2",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "134-deep-language-atlas-crosslinks/C134-4",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "134-deep-language-atlas-crosslinks/C134-3",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "134-deep-language-atlas-crosslinks/C134-1",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
   }
  ],
  "columns": [
@@ -8994,6 +9024,10 @@
   },
   {
    "id": "specs/124-formative-rival-inventory-x2/records/gap-closure-amendment-2026-12-28.md",
+   "class": "documents"
+  },
+  {
+   "id": "specs/134-deep-language-atlas-crosslinks/test-cases.md",
    "class": "documents"
   },
   {
@@ -29937,6 +29971,61 @@
    ]
   },
   {
+   "row": "134-deep-language-atlas-crosslinks/C134-1",
+   "column": "specs/134-deep-language-atlas-crosslinks/test-cases.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "134-deep-language-atlas-crosslinks/C134-1",
+    "specs/134-deep-language-atlas-crosslinks/test-cases.md"
+   ]
+  },
+  {
+   "row": "134-deep-language-atlas-crosslinks/C134-2",
+   "column": "specs/134-deep-language-atlas-crosslinks/test-cases.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "134-deep-language-atlas-crosslinks/C134-2",
+    "specs/134-deep-language-atlas-crosslinks/test-cases.md"
+   ]
+  },
+  {
+   "row": "134-deep-language-atlas-crosslinks/C134-3",
+   "column": "specs/134-deep-language-atlas-crosslinks/test-cases.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "134-deep-language-atlas-crosslinks/C134-3",
+    "specs/134-deep-language-atlas-crosslinks/test-cases.md"
+   ]
+  },
+  {
+   "row": "134-deep-language-atlas-crosslinks/C134-4",
+   "column": "specs/134-deep-language-atlas-crosslinks/test-cases.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "134-deep-language-atlas-crosslinks/C134-4",
+    "specs/134-deep-language-atlas-crosslinks/test-cases.md"
+   ]
+  },
+  {
+   "row": "134-deep-language-atlas-crosslinks/C134-5",
+   "column": "specs/134-deep-language-atlas-crosslinks/test-cases.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "134-deep-language-atlas-crosslinks/C134-5",
+    "specs/134-deep-language-atlas-crosslinks/test-cases.md"
+   ]
+  },
+  {
    "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "column": "055",
    "column_class": "studies",
@@ -30104,8 +30193,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1272,
-  "rows_with_cells": 1258,
+  "rows_total": 1277,
+  "rows_with_cells": 1263,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -30124,7 +30213,7 @@
   ],
   "columns_by_class": {
    "studies": 10,
-   "documents": 333,
+   "documents": 334,
    "research_checks": 31,
    "anchors": 287,
    "corpus_texts": 0
@@ -30463,30 +30552,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1801,
+  "cells_total": 1806,
   "cells_by_relation": {
-   "supports": 1792,
+   "supports": 1797,
    "opposes": 9,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1794,
+   "documents": 1799,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1263,
-   "total": 1272,
+   "covered": 1268,
+   "total": 1277,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1249,
-     "total": 1249
+     "covered": 1254,
+     "total": 1254
     }
    }
   },

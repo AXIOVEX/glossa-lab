@@ -1061,14 +1061,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed verbatim from the superseded records run.key.command over the grown build (incumbent settling-20261230T145917Z-83a5a3, full-register settling-20261230T145918Z-b16ea0) and each equals its superseded generation (settling-20261230T140143Z-a06be9 / settling-20261230T140144Z-296dd6) in every block except run and pins (programmatic diff); materialization settling-20261230T145918Z-fa9f11 (73/286, H003 out of frame). Stage 4 comparison re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json, diff exactly the ledger pin."
+  },
+  {
+   "date": "2026-12-30",
+   "act": "Spec 134 Deep Language Atlas registration (branch spec/134-deep-language-atlas; registration commit 88e243af9907a141f364946517b9946f79b3934f; record: specs/134-deep-language-atlas-crosslinks/records/registration-cascade-2026-12-30.md). Five claims (C134-1..5) were registered in the bundle file specs/134-deep-language-atlas-crosslinks/aee-claims.json and intaken through the sanctioned importer under the owner commission of 2026-12-30 (deep language research / language atlas, Glossa-Lab chat 15:34 EST). Ledger-growth cascade only; no reading, tier, or standing moved; the Phase 1 graph build itself appended nothing.",
+   "reason": "The claims ledger grew by append-only intake: five proposition entries dated 2026-12-30 were appended through tools/ledger/import_bundle.py (specs/134-deep-language-atlas-crosslinks, aee-claims.json; 5 appended, 0 already canonical, 5 propositions), taking the ledger from 1,325 to 1,330 lines. The settling canonicals are computations over the ledger, so their pins move with it.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "8971f358396200626d7aadeb73d1ec4c18a8f355528718f9881ecd633280ea65",
+    "lines": 1325
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "39f6621a64e175745a8034fe4316825deeb47e582359e68e4cf12ca5b06e76ae",
+    "lines": 1330
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce before the pin was refreshed. The T405 pair was re-executed verbatim from the superseded records run.key.command over the grown build (incumbent settling-20261230T210215Z-7da20e, full-register settling-20261230T210215Z-a6d861; code_version = the pushed PR head 88e243af9907a141f364946517b9946f79b3934f containing the intake commit); materialization settling-20261230T210216Z-25ac52 (73/286, H003 out of frame)."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "8971f358396200626d7aadeb73d1ec4c18a8f355528718f9881ecd633280ea65",
-   "lines": 1325
+   "sha256_canonical": "39f6621a64e175745a8034fe4316825deeb47e582359e68e4cf12ca5b06e76ae",
+   "lines": 1330
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
