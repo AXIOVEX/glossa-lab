@@ -48,7 +48,7 @@
 
 ## Stage 1 — Wordlist acquisition — GATED (fresh owner commission; the acquisition itself is a separate owner-gated act)
 
-- [ ] **T101 — S-1 acquired and digitised.** The
+- [x] **T101 — S-1 acquired and digitised.** The
   fuller published wordlist (spec §3.1, S-1)
   acquired by the route the owner directs and
   digitised into a vocabulary file with per-entry
