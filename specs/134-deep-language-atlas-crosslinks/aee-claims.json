@@ -110,14 +110,14 @@
     }
    ],
    "falsification_tests": [
-    "A ledger diff against the canonical SHA-256, or one Phase 1 lead presented as a finding."
+    "One pre-existing ledger line altered, reordered, or deleted by the Phase 1 build or this intake, or one Phase 1 lead presented as a finding."
    ],
    "id": "C134-5",
    "kind": "requirement",
    "source_ref": "glossa-indus/ledger/claims.jsonl",
    "stage": "created",
    "status": "draft",
-   "text": "Phase 1 of Spec 134 changed no AEE claim standing: the claims ledger recomputes to canonical SHA-256 8971f358396200626d7aadeb73d1ec4c18a8f355528718f9881ecd633280ea65 after the build, and every emergent candidate is a lead in the lead register, not a claim. Does not establish: anything about the ledger's contents.",
+   "text": "Phase 1 of Spec 134 changed no existing claim's standing: the graph build appended nothing to the ledger, and the 1,325 pre-existing ledger lines (canonical SHA-256 8971f358396200626d7aadeb73d1ec4c18a8f355528718f9881ecd633280ea65 before this registration) stand byte-identical and in order after this spec's registration intake, which appends only this bundle's draft claims. Does not establish: anything about the contents of any pre-existing claim.",
    "uncertainty": "insufficient_evidence"
   }
  ]

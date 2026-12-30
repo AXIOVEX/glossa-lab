@@ -19,5 +19,4 @@ linguistic relationship. Each emergent idea from the graph is a lead
   measurement claim about the corpus surface, not a reading.
   Falsifier: a re-run on the full canonical sign-instance stream at matched
   scope whose ratio falls inside the null.
-- C134-5: No claim standing in the AEE ledger changed as a result of
-  Phase 1. Falsifier: a ledger diff against canonical SHA-256 8971f358…ea65.
+- C134-5: Phase 1 changed no existing claim's standing: the graph build appended nothing to the ledger, and the 1,325 pre-existing ledger lines stand byte-identical and in order after this spec's registration intake, which appends only this bundle's draft claims. Falsifier: one pre-existing ledger line altered, reordered, or deleted, or one Phase 1 lead presented as a finding.
