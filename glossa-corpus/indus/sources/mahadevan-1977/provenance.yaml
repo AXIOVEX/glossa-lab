@@ -64,6 +64,30 @@ notes: >
   decision is recorded, cross-clone M77-derived figures are to be treated
   as unverified. This flag records the divergence only; no content
   reconciliation was attempted.
+  RESOLUTION (2026-12-29, Phase B governance-debt act,
+  remaining-items commission item 6e): the record settles
+  the question this flag left open. Spec 073's keying-surface
+  accounting (2026-10-25, section C-7) designated
+  data/mahadevan_m77_raw.txt (SHA-256 11441e38..., 673,943 B)
+  canonical after byte comparison: the two distinct files
+  differ by exactly one trailing empty line at EOF (verified
+  again 2026-12-29: 673,943 vs 673,944 bytes; a single added
+  empty line after line 170,278 in the data/import/ copy).
+  Every derivation of record uses the designated variant:
+  the Spec 077 signary-triangulation freeze pins
+  data/mahadevan_m77_raw.txt at 11441e38... (freeze.json),
+  its builder and tests read that path,
+  reports/phase443_results.json records the same input hash,
+  and data/raw/mahadevan_1977/ carries a byte-identical twin.
+  CANONICAL PIN:
+  11441e38286784a1f4215f73d91cbba8acd153b7e5b30daed9252f9f7b77304a
+  at data/mahadevan_m77_raw.txt. The data/import/ copy
+  (1e8a91e2...) is a duplicate of record, not divergent data.
+  Neither file was modified by the resolving act. The Phase B
+  audit's 2026-12-28 statement that the question stood
+  undecided read this flag without the Spec 073 designation;
+  this resolution closes that gap in the source register
+  itself.
 source_score:
   textual_value: 5
   metadata_quality: 5
