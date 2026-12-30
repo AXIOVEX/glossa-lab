@@ -993,14 +993,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261229T125740Z-229644, full-register settling-20261229T125741Z-e50fca; code_version names the adjudication head f8e71a94f3831b327f64b9dd0dcd0f20c69fcb64) and each equals its superseded Phase C2 generation in every block except run and pins (programmatic diff); materialization settling-20261229T125927Z-9e37d9 (73/286, H003 out of frame). Stage 4 comparison re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json, diff exactly the ledger pin."
+  },
+  {
+   "date": "2026-12-29",
+   "act": "Spec 102 adjudications of 2026-12-29, remaining-items act (branch spec102-adjudications-c1027-c1029-2026-12-29; adjudication commit 4b9c42dce473d9a0df2ec436ac7d27020a985ce4; record: specs/102-meroitic-fresh-affiliation-test/records/adjudications-c1027-c1029-2026-12-29.md), under the owner commission of 2026-12-29 22:19 EST (\"Do all what remains\"), the two adjudications being named items of the remaining-items commission. Claim C102-7 (candidate A-5: the gold morphology's m- negation merits a confidence review) was adjudicated SUPPORTED — the registered A-5 re-execution passes the program's correspondence criteria for 4 of 5 cited reflexes, so the falsifier's majority condition is not met — and the confidence review it called for was performed in the same adjudication and closes without a gold change: the m- entry remains rated probable (the E-2 ground from the G-124-1 certification stands; the A-5 outcome tests the correspondence side only; gold pins unchanged). Claim C102-9 (candidate A-4: the 24 corpus-absent REM texts move at least one gold lexeme's counts) was adjudicated PARTIALLY FALSIFIED: falsified on the executed portion (the six P-3-ingested texts moved zero counts for every gold lexeme), untested on the 18 texts that remain un-ingestible at the corpus standard with that residue carried on the verdict's face, and its premise shown partly false (six of the 24 were never absent from the corpus, only from its REM-number index). Anchors are unchanged (287 = 45 HIGH / 69 MEDIUM / 60 LOW / 113 CANDIDATE, strict 73); no other claim standing moved.",
+   "reason": "The claims ledger grew by append-only standing changes: two reclassification entries dated 2026-12-29 were appended through glossa_lab.ledger_intake.append_entry (102-meroitic-fresh-affiliation-test/C102-7/reclassification-2026-12-29, status draft -> strongly_supported, superseding the C102-7 claim entry; and 102-meroitic-fresh-affiliation-test/C102-9/reclassification-2026-12-29, status draft -> partially_falsified, superseding the C102-9 claim entry), taking the ledger from 1,317 to 1,319 lines and the reclassification count from 20 to 22. The claim count is unchanged (1,266). No existing entry was modified.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "526a3e82b754f0a742135ae7a6ff438abdcba1b71bce28ca247bc7a9bee416d4",
+    "lines": 1317
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "4e6acc445f795156db1455a525ff494b819c952b8a0324ea8b17cbe90804219a",
+    "lines": 1319
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261230T032727Z-9ba0a0, full-register settling-20261230T032727Z-4b16fe; code_version names the adjudication head 4b9c42dce473d9a0df2ec436ac7d27020a985ce4) and each equals its superseded adjudication generation in every block except run and pins (programmatic diff); materialization settling-20261230T032732Z-061cb5 (73/286, H003 out of frame). Stage 4 comparison re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json, diff exactly the ledger pin."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "526a3e82b754f0a742135ae7a6ff438abdcba1b71bce28ca247bc7a9bee416d4",
-   "lines": 1317
+   "sha256_canonical": "4e6acc445f795156db1455a525ff494b819c952b8a0324ea8b17cbe90804219a",
+   "lines": 1319
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
