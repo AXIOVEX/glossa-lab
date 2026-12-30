@@ -4,14 +4,14 @@
    "by_class": {
     "closed_other": 2,
     "negative": 9,
-    "open": 1248,
+    "open": 1250,
     "positive": 11
    },
    "by_population": {
-    "bundle": 1247,
+    "bundle": 1249,
     "extracted": 23
    },
-   "total": 1270
+   "total": 1272
   },
   "domains": {
    "Anchors & readings": {
@@ -87,11 +87,11 @@
     }
    },
    "Program infrastructure": {
-    "claims": 474,
+    "claims": 476,
     "claims_by_class": {
      "closed_other": 1,
      "negative": 1,
-     "open": 472,
+     "open": 474,
      "positive": 0
     },
     "restricted_studies": 0,
@@ -135,8 +135,8 @@
     "the_archaeology_and_epigraphy_of_indus_w_27f45a68_sign_val_0002",
     "without_kings_or_conquests_the_indus_scr_ce9d98cc_language_0001"
    ],
-   "present": 1261,
-   "total": 1270
+   "present": 1263,
+   "total": 1272
   },
   "judgment_call_studies": [
    "102-meroitic-fresh-affiliation-test"
@@ -15148,6 +15148,34 @@
     "document": null,
     "domain": "Program infrastructure",
     "falsifier_present": true,
+    "id": "109-generative-decipherment-engine/C109-10",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": null,
+    "standing": "Ledger standing: status draft · stage none · falsifier present",
+    "status": "draft",
+    "study": "109-generative-decipherment-engine",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "109-generative-decipherment-engine/C109-11",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": null,
+    "standing": "Ledger standing: status draft · stage none · falsifier present",
+    "status": "draft",
+    "study": "109-generative-decipherment-engine",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
     "id": "109-generative-decipherment-engine/C109-2",
     "kind": "claim",
     "population": "bundle",
@@ -19761,9 +19789,9 @@
     "member_counts": {
      "closed_other": 0,
      "negative": 0,
-     "open": 9,
+     "open": 11,
      "positive": 0,
-     "total": 9
+     "total": 11
     },
     "restricted": false,
     "subdomain": "Governance, lifecycle & generated layers"
@@ -20156,9 +20184,9 @@
  },
  "stamp": {
   "ledger_latest_entry_date": "2026-12-30",
-  "ledger_lines": 1323,
+  "ledger_lines": 1325,
   "ledger_schema": "ledger-schema v1",
-  "ledger_sha256": "b2514fa1d3e77d583b0938f4e4d10e153f4127cf5609d6a9a60a72713b9e287a",
+  "ledger_sha256": "8971f358396200626d7aadeb73d1ec4c18a8f355528718f9881ecd633280ea65",
   "program_map_defs": "program-map-defs v1",
   "program_map_taxonomy": "program-map-taxonomy v2"
  },
