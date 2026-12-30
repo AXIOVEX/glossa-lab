@@ -58,7 +58,7 @@
 
 ## Stage 2 — Vocabulary build and attestation — GATED
 
-- [ ] **T201 — Expanded vocabulary built.** The
+- [x] **T201 — Expanded vocabulary built.** The
   digitised wordlist mapped under a complete
   gloss→concept table; attestation filter run
   against the S-2 corpus under the §3.6 split
@@ -68,7 +68,7 @@
 
 ## Stage 3 — Freeze and gates — GATED
 
-- [ ] **T301 — Freeze filed, gates computed.** The
+- [x] **T301 — Freeze filed, gates computed.** The
   freeze carries the complete mapping table, the
   per-concept denominators with labels verified
   against parameters.csv, the registered seed, and
@@ -79,7 +79,7 @@
 
 ## Stage 4 — Scoring — GATED (only on both gates passing)
 
-- [ ] **T401 — Leg A scored.** Both family tests and
+- [ ] **T401 — Leg A scored.** NOT ADMINISTERED: both gates failed at the 2026-12-29 freeze (records/freeze-2026-12-29.md); Stage 4 was not run, per spec section 3.7. Both family tests and
   the comparability subset scored; Arm R computed
   and filed separately as exploratory; the run
   executed twice with byte-identical outcomes and
