@@ -1,0 +1,311 @@
+{
+ "at_risk": 49,
+ "at_risk_unattributed_to_any_single_sign": 0,
+ "extrema": {
+  "ADM": {
+   "M065|M067": [
+    0,
+    8
+   ],
+   "M067|M216": [
+    5,
+    5
+   ],
+   "M087|M059": [
+    0,
+    7
+   ],
+   "M089|M211": [
+    0,
+    5
+   ],
+   "M150|M123": [
+    0,
+    6
+   ],
+   "M296|M342": [
+    5,
+    5
+   ],
+   "M336|M089": [
+    0,
+    10
+   ],
+   "M342|M001": [
+    0,
+    9
+   ],
+   "M387|M065": [
+    0,
+    4
+   ]
+  },
+  "CORE": {
+   "M065|M067": [
+    8,
+    8
+   ],
+   "M067|M216": [
+    5,
+    5
+   ],
+   "M087|M059": [
+    7,
+    7
+   ],
+   "M089|M211": [
+    5,
+    5
+   ],
+   "M150|M123": [
+    6,
+    6
+   ],
+   "M296|M342": [
+    5,
+    5
+   ],
+   "M336|M089": [
+    10,
+    10
+   ],
+   "M342|M001": [
+    9,
+    9
+   ],
+   "M387|M065": [
+    4,
+    4
+   ]
+  },
+  "WC": {
+   "M065|M067": [
+    0,
+    8
+   ],
+   "M067|M216": [
+    0,
+    5
+   ],
+   "M087|M059": [
+    0,
+    7
+   ],
+   "M089|M211": [
+    0,
+    5
+   ],
+   "M150|M123": [
+    0,
+    6
+   ],
+   "M296|M342": [
+    0,
+    5
+   ],
+   "M336|M089": [
+    0,
+    10
+   ],
+   "M342|M001": [
+    0,
+    9
+   ],
+   "M387|M065": [
+    0,
+    4
+   ]
+  }
+ },
+ "frame": {
+  "all_sides": {
+   "labels": 138,
+   "pairs": 415,
+   "sides_with_pairs": 146,
+   "tokens": 723,
+   "types": 285
+  },
+  "filtered": {
+   "labels": 130,
+   "pairs": 384,
+   "sides_with_pairs": 139,
+   "tokens": 678,
+   "types": 263
+  },
+  "nine_filtered": [
+   10,
+   8,
+   7,
+   9,
+   6,
+   5,
+   5,
+   5,
+   4
+  ]
+ },
+ "gates": {
+  "G1": true,
+  "G2": true,
+  "G3": false,
+  "G4": true,
+  "G5": false,
+  "G6": false
+ },
+ "gates_pass": false,
+ "queue_objects": [],
+ "queue_rows": [],
+ "ranking_top10": [
+  "P147",
+  "P060",
+  "P013",
+  "P050",
+  "P145",
+  "P120",
+  "P000",
+  "P001",
+  "P003",
+  "P004"
+ ],
+ "scope": {
+  "edges": 772,
+  "nine_core_conditional": [
+   10,
+   8,
+   7,
+   9,
+   6,
+   5,
+   5,
+   5,
+   4
+  ],
+  "pair_bearing_runs": 176,
+  "runs": 294,
+  "single_sides": 172,
+  "singleton_runs": 118
+ },
+ "sign_impact": {
+  "P013": {
+   "alternatives": [
+    "M013"
+   ],
+   "block_units": 7,
+   "decision_pairs": [
+    "M342|M001"
+   ],
+   "decisions": 1,
+   "edges": 9,
+   "exact_units": 8,
+   "per_alt": {
+    "M013": [
+     "M342|M001"
+    ]
+   }
+  },
+  "P050": {
+   "alternatives": [
+    "M050"
+   ],
+   "block_units": 6,
+   "decision_pairs": [
+    "M087|M059"
+   ],
+   "decisions": 1,
+   "edges": 7,
+   "exact_units": 6,
+   "per_alt": {
+    "M050": [
+     "M087|M059"
+    ]
+   }
+  },
+  "P060": {
+   "alternatives": [
+    "M060"
+   ],
+   "block_units": 11,
+   "decision_pairs": [
+    "M065|M067",
+    "M387|M065"
+   ],
+   "decisions": 2,
+   "edges": 12,
+   "exact_units": 12,
+   "per_alt": {
+    "M060": [
+     "M065|M067",
+     "M387|M065"
+    ]
+   }
+  },
+  "P120": {
+   "alternatives": [
+    "M120"
+   ],
+   "block_units": 6,
+   "decision_pairs": [
+    "M150|M123"
+   ],
+   "decisions": 1,
+   "edges": 6,
+   "exact_units": 6,
+   "per_alt": {
+    "M120": [
+     "M150|M123"
+    ]
+   }
+  },
+  "P145": {
+   "alternatives": [
+    "M145"
+   ],
+   "block_units": 6,
+   "decision_pairs": [
+    "M087|M059"
+   ],
+   "decisions": 1,
+   "edges": 7,
+   "exact_units": 6,
+   "per_alt": {
+    "M145": [
+     "M087|M059"
+    ]
+   }
+  },
+  "P147": {
+   "alternatives": [
+    "M147"
+   ],
+   "block_units": 13,
+   "decision_pairs": [
+    "M089|M211",
+    "M336|M089"
+   ],
+   "decisions": 2,
+   "edges": 15,
+   "exact_units": 13,
+   "per_alt": {
+    "M147": [
+     "M089|M211",
+     "M336|M089"
+    ]
+   }
+  }
+ },
+ "sum_share_top10": 1.1428571428571428,
+ "targets_met": null,
+ "templates": {
+  "blocks": 124,
+  "distinct_wholeside": 139,
+  "exact": 166,
+  "near": 127,
+  "pair_bearing_sides": 139
+ },
+ "union_share_top10": 1.0,
+ "verdicts": {
+  "R6_1": "UNTESTED (gate)",
+  "R6_2": "UNTESTED (gate)"
+ },
+ "witnesses": 59
+}
