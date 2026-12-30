@@ -29,17 +29,17 @@ from glossa_lab.ledger_intake import sha256_file
 _REPO = Path(__file__).resolve().parents[2]
 
 # The census of record (2026-12-30, post-R-6 intake merged ledger).
-PIN_CLAIMS = 1272
-PIN_CLAIMS_BY_POPULATION = {"bundle": 1249, "extracted": 23}
+PIN_CLAIMS = 1277
+PIN_CLAIMS_BY_POPULATION = {"bundle": 1254, "extracted": 23}
 PIN_CLAIMS_BY_CLASS = {
     "closed_other": 2,
     "negative": 9,
-    "open": 1250,
+    "open": 1255,
     "positive": 11,
 }
-PIN_STUDIES = 134
+PIN_STUDIES = 135
 PIN_UNJUDGED = 29
-PIN_FALSIFIER_PRESENT = 1263
+PIN_FALSIFIER_PRESENT = 1268
 PIN_NULL_FALSIFIER_EXTRACTED = 9
 PIN_MULTI_SPEC = 44
 
@@ -215,7 +215,7 @@ def test_taxonomy_hygiene_against_live_inputs():
         "Claim families by study line": 40,
         "Contact zone & external corpora": 2,
         "Material context": 1,
-        "Program infrastructure": 54,
+        "Program infrastructure": 55,
         "Sign inventory & corpus": 21,
     }
     program_map = json.loads(pmg.build_artifacts(_REPO)[pmg.MAP_REL])

@@ -9,4 +9,5 @@
 - [x] T134-7 Lead register: 12 leads with falsifiers and tests
 - [x] T134-8 Atlas wireframe (one frame) for owner approval
 - [x] T134-9 Phase 1 record in goal hidden_files
-- [ ] T134-10 Phase 2 acts (each under its own registration; not commissioned)
+- [x] T134-10 Registration cascade (ledger intake, settling, generated layers, census pins) — records/registration-cascade-2026-12-30.md
+- [ ] T134-11 Phase 2 acts (each under its own registration; not commissioned)
