@@ -329,3 +329,50 @@ persistent set is empty at the filed threshold.
 *Does not establish:* that the persistent contexts are
 linguistically meaningful units — only that the two
 published readings carry them identically at aligned loci.
+
+## Study R-2 — the Meroitic prediction-error attribution (added 2026-12-30)
+
+**C097-14 — The contextual predictors' text-macro log-loss
+regression against the dependence-purged folds is
+attributable: a named subset of frame classes and source
+texts accounts for a majority of it.** Registered as study
+R-2 claim R2-1 (Co-scientist card 2, dispositions of
+2026-12-29, section 6), over the Round D frozen outputs
+only (49 targets, 37 evaluable of 78 held text groups;
+frozen protocol SHA-256
+251961bce200bf3b115b6f2f4e962fac763fcde3ddf9e6981f48a3f8b7c1013c),
+under the execution design at
+`records/r2-error-attribution-design-2026-12-30.md`.
+Executed outcome, filed as evidence in
+`records/r2-error-attribution-results-2026-12-30.md`:
+regression +0.337421 (C1) / +0.339524 (C2/C3) under
+LOTO_PURGED; the forward prefix `li` accounts for 88.4% /
+77.0% of it and the texts REM 0124, REM 0112, REM 0065 for
+60.7% / 60.3%, both far inside the 20% cap on every
+denominator reading. The claim stands not falsified on the
+executed test; no standing is set.
+*Falsifier:* no subset of at most 20% of held texts/frames
+accounts for at least 50% of the regression.
+*Does not establish:* anything beyond the frozen Round D
+outputs — no new predictions, no refit, and no statement
+about texts outside the 49 frozen targets.
+
+**C097-15 — The Brier improvement and the log-loss
+regression have different carriers.** Registered as study
+R-2 claim R2-2 (Co-scientist card 2, dispositions of
+2026-12-29, section 6), over the same frozen outputs and
+weights as C097-14. Executed outcome, filed as evidence in
+`records/r2-error-attribution-results-2026-12-30.md`: the
+Brier improvement is carried by the prefix `qo` (98.7% C1;
+69.8% C2/C3) and the texts F.O. 18, F.O. 14, F.O. 15
+(65.5%, C1) / F.O. 10, F.O. 11, F.O. 8 (64.1%, C2/C3),
+while the log-loss regression is carried by the prefix
+`li` and REM 0124, REM 0112, REM 0065; the driving subsets
+are disjoint on both axes (Jaccard 0.000) with negative
+cross-shares. The claim stands not falsified on the
+executed test; no standing is set.
+*Falsifier:* the same subset drives both movements in the
+attribution accounting.
+*Does not establish:* a cause for either movement — only
+that, in the frozen attribution accounting, the two
+movements are carried by different texts and prefixes.
