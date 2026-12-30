@@ -1010,14 +1010,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed over the grown build (incumbent settling-20261230T032727Z-9ba0a0, full-register settling-20261230T032727Z-4b16fe; code_version names the adjudication head 4b9c42dce473d9a0df2ec436ac7d27020a985ce4) and each equals its superseded adjudication generation in every block except run and pins (programmatic diff); materialization settling-20261230T032732Z-061cb5 (73/286, H003 out of frame). Stage 4 comparison re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json, diff exactly the ledger pin."
+  },
+  {
+   "date": "2026-12-30",
+   "act": "Spec 097 study R-1 registration (branch r1-rem1003-benchmark-2026-12-30 on PR #952; registration commit 103896df; record: specs/097-meroitic-reproduction-benchmark/records/r1-claims-registration-2026-12-30.md). Two claims (C097-12, C097-13) carrying the registered claims R1-1 and R1-2 of the REM 1003 edition-disagreement benchmark (Co-scientist card 1, dispositions of 2026-12-29, section 6) were registered in the further bundle file specs/097-meroitic-reproduction-benchmark/claims-r1.json (a bundle once intaken is never amended; the original bundle aee-claims.json stands byte-untouched) and intaken through the sanctioned importer, under the owner commission of 2026-12-30. The executed study outcomes are filed as evidence on the two claims (records/r1-rem1003-benchmark-results-2026-12-30.md); anchors are unchanged (287 records, strict 73); no reading, tier, or standing moved; the two are draft claims at stage created.",
+   "reason": "The claims ledger grew by append-only intake: two proposition entries dated 2026-12-30 were appended through tools/ledger/import_bundle.py (specs/097-meroitic-reproduction-benchmark, further bundle claims-r1.json; 2 appended, 11 already canonical), taking the ledger from 1,319 to 1,321 lines and the claim count from 1,266 to 1,268. No existing entry was modified.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "4e6acc445f795156db1455a525ff494b819c952b8a0324ea8b17cbe90804219a",
+    "lines": 1319
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "86203644a1d111882f79d48fe4d1f7e9fc6f8f020f542446c981594f37bcd00d",
+    "lines": 1321
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce, field-for-field, before the pin was refreshed. The T405 pair was re-executed verbatim from the superseded records' run.key.command over the grown build (incumbent settling-20261230T130639Z-21cb03, full-register settling-20261230T130640Z-e68014) and each equals its superseded generation (settling-20261230T032727Z-9ba0a0 / settling-20261230T032727Z-4b16fe) in every block except run and pins (programmatic diff); materialization settling-20261230T130657Z-da74b5 (73/286, H003 out of frame). Stage 4 comparison re-filed at specs/086-winning-combination-adoption/records/stage-4-dual-run-comparison.json, diff exactly the ledger pin."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "4e6acc445f795156db1455a525ff494b819c952b8a0324ea8b17cbe90804219a",
-   "lines": 1319
+   "sha256_canonical": "86203644a1d111882f79d48fe4d1f7e9fc6f8f020f542446c981594f37bcd00d",
+   "lines": 1321
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",

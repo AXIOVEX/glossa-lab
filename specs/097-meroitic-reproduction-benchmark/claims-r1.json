@@ -1,0 +1,70 @@
+{
+ "claims": [
+  {
+   "boundary": [
+    "REM 1003 only, on the two pinned custody files (Griffith text_std; the Sayce file's griffith field). No inference to any other text. Repository normalizations (text_corpus, the lines dict, Sayce corpus fields) are excluded from the disagreement count by the execution design and tabulated separately as a normalization audit; the repository comparison files are cross-checks, never sources. The executed outcome is filed as evidence; this registration sets no standing and adjudicates nothing."
+   ],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Executed under the design committed before computation (records/r1-rem1003-benchmark-design-2026-12-30.md): alignment completes for 42 of 42 lines (100% coverage); 378 aligned loci, 201 disagreement loci (53.2%); uniformity of disagreement rejected on three of the four pre-stated context dimensions (doubt p=0.00048, kind p=0.0024, gap adjacency p=0.0024; line third not rejected, p=0.107). Disagreement concentrates in doubt-marked loci (78.0% vs 46.3% unmarked), numeral-involved loci (100%), gap-involved loci (94.7%), and gap-adjacent loci (90.6%).",
+     "direction": "supports",
+     "kind": "observed",
+     "ref": "records/r1-rem1003-benchmark-results-2026-12-30.md",
+     "source_quality": "artifact"
+    },
+    {
+     "description": "Registration of record: Co-scientist card 1, accepted as study R-1 in the 2026-12-29 dispositions record, section 6 (claim R1-1), with the two custody files pinned by SHA-256 there and re-verified at execution.",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/r1-rem1003-benchmark-design-2026-12-30.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "The aligned table shows disagreement distributed uniformly across the table's context classes, or alignment completes for under 90% of the two files' lines."
+   ],
+   "id": "C097-12",
+   "kind": "hypothesis",
+   "source_ref": "records/r1-claims-registration-2026-12-30.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "At aligned loci, the Griffith and Sayce readings of REM 1003 disagree on token identity or boundary at a tabulated rate, and the disagreements concentrate in identifiable context classes rather than distributing uniformly. Registered as study R-1 claim R1-1 (Co-scientist card 1, dispositions of 2026-12-29, section 6). Registration sets no standing.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [
+    "REM 1003 only, on the two pinned custody files, under the execution design's window rule (paired loci only, within lines, only-slots breaking windows; depths 2, 3, 4). The filed threshold is the union of the persistent sets over depths 2-4. No inference to any other text. The executed outcome is filed as evidence; this registration sets no standing and adjudicates nothing."
+   ],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Executed under the design committed before computation (records/r1-rem1003-benchmark-design-2026-12-30.md): label-stable windows 90 at depth 2, 44 at depth 3, 18 at depth 4 (eligible windows 263/208/158); distinct persistent contexts 77/41/18 in all forms and 62/30/12 in the both-sides-unmarked subset; the persistent set at the filed threshold is non-empty at every depth in both forms.",
+     "direction": "supports",
+     "kind": "observed",
+     "ref": "records/r1-rem1003-benchmark-results-2026-12-30.md",
+     "source_quality": "artifact"
+    },
+    {
+     "description": "Registration of record: Co-scientist card 1, accepted as study R-1 in the 2026-12-29 dispositions record, section 6 (claim R1-2), with the two custody files pinned by SHA-256 there and re-verified at execution.",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "records/r1-rem1003-benchmark-design-2026-12-30.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "No context of length 2 or more persists identically at aligned loci in both readings, or the persistent set is empty at the filed threshold."
+   ],
+   "id": "C097-13",
+   "kind": "hypothesis",
+   "source_ref": "records/r1-claims-registration-2026-12-30.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "A stated set of short contexts (4 signs or fewer) persists identically at aligned loci in both readings of REM 1003 (Griffith, JEA 4, 1917; Sayce, 1914). Registered as study R-1 claim R1-2 (Co-scientist card 1, dispositions of 2026-12-29, section 6). Registration sets no standing.",
+   "uncertainty": "insufficient_evidence"
+  }
+ ]
+}
