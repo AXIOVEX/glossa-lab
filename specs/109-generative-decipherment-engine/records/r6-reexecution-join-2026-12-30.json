@@ -1,0 +1,571 @@
+{
+ "G5_impact": {
+  "P013": {
+   "decision": 1,
+   "edge": 8,
+   "pairs": [
+    "M342→M001"
+   ]
+  },
+  "P050": {
+   "decision": 1,
+   "edge": 8,
+   "pairs": [
+    "M087→M059"
+   ]
+  },
+  "P060": {
+   "decision": 2,
+   "edge": 14,
+   "pairs": [
+    "M065→M067",
+    "M387→M065"
+   ]
+  },
+  "P120": {
+   "decision": 1,
+   "edge": 6,
+   "pairs": [
+    "M150→M123"
+   ]
+  },
+  "P145": {
+   "decision": 1,
+   "edge": 8,
+   "pairs": [
+    "M087→M059"
+   ]
+  },
+  "P147": {
+   "decision": 2,
+   "edge": 15,
+   "pairs": [
+    "M089→M211",
+    "M336→M089"
+   ]
+  }
+ },
+ "G5_nonzero_signs": [
+  "P013",
+  "P050",
+  "P060",
+  "P120",
+  "P145",
+  "P147"
+ ],
+ "witnesses": 61,
+ "forced": [
+  "M-124A:2 -> M-124A:1",
+  "M-128A:2 -> M-128A:1",
+  "M-133A:3 -> M-133A:2",
+  "M-170A:2 -> M-170A:1",
+  "M-171A:4 -> M-171A:3",
+  "M-174A:2 -> M-174A:1",
+  "M-42A:3 -> M-42A:2",
+  "M-46A:3 -> M-46A:2",
+  "M-49A:3 -> M-49A:2",
+  "M-81A:3 -> M-81A:2"
+ ],
+ "at_risk": [
+  "M-100A:2 -> M-100A:1",
+  "M-104A:2 -> M-104A:1",
+  "M-10A:7 -> M-10A:6",
+  "M-117A:2 -> M-117A:1",
+  "M-117A:3 -> M-117A:2",
+  "M-118A:4 -> M-118A:3",
+  "M-122A:2 -> M-122A:1",
+  "M-122A:3 -> M-122A:2",
+  "M-124A:4 -> M-124A:3",
+  "M-126A:5 -> M-126A:4",
+  "M-129A:4 -> M-129A:3",
+  "M-130A:4 -> M-130A:3",
+  "M-135A:2 -> M-135A:1",
+  "M-135A:3 -> M-135A:2",
+  "M-136A:2 -> M-136A:1",
+  "M-146A:5 -> M-146A:4",
+  "M-15A:2 -> M-15A:1",
+  "M-171A:8 -> M-171A:7",
+  "M-174A:4 -> M-174A:3",
+  "M-184A:2 -> M-184A:1",
+  "M-22A:5 -> M-22A:4",
+  "M-24A:2 -> M-24A:1",
+  "M-24A:4 -> M-24A:3",
+  "M-26A:2 -> M-26A:1",
+  "M-26A:5 -> M-26A:4",
+  "M-27A:3 -> M-27A:2",
+  "M-29A:4 -> M-29A:3",
+  "M-29A:5 -> M-29A:4",
+  "M-30A:6 -> M-30A:5",
+  "M-30A:7 -> M-30A:6",
+  "M-36A:5 -> M-36A:4",
+  "M-38A:6 -> M-38A:5",
+  "M-38A:8 -> M-38A:7",
+  "M-39A:4 -> M-39A:3",
+  "M-41A:4 -> M-41A:3",
+  "M-44A:4 -> M-44A:3",
+  "M-46A:4 -> M-46A:3",
+  "M-49A:5 -> M-49A:4",
+  "M-4A:4 -> M-4A:3",
+  "M-50A:5 -> M-50A:4",
+  "M-52A:7 -> M-52A:6",
+  "M-53A:2 -> M-53A:1",
+  "M-54A:4 -> M-54A:3",
+  "M-5A:4 -> M-5A:3",
+  "M-5A:6 -> M-5A:5",
+  "M-64A:2 -> M-64A:1",
+  "M-64A:3 -> M-64A:2",
+  "M-69A:5 -> M-69A:4",
+  "M-86A:2 -> M-86A:1",
+  "M-86A:3 -> M-86A:2",
+  "M-91A:5 -> M-91A:4"
+ ],
+ "forced_pairs": {
+  "M-124A:2 -> M-124A:1": "M296→M342",
+  "M-128A:2 -> M-128A:1": "M296→M342",
+  "M-133A:3 -> M-133A:2": "M067→M216",
+  "M-170A:2 -> M-170A:1": "M296→M342",
+  "M-171A:4 -> M-171A:3": "M296→M342",
+  "M-174A:2 -> M-174A:1": "M296→M342",
+  "M-42A:3 -> M-42A:2": "M067→M216",
+  "M-46A:3 -> M-46A:2": "M067→M216",
+  "M-49A:3 -> M-49A:2": "M067→M216",
+  "M-81A:3 -> M-81A:2": "M067→M216"
+ },
+ "attribution": {
+  "P013": [
+   "M-100A:2 -> M-100A:1",
+   "M-104A:2 -> M-104A:1",
+   "M-136A:2 -> M-136A:1",
+   "M-15A:2 -> M-15A:1",
+   "M-184A:2 -> M-184A:1",
+   "M-24A:2 -> M-24A:1",
+   "M-26A:2 -> M-26A:1",
+   "M-53A:2 -> M-53A:1"
+  ],
+  "P060": [
+   "M-10A:7 -> M-10A:6",
+   "M-129A:4 -> M-129A:3",
+   "M-24A:4 -> M-24A:3",
+   "M-27A:3 -> M-27A:2",
+   "M-29A:4 -> M-29A:3",
+   "M-29A:5 -> M-29A:4",
+   "M-30A:6 -> M-30A:5",
+   "M-30A:7 -> M-30A:6",
+   "M-38A:8 -> M-38A:7",
+   "M-39A:4 -> M-39A:3",
+   "M-41A:4 -> M-41A:3",
+   "M-46A:4 -> M-46A:3",
+   "M-52A:7 -> M-52A:6",
+   "M-5A:4 -> M-5A:3"
+  ],
+  "P147": [
+   "M-117A:2 -> M-117A:1",
+   "M-117A:3 -> M-117A:2",
+   "M-118A:4 -> M-118A:3",
+   "M-122A:2 -> M-122A:1",
+   "M-122A:3 -> M-122A:2",
+   "M-135A:2 -> M-135A:1",
+   "M-135A:3 -> M-135A:2",
+   "M-44A:4 -> M-44A:3",
+   "M-4A:4 -> M-4A:3",
+   "M-50A:5 -> M-50A:4",
+   "M-54A:4 -> M-54A:3",
+   "M-64A:2 -> M-64A:1",
+   "M-64A:3 -> M-64A:2",
+   "M-86A:2 -> M-86A:1",
+   "M-86A:3 -> M-86A:2"
+  ],
+  "P145": [
+   "M-124A:4 -> M-124A:3",
+   "M-130A:4 -> M-130A:3",
+   "M-174A:4 -> M-174A:3",
+   "M-22A:5 -> M-22A:4",
+   "M-36A:5 -> M-36A:4",
+   "M-38A:6 -> M-38A:5",
+   "M-49A:5 -> M-49A:4",
+   "M-91A:5 -> M-91A:4"
+  ],
+  "P050": [
+   "M-124A:4 -> M-124A:3",
+   "M-130A:4 -> M-130A:3",
+   "M-174A:4 -> M-174A:3",
+   "M-22A:5 -> M-22A:4",
+   "M-36A:5 -> M-36A:4",
+   "M-38A:6 -> M-38A:5",
+   "M-49A:5 -> M-49A:4",
+   "M-91A:5 -> M-91A:4"
+  ],
+  "P120": [
+   "M-126A:5 -> M-126A:4",
+   "M-146A:5 -> M-146A:4",
+   "M-171A:8 -> M-171A:7",
+   "M-26A:5 -> M-26A:4",
+   "M-5A:6 -> M-5A:5",
+   "M-69A:5 -> M-69A:4"
+  ]
+ },
+ "at_risk_unattributed": [],
+ "witness_sheet_missing_changed": [],
+ "ranking": [
+  {
+   "sign": "P060",
+   "decision": 2,
+   "block_units": 13,
+   "template_units": 14,
+   "edge": 14
+  },
+  {
+   "sign": "P147",
+   "decision": 2,
+   "block_units": 13,
+   "template_units": 13,
+   "edge": 15
+  },
+  {
+   "sign": "P013",
+   "decision": 1,
+   "block_units": 7,
+   "template_units": 7,
+   "edge": 8
+  },
+  {
+   "sign": "P050",
+   "decision": 1,
+   "block_units": 7,
+   "template_units": 7,
+   "edge": 8
+  },
+  {
+   "sign": "P145",
+   "decision": 1,
+   "block_units": 7,
+   "template_units": 7,
+   "edge": 8
+  },
+  {
+   "sign": "P120",
+   "decision": 1,
+   "block_units": 6,
+   "template_units": 6,
+   "edge": 6
+  }
+ ],
+ "R6-1": {
+  "at_risk_total": 51,
+  "top10": [
+   "P060",
+   "P147",
+   "P013",
+   "P050",
+   "P145",
+   "P120"
+  ],
+  "union_covered": 51,
+  "union_share": 1.0,
+  "sum_counts": 59,
+  "sum_share": 1.1568627450980393
+ },
+ "queue": {
+  "primary": [
+   "P060",
+   "P147",
+   "P013",
+   "P050",
+   "P145",
+   "P120"
+  ],
+  "selected_objects": [
+   "M-38",
+   "M-5",
+   "M-26",
+   "M-22",
+   "M-24",
+   "M-64",
+   "M-86"
+  ],
+  "filled_contexts": {
+   "P060": [
+    "RUN_NEAR_B082",
+    "RUN_NEAR_B093"
+   ],
+   "P147": [
+    "RUN_NEAR_B105",
+    "RUN_NEAR_B120"
+   ],
+   "P013": [
+    "RUN_NEAR_B068",
+    "RUN_NEAR_B070"
+   ],
+   "P050": [
+    "RUN_NEAR_B067",
+    "RUN_NEAR_B082"
+   ],
+   "P145": [
+    "RUN_NEAR_B067",
+    "RUN_NEAR_B082"
+   ],
+   "P120": [
+    "RUN_NEAR_B070",
+    "RUN_NEAR_B093"
+   ]
+  },
+  "contexts_filled_total": 12,
+  "contexts_target_total": 12
+ },
+ "token_requests": [
+  {
+   "object": "M-38",
+   "side": "M-38A",
+   "token": "M-38A:5",
+   "sign": "P050",
+   "core": "M059",
+   "alternatives": [
+    "M050",
+    "M059"
+   ],
+   "run_block": "RUN_NEAR_B082",
+   "pairs": [
+    "M087→M059"
+   ]
+  },
+  {
+   "object": "M-38",
+   "side": "M-38A",
+   "token": "M-38A:6",
+   "sign": "P145",
+   "core": "M087",
+   "alternatives": [
+    "M087",
+    "M145"
+   ],
+   "run_block": "RUN_NEAR_B082",
+   "pairs": [
+    "M087→M059"
+   ]
+  },
+  {
+   "object": "M-38",
+   "side": "M-38A",
+   "token": "M-38A:8",
+   "sign": "P060",
+   "core": "M065",
+   "alternatives": [
+    "M060",
+    "M065"
+   ],
+   "run_block": "RUN_NEAR_B082",
+   "pairs": [
+    "M065→M067"
+   ]
+  },
+  {
+   "object": "M-5",
+   "side": "M-5A",
+   "token": "M-5A:4",
+   "sign": "P060",
+   "core": "M065",
+   "alternatives": [
+    "M060",
+    "M065"
+   ],
+   "run_block": "RUN_NEAR_B093",
+   "pairs": [
+    "M065→M067"
+   ]
+  },
+  {
+   "object": "M-5",
+   "side": "M-5A",
+   "token": "M-5A:5",
+   "sign": "P120",
+   "core": "M123",
+   "alternatives": [
+    "M120",
+    "M123"
+   ],
+   "run_block": "RUN_NEAR_B093",
+   "pairs": [
+    "M150→M123"
+   ]
+  },
+  {
+   "object": "M-26",
+   "side": "M-26A",
+   "token": "M-26A:1",
+   "sign": "P013",
+   "core": "M001",
+   "alternatives": [
+    "M001",
+    "M013"
+   ],
+   "run_block": "RUN_NEAR_B070",
+   "pairs": [
+    "M342→M001"
+   ]
+  },
+  {
+   "object": "M-26",
+   "side": "M-26A",
+   "token": "M-26A:4",
+   "sign": "P120",
+   "core": "M123",
+   "alternatives": [
+    "M120",
+    "M123"
+   ],
+   "run_block": "RUN_NEAR_B070",
+   "pairs": [
+    "M150→M123"
+   ]
+  },
+  {
+   "object": "M-22",
+   "side": "M-22A",
+   "token": "M-22A:4",
+   "sign": "P050",
+   "core": "M059",
+   "alternatives": [
+    "M050",
+    "M059"
+   ],
+   "run_block": "RUN_NEAR_B067",
+   "pairs": [
+    "M087→M059"
+   ]
+  },
+  {
+   "object": "M-22",
+   "side": "M-22A",
+   "token": "M-22A:5",
+   "sign": "P145",
+   "core": "M087",
+   "alternatives": [
+    "M087",
+    "M145"
+   ],
+   "run_block": "RUN_NEAR_B067",
+   "pairs": [
+    "M087→M059"
+   ]
+  },
+  {
+   "object": "M-24",
+   "side": "M-24A",
+   "token": "M-24A:1",
+   "sign": "P013",
+   "core": "M001",
+   "alternatives": [
+    "M001",
+    "M013"
+   ],
+   "run_block": "RUN_NEAR_B068",
+   "pairs": [
+    "M342→M001"
+   ]
+  },
+  {
+   "object": "M-24",
+   "side": "M-24A",
+   "token": "M-24A:4",
+   "sign": "P060",
+   "core": "M065",
+   "alternatives": [
+    "M060",
+    "M065"
+   ],
+   "run_block": "RUN_NEAR_B068",
+   "pairs": [
+    "M065→M067"
+   ]
+  },
+  {
+   "object": "M-64",
+   "side": "M-64A",
+   "token": "M-64A:2",
+   "sign": "P147",
+   "core": "M089",
+   "alternatives": [
+    "M089",
+    "M147"
+   ],
+   "run_block": "RUN_NEAR_B105",
+   "pairs": [
+    "M089→M211",
+    "M336→M089"
+   ]
+  },
+  {
+   "object": "M-86",
+   "side": "M-86A",
+   "token": "M-86A:2",
+   "sign": "P147",
+   "core": "M089",
+   "alternatives": [
+    "M089",
+    "M147"
+   ],
+   "run_block": "RUN_NEAR_B120",
+   "pairs": [
+    "M089→M211",
+    "M336→M089"
+   ]
+  }
+ ],
+ "R6-2": {
+  "all_ok": true,
+  "rows": [
+   {
+    "token": "M-38A:5",
+    "ok": true
+   },
+   {
+    "token": "M-38A:6",
+    "ok": true
+   },
+   {
+    "token": "M-38A:8",
+    "ok": true
+   },
+   {
+    "token": "M-5A:4",
+    "ok": true
+   },
+   {
+    "token": "M-5A:5",
+    "ok": true
+   },
+   {
+    "token": "M-26A:1",
+    "ok": true
+   },
+   {
+    "token": "M-26A:4",
+    "ok": true
+   },
+   {
+    "token": "M-22A:4",
+    "ok": true
+   },
+   {
+    "token": "M-22A:5",
+    "ok": true
+   },
+   {
+    "token": "M-24A:1",
+    "ok": true
+   },
+   {
+    "token": "M-24A:4",
+    "ok": true
+   },
+   {
+    "token": "M-64A:2",
+    "ok": true
+   },
+   {
+    "token": "M-86A:2",
+    "ok": true
+   }
+  ]
+ }
+}
