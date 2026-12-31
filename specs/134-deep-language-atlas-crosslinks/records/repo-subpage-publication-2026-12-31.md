@@ -55,3 +55,40 @@ carries the pre-correction build named above.
   Glossa hub, which already links the atlas.
 - Not touched, per the order's limits: the research site, any paper text,
   any dataset data files, CONTRIBUTORS.md.
+
+## Follow-on — corrected build replaces the pre-correction build (2026-12-31)
+
+The subpage now carries the corrected public build of the atlas page:
+
+- **Corrected build SHA-256:** `57aa26cf9517035e084db59f75c0f3acf7a7939f2f09066c8bdd2c2f53cccca9` (3,562,175 bytes), replacing the pre-correction build SHA-256 `c891ba70ade95dc01f11fb0a011fa602d5b594ead8ef78718373b8429ae45415`. The corrected build is the build of record: same DLA-R1 data and integrity results, with the public title and H1 in plain wording, a plain data note, and head metadata (description, canonical, social cards) added. It is already live on the research site under this hash.
+- The folder README's served-build hash line was updated to the corrected hash in the same PR.
+- This PR touches this bundle record alongside the page change, per the Spec 132 governance gate requirement recorded above.
+- Authority: the owner's order of 2026-12-31 08:11 EST (atlas page as a subpage from AXIOVEX/glossa-lab, linked from the README and other surfaces), and the owner's approval of 2026-12-31 09:37 EST, in his own words in the Glossa-Lab chat: "Approve processing the cloned glossa-lab repo content on the mini-server (recommended)" — the processing approval the platform execution-risk check required for this clone.
+- Also completed since the record above: the two deferred Hugging Face card links were applied on a later pass the same day (axiovex/glossa-meroitic commit `459affaa50b504829b20730dc3503849098887ed`; axiovex/glossa-indus commit `95ad1c6c343f994d734397dd26682d9e68c8c7e4`), each verified by read-back. All three Glossa dataset cards now carry the atlas link.
+
+## Follow-on 2 — viewer-fix build is the final build of this PR (2026-12-31)
+
+This PR was held unmerged until the final build existed, so the subpage
+lands once, carrying the final build. The full build sequence for the
+subpage file:
+
+1. Pre-correction build, SHA-256
+   `c891ba70ade95dc01f11fb0a011fa602d5b594ead8ef78718373b8429ae45415`
+   (landed by PR #957).
+2. Corrected build, SHA-256
+   `57aa26cf9517035e084db59f75c0f3acf7a7939f2f09066c8bdd2c2f53cccca9`
+   (public wording and head metadata; the first head of this PR).
+3. Viewer-fix build, SHA-256
+   `c391964f3043805413c78d7172d4e4c7ce57783e81b4d709530f7b64c960dec4`
+   (3,562,406 bytes) — the final build this PR merges.
+
+The viewer-fix build adopts the node-viewer hit-geometry patch at the
+source: the patch was first made on the website side to fix node
+clicks being intercepted on the live page, and it is now carried in
+the Glossa build itself, so the in-repo page and the live page are the
+same file. The build is byte-for-byte identical to the file served at
+https://research.axiovexsystems.com/glossa-lab/deep-language-atlas/
+under this hash. Same DLA-R1 data and integrity results as the
+corrected build; the build's integrity gate passed and click
+verification passed on the rendered page. The folder README's
+served-build hash line was updated to this hash in the same PR.
