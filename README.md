@@ -302,6 +302,7 @@ The programme's provenance registry is indexed publicly on the Open Science Fram
 | `docs/TESTS.md` | Test specification |
 | `docs/research/` | Decipherment research documents |
 | **`research/indus/`** | **Public outputs — preprint PDF, anchor table, phase reports (CC BY 4.0)** |
+| `docs/deep-language-atlas/` | Deep Language Atlas (Spec 134) — interactive evidence graph of the three script fronts, release DLA-R1; live at [research.axiovexsystems.com/glossa-lab/deep-language-atlas](https://research.axiovexsystems.com/glossa-lab/deep-language-atlas/) |
 | `backend/glossa_mcp/server.py` | MCP server — 33 tools for Warp/Oz agent integration |
 
 ---
