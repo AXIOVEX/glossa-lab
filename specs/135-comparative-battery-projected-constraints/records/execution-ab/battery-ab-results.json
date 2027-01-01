@@ -1,0 +1,407 @@
+{
+ "bar": "p < 0.01 two-sided, Bonferroni within family across administered tests",
+ "battery_A": {
+  "eteocypriot_dev": {
+   "A1": {
+    "H1_bits": 4.719294525666979,
+    "H2_bits": 0.9252932501298082,
+    "H2_over_H1": 0.1960660105228411
+   },
+   "A2": {
+    "asymmetry": 0.0,
+    "end_share": 0.06666666666666667,
+    "end_types": 2,
+    "start_share": 0.06666666666666667,
+    "start_types": 2
+   },
+   "A3": {
+    "bigram_tokens": 50,
+    "bigram_type_ratio": 1.0,
+    "bigram_types": 50
+   },
+   "A4": {
+    "coverage": {
+     "top10": 0.5384615384615384,
+     "top20": 0.8076923076923077
+    },
+    "types_at_fraction": {
+     "0.25": 9,
+     "0.5": 18,
+     "0.75": 23,
+     "1.0": 30
+    }
+   },
+   "A5": {
+    "IQR": 7.0,
+    "length1_share": 0.0,
+    "mean": 26,
+    "median": 26.0
+   },
+   "A6": {
+    "adjacent_repeat_share": 0.0,
+    "exact_duplicate_text_share": 0.0,
+    "repeated_sign_text_share": 1.0
+   },
+   "n_texts": 2,
+   "n_tokens": 52,
+   "n_types": 30
+  },
+  "indus": {
+   "A1": {
+    "H1_bits": 6.809293974993093,
+    "H2_bits": 3.3537739491763707,
+    "H2_over_H1": 0.49252888206809614
+   },
+   "A2": {
+    "asymmetry": -0.22675367047308323,
+    "end_share": 0.42857142857142855,
+    "end_types": 237,
+    "start_share": 0.6799276672694394,
+    "start_types": 376
+   },
+   "A3": {
+    "bigram_tokens": 9844,
+    "bigram_type_ratio": 0.3302519301097115,
+    "bigram_types": 3251
+   },
+   "A4": {
+    "coverage": {
+     "top10": 0.3517123553622738,
+     "top20": 0.49258367632212474
+    },
+    "types_at_fraction": {
+     "0.25": 345,
+     "0.5": 429,
+     "0.75": 502,
+     "1.0": 553
+    }
+   },
+   "A5": {
+    "IQR": 2.0,
+    "length1_share": 0.04549950544015826,
+    "mean": 4.245631388064623,
+    "median": 4
+   },
+   "A6": {
+    "adjacent_repeat_share": 0.018488419341731004,
+    "exact_duplicate_text_share": 0.2205736894164194,
+    "repeated_sign_text_share": 0.09759314210352786
+   },
+   "n_texts": 3033,
+   "n_tokens": 12877,
+   "n_types": 553
+  },
+  "meroitic_dev": {
+   "A1": {
+    "H1_bits": 4.239542354858915,
+    "H2_bits": 3.3894886793419072,
+    "H2_over_H1": 0.7994940009166871
+   },
+   "A2": {
+    "asymmetry": 0.07317073170731708,
+    "end_share": 0.7096774193548387,
+    "end_types": 22,
+    "start_share": 0.6129032258064516,
+    "start_types": 19
+   },
+   "A3": {
+    "bigram_tokens": 3100,
+    "bigram_type_ratio": 0.14838709677419354,
+    "bigram_types": 460
+   },
+   "A4": {
+    "coverage": {
+     "top10": 0.7016991818753934,
+     "top20": 0.9502831969792322
+    },
+    "types_at_fraction": {
+     "0.25": 31,
+     "0.5": 31,
+     "0.75": 31,
+     "1.0": 31
+    }
+   },
+   "A5": {
+    "IQR": 18.5,
+    "length1_share": 0.0,
+    "mean": 40.743589743589745,
+    "median": 26.5
+   },
+   "A6": {
+    "adjacent_repeat_share": 0.01096774193548387,
+    "exact_duplicate_text_share": 0.0,
+    "repeated_sign_text_share": 0.9871794871794872
+   },
+   "n_texts": 78,
+   "n_tokens": 3178,
+   "n_types": 31
+  }
+ },
+ "battery_B": {
+  "B2": {
+   "eteocypriot_dev__meroitic_dev": {
+    "gate": "no held geometric/vector shape representation with a stated metric exists for either inventory (census item 15 / crosswalks carry IDs + iconic glosses only); freeze B2 data gate",
+    "verdict": "NOT ADMINISTERED"
+   },
+   "indus__eteocypriot_dev": {
+    "gate": "no held geometric/vector shape representation with a stated metric exists for either inventory (census item 15 / crosswalks carry IDs + iconic glosses only); freeze B2 data gate",
+    "verdict": "NOT ADMINISTERED"
+   },
+   "indus__meroitic_dev": {
+    "gate": "no held geometric/vector shape representation with a stated metric exists for either inventory (census item 15 / crosswalks carry IDs + iconic glosses only); freeze B2 data gate",
+    "verdict": "NOT ADMINISTERED"
+   }
+  },
+  "B4": {
+   "per_corpus": {
+    "eteocypriot_dev": {
+     "interval_2.5_97.5": [
+      30,
+      30
+     ],
+     "mean_rarefied_types": 30,
+     "observed_types_at_full_corpus": 30
+    },
+    "indus": {
+     "interval_2.5_97.5": [
+      30,
+      42
+     ],
+     "mean_rarefied_types": 36.439,
+     "observed_types_at_full_corpus": 553
+    },
+    "meroitic_dev": {
+     "interval_2.5_97.5": [
+      15,
+      22
+     ],
+     "mean_rarefied_types": 18.712,
+     "observed_types_at_full_corpus": 31
+    }
+   },
+   "rarefy_to_tokens": 52,
+   "smallest_corpus": "eteocypriot_dev"
+  },
+  "dropped_zero_sd_components": [],
+  "tests": {
+   "B1:eteocypriot_dev__meroitic_dev": {
+    "bonferroni_bar": 0.0016666666666666668,
+    "distance": 7.209113219328136,
+    "null_mean": 6.031730083071924,
+    "p_two_sided": 0.13986013986013987,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B1:indus__eteocypriot_dev": {
+    "bonferroni_bar": 0.0016666666666666668,
+    "distance": 7.635937277264494,
+    "null_mean": 11.795501085674877,
+    "p_two_sided": 1.0,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B1:indus__meroitic_dev": {
+    "bonferroni_bar": 0.0016666666666666668,
+    "distance": 7.792377588938488,
+    "null_mean": 4.0236164004207025,
+    "p_two_sided": 0.000999000999000999,
+    "verdict": "SUPPORTED"
+   },
+   "B3:eteocypriot_dev__meroitic_dev": {
+    "bonferroni_bar": 0.0016666666666666668,
+    "distance": 3.201896062538479,
+    "null_mean": 1.9821587825406901,
+    "p_two_sided": 0.13986013986013987,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B3:indus__eteocypriot_dev": {
+    "bonferroni_bar": 0.0016666666666666668,
+    "distance": 3.1669994082853843,
+    "null_mean": 2.3383050977562316,
+    "p_two_sided": 0.026973026973026972,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B3:indus__meroitic_dev": {
+    "bonferroni_bar": 0.0016666666666666668,
+    "distance": 2.5919059305114853,
+    "null_mean": 1.506558446976748,
+    "p_two_sided": 0.000999000999000999,
+    "verdict": "SUPPORTED"
+   }
+  },
+  "vector_keys": [
+   "H1",
+   "H2",
+   "H2_over_H1",
+   "start_share",
+   "end_share",
+   "asymmetry",
+   "bigram_type_ratio",
+   "types25_over_V",
+   "types50_over_V",
+   "types75_over_V",
+   "top10_coverage",
+   "top20_coverage",
+   "mean_len",
+   "median_len",
+   "IQR",
+   "len1_share",
+   "repeated_text_share",
+   "adjacent_repeat_share",
+   "duplicate_text_share"
+  ],
+  "vectors": {
+   "eteocypriot_dev": [
+    4.719294525666979,
+    0.9252932501298082,
+    0.1960660105228411,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.0,
+    1.0,
+    0.3,
+    0.6,
+    0.7666666666666667,
+    0.5384615384615384,
+    0.8076923076923077,
+    26,
+    26.0,
+    7.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "indus": [
+    6.809293974993093,
+    3.3537739491763707,
+    0.49252888206809614,
+    0.6799276672694394,
+    0.42857142857142855,
+    -0.22675367047308323,
+    0.3302519301097115,
+    0.6238698010849909,
+    0.7757685352622061,
+    0.9077757685352622,
+    0.3517123553622738,
+    0.49258367632212474,
+    4.245631388064623,
+    4,
+    2.0,
+    0.04549950544015826,
+    0.09759314210352786,
+    0.018488419341731004,
+    0.2205736894164194
+   ],
+   "meroitic_dev": [
+    4.239542354858915,
+    3.3894886793419072,
+    0.7994940009166871,
+    0.6129032258064516,
+    0.7096774193548387,
+    0.07317073170731708,
+    0.14838709677419354,
+    1.0,
+    1.0,
+    1.0,
+    0.7016991818753934,
+    0.9502831969792322,
+    40.743589743589745,
+    26.5,
+    18.5,
+    0.0,
+    0.9871794871794872,
+    0.01096774193548387,
+    0.0
+   ]
+  }
+ },
+ "master_seed": 1352027,
+ "reps": 1000,
+ "surfaces": {
+  "eteocypriot_dev": {
+   "excluded_unreadable_placeholders": 2,
+   "files": {
+    "specs/096-eteocypriot-program/corpus/corpus.json": "130f5d3a7a3a0ca1b4f6e52be4730f1aee27f5b830b83e1461583e334a44aff8"
+   },
+   "heldout_records_not_read": [
+    "ICS 194-195 (split=heldout)",
+    "ICS 193 (split=heldout)"
+   ],
+   "texts_used": [
+    "ICS196:line1",
+    "ICS196:line2"
+   ],
+   "token_rule": "syllabogram strings flattened from segments, per line; '?' excluded"
+  },
+  "indus": {
+   "excluded_null_canonical": 765,
+   "files": {
+    "glossa-corpus/indus/canonical/objects.jsonl": "e24f42a95ee4cc1fdb16c789c3edfb937993ed7c82223d6daa96d66895174ae5",
+    "glossa-corpus/indus/canonical/sign_instances.jsonl": "6af8629b23607c058ff19537017fb952ecace1f1651cc8ef9aa749f6addadfa5"
+   },
+   "objects_in_objects_file": 19925,
+   "sign_instances": 13642,
+   "token_rule": "canonical_sign_id, ordered by reading_order_index, grouped by object_id"
+  },
+  "meroitic_dev": {
+   "custody_index_pin": "56a615e32eaa312f90752ca50e3fedab011c5a362c5c97aa5a2838d24fa2be91 (index defines the split; content not opened)",
+   "distinct_text_groups": 78,
+   "excluded_unreadable_placeholders": 157,
+   "export_rows": 271,
+   "files": {
+    "specs/097-meroitic-reproduction-benchmark/records/meroitic-dev-frame-occurrences-v1.csv": "0366ec67070dc58d383dc4a4b7108b03919808759c51dcd45c2cc6978258860a"
+   },
+   "scope_limit": "nonfunerary frame-occurrence export (PR #929); 78 of 335 development texts carry an open_text surface here",
+   "token_rule": "characters of open_text per distinct group_id text, whitespace removed, '.' excluded"
+  }
+ },
+ "tests": {
+  "A2:eteocypriot_dev": {
+   "bonferroni_bar": 0.0016666666666666668,
+   "null_mean": -0.001,
+   "null_sd": 0.07225802531360943,
+   "observed": 0.0,
+   "p_two_sided": 1.0,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A2:indus": {
+   "bonferroni_bar": 0.0016666666666666668,
+   "null_mean": -0.0003976905528852227,
+   "null_sd": 0.01886113463442983,
+   "observed": -0.22675367047308323,
+   "p_two_sided": 0.000999000999000999,
+   "verdict": "SUPPORTED"
+  },
+  "A2:meroitic_dev": {
+   "bonferroni_bar": 0.0016666666666666668,
+   "null_mean": -0.00044376884643862707,
+   "null_sd": 0.05614013991066563,
+   "observed": 0.07317073170731708,
+   "p_two_sided": 0.16683316683316685,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3:eteocypriot_dev": {
+   "bonferroni_bar": 0.0016666666666666668,
+   "null_mean": 0.98636,
+   "null_sd": 0.015960902230137256,
+   "observed": 1.0,
+   "p_two_sided": 0.6413586413586414,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3:indus": {
+   "bonferroni_bar": 0.0016666666666666668,
+   "null_mean": 0.49035595286468914,
+   "null_sd": 0.0026584158879534984,
+   "observed": 0.3302519301097115,
+   "p_two_sided": 0.000999000999000999,
+   "verdict": "SUPPORTED"
+  },
+  "A3:meroitic_dev": {
+   "bonferroni_bar": 0.0016666666666666668,
+   "null_mean": 0.1777809677419355,
+   "null_sd": 0.0020993621497979245,
+   "observed": 0.14838709677419354,
+   "p_two_sided": 0.000999000999000999,
+   "verdict": "SUPPORTED"
+  }
+ }
+}
