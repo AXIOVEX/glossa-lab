@@ -1112,14 +1112,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce before the pin was refreshed. The T405 pair was re-executed verbatim from the superseded records' run.key.command over the grown build (incumbent settling-20270101T143659Z-21e50b, full-register settling-20270101T143702Z-999ecd; code_version = branch head bf24fa5d containing the intake commit); each equals its superseded generation in every block except run and pins (programmatic diff). Materialization settling-20270101T143720Z-b43511 (73/286, H003 out of frame). Stage 4 comparison re-filed, diff exactly the ledger pin."
+  },
+  {
+   "date": "2027-01-01",
+   "act": "Spec 136 Wave 2 Comparator Wave registration (branch spec/136-wave2-registration; intake commit 91de66bd; record: specs/136-wave-2-comparator-wave/records/registration-cascade-2027-01-01.md). Eight claims (C136-1..8) were registered in the bundle file specs/136-wave-2-comparator-wave/aee-claims.json and intaken through the sanctioned importer under the owner commission of 2027-01-01 (Glossa-Lab chat 09:08 EST: register the Wave 2 comparator wave as drafted, once Battery C lands). The wave registers six comparators in the contingency-adjusted ranking (Linear B priority 1 after the Battery C section 6.1 promotion, then Cypriot Syllabic Greek, Linear A, Cypro-Minoan, Proto-Elamite, Old Nubian), census admission as stage 1 for every candidate, and the six class (c) hypothesised languages as labelled placeholder/gap objects only. Ledger-growth cascade only; no experiment was executed, no corpus acquired beyond admission verification, and no reading, tier, or standing moved.",
+   "reason": "The claims ledger grew by append-only intake: eight proposition entries dated 2027-01-01 were appended through tools/ledger/import_bundle.py (specs/136-wave-2-comparator-wave, aee-claims.json; 8 appended, 0 already canonical, 8 propositions), taking the ledger from 1,343 to 1,351 lines. The settling canonicals are computations over the ledger, so their pins move with it.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "5d6b1287d4cd92d21f875cd9c989a246cd7b0f453391b220874edc697d0f7acd",
+    "lines": 1343
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "4e7a40b6207b01e65c9e5c59de2380cc21e926dfa63b497b96c1d8714fca125e",
+    "lines": 1351
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce before the pin was refreshed. The T405 pair was re-executed verbatim from the superseded records' run.key.command over the grown build (incumbent settling-20270101T161504Z-56196c, full-register settling-20270101T161506Z-71129c; code_version = branch head 91de66bd containing the intake commit); each equals its superseded generation in every block except run and pins (programmatic diff). Materialization settling-20270101T161509Z-3bc9ee (73/286, H003 out of frame). Stage 4 comparison re-filed, diff exactly the ledger pin."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "5d6b1287d4cd92d21f875cd9c989a246cd7b0f453391b220874edc697d0f7acd",
-   "lines": 1343
+   "sha256_canonical": "4e7a40b6207b01e65c9e5c59de2380cc21e926dfa63b497b96c1d8714fca125e",
+   "lines": 1351
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
