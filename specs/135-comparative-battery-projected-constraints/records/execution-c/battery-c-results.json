@@ -1,0 +1,354 @@
+{
+ "bar": "p < 0.01 two-sided, Bonferroni within each administered sub-family (A2/A3: 6 tests; B1-style: 9 tests)",
+ "battery_C_A": {
+  "cuneiform": {
+   "A1": {
+    "H1_bits": 12.151654811225487,
+    "H2_bits": 5.387552435767385,
+    "H2_over_H1": 0.44335956867293974
+   },
+   "A2": {
+    "asymmetry": 0.4060239445494644,
+    "end_share": 0.056480517744829234,
+    "end_types": 27892,
+    "start_share": 0.02386024453561318,
+    "start_types": 11783
+   },
+   "A3": {
+    "bigram_tokens": 5734849,
+    "bigram_type_ratio": 0.3312181366937473,
+    "bigram_types": 1899486
+   },
+   "A4": {
+    "coverage": {
+     "top10": 0.1277284679419895,
+     "top20": 0.19962659410376357
+    },
+    "types_at_fraction": {
+     "0.25": 186019,
+     "0.5": 304946,
+     "0.75": 404948,
+     "1.0": 493834
+    }
+   },
+   "A5": {
+    "IQR": 30.0,
+    "length1_share": 0.004662227970174514,
+    "mean": 46.78283118583449,
+    "median": 25.0
+   },
+   "A6": {
+    "adjacent_repeat_share": 0.005891523909347918,
+    "exact_duplicate_text_share": 0.04905717615877121,
+    "repeated_sign_text_share": 0.739498012166499
+   },
+   "n_texts": 125262,
+   "n_tokens": 5860111,
+   "n_types": 493834
+  },
+  "egyptian": {
+   "A1": {
+    "H1_bits": 10.46111236313327,
+    "H2_bits": 4.765898096861372,
+    "H2_over_H1": 0.4555823445370116
+   },
+   "A2": {
+    "asymmetry": 0.1896326682826776,
+    "end_share": 0.4664651978943264,
+    "end_types": 9570,
+    "start_share": 0.31775199844024177,
+    "start_types": 6519
+   },
+   "A3": {
+    "bigram_tokens": 338400,
+    "bigram_type_ratio": 0.32325059101654846,
+    "bigram_types": 109388
+   },
+   "A4": {
+    "coverage": {
+     "top10": 0.1677575481140801,
+     "top20": 0.23202452899514742
+    },
+    "types_at_fraction": {
+     "0.25": 10818,
+     "0.5": 15090,
+     "0.75": 18158,
+     "1.0": 20516
+    }
+   },
+   "A5": {
+    "IQR": 6.0,
+    "length1_share": 0.09206010491686673,
+    "mean": 7.017604694585223,
+    "median": 5
+   },
+   "A6": {
+    "adjacent_repeat_share": 0.0026359338061465723,
+    "exact_duplicate_text_share": 0.23184849293144838,
+    "repeated_sign_text_share": 0.30358317773628524
+   },
+   "n_texts": 56235,
+   "n_tokens": 394635,
+   "n_types": 20516
+  },
+  "greek_iliad": {
+   "A1": {
+    "H1_bits": 12.072927984623625,
+    "H2_bits": 3.8105406208034185,
+    "H2_over_H1": 0.31562688236495867
+   },
+   "A2": {
+    "asymmetry": 0.22469899121379755,
+    "end_share": 0.2806173806061962,
+    "end_types": 7527,
+    "start_share": 0.17764605003168923,
+    "start_types": 4765
+   },
+   "A3": {
+    "bigram_tokens": 96208,
+    "bigram_type_ratio": 0.6493119075336771,
+    "bigram_types": 62469
+   },
+   "A4": {
+    "coverage": {
+     "top10": 0.12490281067071808,
+     "top20": 0.16339425354126635
+    },
+    "types_at_fraction": {
+     "0.25": 10543,
+     "0.5": 17144,
+     "0.75": 22422,
+     "1.0": 26823
+    }
+   },
+   "A5": {
+    "IQR": 2.0,
+    "length1_share": 0.0,
+    "mean": 7.13297634984382,
+    "median": 7
+   },
+   "A6": {
+    "adjacent_repeat_share": 0.0,
+    "exact_duplicate_text_share": 0.0546312233059221,
+    "repeated_sign_text_share": 0.05240007649646204
+   },
+   "n_texts": 15687,
+   "n_tokens": 111895,
+   "n_types": 26823
+  }
+ },
+ "battery_C_B1": {
+  "standardisation": "z-standardised with the landed Battery A/B three-program-vector means and SDs, held fixed",
+  "tests": {
+   "B1:cuneiform__eteocypriot_dev": {
+    "bonferroni_bar": 0.0011111111111111111,
+    "distance_full_vs_landed": 10.337091459958197,
+    "null_mean": 10.357558100161407,
+    "null_surface": "comparator test subsample pooled with full program texts, group sizes preserved, observed A/B standardisation held fixed",
+    "p_two_sided": 0.19080919080919082,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B1:cuneiform__indus": {
+    "bonferroni_bar": 0.0011111111111111111,
+    "distance_full_vs_landed": 10.274184051172886,
+    "null_mean": 2.2119256901805615,
+    "null_surface": "comparator test subsample pooled with full program texts, group sizes preserved, observed A/B standardisation held fixed",
+    "p_two_sided": 0.000999000999000999,
+    "verdict": "SUPPORTED"
+   },
+   "B1:cuneiform__meroitic_dev": {
+    "bonferroni_bar": 0.0011111111111111111,
+    "distance_full_vs_landed": 11.065932744727103,
+    "null_mean": 2.131395542154197,
+    "null_surface": "comparator test subsample pooled with full program texts, group sizes preserved, observed A/B standardisation held fixed",
+    "p_two_sided": 0.000999000999000999,
+    "verdict": "SUPPORTED"
+   },
+   "B1:egyptian__eteocypriot_dev": {
+    "bonferroni_bar": 0.0011111111111111111,
+    "distance_full_vs_landed": 9.896379940103055,
+    "null_mean": 12.174248807243663,
+    "null_surface": "comparator test subsample pooled with full program texts, group sizes preserved, observed A/B standardisation held fixed",
+    "p_two_sided": 0.6353646353646354,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B1:egyptian__indus": {
+    "bonferroni_bar": 0.0011111111111111111,
+    "distance_full_vs_landed": 6.170402772774983,
+    "null_mean": 0.3939729055202398,
+    "null_surface": "comparator test subsample pooled with full program texts, group sizes preserved, observed A/B standardisation held fixed",
+    "p_two_sided": 0.000999000999000999,
+    "verdict": "SUPPORTED"
+   },
+   "B1:egyptian__meroitic_dev": {
+    "bonferroni_bar": 0.0011111111111111111,
+    "distance_full_vs_landed": 10.588747740847893,
+    "null_mean": 3.492742915145575,
+    "null_surface": "comparator test subsample pooled with full program texts, group sizes preserved, observed A/B standardisation held fixed",
+    "p_two_sided": 0.000999000999000999,
+    "verdict": "SUPPORTED"
+   },
+   "B1:greek_iliad__eteocypriot_dev": {
+    "bonferroni_bar": 0.0011111111111111111,
+    "distance_full_vs_landed": 9.266943244417144,
+    "null_mean": 9.720600939920416,
+    "null_surface": "comparator test subsample pooled with full program texts, group sizes preserved, observed A/B standardisation held fixed",
+    "p_two_sided": 0.8321678321678322,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B1:greek_iliad__indus": {
+    "bonferroni_bar": 0.0011111111111111111,
+    "distance_full_vs_landed": 7.768492256078578,
+    "null_mean": 0.30287793686609404,
+    "null_surface": "comparator test subsample pooled with full program texts, group sizes preserved, observed A/B standardisation held fixed",
+    "p_two_sided": 0.000999000999000999,
+    "verdict": "SUPPORTED"
+   },
+   "B1:greek_iliad__meroitic_dev": {
+    "bonferroni_bar": 0.0011111111111111111,
+    "distance_full_vs_landed": 11.343569012673852,
+    "null_mean": 3.3237214138249613,
+    "null_surface": "comparator test subsample pooled with full program texts, group sizes preserved, observed A/B standardisation held fixed",
+    "p_two_sided": 0.000999000999000999,
+    "verdict": "SUPPORTED"
+   }
+  },
+  "vector_keys": [
+   "H1",
+   "H2",
+   "H2_over_H1",
+   "start_share",
+   "end_share",
+   "asymmetry",
+   "bigram_type_ratio",
+   "types25_over_V",
+   "types50_over_V",
+   "types75_over_V",
+   "top10_coverage",
+   "top20_coverage",
+   "mean_len",
+   "median_len",
+   "IQR",
+   "len1_share",
+   "repeated_text_share",
+   "adjacent_repeat_share",
+   "duplicate_text_share"
+  ]
+ },
+ "execution_parameters": {
+  "descriptive_measures": "full comparator surface",
+  "permutation_tests": "deterministic test subsample per comparator: eligible texts shuffled with Random('1352027-subsample-<comparator>'), accumulated until >= 20000 tokens (crossing text included)",
+  "subsamples": {
+   "cuneiform": {
+    "n_texts": 411,
+    "n_tokens": 20080
+   },
+   "egyptian": {
+    "n_texts": 2768,
+    "n_tokens": 20004
+   },
+   "greek_iliad": {
+    "n_texts": 2799,
+    "n_tokens": 20003
+   }
+  }
+ },
+ "master_seed": 1352027,
+ "reps": 1000,
+ "surfaces": {
+  "_program_vectors_source": {
+   "ab_script_sha256": "3526cc173ffe1050097aa0e903dc69ae950695efdfa3b58a579aea683590a5c6",
+   "file": "records/execution-ab/battery-ab-results.json",
+   "note": "program A-measure vectors taken from the landed Battery A/B results, not recomputed",
+   "sha256": "91768e07339aa19f3365a5b3b803df3a17481c4fc8fb0ea5284c56b7b7141729"
+  },
+  "cuneiform": {
+   "atf_records": 135254,
+   "excluded_broken_placeholders": 127349,
+   "files_sha256": {
+    "/home/tpierson/glossa-custody/spec135-census-2027-01-01/cdliatf_unblocked.atf": "2896ec253767fa07fcaa5424af6fc25d6a047dc30b99c95f99d57ce75384d836"
+   },
+   "token_rule": "whitespace-separated tokens of numbered transliteration lines, concatenated per &P record in file order, verbatim; '[...]' and '...' excluded and counted; records with no such tokens are not texts",
+   "unit": "transliteration sign tokens"
+  },
+  "egyptian": {
+   "binding": "cultural-contact / genre channel only; never a genetic-family prior; no kinship framing",
+   "files_sha256": {
+    "HF axiovex/glossa-egyptian-comparison data/aes-sentences-comparison.jsonl": "5ed45678774e408d6a8c5573c9806008c299bbdfd1afd75ba6dfd66340a0a4a2",
+    "HF axiovex/glossa-egyptian-comparison data/tla-sentences-comparison.jsonl": "dc92142ffd856cdb812222a499ad660f668ad61ea2610b64d4f90be3dfefea78"
+   },
+   "hf_head": "6e29639e94e2200ac513aa1bb41546ae83695302",
+   "rows_per_file": {
+    "aes": 26473,
+    "tla": 29762
+   },
+   "token_rule": "whitespace-separated entries of the lemmatization field, verbatim; text = one sentence row with >=1 token; TLA and AES files form one comparator corpus",
+   "unit": "sentence tokens as held"
+  },
+  "greek_iliad": {
+   "files_sha256": {
+    "/home/tpierson/glossa-custody/spec135-census-2027-01-01/perseus-iliad-grc.xml": "16c9c6cf77748fc6a1cf7fa97fce788d1c71a61642271de02aaca7dadaa8f2bd"
+   },
+   "scope": "literary token sequences (Perseus Iliad TEI), NOT Cyprus epigraphy",
+   "tei_lines": 15687,
+   "token_rule": "word tokens as held; letter sequences not used (would be an invented re-segmentation); empty lines are not texts",
+   "unit": "word tokens (whitespace-separated words of each TEI <l> line, itertext, verbatim)"
+  }
+ },
+ "tests": {
+  "A2:cuneiform": {
+   "bonferroni_bar": 0.0016666666666666668,
+   "null_mean": -0.0011482305542015907,
+   "null_sd": 0.019619441568452904,
+   "null_surface": "test subsample (see execution_parameters)",
+   "observed_full_corpus": 0.4060239445494644,
+   "p_two_sided": 0.000999000999000999,
+   "verdict": "SUPPORTED"
+  },
+  "A2:egyptian": {
+   "bonferroni_bar": 0.0016666666666666668,
+   "null_mean": 2.2009646324941086e-05,
+   "null_sd": 0.01104843391448145,
+   "null_surface": "test subsample (see execution_parameters)",
+   "observed_full_corpus": 0.1896326682826776,
+   "p_two_sided": 0.000999000999000999,
+   "verdict": "SUPPORTED"
+  },
+  "A2:greek_iliad": {
+   "bonferroni_bar": 0.0016666666666666668,
+   "null_mean": -1.5392826394950132e-05,
+   "null_sd": 0.009237507148025532,
+   "null_surface": "test subsample (see execution_parameters)",
+   "observed_full_corpus": 0.22469899121379755,
+   "p_two_sided": 0.000999000999000999,
+   "verdict": "SUPPORTED"
+  },
+  "A3:cuneiform": {
+   "bonferroni_bar": 0.0016666666666666668,
+   "null_mean": 0.8678241903502975,
+   "null_sd": 0.0016196894436084656,
+   "null_surface": "test subsample (see execution_parameters)",
+   "observed_full_corpus": 0.3312181366937473,
+   "p_two_sided": 0.000999000999000999,
+   "verdict": "SUPPORTED"
+  },
+  "A3:egyptian": {
+   "bonferroni_bar": 0.0016666666666666668,
+   "null_mean": 0.8091750986307727,
+   "null_sd": 0.0018341031844385579,
+   "null_surface": "test subsample (see execution_parameters)",
+   "observed_full_corpus": 0.32325059101654846,
+   "p_two_sided": 0.000999000999000999,
+   "verdict": "SUPPORTED"
+  },
+  "A3:greek_iliad": {
+   "bonferroni_bar": 0.0016666666666666668,
+   "null_mean": 0.9596805975354569,
+   "null_sd": 0.0012996020451224717,
+   "null_surface": "test subsample (see execution_parameters)",
+   "observed_full_corpus": 0.6493119075336771,
+   "p_two_sided": 0.000999000999000999,
+   "verdict": "SUPPORTED"
+  }
+ }
+}
