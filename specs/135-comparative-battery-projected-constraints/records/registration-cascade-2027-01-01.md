@@ -54,9 +54,13 @@ records/battery-freeze-2027-01-01.md.
   / 1,339 lines / 1,277 falsifiers / 136 studies / Program
   infrastructure 56 / new T405 ids). No freeze or historical pin
   touched.
-- Closing gates on this tree: ledger gate results and scoped suite
-  counts are filed in the PR record at landing; the full hosted
-  suite is the landing verdict on the PR.
+- Closing gates on this tree: ledger gate `--all` 32 PASS / 0 FAIL /
+  1 NOT-RUN, `--regen` 35 PASS / 0 FAIL / 0 NOT-RUN (run under the
+  backend dependency environment; a system-python run refuses the
+  V3/V5 recomputations for a missing aiosqlite module, an
+  environment absence, not a tree failure). Census pins were
+  updated from the generated actuals above; the full hosted suite
+  is the landing verdict on the PR.
 
 No AEE engine assessment was run in this leg; the bundle claims are
 draft and no claim stage was advanced.
