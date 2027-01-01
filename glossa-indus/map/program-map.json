@@ -4,14 +4,14 @@
    "by_class": {
     "closed_other": 2,
     "negative": 9,
-    "open": 1255,
+    "open": 1264,
     "positive": 11
    },
    "by_population": {
-    "bundle": 1254,
+    "bundle": 1263,
     "extracted": 23
    },
-   "total": 1277
+   "total": 1286
   },
   "domains": {
    "Anchors & readings": {
@@ -87,19 +87,19 @@
     }
    },
    "Program infrastructure": {
-    "claims": 481,
+    "claims": 490,
     "claims_by_class": {
      "closed_other": 1,
      "negative": 1,
-     "open": 479,
+     "open": 488,
      "positive": 0
     },
     "restricted_studies": 0,
-    "studies": 55,
+    "studies": 56,
     "studies_by_class": {
      "closed_other": 0,
      "negative": 1,
-     "open": 47,
+     "open": 48,
      "positive": 0,
      "unjudged": 7
     }
@@ -135,8 +135,8 @@
     "the_archaeology_and_epigraphy_of_indus_w_27f45a68_sign_val_0002",
     "without_kings_or_conquests_the_indus_scr_ce9d98cc_language_0001"
    ],
-   "present": 1268,
-   "total": 1277
+   "present": 1277,
+   "total": 1286
   },
   "judgment_call_studies": [
    "102-meroitic-fresh-affiliation-test"
@@ -191,12 +191,12 @@
    "by_class": {
     "closed_other": 0,
     "negative": 1,
-    "open": 103,
+    "open": 104,
     "positive": 1,
     "unjudged": 29
    },
    "restricted": 1,
-   "total": 135
+   "total": 136
   },
   "unjudged_studies": [
    "001-glossa-lab-baseline",
@@ -17791,6 +17791,132 @@
    },
    {
     "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "135-comparative-battery-projected-constraints/C135-1",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "135-comparative-battery-projected-constraints",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "135-comparative-battery-projected-constraints/C135-2",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "135-comparative-battery-projected-constraints",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "135-comparative-battery-projected-constraints/C135-3",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "135-comparative-battery-projected-constraints",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "135-comparative-battery-projected-constraints/C135-4",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "135-comparative-battery-projected-constraints",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "135-comparative-battery-projected-constraints/C135-5",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "135-comparative-battery-projected-constraints",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "135-comparative-battery-projected-constraints/C135-6",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "135-comparative-battery-projected-constraints",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "135-comparative-battery-projected-constraints/C135-7",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "135-comparative-battery-projected-constraints",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "135-comparative-battery-projected-constraints/C135-8",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "135-comparative-battery-projected-constraints",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "document": null,
+    "domain": "Program infrastructure",
+    "falsifier_present": true,
+    "id": "135-comparative-battery-projected-constraints/C135-9",
+    "kind": "claim",
+    "population": "bundle",
+    "stage": "created",
+    "standing": "Ledger standing: status draft · stage created · falsifier present",
+    "status": "draft",
+    "study": "135-comparative-battery-projected-constraints",
+    "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
     "document": "ancient_writing_and_modern_technologies_51831ac9",
     "domain": "Claim families by study line",
     "falsifier_present": false,
@@ -20265,14 +20391,30 @@
     },
     "restricted": false,
     "subdomain": "Governance, lifecycle & generated layers"
+   },
+   {
+    "class": "open",
+    "domain": "Program infrastructure",
+    "id": "135-comparative-battery-projected-constraints",
+    "judgment_call": false,
+    "kind": "study",
+    "member_counts": {
+     "closed_other": 0,
+     "negative": 0,
+     "open": 9,
+     "positive": 0,
+     "total": 9
+    },
+    "restricted": false,
+    "subdomain": "Governance, lifecycle & generated layers"
    }
   ]
  },
  "stamp": {
-  "ledger_latest_entry_date": "2026-12-30",
-  "ledger_lines": 1330,
+  "ledger_latest_entry_date": "2027-01-01",
+  "ledger_lines": 1339,
   "ledger_schema": "ledger-schema v1",
-  "ledger_sha256": "39f6621a64e175745a8034fe4316825deeb47e582359e68e4cf12ca5b06e76ae",
+  "ledger_sha256": "2c4490e30490510ba6268e8f70679253c395f90e5f4d59a0e659b7a47d20535f",
   "program_map_defs": "program-map-defs v1",
   "program_map_taxonomy": "program-map-taxonomy v2"
  },

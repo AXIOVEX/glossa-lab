@@ -1078,14 +1078,31 @@
    },
    "expectations_changed": false,
    "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce before the pin was refreshed. The T405 pair was re-executed verbatim from the superseded records run.key.command over the grown build (incumbent settling-20261230T210215Z-7da20e, full-register settling-20261230T210215Z-a6d861; code_version = the pushed PR head 88e243af9907a141f364946517b9946f79b3934f containing the intake commit); materialization settling-20261230T210216Z-25ac52 (73/286, H003 out of frame)."
+  },
+  {
+   "date": "2027-01-01",
+   "act": "Spec 135 Standard Comparative Battery registration (branch spec/135-comparative-battery; intake commit 559ea521575aab1fef3d2f6ba1fbdc27fc73cc48; record: specs/135-comparative-battery-projected-constraints/records/registration-cascade-2027-01-01.md). Nine claims (C135-1..9) were registered in the bundle file specs/135-comparative-battery-projected-constraints/aee-claims.json and intaken through the sanctioned importer under the owner commission of 2027-01-01 (standard comparative battery across all corpus, tied to the RCPH research and the ladder, Glossa-Lab chat 07:07 EST). Ledger-growth cascade only; no reading, tier, or standing moved; no experiment in the battery was executed by this registration.",
+   "reason": "The claims ledger grew by append-only intake: nine proposition entries dated 2027-01-01 were appended through tools/ledger/import_bundle.py (specs/135-comparative-battery-projected-constraints, aee-claims.json; 9 appended, 0 already canonical, 9 propositions), taking the ledger from 1,330 to 1,339 lines. The settling canonicals are computations over the ledger, so their pins move with it.",
+   "prior_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "39f6621a64e175745a8034fe4316825deeb47e582359e68e4cf12ca5b06e76ae",
+    "lines": 1330
+   },
+   "new_ledger_pin": {
+    "path": "glossa-indus/ledger/claims.jsonl",
+    "sha256_canonical": "2c4490e30490510ba6268e8f70679253c395f90e5f4d59a0e659b7a47d20535f",
+    "lines": 1339
+   },
+   "expectations_changed": false,
+   "verification": "tools/ledger/run_settling.py verify-canonicals over the grown build: 6/6 registered canonicals reproduce before the pin was refreshed. The T405 pair was re-executed verbatim from the superseded records run.key.command over the grown build (incumbent settling-20270101T123144Z-464ef3, full-register settling-20270101T123147Z-3eafd0; code_version = the pushed branch head 559ea521575aab1fef3d2f6ba1fbdc27fc73cc48 containing the intake commit); each equals its superseded generation in every block except run and pins (programmatic diff). Materialization settling-20270101T123154Z-756ec7 (73/286, H003 out of frame). Stage 4 comparison re-filed, diff exactly the ledger pin."
   }
  ],
  "label": "Computation over ledgered relations under glossa-settle-1 semantics. Establishes what the ledger implies under these rules, not what the script says.",
  "provenance": {
   "ledger": {
    "path": "glossa-indus/ledger/claims.jsonl",
-   "sha256_canonical": "39f6621a64e175745a8034fe4316825deeb47e582359e68e4cf12ca5b06e76ae",
-   "lines": 1330
+   "sha256_canonical": "2c4490e30490510ba6268e8f70679253c395f90e5f4d59a0e659b7a47d20535f",
+   "lines": 1339
   },
   "anchors_register": {
    "path": "backend/reports/INDUS_FINAL_ANCHORS.json",
