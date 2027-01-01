@@ -1,0 +1,602 @@
+{
+ "seed": 1352027,
+ "reps": 1000,
+ "bar": 0.01,
+ "inputs": {
+  "indus_objects": {
+   "path": "/home/tpierson/glossa-work/spec135-battery-d-2027-01-01/glossa-corpus/indus/canonical/objects.jsonl",
+   "sha256": "e24f42a95ee4cc1fdb16c789c3edfb937993ed7c82223d6daa96d66895174ae5"
+  },
+  "indus_sign_instances": {
+   "path": "/home/tpierson/glossa-work/spec135-battery-d-2027-01-01/glossa-corpus/indus/canonical/sign_instances.jsonl",
+   "sha256": "6af8629b23607c058ff19537017fb952ecace1f1651cc8ef9aa749f6addadfa5"
+  },
+  "indus_sign_crosswalk": {
+   "path": "/home/tpierson/glossa-work/spec135-battery-d-2027-01-01/glossa-corpus/indus/canonical/sign_crosswalk.json",
+   "sha256": "68cf6b5869b2781e582f10f03519c6521c4d5542859064f5163ba0331fcdd87c"
+  },
+  "eteocypriot_corpus": {
+   "path": "/home/tpierson/glossa-work/spec135-battery-d-2027-01-01/specs/096-eteocypriot-program/corpus/corpus.json",
+   "sha256": "130f5d3a7a3a0ca1b4f6e52be4730f1aee27f5b830b83e1461583e334a44aff8"
+  },
+  "meroitic_dev_export": {
+   "path": "/home/tpierson/glossa-work/spec135-battery-d-2027-01-01/specs/097-meroitic-reproduction-benchmark/records/meroitic-dev-frame-occurrences-v1.csv",
+   "sha256": "0366ec67070dc58d383dc4a4b7108b03919808759c51dcd45c2cc6978258860a"
+  },
+  "holdat_join": {
+   "path": "/home/tpierson/spec135d-inputs/holdat_per_seal_iconography.jsonl",
+   "sha256": "b4c1927b10117cf0963cff5f3a922dff9dd342826cd1b6ea15269c65d5c48a69"
+  },
+  "silcoincy_syllabic": {
+   "path": "/home/tpierson/spec135d-inputs/silcoincy_cypriot_syllabic.jsonl",
+   "sha256": "c256cc033b12f69255e14bf6a390e359cdb6d321f3e1bfa8bad6a0ff601b74c9"
+  },
+  "silcoincy_all_coins": {
+   "path": "/home/tpierson/spec135d-inputs/all_coins_parsed.jsonl",
+   "sha256": "76b33a3e183acc3c8e13ce755dc1f8388519adfedfd277e7143788dd65e3c138"
+  }
+ },
+ "D1": {
+  "D1i": {
+   "surface": "Indus canonical objects with non-null site_name and a sign-instance sequence",
+   "n_sequenced_objects_total": 3085,
+   "n_objects_with_site_and_sequence": 966,
+   "per_site": [
+    {
+     "site": "Chanhu-Daro",
+     "n_objects": 7,
+     "n_tokens": 32,
+     "distinct_signs": 21
+    },
+    {
+     "site": "Harappa",
+     "n_objects": 110,
+     "n_tokens": 504,
+     "distinct_signs": 133
+    },
+    {
+     "site": "Kalibangan",
+     "n_objects": 1,
+     "n_tokens": 1,
+     "distinct_signs": 1
+    },
+    {
+     "site": "Lothal",
+     "n_objects": 3,
+     "n_tokens": 9,
+     "distinct_signs": 8
+    },
+    {
+     "site": "Mohenjo-daro",
+     "n_objects": 839,
+     "n_tokens": 3918,
+     "distinct_signs": 350
+    },
+    {
+     "site": "Sutkagen-Dor",
+     "n_objects": 6,
+     "n_tokens": 31,
+     "distinct_signs": 24
+    }
+   ],
+   "statistic": "Spearman rho between per-site object count and per-site distinct-sign count",
+   "rho": 0.9428571428571428,
+   "permutation_null": "site labels permuted among sequenced objects, site sizes preserved, 1000 reps, seed 1352027",
+   "p_raw": 0.989010989010989,
+   "null_rho_mean": 0.9828087704553046,
+   "administered": true,
+   "p_bonferroni": 0.989010989010989,
+   "verdict": "NOT SUPPORTED"
+  },
+  "D1ii": {
+   "artifact_type_field": "objects.artifact_type",
+   "values_on_sequenced_objects": {
+    "seal": 3085
+   },
+   "administered": false,
+   "gate": "fewer than 2 non-'unknown' artifact types with >=10 sequenced objects on the canonical surface (only 'seal' qualifies; 'unknown' is the absence of a type, not a type)",
+   "holdat_form_field": {
+    "n_rows": 1670,
+    "distinct_form_values": 1670,
+    "max_rows_per_form": 1,
+    "note": "form is a per-seal identifier (one distinct value per seal), not an artifact-type category; no sign sequences are carried in the join itself, so no positional profile by form is administered",
+    "holdat_sites": {
+     "Harappa": 492,
+     "Mohenjo-daro": 606,
+     "Dholavira": 106,
+     "Kalibangan": 110,
+     "Banawali": 60,
+     "Lothal": 124,
+     "Chanhu-daro": 78,
+     "Rakhigarhi": 33,
+     "Surkotada": 61
+    },
+    "holdat_fields": [
+     "cisi_number",
+     "form",
+     "iconography",
+     "n_tokens",
+     "seal_id",
+     "site"
+    ]
+   },
+   "verdict": "NOT ADMINISTERED"
+  },
+  "D1iii": {
+   "comparative_leg": {
+    "administered": false,
+    "gate": "no external Cypriot comparator was admitted by the census (census item 10: GAP; SilCoinCy is the only held Cypriot surface), so the frozen 'vs the Cypriot comparator if admitted' leg is NOT ADMINISTERED",
+    "verdict": "NOT ADMINISTERED"
+   },
+   "within_silcoincy_profile_measurement_only": {
+    "coins_enumerated_all_coins_file": 776,
+    "syllabic_records": 228,
+    "unicode_legends": 271,
+    "legend_length_chars": {
+     "mean": 6.431734317343174,
+     "median": 5,
+     "min": 1,
+     "max": 23,
+     "distribution": {
+      "1": 57,
+      "2": 1,
+      "3": 49,
+      "5": 40,
+      "6": 4,
+      "7": 25,
+      "8": 4,
+      "9": 35,
+      "10": 1,
+      "11": 15,
+      "12": 4,
+      "13": 15,
+      "14": 4,
+      "15": 4,
+      "17": 4,
+      "19": 2,
+      "20": 1,
+      "21": 3,
+      "22": 1,
+      "23": 2
+     }
+    },
+    "distinct_legend_strings": 143,
+    "distinct_unicode_characters_across_legends": 73,
+    "note": "verbatim legend strings as held, no normalisation; character count is the held surface's legend-length measure. Measurement only; no comparative test and no verdict test is attached to this profile."
+   }
+  },
+  "bonferroni_tests_administered": 1
+ },
+ "D2": {
+  "note": "Temporal correlation only. No causal claim is registered, made, or permitted for D2 (freeze, D2).",
+  "indus": {
+   "fields_scanned": [
+    "_citation",
+    "_source_extra",
+    "accession_number",
+    "artifact_type",
+    "canonical_grapheme_ids",
+    "crosswalk_coverage",
+    "current_holding",
+    "dimensions_mm",
+    "direction",
+    "glossa_id",
+    "image_master_uri",
+    "inscobj",
+    "locus",
+    "material",
+    "pipeline_stage",
+    "quarantine_reason",
+    "raw_signs",
+    "review_state",
+    "rights_status",
+    "sign_id_scheme",
+    "sign_instance_count",
+    "site_name",
+    "source_object_id",
+    "source_system",
+    "text_code_diplomatic",
+    "text_code_diplomatic_normalized"
+   ],
+   "date_fields_found": [],
+   "texts_with_any_date_value": 0,
+   "usable_century_bins": 0,
+   "verdict": "NOT ADMINISTERED",
+   "gate": "fewer than 8 usable century bins (frozen D2 gate): the canonical objects carry no per-object date field, so 0 usable century bins can be recomputed from the held surface"
+  },
+  "meroitic": {
+   "fields_scanned": [
+    "apparatus_flag",
+    "duplicate_group_rows",
+    "edition_number",
+    "genre",
+    "group_id",
+    "inscription_id",
+    "kind_by",
+    "licence",
+    "open_reading_key",
+    "open_text",
+    "original_text_std",
+    "original_uncertain_count",
+    "partition",
+    "pattern",
+    "pinned_apparatus_url",
+    "rem",
+    "site_group",
+    "site_raw",
+    "source",
+    "source_page_url",
+    "source_reference",
+    "stratum",
+    "template_cluster",
+    "text_sha256",
+    "within_text_count"
+   ],
+   "date_fields_found": [],
+   "rows": 271,
+   "partitions": {
+    "development": 271
+   },
+   "usable_century_bins": 0,
+   "verdict": "NOT ADMINISTERED",
+   "gate": "fewer than 8 usable century bins (frozen D2 gate): the development export carries no date field, so 0 usable century bins can be recomputed from the held surface"
+  },
+  "eteocypriot_cyprus": {
+   "per_text": [
+    {
+     "id": "ICS196",
+     "split": "development",
+     "date_text": "Second half of the 4th century BCE (Sittig, on script; Mitford: shortly after the expulsion of Androkles, 312/311 BCE). The 'ca. 600 BC' date in popular sources is wrong and is not carried.",
+     "century_bins_bce": [
+      4
+     ]
+    },
+    {
+     "id": "ANDROKLES-A",
+     "split": "development",
+     "date_text": "320-311 BCE (SEG 32.1318); Androkles, last king of Amathus.",
+     "century_bins_bce": [
+      4
+     ]
+    },
+    {
+     "id": "ANDROKLES-B",
+     "split": "development",
+     "date_text": "320-311 BCE (SEG 32.1318).",
+     "century_bins_bce": [
+      4
+     ]
+    },
+    {
+     "id": "ICS217",
+     "split": "control",
+     "date_text": "5th century BCE (events recorded 478-470 BCE).",
+     "century_bins_bce": [
+      5
+     ]
+    },
+    {
+     "id": "ICS194-195",
+     "split": "heldout",
+     "date_text": "Probably 4th century BCE (ICS, p. 85, via Duhoux 2009).",
+     "century_bins_bce": [
+      4
+     ]
+    },
+    {
+     "id": "ICS193",
+     "split": "heldout",
+     "date_text": "Probably 4th century BCE.",
+     "century_bins_bce": [
+      4
+     ]
+    }
+   ],
+   "usable_century_bins_all_held_texts": 2,
+   "bins_bce": [
+    4,
+    5
+   ],
+   "usable_century_bins_development_only": 1,
+   "verdict": "NOT ADMINISTERED",
+   "gate": "fewer than 8 usable century bins (frozen D2 gate): recomputation from the held dated surfaces gives 2 century bins over all held texts (1 on development-labelled texts alone)"
+  }
+ },
+ "D3": {
+  "D3i_calendrical_counts": {
+   "targets": [
+    7,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    354,
+    365
+   ],
+   "tests_administered": 6,
+   "by_corpus": {
+    "indus_canonical": {
+     "seq_lengths": {
+      "n_texts": 3085,
+      "observed_target_mass": 234,
+      "observed_target_share": 0.07585089141004862,
+      "null": "smoothed permutation null: replicate corpora of the same n drawn iid from the Gaussian-kernel-smoothed (bandwidth 1.0 length unit) empirical length distribution over integer lengths >=1; 1000 reps; seed 1352027",
+      "p_raw": 0.8951048951048951,
+      "administered": true,
+      "length_distribution": {
+       "1": 85,
+       "2": 395,
+       "3": 659,
+       "4": 617,
+       "5": 535,
+       "6": 337,
+       "7": 230,
+       "8": 126,
+       "9": 44,
+       "10": 32,
+       "11": 18,
+       "12": 1,
+       "13": 3,
+       "14": 3
+      },
+      "surface_note": "sequence length and per-object sign count coincide on this surface (sign_instance_count per object)",
+      "bonferroni_factor_across_corpora_and_distributions": 6,
+      "p_bonferroni": 1.0,
+      "verdict": "NOT SUPPORTED"
+     },
+     "sign_counts": {
+      "n_texts": 3085,
+      "observed_target_mass": 234,
+      "observed_target_share": 0.07585089141004862,
+      "null": "smoothed permutation null: replicate corpora of the same n drawn iid from the Gaussian-kernel-smoothed (bandwidth 1.0 length unit) empirical length distribution over integer lengths >=1; 1000 reps; seed 1352027",
+      "p_raw": 0.9200799200799201,
+      "administered": true,
+      "length_distribution": {
+       "1": 85,
+       "2": 395,
+       "3": 659,
+       "4": 617,
+       "5": 535,
+       "6": 337,
+       "7": 230,
+       "8": 126,
+       "9": 44,
+       "10": 32,
+       "11": 18,
+       "12": 1,
+       "13": 3,
+       "14": 3
+      },
+      "surface_note": "sequence length and per-object sign count coincide on this surface (sign_instance_count per object)",
+      "bonferroni_factor_across_corpora_and_distributions": 6,
+      "p_bonferroni": 1.0,
+      "verdict": "NOT SUPPORTED"
+     }
+    },
+    "eteocypriot_development": {
+     "seq_lengths": {
+      "n_texts": 1,
+      "observed_target_mass": 0,
+      "observed_target_share": 0.0,
+      "null": "smoothed permutation null: replicate corpora of the same n drawn iid from the Gaussian-kernel-smoothed (bandwidth 1.0 length unit) empirical length distribution over integer lengths >=1; 1000 reps; seed 1352027",
+      "p_raw": 1.0,
+      "administered": true,
+      "length_distribution": {
+       "54": 1
+      },
+      "surface_note": "development-labelled records only; ICS 196 is the only development text carrying a segmented Eteocypriot surface (Androkles A/B carry status fields only)",
+      "texts": [
+       {
+        "id": "ICS196",
+        "length": 54
+       }
+      ],
+      "bonferroni_factor_across_corpora_and_distributions": 6,
+      "p_bonferroni": 1.0,
+      "verdict": "NOT SUPPORTED"
+     },
+     "sign_counts": {
+      "n_texts": 1,
+      "observed_target_mass": 0,
+      "observed_target_share": 0.0,
+      "null": "smoothed permutation null: replicate corpora of the same n drawn iid from the Gaussian-kernel-smoothed (bandwidth 1.0 length unit) empirical length distribution over integer lengths >=1; 1000 reps; seed 1352027",
+      "p_raw": 1.0,
+      "administered": true,
+      "length_distribution": {
+       "54": 1
+      },
+      "surface_note": "development-labelled records only; ICS 196 is the only development text carrying a segmented Eteocypriot surface (Androkles A/B carry status fields only)",
+      "texts": [
+       {
+        "id": "ICS196",
+        "length": 54
+       }
+      ],
+      "bonferroni_factor_across_corpora_and_distributions": 6,
+      "p_bonferroni": 1.0,
+      "verdict": "NOT SUPPORTED"
+     }
+    },
+    "meroitic_development": {
+     "seq_lengths": {
+      "n_texts": 83,
+      "observed_target_mass": 13,
+      "observed_target_share": 0.1566265060240964,
+      "null": "smoothed permutation null: replicate corpora of the same n drawn iid from the Gaussian-kernel-smoothed (bandwidth 1.0 length unit) empirical length distribution over integer lengths >=1; 1000 reps; seed 1352027",
+      "p_raw": 0.6783216783216783,
+      "administered": true,
+      "length_distribution": {
+       "2": 2,
+       "3": 1,
+       "4": 13,
+       "5": 9,
+       "6": 10,
+       "7": 8,
+       "8": 9,
+       "9": 5,
+       "10": 2,
+       "11": 4,
+       "12": 2,
+       "13": 3,
+       "14": 2,
+       "17": 2,
+       "19": 1,
+       "20": 2,
+       "22": 1,
+       "24": 1,
+       "26": 1,
+       "32": 1,
+       "35": 1,
+       "44": 1,
+       "53": 1,
+       "59": 1
+      },
+      "surface_note": "development export only (271 rows, partition=development); one text per distinct inscription_id (83); seq length = word-token count of original_text_std (maximal letter sequences); sign count = letter-character count of original_text_std",
+      "bonferroni_factor_across_corpora_and_distributions": 6,
+      "p_bonferroni": 1.0,
+      "verdict": "NOT SUPPORTED"
+     },
+     "sign_counts": {
+      "n_texts": 83,
+      "observed_target_mass": 18,
+      "observed_target_share": 0.21686746987951808,
+      "null": "smoothed permutation null: replicate corpora of the same n drawn iid from the Gaussian-kernel-smoothed (bandwidth 1.0 length unit) empirical length distribution over integer lengths >=1; 1000 reps; seed 1352027",
+      "p_raw": 0.33666333666333664,
+      "administered": true,
+      "length_distribution": {
+       "5": 1,
+       "6": 2,
+       "8": 1,
+       "9": 3,
+       "11": 2,
+       "12": 5,
+       "13": 4,
+       "16": 5,
+       "17": 1,
+       "18": 2,
+       "19": 1,
+       "20": 2,
+       "21": 1,
+       "22": 1,
+       "23": 3,
+       "24": 4,
+       "25": 5,
+       "28": 3,
+       "29": 1,
+       "30": 5,
+       "31": 4,
+       "33": 1,
+       "34": 3,
+       "35": 2,
+       "36": 2,
+       "37": 1,
+       "43": 1,
+       "45": 1,
+       "49": 1,
+       "52": 1,
+       "57": 1,
+       "59": 1,
+       "61": 1,
+       "73": 1,
+       "79": 1,
+       "82": 1,
+       "84": 1,
+       "95": 1,
+       "97": 1,
+       "131": 1,
+       "164": 1,
+       "190": 1,
+       "209": 1,
+       "215": 1
+      },
+      "surface_note": "development export only (271 rows, partition=development); one text per distinct inscription_id (83); seq length = word-token count of original_text_std (maximal letter sequences); sign count = letter-character count of original_text_std",
+      "bonferroni_factor_across_corpora_and_distributions": 6,
+      "p_bonferroni": 1.0,
+      "verdict": "NOT SUPPORTED"
+     }
+    }
+   }
+  },
+  "D3ii_asterism_claims": {
+   "claim_family_on_record": "Parpola fish/star (min) claim family, AEE claims ledger glossa-indus/ledger/claims.jsonl line 13; fish battery research/indus/phase_reports/phase185_fish_sign_battery.json (per comparator census item 15)",
+   "shape_representation_search": {
+    "crosswalk_keys_scanned": [
+     "M001",
+     "M006",
+     "M016",
+     "M045",
+     "M047",
+     "M048",
+     "M050",
+     "M052",
+     "M053",
+     "M060",
+     "M062",
+     "M063",
+     "M086",
+     "M087",
+     "M088",
+     "M089",
+     "M090",
+     "M091",
+     "M092",
+     "M093",
+     "M094",
+     "M095",
+     "M099",
+     "M117",
+     "M124",
+     "M125",
+     "M126",
+     "M145",
+     "M147",
+     "M175",
+     "M211",
+     "M220",
+     "M261",
+     "M264",
+     "M281",
+     "M311",
+     "M342",
+     "M364",
+     "_citation",
+     "allograph_relations",
+     "citation",
+     "confidence",
+     "crosswalk",
+     "derivation",
+     "from_id",
+     "from_scheme",
+     "fuls_id",
+     "iconic",
+     "m77_to_parpola",
+     "m77_to_parpola_high_confidence",
+     "m77_to_wells_fuls",
+     "m77_to_wells_fuls_high_confidence",
+     "mahadevan_id",
+     "note",
+     "parpola_id",
+     "phoneme",
+     "primary_sources",
+     "relation",
+     "source",
+     "stats",
+     "to_id",
+     "to_scheme",
+     "version",
+     "wells_676_coverage_pct",
+     "wells_id"
+    ],
+    "shape_like_keys_in_crosswalk": [],
+    "shape_like_keys_in_canonical_objects": [],
+    "crosswalk_carries": "scheme IDs and short iconic glosses only (per census item 15)"
+   },
+   "other_spheres": "no Meroitic or Eteocypriot astral claims found in the census (census item 15, items 2-3)",
+   "administered": false,
+   "verdict": "NOT ADMINISTERED",
+   "gate": "no held geometric/vector shape representation of the claimed signs exists in held records, and no stated matching tolerance is held; the frozen D3(ii) shape gate therefore stops the leg. The Parpola claim family is recorded as untested-at-the-gate: NOT SUPPORTED and NOT refuted by this leg."
+  }
+ }
+}
