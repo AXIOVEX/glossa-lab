@@ -11,7 +11,7 @@
   freeze rule; unverified comparators named as gaps)
 - [ ] T135-5 Execution leg A/B (Batteries A and B under the freeze;
   B2 gate applied per corpus pair)
-- [ ] T135-6 Execution leg C (Battery C, admitted comparators only)
+- [x] T135-6 Execution leg C (Battery C, admitted comparators only)
 - [ ] T135-7 Execution leg D1 (cultural context sub-study)
 - [ ] T135-8 Execution leg D2 (atmosphere/climate sub-study,
   correlation only, 8-bin gate applied per sphere)
