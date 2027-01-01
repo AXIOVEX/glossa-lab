@@ -200,7 +200,7 @@ def test_header_contract_q3(built) -> None:
     data = json.loads(built.json_bytes)
     h = data["header"]
     assert h["claims_total"] == 1290
-    assert h["claims_by_status"]["draft"] == 1262
+    assert h["claims_by_status"]["draft"] == 1266
     assert sum(h["claims_by_status"].values()) == 1290
     assert h["anchors_strict"] == 73
     assert h["anchors_total"] == 287
@@ -226,7 +226,7 @@ def test_sections_census(built) -> None:
         kinds[el["kind"]] = kinds.get(el["kind"], 0) + 1
     assert kinds["claim"] == 1290
     assert kinds.get("corpus_texts", 0) == 0
-    assert sum(kinds.values()) == 1949
+    assert sum(kinds.values()) == 1956
     rels = {}
     for edge in data["edges"]:
         rels[edge["rel"]] = rels.get(edge["rel"], 0) + 1
@@ -240,7 +240,7 @@ def test_sections_census(built) -> None:
         "without_state": 1290,
         "total": 1290,
     }
-    assert system["claim_population"]["no_stage_recorded"] == 54
+    assert system["claim_population"]["no_stage_recorded"] == 58
 
 
 def test_edge_citation_rule_governing_pointer_only(built) -> None:

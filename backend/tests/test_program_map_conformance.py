@@ -34,7 +34,7 @@ PIN_CLAIMS_BY_POPULATION = {"bundle": 1267, "extracted": 23}
 PIN_CLAIMS_BY_CLASS = {
     "closed_other": 2,
     "negative": 9,
-    "open": 1264,
+    "open": 1268,
     "positive": 11,
 }
 PIN_STUDIES = 136
