@@ -37,7 +37,7 @@ PIN_CLAIMS_BY_CLASS = {
     "open": 1276,
     "positive": 11,
 }
-PIN_STUDIES = 136
+PIN_STUDIES = 137
 PIN_UNJUDGED = 29
 PIN_FALSIFIER_PRESENT = 1289
 PIN_NULL_FALSIFIER_EXTRACTED = 9
@@ -215,7 +215,7 @@ def test_taxonomy_hygiene_against_live_inputs():
         "Claim families by study line": 40,
         "Contact zone & external corpora": 2,
         "Material context": 1,
-        "Program infrastructure": 56,
+        "Program infrastructure": 57,
         "Sign inventory & corpus": 21,
     }
     program_map = json.loads(pmg.build_artifacts(_REPO)[pmg.MAP_REL])
