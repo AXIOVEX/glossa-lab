@@ -100,3 +100,12 @@ No experiment is executed, no corpus is acquired beyond
 census-admission verification, no claim standing moved, and no
 placeholder is data. Execution legs are T136-4 onward, each
 under its own act.
+
+Addendum (same act): a second pin round followed from the same
+actuals — studies 136 -> 137 in the ledger-gate census text, the
+program-map conformance PIN_STUDIES, and the T403 dashboard
+census, with the Program infrastructure domain total 56 -> 57
+(the new study own assignment). Local verification on the
+committed tree: a first full run of the five suites gave 110
+passed / 4 failed, every failure a studies-count pin of this
+growth; after the second round the four holdouts pass.
