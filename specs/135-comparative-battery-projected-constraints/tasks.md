@@ -4,7 +4,7 @@
   aee-claims, test-cases, battery freeze record)
 - [x] T135-2 Claims intake C135-1..9 (drafts only) with ledger
   append-only verification (canonical hash before and after)
-- [ ] T135-3 Registration cascade (ledger intake, settling,
+- [x] T135-3 Registration cascade (ledger intake, settling,
   generated layers, census pins) —
   records/registration-cascade-2027-01-01.md
 - [ ] T135-4 Comparator census (separate record; admission per the
