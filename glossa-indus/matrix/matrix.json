@@ -3,8 +3,8 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "5d6b1287d4cd92d21f875cd9c989a246cd7b0f453391b220874edc697d0f7acd",
-  "ledger_lines": 1343,
+  "ledger_sha256": "4e7a40b6207b01e65c9e5c59de2380cc21e926dfa63b497b96c1d8714fca125e",
+  "ledger_lines": 1351,
   "ledger_date": "2027-01-01",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
@@ -7749,6 +7749,54 @@
    "population": "bundle",
    "status": "draft",
    "stage": null
+  },
+  {
+   "id": "136-wave-2-comparator-wave/C136-7",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "136-wave-2-comparator-wave/C136-3",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "136-wave-2-comparator-wave/C136-4",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "136-wave-2-comparator-wave/C136-8",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "136-wave-2-comparator-wave/C136-2",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "136-wave-2-comparator-wave/C136-1",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "136-wave-2-comparator-wave/C136-5",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
+  },
+  {
+   "id": "136-wave-2-comparator-wave/C136-6",
+   "population": "bundle",
+   "status": "draft",
+   "stage": "created"
   }
  ],
  "columns": [
@@ -9122,6 +9170,10 @@
   },
   {
    "id": "specs/135-comparative-battery-projected-constraints/test-cases.md",
+   "class": "documents"
+  },
+  {
+   "id": "specs/136-wave-2-comparator-wave/test-cases.md",
    "class": "documents"
   },
   {
@@ -30263,6 +30315,94 @@
    ]
   },
   {
+   "row": "136-wave-2-comparator-wave/C136-1",
+   "column": "specs/136-wave-2-comparator-wave/test-cases.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "136-wave-2-comparator-wave/C136-1",
+    "specs/136-wave-2-comparator-wave/test-cases.md"
+   ]
+  },
+  {
+   "row": "136-wave-2-comparator-wave/C136-2",
+   "column": "specs/136-wave-2-comparator-wave/test-cases.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "136-wave-2-comparator-wave/C136-2",
+    "specs/136-wave-2-comparator-wave/test-cases.md"
+   ]
+  },
+  {
+   "row": "136-wave-2-comparator-wave/C136-3",
+   "column": "specs/136-wave-2-comparator-wave/test-cases.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "136-wave-2-comparator-wave/C136-3",
+    "specs/136-wave-2-comparator-wave/test-cases.md"
+   ]
+  },
+  {
+   "row": "136-wave-2-comparator-wave/C136-4",
+   "column": "specs/136-wave-2-comparator-wave/test-cases.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "136-wave-2-comparator-wave/C136-4",
+    "specs/136-wave-2-comparator-wave/test-cases.md"
+   ]
+  },
+  {
+   "row": "136-wave-2-comparator-wave/C136-5",
+   "column": "specs/136-wave-2-comparator-wave/test-cases.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "136-wave-2-comparator-wave/C136-5",
+    "specs/136-wave-2-comparator-wave/test-cases.md"
+   ]
+  },
+  {
+   "row": "136-wave-2-comparator-wave/C136-6",
+   "column": "specs/136-wave-2-comparator-wave/test-cases.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "136-wave-2-comparator-wave/C136-6",
+    "specs/136-wave-2-comparator-wave/test-cases.md"
+   ]
+  },
+  {
+   "row": "136-wave-2-comparator-wave/C136-7",
+   "column": "specs/136-wave-2-comparator-wave/test-cases.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "136-wave-2-comparator-wave/C136-7",
+    "specs/136-wave-2-comparator-wave/test-cases.md"
+   ]
+  },
+  {
+   "row": "136-wave-2-comparator-wave/C136-8",
+   "column": "specs/136-wave-2-comparator-wave/test-cases.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "136-wave-2-comparator-wave/C136-8",
+    "specs/136-wave-2-comparator-wave/test-cases.md"
+   ]
+  },
+  {
    "row": "ancient_writing_and_modern_technologies_51831ac9_sign_val_0001",
    "column": "055",
    "column_class": "studies",
@@ -30430,8 +30570,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1290,
-  "rows_with_cells": 1276,
+  "rows_total": 1298,
+  "rows_with_cells": 1284,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -30450,7 +30590,7 @@
   ],
   "columns_by_class": {
    "studies": 10,
-   "documents": 338,
+   "documents": 339,
    "research_checks": 31,
    "anchors": 287,
    "corpus_texts": 0
@@ -30789,30 +30929,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1819,
+  "cells_total": 1827,
   "cells_by_relation": {
-   "supports": 1810,
+   "supports": 1818,
    "opposes": 9,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1812,
+   "documents": 1820,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1281,
-   "total": 1290,
+   "covered": 1289,
+   "total": 1298,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1267,
-     "total": 1267
+     "covered": 1275,
+     "total": 1275
     }
    }
   },

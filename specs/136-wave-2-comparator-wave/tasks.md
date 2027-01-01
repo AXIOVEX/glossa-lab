@@ -1,10 +1,10 @@
 # Spec 136 — Tasks
 
-- [ ] T136-1 Registration package (spec, plan, tasks, claims,
+- [x] T136-1 Registration package (spec, plan, tasks, claims,
   test cases, wave freeze, contingency record).
-- [ ] T136-2 Claims intake C136-1..8 (drafts only) with ledger
+- [x] T136-2 Claims intake C136-1..8 (drafts only) with ledger
   validation.
-- [ ] T136-3 Registration cascade (ledger intake, settling,
+- [x] T136-3 Registration cascade (ledger intake, settling,
   generated layers, census pins, closing gates).
 - [ ] T136-4 Census admission stage, per candidate in ranking
   order (admission act or failed-admission record for each).
