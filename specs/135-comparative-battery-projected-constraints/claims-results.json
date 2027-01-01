@@ -1,0 +1,100 @@
+{
+ "claims": [
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 135 Battery A execution, 2027-01-01; results in specs/135-comparative-battery-projected-constraints/records/battery-ab-results-2027-01-01.md (PR #962)",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "specs/135-comparative-battery-projected-constraints/records/battery-ab-results-2027-01-01.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "One recomputation from the pinned surfaces under the frozen code and freeze producing a different verdict for any administered Battery A test."
+   ],
+   "id": "C135-10",
+   "kind": "requirement",
+   "source_ref": "specs/135-comparative-battery-projected-constraints/records/battery-ab-results-2027-01-01.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "Battery A result: under the frozen code, nulls, seeds, and bars, the A2 positional-asymmetry test is SUPPORTED for Indus (asymmetry -0.2268, p = 0.0010 against the corrected bar 0.001667) and NOT SUPPORTED for Eteocypriot-dev (p = 1.0000, on a 52-token / 2-text surface) and Meroitic-dev (p = 0.1668); the A3 bigram-structure test is SUPPORTED for Indus (bigram type ratio 0.3303, p = 0.0010) and Meroitic-dev (0.1484, p = 0.0010) and NOT SUPPORTED for Eteocypriot-dev (p = 0.6414); the descriptive A1/A4/A5/A6 profiles stand as measured in the execution record (Indus H1 6.8093 bits, H2/H1 0.4925; Eteocypriot-dev H1 4.7193, H2/H1 0.1961; Meroitic-dev H1 4.2395, H2/H1 0.7995) and carry no verdict. Does not establish: any reading, decipherment, or affiliation; the Eteocypriot verdicts are 52-token verdicts and carry that limit on their face.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 135 Battery B execution, 2027-01-01; results in specs/135-comparative-battery-projected-constraints/records/battery-ab-results-2027-01-01.md (PR #962)",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "specs/135-comparative-battery-projected-constraints/records/battery-ab-results-2027-01-01.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "One recomputation from the pinned surfaces under the frozen code and freeze producing a different verdict for any administered Battery B test, or B2 administered for a corpus pair with no held shape representation carrying a stated metric."
+   ],
+   "id": "C135-11",
+   "kind": "requirement",
+   "source_ref": "specs/135-comparative-battery-projected-constraints/records/battery-ab-results-2027-01-01.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "Battery B result: the B1 profile-distance test is SUPPORTED for Indus-Meroitic-dev (distance 7.7924, p = 0.0010) and NOT SUPPORTED for Indus-Eteocypriot-dev (p = 1.0000) and Eteocypriot-dev-Meroitic-dev (p = 0.1399); the B3 positional-profile test is SUPPORTED for Indus-Meroitic-dev (p = 0.0010) and NOT SUPPORTED for the other two pairs; B2 is NOT ADMINISTERED for all three pairs (no held shape representation with a stated metric exists for any program inventory); B4 rarefaction to 52 tokens is reported with intervals only (Indus mean 36.439 types, interval [30, 42]; Eteocypriot-dev 30, [30, 30]; Meroitic-dev 18.712, [15, 22]) and carries no verdict. Does not establish: any identity, reading, or affiliation between any pair of corpora; pairs pooling the 2-text Eteocypriot-dev surface are uninformative by construction, as the execution record states.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 135 Battery C execution, 2027-01-01; results in specs/135-comparative-battery-projected-constraints/records/battery-c-results-2027-01-01.md (PR #963)",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "specs/135-comparative-battery-projected-constraints/records/battery-c-results-2027-01-01.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "One recomputation from the pinned surfaces under the frozen code and freeze producing a different verdict for any administered Battery C test, or one comparator administered without census admission."
+   ],
+   "id": "C135-12",
+   "kind": "requirement",
+   "source_ref": "specs/135-comparative-battery-projected-constraints/records/battery-c-results-2027-01-01.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "Battery C result: for the three census-admitted comparators, administered under the identical Battery A/B code, nulls, seeds, and bars, the A2 and A3 tests are SUPPORTED for Egyptian (A2 asymmetry 0.1896; A3 bigram type ratio 0.3233), Cuneiform (0.4060; 0.3312), and Greek Iliad (0.2247; 0.6493), each p = 0.0010 against the corrected bar 0.001667; B1-style profile distances are SUPPORTED against Indus and Meroitic-dev for all three comparators (6 of 9 tests, p = 0.0010 against the corrected bar 0.001111) and NOT SUPPORTED for all three pairs pooling Eteocypriot-dev, the 2-text pooling artefact recorded in Battery B; the census named gaps (Linear A, Proto-Elamite, Cypriot beyond SilCoinCy, Brahmi, Kharoshthi, Old Nubian) stand untested and unsubstituted. Does not establish: any reading, decipherment, or affiliation; the Egyptian results are contact/genre channel measurements only and are not kinship evidence.",
+   "uncertainty": "insufficient_evidence"
+  },
+  {
+   "boundary": [],
+   "conflicts_with": [],
+   "depends_on": [],
+   "evidence": [
+    {
+     "description": "Spec 135 Battery D execution, 2027-01-01; results in specs/135-comparative-battery-projected-constraints/records/battery-d-results-2027-01-01.md (PR #961)",
+     "direction": "supports",
+     "kind": "asserted",
+     "ref": "specs/135-comparative-battery-projected-constraints/records/battery-d-results-2027-01-01.md",
+     "source_quality": "unknown"
+    }
+   ],
+   "falsification_tests": [
+    "One Battery D leg administered with a measure, null, seed, bar, or gate other than the freeze states for it, or one D2 statement in causal claim form."
+   ],
+   "id": "C135-13",
+   "kind": "requirement",
+   "source_ref": "specs/135-comparative-battery-projected-constraints/records/battery-d-results-2027-01-01.md",
+   "stage": "created",
+   "status": "draft",
+   "text": "Battery D result: D1(i) per-site sign diversity vs object counts is NOT SUPPORTED (Spearman rho 0.9429 against a size-preserving permutation-null mean of 0.9828, p = 0.9890); D1(ii) positional profiles by artifact type is NOT ADMINISTERED (fewer than 2 artifact types carry sequenced texts on any held surface); D1(iii) is NOT ADMINISTERED (no Cypriot comparator admitted), its within-SilCoinCy profile standing as measurement only; D2 is NOT ADMINISTERED in all three spheres (0, 0, and 2 usable century bins against the frozen 8-bin gate) and no causal claim is registered for it; D3(i) calendrical counts are NOT SUPPORTED in every corpus and distribution administered; D3(ii) is NOT ADMINISTERED (no held shape representation or stated matching tolerance for the claimed signs), the Parpola fish/star claim family standing untested at that gate, neither supported nor refuted. Does not establish: any cultural, climatic, or astronomical determination about any corpus.",
+   "uncertainty": "insufficient_evidence"
+  }
+ ]
+}
