@@ -3,8 +3,8 @@
  "generated_from": "glossa-indus/ledger/claims.jsonl",
  "generated_by": "tools/ledger/generate_matrix.py (backend/glossa_lab/matrix_generate.py)",
  "as_of": {
-  "ledger_sha256": "2c4490e30490510ba6268e8f70679253c395f90e5f4d59a0e659b7a47d20535f",
-  "ledger_lines": 1339,
+  "ledger_sha256": "5d6b1287d4cd92d21f875cd9c989a246cd7b0f453391b220874edc697d0f7acd",
+  "ledger_lines": 1343,
   "ledger_date": "2027-01-01",
   "ledger_schema": "ledger-schema v1",
   "matrix_defs": "matrix-defs v1"
@@ -7725,6 +7725,30 @@
    "population": "bundle",
    "status": "draft",
    "stage": "created"
+  },
+  {
+   "id": "135-comparative-battery-projected-constraints/C135-10",
+   "population": "bundle",
+   "status": "draft",
+   "stage": null
+  },
+  {
+   "id": "135-comparative-battery-projected-constraints/C135-11",
+   "population": "bundle",
+   "status": "draft",
+   "stage": null
+  },
+  {
+   "id": "135-comparative-battery-projected-constraints/C135-12",
+   "population": "bundle",
+   "status": "draft",
+   "stage": null
+  },
+  {
+   "id": "135-comparative-battery-projected-constraints/C135-13",
+   "population": "bundle",
+   "status": "draft",
+   "stage": null
   }
  ],
  "columns": [
@@ -9082,6 +9106,18 @@
   },
   {
    "id": "specs/134-deep-language-atlas-crosslinks/test-cases.md",
+   "class": "documents"
+  },
+  {
+   "id": "specs/135-comparative-battery-projected-constraints/records/battery-ab-results-2027-01-01.md",
+   "class": "documents"
+  },
+  {
+   "id": "specs/135-comparative-battery-projected-constraints/records/battery-c-results-2027-01-01.md",
+   "class": "documents"
+  },
+  {
+   "id": "specs/135-comparative-battery-projected-constraints/records/battery-d-results-2027-01-01.md",
    "class": "documents"
   },
   {
@@ -30095,6 +30131,50 @@
    ]
   },
   {
+   "row": "135-comparative-battery-projected-constraints/C135-10",
+   "column": "specs/135-comparative-battery-projected-constraints/records/battery-ab-results-2027-01-01.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "135-comparative-battery-projected-constraints/C135-10",
+    "specs/135-comparative-battery-projected-constraints/records/battery-ab-results-2027-01-01.md"
+   ]
+  },
+  {
+   "row": "135-comparative-battery-projected-constraints/C135-11",
+   "column": "specs/135-comparative-battery-projected-constraints/records/battery-ab-results-2027-01-01.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "135-comparative-battery-projected-constraints/C135-11",
+    "specs/135-comparative-battery-projected-constraints/records/battery-ab-results-2027-01-01.md"
+   ]
+  },
+  {
+   "row": "135-comparative-battery-projected-constraints/C135-12",
+   "column": "specs/135-comparative-battery-projected-constraints/records/battery-c-results-2027-01-01.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "135-comparative-battery-projected-constraints/C135-12",
+    "specs/135-comparative-battery-projected-constraints/records/battery-c-results-2027-01-01.md"
+   ]
+  },
+  {
+   "row": "135-comparative-battery-projected-constraints/C135-13",
+   "column": "specs/135-comparative-battery-projected-constraints/records/battery-d-results-2027-01-01.md",
+   "column_class": "documents",
+   "relation": "supports",
+   "rule": "R2",
+   "citations": [
+    "135-comparative-battery-projected-constraints/C135-13",
+    "specs/135-comparative-battery-projected-constraints/records/battery-d-results-2027-01-01.md"
+   ]
+  },
+  {
    "row": "135-comparative-battery-projected-constraints/C135-2",
    "column": "specs/135-comparative-battery-projected-constraints/test-cases.md",
    "column_class": "documents",
@@ -30350,8 +30430,8 @@
   }
  ],
  "coverage": {
-  "rows_total": 1286,
-  "rows_with_cells": 1272,
+  "rows_total": 1290,
+  "rows_with_cells": 1276,
   "empty_rows": [
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0002",
    "ancient_writing_and_modern_technologies_51831ac9_sign_val_0003",
@@ -30370,7 +30450,7 @@
   ],
   "columns_by_class": {
    "studies": 10,
-   "documents": 335,
+   "documents": 338,
    "research_checks": 31,
    "anchors": 287,
    "corpus_texts": 0
@@ -30709,30 +30789,30 @@
    ],
    "corpus_texts": []
   },
-  "cells_total": 1815,
+  "cells_total": 1819,
   "cells_by_relation": {
-   "supports": 1806,
+   "supports": 1810,
    "opposes": 9,
    "constrains": 0
   },
   "cells_by_class": {
    "studies": 7,
-   "documents": 1808,
+   "documents": 1812,
    "research_checks": 0,
    "anchors": 0,
    "corpus_texts": 0
   },
   "falsifier_coverage": {
-   "covered": 1277,
-   "total": 1286,
+   "covered": 1281,
+   "total": 1290,
    "by_population": {
     "extracted": {
      "covered": 14,
      "total": 23
     },
     "bundle": {
-     "covered": 1263,
-     "total": 1263
+     "covered": 1267,
+     "total": 1267
     }
    }
   },
